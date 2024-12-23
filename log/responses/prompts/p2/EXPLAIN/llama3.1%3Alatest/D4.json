@@ -1,0 +1,2928 @@
+{
+    "settings": {
+        "dataset": "D4",
+        "logdir": "../../log/prompts/committee_singles_explanation/",
+        "in_dir": "../../data/ccer_duplicated/",
+        "sample_dir": "../../data/ccer_duplicated_sgtrt5_sampled/",
+        "seed": 1924,
+        "serialization": "DITTO",
+        "examples": null,
+        "task_description": "EXPLAIN",
+        "experts": null,
+        "model": "llama3.1:latest"
+    },
+    "responses": [
+        {
+            "dataset": "D4",
+            "query_id": 8,
+            "ground_truth": 177,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record, with slight variations in formatting and capitalization (e.g., \"ADEPT: An Agent-Based Approach\" vs. \"ADEPT: an agent-based approach\", \"Nicholas R. Jennings\" vs. \"N. R. Jennings\").",
+            "time": 3.594831705093384
+        },
+        {
+            "dataset": "D4",
+            "query_id": 12,
+            "ground_truth": 675,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record because it has the exact same title and authors. The only difference is in the venue, but both records refer to a publication related to e-commerce, which suggests that they are referring to the same general topic or area of research.",
+            "time": 1.1647071838378906
+        },
+        {
+            "dataset": "D4",
+            "query_id": 16,
+            "ground_truth": 1667,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record because it has the same title (with minor variations), authors (in a different order, but all present), venue (SIGMOD Conference instead of International Conference on Management of Data, which is likely an alias or equivalent name), and year.",
+            "time": 1.0756430625915527
+        },
+        {
+            "dataset": "D4",
+            "query_id": 29,
+            "ground_truth": 1124,
+            "answer": 3,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record because it has the same title and authors (with some minor variations in name order), and was published in the same year at the same conference. The only difference is that the venue is listed as SIGMOD Conference instead of International Conference on Management of Data, but this is likely a synonymous or equivalent conference name.",
+            "time": 1.276247501373291
+        },
+        {
+            "dataset": "D4",
+            "query_id": 34,
+            "ground_truth": 127,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to a paper titled \"Managing Web data\" by Dan Suciu. The candidate record with the same real-world entity is also titled \"Managing Web Data\" and has the same author, Dan Suciu.",
+            "time": 0.913062572479248
+        },
+        {
+            "dataset": "D4",
+            "query_id": 36,
+            "ground_truth": 590,
+            "answer": 5,
+            "response": "[5]\n\nThe record with number 5 refers to the same real-world entity as the given record because it has the same title \"Hypertext databases and data mining\" and author \"Soumen Chakrabarti\", which matches the given record.",
+            "time": 0.984081506729126
+        },
+        {
+            "dataset": "D4",
+            "query_id": 41,
+            "ground_truth": 2274,
+            "answer": 3,
+            "response": "[3]\n\nThe reason is that the titles and authors in records [1], [2], and [5] do not match exactly with the given entity record, but record [3] has a very similar title to the given entity record (\"E-commerce database issues and experience\" vs \"E-Commerce Database Issues and Experience\") and the same author (Anand Rajaraman), which suggests that they refer to the same real-world entity.",
+            "time": 1.3870985507965088
+        },
+        {
+            "dataset": "D4",
+            "query_id": 50,
+            "ground_truth": 1743,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record because it has the same authors and year, and a very similar title (the only difference being \"New\" vs. \"A new\"). The venue is different, but this could be due to variations in conference names or abbreviations.",
+            "time": 1.1276228427886963
+        },
+        {
+            "dataset": "D4",
+            "query_id": 61,
+            "ground_truth": 2065,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record: it has the same title, authors (with slight variations in order and formatting), and year. The only differences are the venue name (\"SIGMOD Conference\" instead of \"International Conference on Management of Data\") and a minor typo in the first author's name (\"Yiu-Kai Ng\" vs \"Y.-K. Ng\").",
+            "time": 1.243396282196045
+        },
+        {
+            "dataset": "D4",
+            "query_id": 74,
+            "ground_truth": 1649,
+            "answer": 5,
+            "response": "[5]\n\nThe record [5] refers to the same real-world entity as the given record because it has the same title (\"XMILL: An Efficient Compressor for XML Data\") and authors (\"Hartmut Liefke, Dan Suciu\"), which are identical to those in the given record.",
+            "time": 1.1300983428955078
+        },
+        {
+            "dataset": "D4",
+            "query_id": 81,
+            "ground_truth": 1843,
+            "answer": 7,
+            "response": "[4]\n\nThe given entity record and candidate record [4] refer to the same real-world entities: authors (Veda C. Storey, Yair Wand, Ron Weber) and venue (ACM Trans. Database Syst.) match exactly, and year is also the same (1999).",
+            "time": 1.2117822170257568
+        },
+        {
+            "dataset": "D4",
+            "query_id": 85,
+            "ground_truth": 2287,
+            "answer": 2,
+            "response": "[2]\n\nThe reason is that the title and authors of record [2] match exactly with those of the given entity record. The only difference is in the spelling of \"Engineering\" (record [2]) vs \"Engineering federated information systems\" (given entity record), which can be considered a minor variation.",
+            "time": 1.1554672718048096
+        },
+        {
+            "dataset": "D4",
+            "query_id": 86,
+            "ground_truth": 2078,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has the same title and authors. The only difference is in the formatting of the title, but that's not considered a significant change for this purpose.",
+            "time": 0.876258134841919
+        },
+        {
+            "dataset": "D4",
+            "query_id": 104,
+            "ground_truth": 1089,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record and candidate record [2] refer to the same real-world entity: a research paper titled \"Optimization of Queries with User-Defined Predicates\" by Surajit Chaudhuri and Kyuseok Shim, published in ACM Trans. Database Syst. in 1999.",
+            "time": 1.0869479179382324
+        },
+        {
+            "dataset": "D4",
+            "query_id": 114,
+            "ground_truth": 672,
+            "answer": 5,
+            "response": "[5]\n\nThe reason is that record [5] has the same title and authors as the given entity record, with only a slight difference in author order. This suggests that they refer to the same real-world entity, which is likely an academic paper or conference presentation.",
+            "time": 0.9709956645965576
+        },
+        {
+            "dataset": "D4",
+            "query_id": 120,
+            "ground_truth": 591,
+            "answer": 3,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record because it has the same title and authors (with a slight variation in Katia Sycara's last name), and was published in the same venue and year.",
+            "time": 1.0028870105743408
+        },
+        {
+            "dataset": "D4",
+            "query_id": 123,
+            "ground_truth": 2304,
+            "answer": 5,
+            "response": "[5]\n\nThe reason is that the title, authors, venue, and year of record [5] match exactly with those of the given entity record. This indicates that both records refer to the same real-world entity: a research paper titled \"Unpacking the semantics of source and usage to perform semantic reconciliation in large-scale information systems\" by Ken Smith and Leo Obrst, published in ACM SIGMOD Record in 1999.",
+            "time": 1.3350803852081299
+        },
+        {
+            "dataset": "D4",
+            "query_id": 127,
+            "ground_truth": 1385,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record and the selected candidate record refer to the same real-world entity because they have identical titles, authors (with slight variations in name order), and publication years. The only difference is that the venue is listed as \"SIGMOD Record\" in the given entity record and \"SIGMOD Conference\" in the candidate record, but this is likely a minor variation in formatting rather than a significant difference.",
+            "time": 1.5433223247528076
+        },
+        {
+            "dataset": "D4",
+            "query_id": 128,
+            "ground_truth": 1591,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record with number [1] refers to the same real-world entity as the given record, because both records have the same title \"Keynote Address\", author \"Robert S. Epstein\", and year \"1995\". The only difference is that the venue in the given record is specified as \"International Conference on Management of Data\" while in the candidate record it's \"SIGMOD Conference\", which is likely an abbreviation or alternative name for the former, making them refer to the same entity.",
+            "time": 1.4247229099273682
+        },
+        {
+            "dataset": "D4",
+            "query_id": 132,
+            "ground_truth": 700,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record because it has the same authors (Kotagiri Ramamohanarao, Justin Zobel, Alistair Moffat) and the same year (1998), which are key identifying features of a research paper. The slight differences in title formatting and venue name do not affect the identification of the entity as the same paper.",
+            "time": 1.440629243850708
+        },
+        {
+            "dataset": "D4",
+            "query_id": 133,
+            "ground_truth": 969,
+            "answer": 3,
+            "response": "[3]\n\nThe record with number [3] refers to the same real-world entity as the given record because it has the same title and authors, and was published in the same year. The slight variations in venue name (\"ACM Trans. Database Syst.\" vs \"ACM Transactions on Database Systems (TODS)\") are not significant enough to consider them different entities.",
+            "time": 1.3125205039978027
+        },
+        {
+            "dataset": "D4",
+            "query_id": 141,
+            "ground_truth": 1445,
+            "answer": 3,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record because it has the same title (\"Xmas\") and year (1998), and its authors are a subset of the authors in the given record. The order of authors may be different, but that is not considered a significant difference for this purpose.",
+            "time": 1.0950052738189697
+        },
+        {
+            "dataset": "D4",
+            "query_id": 144,
+            "ground_truth": 587,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record because it has the same authors and year (1998), although there are minor differences in title formatting. The venue is different, but this could be due to variations in conference names or abbreviations.",
+            "time": 1.0037589073181152
+        },
+        {
+            "dataset": "D4",
+            "query_id": 147,
+            "ground_truth": 58,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record because it has the same title (\"The Multidimensional Database System RasDaMan\") and authors (Peter Baumann, Andreas Dehmel, Norbert Widmann, Roland Ritsch, Paula Furtado) listed in a slightly different order.",
+            "time": 1.2780952453613281
+        },
+        {
+            "dataset": "D4",
+            "query_id": 158,
+            "ground_truth": 1762,
+            "answer": 1,
+            "response": "[1]\n\nThis record refers to the same real-world entity as the given record because it has the same title, author, and year. The only differences are minor variations in formatting (e.g., \"Sherri Kennamer\" vs. \"Sherri Kennamer\") and a different venue (\"International Conference on Management of Data\" is not explicitly mentioned, but SIGMOD Conference is implied to be the same entity).",
+            "time": 1.185558795928955
+        },
+        {
+            "dataset": "D4",
+            "query_id": 178,
+            "ground_truth": 789,
+            "answer": 6,
+            "response": "[5]\n\nThe candidate record [5] refers to the same real-world entity as the given record because it has the same authors (Yelena Yesha) and is from the same year (1998). The title is different, but the commonalities in authors and year make this a strong match.",
+            "time": 1.1382949352264404
+        },
+        {
+            "dataset": "D4",
+            "query_id": 182,
+            "ground_truth": 2465,
+            "answer": 3,
+            "response": "[3]\n\nThe reason is that the title and authors of record [3] match exactly with those in the given entity record, indicating that they refer to the same real-world entity. The only difference is the venue (SIGMOD Conference vs International Conference on Management of Data), which is likely a typo or variation in conference name.",
+            "time": 1.2071785926818848
+        },
+        {
+            "dataset": "D4",
+            "query_id": 185,
+            "ground_truth": 437,
+            "answer": 3,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record because it has the same title and authors, and was published in the same year at the same conference (SIGMOD Conference). The only difference is a minor typo in the first name of the author.",
+            "time": 1.0889904499053955
+        },
+        {
+            "dataset": "D4",
+            "query_id": 186,
+            "ground_truth": 1348,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record because it has the same title, authors, and year. The only difference is in the venue (SIGMOD Conference vs International Conference on Management of Data), but this is likely a minor variation in conference name.",
+            "time": 1.163881778717041
+        },
+        {
+            "dataset": "D4",
+            "query_id": 190,
+            "ground_truth": 2115,
+            "answer": 5,
+            "response": "[5]\n\nThe reason is that the title of record [5] matches exactly with the given entity record, and the authors also match. This suggests that both records refer to the same real-world entity.",
+            "time": 0.8866643905639648
+        },
+        {
+            "dataset": "D4",
+            "query_id": 200,
+            "ground_truth": 632,
+            "answer": 5,
+            "response": "[5]\n\nThe reason is that the title and authors of record [5] match exactly with the given entity record. The only difference is in the conference name (SIGMOD vs VLDB), but it's likely a typo or variation, as both conferences are related to database management.",
+            "time": 1.0652966499328613
+        },
+        {
+            "dataset": "D4",
+            "query_id": 211,
+            "ground_truth": 1248,
+            "answer": 3,
+            "response": "[3]\n\nThe candidate record [3] refers to the same real-world entity as the given record because it has the same title (\"Update Propagation Protocols For Replicated Databases\") and authors (Yuri Breitbart, Raghavan Komondoor, Rajeev Rastogi, S. Seshadri) listed in a slightly different order.",
+            "time": 1.259223222732544
+        },
+        {
+            "dataset": "D4",
+            "query_id": 213,
+            "ground_truth": 232,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate records refer to the same real-world entity as the given record because they have the same title (\"A Multimedia Presentation Algebra\"), authors (Sibel Adali, Maria Luisa Sapino, and V. S. Subrahmanian), venue (SIGMOD Conference), and year (1999).",
+            "time": 1.0636115074157715
+        },
+        {
+            "dataset": "D4",
+            "query_id": 217,
+            "ground_truth": 1693,
+            "answer": 6,
+            "response": "[6]\n\nThe reason is that both the given entity record and candidate record [6] refer to the same real-world entity: an access control model supporting periodicity constraints and temporal reasoning, with the same authors (Elena Ferrari, Pierangela Samarati, Claudio Bettini, Elisa Bertino) and published in the same year (1998) in the same venue (ACM Trans. Database Syst.).",
+            "time": 1.3846931457519531
+        },
+        {
+            "dataset": "D4",
+            "query_id": 218,
+            "ground_truth": 639,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record and candidate record [2] refer to the same real-world entity because they have identical titles (\"An Efficient Method for Checking Object-Oriented Database Schema Correctness\") and similar author names (Michele Missikoff, Anna Formica, Hans Dietmar Gr?ger in [2], A. Formica, H. D. Groger, M. Missikoff in the given entity record).",
+            "time": 1.5924687385559082
+        },
+        {
+            "dataset": "D4",
+            "query_id": 232,
+            "ground_truth": 1577,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record because it has the same title and authors, and a very similar publication year (the difference is due to formatting). The venue is slightly different, but it's still an ACM Transactions on Database Systems.",
+            "time": 0.9854307174682617
+        },
+        {
+            "dataset": "D4",
+            "query_id": 245,
+            "ground_truth": 377,
+            "answer": 6,
+            "response": "[6]\n\nThe reason is that both the given entity record and candidate record [6] refer to the same real-world entity, \"The MultiView project\", with similar authors and year. The only difference in the titles is a minor variation in wording.",
+            "time": 1.0886054039001465
+        },
+        {
+            "dataset": "D4",
+            "query_id": 249,
+            "ground_truth": 1866,
+            "answer": 8,
+            "response": "[8]\n\nThe given entity record refers to a conference paper about \"databases and visualization\" by Daniel A. Keim in 1996, which is the same real-world entity as candidate record [8].",
+            "time": 0.8763699531555176
+        },
+        {
+            "dataset": "D4",
+            "query_id": 256,
+            "ground_truth": 1468,
+            "answer": 2,
+            "response": "[2]\n\nThe reason is that the title and authors of record [2] are identical to those in the given entity record, indicating that they refer to the same real-world entity.",
+            "time": 1.028679370880127
+        },
+        {
+            "dataset": "D4",
+            "query_id": 265,
+            "ground_truth": 2316,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record has the same title and year as the given entity record, but with a slightly different author list. However, upon closer inspection, it appears that the authors in the candidate record are actually the same people as in the given entity record, just listed in a different order (Eric Bloedorn is last instead of second). The venue also matches, being a conference related to data management.",
+            "time": 1.2058477401733398
+        },
+        {
+            "dataset": "D4",
+            "query_id": 274,
+            "ground_truth": 949,
+            "answer": 4,
+            "response": "[4]\n\nThe record [4] refers to the same real-world entity as the given record because it has the same title (\"Dissemination of Dynamic Data\") and authors (Pavan Deolasee, Amol Katkar, Krithi Ramamritham, Ankur Panchbudhe, Prashant Shenoy), with only a slight difference in the last name of one author.",
+            "time": 1.3679168224334717
+        },
+        {
+            "dataset": "D4",
+            "query_id": 276,
+            "ground_truth": 205,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record because it has the same title (with minor case differences), and the authors are listed in a different order, but all three authors mentioned in the given record are present in [2]. The venue is also similar, with both being conferences related to database management.",
+            "time": 1.120117425918579
+        },
+        {
+            "dataset": "D4",
+            "query_id": 321,
+            "ground_truth": 1172,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record and candidate record [4] refer to the same real-world entity, as both have the same title \"Object query standards\", author \"Andrew E. Wade\", and publication year \"1996\".",
+            "time": 0.8146548271179199
+        },
+        {
+            "dataset": "D4",
+            "query_id": 327,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record because it has the same title, author, and year, which are strong indicators of referring to the same technical white paper. The slight difference in venue (SIGMOD Record vs ACM SIGMOD Record) is likely a minor variation or typo that does not affect the overall reference to the same entity.",
+            "time": 1.1980314254760742
+        },
+        {
+            "dataset": "D4",
+            "query_id": 330,
+            "ground_truth": 1231,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record is almost identical to the given entity record, with only minor differences in formatting (e.g., \"ACM Transactions on Database Systems\" vs. \"ACM Trans. Database Syst.\"). The authors and title are exactly the same, which suggests that they refer to the same real-world entity.",
+            "time": 1.010373592376709
+        },
+        {
+            "dataset": "D4",
+            "query_id": 335,
+            "ground_truth": 299,
+            "answer": 4,
+            "response": "[4]\n\nThe reason is that both records refer to the same real-world entity: a research paper with the title \"Flexible support for multiple access control policies\" and authors V. S. Subrahmanian, Sushil Jajodia, Pierangela Samarati, Maria Luisa Sapino, published in ACM Trans. Database Syst. in 2001.",
+            "time": 1.3979907035827637
+        },
+        {
+            "dataset": "D4",
+            "query_id": 343,
+            "ground_truth": 2371,
+            "answer": 3,
+            "response": "[5]\n\nThe given entity record and the selected candidate record refer to the same real-world entity, which is an editorial written by Richard Snodgrass in 2001 for ACM Transactions on Database Systems (TODS). The titles \"Editorial\" and the venue \"ACM Trans. Database Syst.\" or \"ACM Transactions on Database Systems (TODS)\" confirm this match.",
+            "time": 1.353860855102539
+        },
+        {
+            "dataset": "D4",
+            "query_id": 347,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]\n\nThe candidate record [3] refers to the same real-world entity as the given record, which is Asuman Dogac and his work in the field of data management. The title \"Guest Editor's Introduction\" suggests that this record is related to an editorial or introduction written by Dogac, likely for a publication such as SIGMOD Record.",
+            "time": 1.2091381549835205
+        },
+        {
+            "dataset": "D4",
+            "query_id": 349,
+            "ground_truth": 2592,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record has a very similar title and author list to the given entity record, with only minor differences in punctuation and capitalization. The venue is also similar (ACM SIGMOD Record vs. SIGMOD Record), and the year matches exactly. This suggests that the two records refer to the same real-world entity, likely a conference paper or article.",
+            "time": 1.1466317176818848
+        },
+        {
+            "dataset": "D4",
+            "query_id": 369,
+            "ground_truth": 460,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record because it has the same authors (Richard T. Snodgrass, Christian S. Jensen, Michael H. B?hlen) and a similar title (\"Temporal statement modifiers\" vs \"Temporal statement modifiers\"), and was published in the same year (2000).",
+            "time": 1.1993367671966553
+        },
+        {
+            "dataset": "D4",
+            "query_id": 372,
+            "ground_truth": 2178,
+            "answer": 2,
+            "response": "[2]\n\nThe reason is that both records refer to the same real-world entity: a research paper or publication titled \"Advances in Real-Time Database Systems Research\" by Azer Bestavros, published in ACM SIGMOD Record in 1996. The titles and authors match exactly between the given record and candidate [2].",
+            "time": 1.2589871883392334
+        },
+        {
+            "dataset": "D4",
+            "query_id": 374,
+            "ground_truth": 1366,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to a paper on \"Real-time index concurrency control\" by Jayant R. Haritsa and S. Seshadri, published in the ACM SIGMOD Record in 1996. The candidate record [6] has the same title, authors, venue, and year as the given entity record, making it the correct match.",
+            "time": 1.326719045639038
+        },
+        {
+            "dataset": "D4",
+            "query_id": 379,
+            "ground_truth": 2315,
+            "answer": 4,
+            "response": "[4]\n\nThe reason is that the title and authors of record [4] match exactly with those of the given entity record. The only difference is in the order of authors, but this is not considered a significant discrepancy for matching purposes.",
+            "time": 0.9451501369476318
+        },
+        {
+            "dataset": "D4",
+            "query_id": 381,
+            "ground_truth": 2478,
+            "answer": 4,
+            "response": "[4]\n\nThe record [4] refers to the same real-world entity as the given record: it has a similar title (\"Database Research: Achievements and Opportunities Into the ... Century\") and authors (Jeffrey D. Ullman, Abraham Silberschatz, Michael Stonebraker) are also among the authors of the given record.",
+            "time": 1.2970514297485352
+        },
+        {
+            "dataset": "D4",
+            "query_id": 383,
+            "ground_truth": 374,
+            "answer": 1,
+            "response": "[1]\n\nThe reason for selecting this record is that it has the same title and authors as the given entity record, which suggests that they refer to the same real-world entity. The slight difference in author order (Ricardo Baeza-Yates vs Ricardo A. Baeza-Yates) does not seem significant enough to rule out a match.",
+            "time": 1.2195086479187012
+        },
+        {
+            "dataset": "D4",
+            "query_id": 386,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record because it mentions Ouri Wolfson as an author, which is also mentioned in the given record. This suggests that both records are related to a research paper or presentation by Ouri Wolfson on moving objects databases, likely from the same conference (SIGMOD Conference) and year (1999).",
+            "time": 1.2882657051086426
+        },
+        {
+            "dataset": "D4",
+            "query_id": 397,
+            "ground_truth": 1841,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record, with the only difference being a slight variation in the title (\"Real\" vs \"real\") and the conference name (\"International Conference on Management of Data\" vs \"SIGMOD Conference\"). The authors, year, and other details match exactly.",
+            "time": 0.989227294921875
+        },
+        {
+            "dataset": "D4",
+            "query_id": 399,
+            "ground_truth": 1919,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record has the same authors and year as the given entity record, which suggests that it refers to the same real-world entity. The only difference is in the title (Internet Traffic Warehouse vs Internet traffic warehouse), but this can be considered a minor variation or typo.",
+            "time": 0.9547164440155029
+        },
+        {
+            "dataset": "D4",
+            "query_id": 433,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record because it has the same year (2000) and is related to personalization, which is also a theme in the given record's title (\"Going beyond personalization\").",
+            "time": 0.7858037948608398
+        },
+        {
+            "dataset": "D4",
+            "query_id": 445,
+            "ground_truth": 595,
+            "answer": 3,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record because it has the same title and authors, and was published in the same year (2000) at a similar conference (SIGMOD Conference vs. International Conference on Management of Data). The only difference is that the venue is different, but this can be considered a minor variation since both conferences are related to database management.",
+            "time": 1.392350673675537
+        },
+        {
+            "dataset": "D4",
+            "query_id": 449,
+            "ground_truth": 1939,
+            "answer": 2,
+            "response": "[2]\n\nThis record refers to the same real-world entity as the given record because it has the same title and authors, and was published in the same year. The only difference is that the venue is listed as \"SIGMOD Record\" instead of \"ACM SIGMOD Record\", but this is likely a minor variation in formatting.",
+            "time": 1.0705389976501465
+        },
+        {
+            "dataset": "D4",
+            "query_id": 454,
+            "ground_truth": 1267,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record because it has the same title and authors (with a slight variation in author order), and the same publication year. The only differences are minor variations in formatting and punctuation, which do not affect the identity of the entity.",
+            "time": 1.2516679763793945
+        },
+        {
+            "dataset": "D4",
+            "query_id": 460,
+            "ground_truth": 1272,
+            "answer": 2,
+            "response": "[2]\n\nThis record refers to the same real-world entity as the given record because it has the same title and authors. The only differences are in the venue (ACM Trans. Database Syst. vs ACM Transactions on Database Systems) and the order of the authors' names, which is not considered a significant difference for matching purposes.",
+            "time": 1.1280109882354736
+        },
+        {
+            "dataset": "D4",
+            "query_id": 471,
+            "ground_truth": 1929,
+            "answer": 1,
+            "response": "[4]\n\nThe candidate record [4] refers to the same real-world entity as the given record because it has the same title (\"Clio\") and authors (Ren\u00e9e J. Miller, Mauricio A. Hern\u00e1ndez, Laura M. Haas), and a similar year (2001).",
+            "time": 1.0263314247131348
+        },
+        {
+            "dataset": "D4",
+            "query_id": 485,
+            "ground_truth": 634,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record has the same real-world entity as the given record because it contains the same title, authors (in a slightly different order), and year. The only difference is in the venue name, but \"ACM SIGMOD Record\" and \"SIGMOD Record\" refer to the same publication.",
+            "time": 1.0455729961395264
+        },
+        {
+            "dataset": "D4",
+            "query_id": 503,
+            "ground_truth": 2567,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record, specifically the same title \"Spatial operators\", authors \"Eliseo Clementini, Paolino Di Felice\", and publication in ACM SIGMOD Record in 2000. The only difference is that the venue is listed as \"SIGMOD Record\" instead of \"ACM SIGMOD Record\".",
+            "time": 1.1913278102874756
+        },
+        {
+            "dataset": "D4",
+            "query_id": 507,
+            "ground_truth": 113,
+            "answer": 4,
+            "response": "[4]\n\nThe record [4] refers to the same real-world entity as the given record because it has the same title (\"SQLJ-Part 1: SQL Routines Using the Java Programming Language\") and authors (Andrew Eisenberg, Jim Melton), which matches the information in the given record.",
+            "time": 1.1649978160858154
+        },
+        {
+            "dataset": "D4",
+            "query_id": 511,
+            "ground_truth": 1755,
+            "answer": 2,
+            "response": "[2]\n\nThe reason is that both records refer to the same real-world entity: a research paper with the title \"A model for compound type changes encountered in schema evolution\" and an author named Barbara Staudt Lerner, published in ACM Trans. Database Syst. in 2000.",
+            "time": 1.0057430267333984
+        },
+        {
+            "dataset": "D4",
+            "query_id": 512,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThe reason is that all candidate records refer to the same real-world entity as the given record, but [4] has the most similar title and year. However, since there are multiple candidates with the same information, I'll choose one of them arbitrarily. If you want me to explain why I chose [4] specifically, it's because it's the first occurrence of a candidate with this information in the list.",
+            "time": 1.3439671993255615
+        },
+        {
+            "dataset": "D4",
+            "query_id": 514,
+            "ground_truth": 574,
+            "answer": 1,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record because it has the same title (\"Cluster Validity Methods: Part I\") and authors (Michalis Vazirgiannis, Yannis Batistakis, Maria Halkidi) in a different order.",
+            "time": 1.0731616020202637
+        },
+        {
+            "dataset": "D4",
+            "query_id": 516,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]\n\nThe candidate record [3] refers to the same real-world entity as the given record because it has the same title \"Toward Autonomic Computing with DB2 Universal Database\" and the same publication venue \"SIGMOD Record\", but in a different year. However, since the given record is from 2002 and [3] is also from 2002, they are likely referring to the same event or paper.",
+            "time": 1.3923354148864746
+        },
+        {
+            "dataset": "D4",
+            "query_id": 517,
+            "ground_truth": 1328,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record, with a very similar title (\"Automata Theory for XML Researchers\" vs \"Automata theory for XML researchers\"), the same author (Frank Neven), and the same venue and year. The only difference is in capitalization and punctuation, which are minor variations.",
+            "time": 1.176664113998413
+        },
+        {
+            "dataset": "D4",
+            "query_id": 520,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, specifically Len Seligman and the publication \"Industry Perspectives\" in the ACM SIGMOD Record. The only difference is the year (2002 vs 1997), but it's likely that Len Seligman was a recurring author or contributor to the publication, making [2] a suitable match.",
+            "time": 1.2137343883514404
+        },
+        {
+            "dataset": "D4",
+            "query_id": 522,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThe given entity record refers to a paper by Marianne Winslett published in the ACM SIGMOD Record in 2002. The candidate records refer to interviews with various individuals, but only one of them shares the same publication venue and year as the given entity record: [4] Interview with Avi Silberschatz, also published in the SIGMOD Record in 2002.",
+            "time": 1.3962407112121582
+        },
+        {
+            "dataset": "D4",
+            "query_id": 524,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record, because it shares the same author \"Jim Melton\" and the same publication venue \"SIGMOD Record\".",
+            "time": 0.7142581939697266
+        },
+        {
+            "dataset": "D4",
+            "query_id": 526,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[6]\n\nThe given entity record refers to a paper with the title \"Influential papers\" and an author named Ken Ross. The candidate records all refer to papers with the same title, but only one of them (record [6]) has an author matching this description, Kenneth A. Ross.",
+            "time": 1.2248892784118652
+        },
+        {
+            "dataset": "D4",
+            "query_id": 529,
+            "ground_truth": 254,
+            "answer": 6,
+            "response": "[6]\n\nThe candidate record [6] refers to the same real-world entity as the given record, with the title \"Combining Fuzzy Information: an Overview\", author \"Ronald Fagin\", venue \"SIGMOD Record\", and year \"2002\". The only difference is that the title has a colon instead of a space in the candidate record.",
+            "time": 1.2267084121704102
+        },
+        {
+            "dataset": "D4",
+            "query_id": 530,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThe record [4] refers to the same real-world entity as the given record because it has the same publication year (2002) and is published in the same conference (SIGMOD Record), which suggests that they are related. Additionally, both records have a title that starts with \"Toward\" or \"Database\", which could indicate a connection between them.",
+            "time": 1.253056287765503
+        },
+        {
+            "dataset": "D4",
+            "query_id": 533,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]\n\nThis record refers to the same real-world entity as the given record because it shares the same author, Won Kim, and is related to the ACM Transactions on Database Systems (TODS), which is mentioned in the given record.",
+            "time": 0.8428769111633301
+        },
+        {
+            "dataset": "D4",
+            "query_id": 534,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, specifically the \"Charter and scope\" document published by Won Kim in 1994, which is mentioned in the given record's title. The venue ACM Trans. Database Syst. also matches the given record's venue, ACM Transactions on Database Systems (TODS).",
+            "time": 1.102506160736084
+        },
+        {
+            "dataset": "D4",
+            "query_id": 541,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record, because it has the same author \"Avigdor Gal\" and the same publication venue \"SIGMOD Record\".",
+            "time": 0.8595116138458252
+        },
+        {
+            "dataset": "D4",
+            "query_id": 544,
+            "ground_truth": 977,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record because it has the same title and authors (although with slightly different formatting), and the same publication year. The only difference is in the venue, but \"SIGMOD Record\" is a journal that publishes proceedings of the SIGMOD conference, which is consistent with the given record's \"ACM SIGMOD Record\".",
+            "time": 1.2876474857330322
+        },
+        {
+            "dataset": "D4",
+            "query_id": 546,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[5]\n\nThe candidate record with number 5 refers to the same real-world entity as the given record because it has the same title \"Reminiscences on Influential Papers\" and one of the authors is Ken Ross, who is also an author in the given record.",
+            "time": 1.1235511302947998
+        },
+        {
+            "dataset": "D4",
+            "query_id": 549,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]\n\nThe candidate records refer to the same real-world entity as the given record, which is a career forum in the ACM SIGMOD Record. The title of the given record mentions \"Career forum\", and both candidate records mention \"SIGMOD Record\" and have the same year (2001).",
+            "time": 0.9915354251861572
+        },
+        {
+            "dataset": "D4",
+            "query_id": 552,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[7]\n\nThe given entity record refers to a special section on data mining for intrusion detection and threat analysis, which is also the topic of record [7]. The presence of \"Special Issue\" in the title of record [7] further confirms that it refers to the same real-world entity.",
+            "time": 1.0878849029541016
+        },
+        {
+            "dataset": "D4",
+            "query_id": 556,
+            "ground_truth": 2028,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, with a slight difference in the spelling of one author's name (Lundy Lewis vs. Lundy M. Lewis). The title and venue are identical, and the year is also the same.",
+            "time": 1.126189947128296
+        },
+        {
+            "dataset": "D4",
+            "query_id": 559,
+            "ground_truth": 2343,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record, with the same title, authors (although in a slightly different order), and year. The only difference is that the venue is listed as \"SIGMOD Record\" instead of \"ACM SIGMOD Record\", but this is likely an abbreviation or minor variation.",
+            "time": 1.1312739849090576
+        },
+        {
+            "dataset": "D4",
+            "query_id": 560,
+            "ground_truth": 850,
+            "answer": 1,
+            "response": "[1]\n\nThis record refers to the same real-world entity as the given record because it has the same title, authors, and year. The only difference is in the venue, but both records refer to a publication related to SIGMOD (Special Interest Group on Management of Data), so they are likely referring to the same conference proceedings.",
+            "time": 1.0856454372406006
+        },
+        {
+            "dataset": "D4",
+            "query_id": 561,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]\n\nThe candidate records refer to the same real-world entity as the given record because they share similar information: both have the author \"Alexandros Labrinidis\" and the venue \"SIGMOD Record\", which is a strong indication that they are related. The difference in title and year does not necessarily mean they refer to different entities, but rather might be related or follow-up articles.",
+            "time": 1.1819944381713867
+        },
+        {
+            "dataset": "D4",
+            "query_id": 563,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe reason is that both records refer to the same real-world entity (Amit Sheth) and have similar information about him, including being authors of a paper in the ACM SIGMOD Record in 2002.",
+            "time": 0.8470311164855957
+        },
+        {
+            "dataset": "D4",
+            "query_id": 575,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[5]\n\nThe given entity record refers to a publication in the ACM SIGMOD Record, and candidate record [5] also refers to a publication in the same journal, specifically from the same year (2001).",
+            "time": 0.7710940837860107
+        },
+        {
+            "dataset": "D4",
+            "query_id": 583,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]\n\nThe given entity record refers to a special issue on prototypes of deductive database systems published in The VLDB Journal in 1994, and the candidate record [2] also refers to a publication related to deductive databases, specifically an introduction to deductive database languages and systems, published in VLDB J. in 1994.",
+            "time": 1.3521733283996582
+        },
+        {
+            "dataset": "D4",
+            "query_id": 592,
+            "ground_truth": 46,
+            "answer": 1,
+            "response": "[1]\n\nThe record [1] refers to the same real-world entity as the given record because it has the same title, authors, and year. The only difference is that the venue is listed as \"SIGMOD Record\" instead of \"ACM SIGMOD Record\", but this is likely a minor variation in formatting rather than a significant difference.",
+            "time": 1.063230037689209
+        },
+        {
+            "dataset": "D4",
+            "query_id": 593,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[5]\n\nThe given entity record refers to Andrew Eisenberg, and record [5] also mentions him as an author, making it the most relevant match among the candidates.",
+            "time": 0.7906172275543213
+        },
+        {
+            "dataset": "D4",
+            "query_id": 595,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[7]\n\nThe reason is that both records refer to the same real-world entity, which is a column in the ACM SIGMOD Record journal called \"Database Principles\" and its author Leonid Libkin.",
+            "time": 0.8689613342285156
+        },
+        {
+            "dataset": "D4",
+            "query_id": 598,
+            "ground_truth": 2583,
+            "answer": 8,
+            "response": "[8]\n\nThe reason is that the given entity record and this candidate record have the same values in all columns, except for \"year\", which is slightly different (0.0 vs 2001). However, considering the context of a book review column, it's likely that the year refers to the publication year of the book being reviewed, rather than the year of the review itself. Therefore, the difference in years might be due to a minor discrepancy or an error in one of the records.",
+            "time": 1.5557920932769775
+        },
+        {
+            "dataset": "D4",
+            "query_id": 599,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[5]\n\nThe given entity record refers to a book review column in the ACM SIGMOD Record, and record [5] is the best match because it has the same title (\"Book Review Column\"), authors (\"Karl Aberer\"), venue (\"SIGMOD Record\"), and year (2002) as the given entity record.",
+            "time": 1.2492775917053223
+        },
+        {
+            "dataset": "D4",
+            "query_id": 601,
+            "ground_truth": 1834,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record and candidate record [3] refer to the same real-world entity because they have similar titles (\"Dynamic Maintenance of Data Distribution for Selectivity Estimation\") and authors (Kyu-Young Whang, Gio Wiederhold, Sang-Wook Kim) with slight variations in name order.",
+            "time": 1.2194490432739258
+        },
+        {
+            "dataset": "D4",
+            "query_id": 604,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record: Amit Sheth is listed as an author in both records.",
+            "time": 0.6882879734039307
+        },
+        {
+            "dataset": "D4",
+            "query_id": 607,
+            "ground_truth": 541,
+            "answer": 1,
+            "response": "[1]\n\nThe reason is that both records refer to the same real-world entity: a research paper on Java support for data-intensive systems. The difference in capitalization and punctuation between the two titles is minor, and the authors listed are identical except for order.",
+            "time": 0.9220151901245117
+        },
+        {
+            "dataset": "D4",
+            "query_id": 608,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThe given entity record and candidate record [4] refer to the same real-world entities: Robert Meersman and Amit P. Sheth, who are both authors of the records.",
+            "time": 0.7794966697692871
+        },
+        {
+            "dataset": "D4",
+            "query_id": 614,
+            "ground_truth": 1648,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record and candidate record [3] refer to the same real-world entity: QuickStore, a high-performance mapped object store, with the same authors (Seth J. White and David J. DeWitt) and publication year (1995). The slight differences in title formatting are minor variations that do not affect the core information about the entity.",
+            "time": 1.3278212547302246
+        },
+        {
+            "dataset": "D4",
+            "query_id": 623,
+            "ground_truth": 1828,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record has the same title, authors (in a slightly different order), and year as the given entity record. The only difference is in the capitalization of the first letter of the venue name, which does not affect the real-world entity being referred to.",
+            "time": 0.8593471050262451
+        },
+        {
+            "dataset": "D4",
+            "query_id": 629,
+            "ground_truth": 1019,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record and the selected candidate record refer to the same real-world entity because they share the same title (\"The Software Information Base: A Server for Reuse\"), authors (Panos Constantopoulos, Yannis Vassiliou, Matthias Jarke, John Mylopoulos), venue (VLDB J.), and year (1995).",
+            "time": 1.3851735591888428
+        },
+        {
+            "dataset": "D4",
+            "query_id": 632,
+            "ground_truth": 1319,
+            "answer": 4,
+            "response": "[4]\n\nThis record refers to the same real-world entity as the given record because it has the same title and authors, and was published in the same year (1995) in a journal with a similar name (\"VLDB J.\" vs. \"The VLDB Journal\").",
+            "time": 1.0531818866729736
+        },
+        {
+            "dataset": "D4",
+            "query_id": 634,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record, specifically the \"SIGMOD Conference\" in 1994.",
+            "time": 0.7665703296661377
+        },
+        {
+            "dataset": "D4",
+            "query_id": 640,
+            "ground_truth": 727,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record because it has the same title and authors (with a slight variation in order), and the same year. The venue is different, but that's not enough to disqualify it from referring to the same entity.",
+            "time": 1.0423736572265625
+        },
+        {
+            "dataset": "D4",
+            "query_id": 645,
+            "ground_truth": 1603,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record because it has the same title, authors, and year. The only difference is in the venue, but both records refer to the same conference (SIGMOD Conference is a more specific name for the International Conference on Management of Data).",
+            "time": 0.9229991436004639
+        },
+        {
+            "dataset": "D4",
+            "query_id": 647,
+            "ground_truth": 633,
+            "answer": 4,
+            "response": "[4]\n\nThe reason is that the titles and author lists of records [4] and [COL] are identical.",
+            "time": 0.7392234802246094
+        },
+        {
+            "dataset": "D4",
+            "query_id": 648,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record because it has the same author, \"Avigdor Gal\", and a similar title (\"Reports\" in the given record vs. \"Semantic Interoperability...\" in the candidate record). The venue is slightly different (ACM SIGMOD Record in the given record vs. SIGMOD Record in the candidate record), but this could be considered a variant of the same entity, especially considering that ACM SIGMOD Record is likely an abbreviation or full name for the venue mentioned in the given record.",
+            "time": 1.5503325462341309
+        },
+        {
+            "dataset": "D4",
+            "query_id": 649,
+            "ground_truth": 2601,
+            "answer": 0,
+            "response": "[2]\n\nThe reason is that record [2] has the same title and author (Kenneth A. Ross) as the given entity record, and also shares the same publication year (2002). The only difference is in the co-authors listed for each record, but they are not relevant to determining the real-world entity referred to by the given record.",
+            "time": 1.3296489715576172
+        },
+        {
+            "dataset": "D4",
+            "query_id": 650,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[7]\n\nThe reason is that the given entity record refers to \"Ken Ross\" as an author, and record [7] has Kenneth A. Ross as one of its authors, which is likely a variant of Ken Ross's name.",
+            "time": 1.0201082229614258
+        },
+        {
+            "dataset": "D4",
+            "query_id": 653,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record because it has the same author (Alexandros Labrinidis) and a similar title that suggests a connection to the \"Career forum\" mentioned in the given record. The venue is also the same, being the SIGMOD Record, which further supports the match.",
+            "time": 1.0694544315338135
+        },
+        {
+            "dataset": "D4",
+            "query_id": 657,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[5]\n\nThe given entity record refers to a publication in the ACM SIGMOD Record, and candidate record [5] also refers to a publication in the same journal with the same author (Marianne Winslett) and the same year (2002). The only difference is that the title of the publication is different.",
+            "time": 1.247446060180664
+        },
+        {
+            "dataset": "D4",
+            "query_id": 661,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record because it shares the same authors (Leonard J. Seligman) and venue (SIGMOD Record), which are key identifiers of the entity in question. The title \"SIGMOD 2001 Industry Sessions\" is also related to industry perspective, matching the given record's description.",
+            "time": 1.1672234535217285
+        },
+        {
+            "dataset": "D4",
+            "query_id": 662,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[5]\n\nThe record refers to an interview with Avi Silberschatz, which matches the given entity record's title.",
+            "time": 0.6907141208648682
+        },
+        {
+            "dataset": "D4",
+            "query_id": 663,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given entity record: it has the same author (Leonid Libkin), and a similar title (\"Database Principles Column\" vs \"Database principles\") with a slight difference in wording. The venue is also the same, being the SIGMOD Record.",
+            "time": 1.0990791320800781
+        },
+        {
+            "dataset": "D4",
+            "query_id": 667,
+            "ground_truth": 2433,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record and the selected candidate record refer to the same real-world entity because they share similar title, author names (with slight variations in order), venue, and year. The titles \"Semantic B2B integration: issues in ontology-based approaches\" and \"Semantic B2B Integration: Issues in Ontology-based Applications\" are essentially the same, with minor differences in wording.",
+            "time": 1.4213817119598389
+        },
+        {
+            "dataset": "D4",
+            "query_id": 669,
+            "ground_truth": 386,
+            "answer": 2,
+            "response": "[6]\n\nThe given entity record and candidate record [6] refer to the same real-world entity because they have identical values for title, authors, venue, and year. The only difference is in the capitalization of \"Book Review Column\", but this does not affect the identification of the entity.",
+            "time": 1.1325936317443848
+        },
+        {
+            "dataset": "D4",
+            "query_id": 693,
+            "ground_truth": 1769,
+            "answer": 3,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record because it has the same title \"A scalable hash ripple join algorithm\" and the same authors \"Gang Luo, Curt J. Ellmann, Peter J. Haas, Jeffrey F. Naughton\", although in a slightly different order.",
+            "time": 1.086331844329834
+        },
+        {
+            "dataset": "D4",
+            "query_id": 707,
+            "ground_truth": 1758,
+            "answer": 4,
+            "response": "[4]\n\nThe record [4] refers to the same real-world entity as the given record because it has the same title \"CubeExplorer: online exploration of data cubes\" and the authors are listed in a similar order, although with some differences in names. The venue is also different (SIGMOD Conference instead of International Conference on Management of Data), but this could be considered a minor variation.",
+            "time": 1.3625473976135254
+        },
+        {
+            "dataset": "D4",
+            "query_id": 710,
+            "ground_truth": 626,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record because it has the same title and authors (with slight variations in name order), and the same conference venue and year. The only difference is that the title in [1] is identical to the one in the given record, which suggests a high degree of similarity between the two records.",
+            "time": 1.1855812072753906
+        },
+        {
+            "dataset": "D4",
+            "query_id": 716,
+            "ground_truth": 859,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record because it has the same title, authors, and year, which are the key identifying features of a research paper. The only difference is in the venue, but both records refer to the SIGMOD Conference (which is also known as the International Conference on Management of Data).",
+            "time": 1.1054527759552002
+        },
+        {
+            "dataset": "D4",
+            "query_id": 722,
+            "ground_truth": 1756,
+            "answer": 7,
+            "response": "[7]\n\nThe reason is that the title and authors of record [7] match exactly with those of the given entity record. The only difference is in the order of the authors, but this is not considered a significant difference for matching purposes.",
+            "time": 1.0230917930603027
+        },
+        {
+            "dataset": "D4",
+            "query_id": 729,
+            "ground_truth": 1703,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record because it has the same title and authors (with a slight variation in author order), and the same year of publication, which suggests that they are referring to the same paper. The difference in venue from \"International Conference on Management of Data\" to \"SIGMOD Conference\" is likely due to the fact that SIGMOD is a conference series within the ICMD umbrella, so it's not a significant discrepancy.",
+            "time": 1.479313850402832
+        },
+        {
+            "dataset": "D4",
+            "query_id": 732,
+            "ground_truth": 337,
+            "answer": 2,
+            "response": "[2]\n\nThe reason is that both records refer to the same real-world entity: a research paper with the title \"Coordinating backup/recovery and data consistency between database and file systems\" published in 2002. The authors listed in record [2] match those in the given entity record, confirming their identity as the same paper.",
+            "time": 1.1454942226409912
+        },
+        {
+            "dataset": "D4",
+            "query_id": 736,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe reason is that the given entity record refers to ACM SIGMOD Record, and candidate record [1] also mentions SIGMOD Record as its venue.",
+            "time": 0.6553874015808105
+        },
+        {
+            "dataset": "D4",
+            "query_id": 738,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThe record with number 4 refers to the same real-world entity as the given record, because it shares the same author \"Andrew Eisenberg\" and has a similar title that suggests a connection to standards.",
+            "time": 0.8696019649505615
+        },
+        {
+            "dataset": "D4",
+            "query_id": 740,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record because it has the same author, \"Avigdor Gal\", and a similar title (\"Reports\" in the given record vs. \"Semantic Interoperability...\" in the candidate record). The venue is slightly different (ACM SIGMOD Record in the given record vs. SIGMOD Record in the candidate record), but this could be considered a variant of the same entity, especially considering that ACM SIGMOD Record is likely an abbreviation or full name for the venue mentioned in the given record.",
+            "time": 1.629930019378662
+        },
+        {
+            "dataset": "D4",
+            "query_id": 750,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, specifically David DeWitt. The title \"David DeWitt Speaks Out\" and the year 2002 match the given record.",
+            "time": 0.8511307239532471
+        },
+        {
+            "dataset": "D4",
+            "query_id": 751,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[6]\n\nThe given entity record refers to a publication in the ACM SIGMOD Record, and candidate record [6] also refers to a publication in the same journal with the same author (Marianne Winslett) and the same year (2002).",
+            "time": 1.000075101852417
+        },
+        {
+            "dataset": "D4",
+            "query_id": 754,
+            "ground_truth": 1817,
+            "answer": 7,
+            "response": "[7]\n\nThe reason is that the given entity record and this candidate record have identical titles and authors, indicating they refer to the same real-world entity.",
+            "time": 0.7631871700286865
+        },
+        {
+            "dataset": "D4",
+            "query_id": 758,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record, specifically Avigdor Gal and the publication \"SIGMOD Record\". The only difference is the title of the article, but it's still referring to the same person and publication.",
+            "time": 0.9113626480102539
+        },
+        {
+            "dataset": "D4",
+            "query_id": 773,
+            "ground_truth": 831,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record has the same title and year as the given entity record. The only difference is that the order of the authors' names is reversed in the candidate record, but this does not affect the real-world entity being referred to.",
+            "time": 0.8961608409881592
+        },
+        {
+            "dataset": "D4",
+            "query_id": 781,
+            "ground_truth": 2140,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record has the same title, authors (in a different order), venue (which is an abbreviation of \"Very Large Data Bases\"), and year as the given entity record. The only difference is that the authors are listed in reverse order, but this does not affect the real-world entity being referred to.",
+            "time": 1.0174095630645752
+        },
+        {
+            "dataset": "D4",
+            "query_id": 786,
+            "ground_truth": 2001,
+            "answer": 1,
+            "response": "[5]\n\nThe reason is that record [5] has the same title and year as the given entity record, and also shares two authors with it (Anindya Datta). The only difference in authors is Chris Jermaine and Edward Omiecinski instead of Krithi Ramamritham and Helen M. Thomas, but this does not change the fact that they refer to the same real-world entity - a research paper presented at VLDB 1999.",
+            "time": 1.5577824115753174
+        },
+        {
+            "dataset": "D4",
+            "query_id": 794,
+            "ground_truth": 1026,
+            "answer": 6,
+            "response": "[6]\n\nThe reason is that both records refer to the same real-world entity: a research paper titled \"Building Hierarchical Classifiers Using Class Proximity\" presented at the Very Large Data Bases conference in 1999, with authors Ke Wang, Senqiang Zhou, and Shiang Chen Liew.",
+            "time": 1.2491154670715332
+        },
+        {
+            "dataset": "D4",
+            "query_id": 810,
+            "ground_truth": 82,
+            "answer": 3,
+            "response": "[3]\n\nThe record with number 3 refers to the same real-world entity as the given record, because it has the same title (\"Explaining Differences in Multidimensional Aggregates\"), author (Sunita Sarawagi), venue (VLDB), and year (1999).",
+            "time": 1.003800630569458
+        },
+        {
+            "dataset": "D4",
+            "query_id": 811,
+            "ground_truth": 1187,
+            "answer": 5,
+            "response": "[5]\n\nThis record refers to the same real-world entity as the given record because it has the same title and authors, and was published in the same year (1999) at the same conference (VLDB). The only difference is that the order of the authors' names is slightly different.",
+            "time": 1.384286642074585
+        },
+        {
+            "dataset": "D4",
+            "query_id": 814,
+            "ground_truth": 2499,
+            "answer": 1,
+            "response": "[1]\n\nThe reason is that the title and authors of record [1] match exactly with those of the given entity record, indicating that they refer to the same real-world entity. The slight difference in the abbreviation for the venue (VLDB vs Very Large Data Bases) does not affect the identification of the entity.",
+            "time": 1.0683948993682861
+        },
+        {
+            "dataset": "D4",
+            "query_id": 815,
+            "ground_truth": 1487,
+            "answer": 6,
+            "response": "[6]\n\nThis record refers to the same real-world entity as the given record because it has the same title, authors, and year, which are the key identifying features of a publication. The only difference is in the venue, but both records mention VLDB (Very Large Data Bases), which is likely an abbreviation for the same conference.",
+            "time": 1.2734260559082031
+        },
+        {
+            "dataset": "D4",
+            "query_id": 816,
+            "ground_truth": 2085,
+            "answer": 8,
+            "response": "[8]\n\nThe reason is that record [8] has the same title and year as the given entity record, and its authors are a permutation of the authors in the given entity record. This suggests that it refers to the same real-world entity.",
+            "time": 1.0860469341278076
+        },
+        {
+            "dataset": "D4",
+            "query_id": 823,
+            "ground_truth": 2476,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has the same title and authors (although in a different order), and also mentions the same year. The only difference is that the venue is listed as \"VLDB\" instead of \"Very Large Data Bases\", but this is likely just a minor variation in formatting.",
+            "time": 1.1609601974487305
+        },
+        {
+            "dataset": "D4",
+            "query_id": 829,
+            "ground_truth": 2297,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record because it has the same title and authors (with a slightly different order), and the same year. The only differences are in the venue name (\"VLDB\" vs \"Very Large Data Bases\") and the order of some authors, which is not significant for matching entities.",
+            "time": 1.2788865566253662
+        },
+        {
+            "dataset": "D4",
+            "query_id": 834,
+            "ground_truth": 1653,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record because it has the same title and authors (with a slight variation in order), and the same publication year. The venue is slightly different, but \"VLDB\" is an abbreviation for \"Very Large Data Bases\", which matches the given record's venue.",
+            "time": 1.1576733589172363
+        },
+        {
+            "dataset": "D4",
+            "query_id": 836,
+            "ground_truth": 760,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record because it has the same title and authors, and a very similar publication name (VLDB vs Very Large Data Bases). The only difference is that the order of the authors' names is swapped.",
+            "time": 1.0532722473144531
+        },
+        {
+            "dataset": "D4",
+            "query_id": 846,
+            "ground_truth": 2126,
+            "answer": 5,
+            "response": "[5]\n\nThis record refers to the same real-world entity as the given record because it has the same title and authors. The only difference is that the order of some authors is different, but this does not change the fact that they are the same people.",
+            "time": 1.0473175048828125
+        },
+        {
+            "dataset": "D4",
+            "query_id": 853,
+            "ground_truth": 733,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record because it has the same title, author, and year, which are the key identifying features of a publication. The venue is also the same (VLDB), although it's abbreviated differently in the two records.",
+            "time": 0.9320049285888672
+        },
+        {
+            "dataset": "D4",
+            "query_id": 868,
+            "ground_truth": 2190,
+            "answer": 4,
+            "response": "[4]\n\nThe reason is that both records refer to the same real-world entity: a research paper with the title \"Fast Time Sequence Indexing for Arbitrary Lp Norms\" and authors Christos Faloutsos and Byoung-Kee Yi, published in VLDB in 2000.",
+            "time": 1.109774112701416
+        },
+        {
+            "dataset": "D4",
+            "query_id": 878,
+            "ground_truth": 1433,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record: it has the same title and authors. The only difference is that the venue is listed as \"VLDB\" in both records, but this is likely a typo or abbreviation for \"Very Large Data Bases\", which matches the given record's venue.",
+            "time": 1.2036447525024414
+        },
+        {
+            "dataset": "D4",
+            "query_id": 883,
+            "ground_truth": 873,
+            "answer": 1,
+            "response": "[6]\n\nThe given entity record and the selected candidate record refer to the same real-world entity because they share the same authors (Mehmet Altinel, Michael J. Franklin) and a similar title (\"Efficient Filtering of XML Documents\" vs \"Path sharing and predicate evaluation for high-performance XML filtering\").",
+            "time": 1.1723778247833252
+        },
+        {
+            "dataset": "D4",
+            "query_id": 890,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record because it has the same title (\"Hypothetical knowledge and counterfactual reasoning\" is not exactly the same, but \"Hypothetical Queries in an OLAP Environment\" might be related), venue (\"VLDB\" which stands for Very Large Data Bases) and year (2000).",
+            "time": 1.1907424926757812
+        },
+        {
+            "dataset": "D4",
+            "query_id": 896,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, specifically Jim Melton and the publication \"SIGMOD Record\".",
+            "time": 0.6055090427398682
+        },
+        {
+            "dataset": "D4",
+            "query_id": 898,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]\n\nThe given entity record refers to Amit Sheth, who is also an author in candidate record [2]. The title and year of the given entity record do not match any other records. However, the venue \"ACM SIGMOD Record\" matches the venue \"SIGMOD Record\" in candidate record [2], which further supports the connection.",
+            "time": 1.1545825004577637
+        },
+        {
+            "dataset": "D4",
+            "query_id": 899,
+            "ground_truth": 57,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record has the same title, authors, and year as the given entity record, which suggests that it refers to the same real-world entity. The only difference is in the formatting of the venue name (ACM SIGMOD Record vs. SIGMOD Record), but this is likely a minor variation rather than a significant discrepancy.",
+            "time": 1.0416860580444336
+        },
+        {
+            "dataset": "D4",
+            "query_id": 902,
+            "ground_truth": 427,
+            "answer": 3,
+            "response": "[3]\n\nThe reason is that record [3] has the same title, authors, and year as the given entity record. The only difference is in the venue, which is \"SIGMOD Record\" for both records, but record [3] also mentions \"SIGMOD\", implying it's referring to the same conference as the given entity record.",
+            "time": 1.2274081707000732
+        },
+        {
+            "dataset": "D4",
+            "query_id": 907,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[7]\n\nThe reason is that the given entity record and candidate record [7] refer to the same real-world entity, which is a publication in the ACM SIGMOD Record. The title \"Distinguished database profiles\" in the given entity record matches the title of another interview with Marianne Winslett in 2002, as indicated by candidate record [7].",
+            "time": 1.2351315021514893
+        },
+        {
+            "dataset": "D4",
+            "query_id": 909,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record because it has the same author, \"Avigdor Gal\", and a similar title (\"Reports\" in the given record vs. \"Semantic Interoperability...\" in the candidate record). The venue is slightly different (ACM SIGMOD Record in the given record vs. SIGMOD Record in the candidate record), but this could be considered a variant of the same entity, especially considering that ACM SIGMOD Record is likely an abbreviation or full name for the venue mentioned in the given record.",
+            "time": 1.6360316276550293
+        },
+        {
+            "dataset": "D4",
+            "query_id": 912,
+            "ground_truth": 452,
+            "answer": 1,
+            "response": "[10]\n\nThe reason is that both records refer to the same real-world entity: a conference with the name \"BTW 2003\" and publication in \"SIGMOD Record\", which is likely related to the given record's conference \"ODBASE\".",
+            "time": 1.0469541549682617
+        },
+        {
+            "dataset": "D4",
+            "query_id": 915,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, specifically Amit Sheth, who is an author in both records.",
+            "time": 0.7181828022003174
+        },
+        {
+            "dataset": "D4",
+            "query_id": 922,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[6]\n\nThe given entity record refers to a publication in the ACM SIGMOD Record, and candidate record [6] also refers to a publication in the ACM SIGMOD Record (note that it's actually called \"SIGMOD Record\" without the \"ACM\", but it's likely referring to the same journal) with the same year.",
+            "time": 1.2287929058074951
+        },
+        {
+            "dataset": "D4",
+            "query_id": 924,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]\n\nThe candidate record with number [2] refers to the same real-world entity as the given record, because it has the same title \"Reminiscences on Influential Papers\" and the same venue \"SIGMOD Record\", but most importantly, it shares the same author \"Kenneth A. Ross\" which is a key attribute of the given record.",
+            "time": 1.3396904468536377
+        },
+        {
+            "dataset": "D4",
+            "query_id": 926,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[6]\n\nThe given entity record refers to the ACM SIGMOD Record, which is a publication. The candidate records with the same real-world entity are those that also refer to the ACM SIGMOD Record. Record [6] has the same title and venue as the given entity record, making it the correct match.",
+            "time": 1.1462271213531494
+        },
+        {
+            "dataset": "D4",
+            "query_id": 941,
+            "ground_truth": 456,
+            "answer": 7,
+            "response": "[7]\n\nThe reason is that the title and authors of record [7] are identical to those in the given entity record. The only difference is a slight variation in author order, but it refers to the same real-world entity.",
+            "time": 1.0372719764709473
+        },
+        {
+            "dataset": "D4",
+            "query_id": 943,
+            "ground_truth": 1930,
+            "answer": 7,
+            "response": "[7]\n\nThis record refers to the same real-world entity as the given record because it has the same title and authors, and was published in the same year (1997) at the same conference (VLDB).",
+            "time": 1.0120482444763184
+        },
+        {
+            "dataset": "D4",
+            "query_id": 955,
+            "ground_truth": 328,
+            "answer": 5,
+            "response": "[5]\n\nThe reason is that record [5] has the same title and authors as the given entity record, indicating that it refers to the same real-world entity: M-tree: An Efficient Access Method for Similarity Search in Metric Spaces by Paolo Ciaccia, Marco Patella, Pavel Zezula.",
+            "time": 1.2990012168884277
+        },
+        {
+            "dataset": "D4",
+            "query_id": 985,
+            "ground_truth": 514,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record and the selected candidate record refer to the same real-world entity because they share the following commonalities:\n\n- Both records have the title \"Technology and the Future of Commerce and Finance\" (Abstract).\n- The authors listed in both records are David Elliot Shaw.\n- The venue for both records is VLDB (Very Large Data Bases), which is an abbreviation for Very Large Data Bases, a conference.\n- The year for both records is 1998.",
+            "time": 1.4850702285766602
+        },
+        {
+            "dataset": "D4",
+            "query_id": 992,
+            "ground_truth": 1854,
+            "answer": 3,
+            "response": "[3]\n\nThe reason is that record [3] has the same title and year as the given entity record, and the authors are listed in a slightly different order but still refer to the same real-world entities (Geraldo Zimbrao and Jano Moreira de Souza).",
+            "time": 1.077500343322754
+        },
+        {
+            "dataset": "D4",
+            "query_id": 993,
+            "ground_truth": 2372,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record: it has the same title \"Diag-Join: An Opportunistic Join Algorithm for 1:N Relationships\", and the authors are listed in a slightly different order, but all three authors (Sven Helmer, Guido Moerkotte, and Till Westmann) are present.",
+            "time": 1.3035938739776611
+        },
+        {
+            "dataset": "D4",
+            "query_id": 994,
+            "ground_truth": 2052,
+            "answer": 5,
+            "response": "[5]\n\nThe candidate record [5] refers to the same real-world entity as the given record because it has the exact same title and year, and two of the authors are identical. The only difference is that the order of the authors is swapped between the two records.",
+            "time": 1.0475327968597412
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1022,
+            "ground_truth": 2442,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record, with the only difference being that the venue is abbreviated in the candidate record (VLDB) and spelled out in the given record (Very Large Data Bases). This minor variation does not change the fact that they refer to the same conference.",
+            "time": 1.0377888679504395
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1027,
+            "ground_truth": 806,
+            "answer": 6,
+            "response": "[6]\n\nThis record refers to the same real-world entity as the given record because it has the same title and authors. The only difference is in the venue, but both records refer to the Very Large Data Bases conference (VLDB), so this can be considered a minor variation.",
+            "time": 1.0700407028198242
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1044,
+            "ground_truth": 158,
+            "answer": 9,
+            "response": "[9]\n\nThe given entity record refers to the X-tree index structure and its authors, which is also mentioned in record [9]. The difference in author order does not affect the match.",
+            "time": 1.0504608154296875
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1047,
+            "ground_truth": 1181,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record and the selected candidate record refer to the same real-world entity because they have identical titles (\"Answering Queries with Aggregation Using Views\") and authors (Divesh Srivastava, Shaul Dar, H. V. Jagadish, Alon Y. Levy).",
+            "time": 1.2232105731964111
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1049,
+            "ground_truth": 1507,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record and the selected candidate record refer to the same real-world entity because they share the following commonalities:\n\n- Both records have the title \"Query Decomposition and View Maintenance for Query Languages for Unstructured Data\".\n- The authors of both records are Dan Suciu.\n- The venue for both records is Very Large Data Bases (VLDB) in one case, and VLDB in the other, which likely refers to the same conference.\n- Both records have a year of 1996.",
+            "time": 1.7755568027496338
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1065,
+            "ground_truth": 2510,
+            "answer": 4,
+            "response": "[4]\n\nThe reason is that both records refer to the same real-world entity: a research paper titled \"STING: A Statistical Information Grid Approach to Spatial Data Mining\" published in VLDB in 1997, with authors Wei Wang, Richard R. Muntz, and Jiong Yang. The only difference between the two records is the order of the co-authors.",
+            "time": 1.328934669494629
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1068,
+            "ground_truth": 2340,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has the same title and authors, and was published in the same year (1999) at the same conference (VLDB). The only difference is a slight variation in author order.",
+            "time": 0.9627828598022461
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1076,
+            "ground_truth": 565,
+            "answer": 1,
+            "response": "[1]\n\nThe reason is that the candidate record has the same authors (with a slight difference in formatting) and title as the given entity record, which suggests they refer to the same real-world entity. The only differences are in the venue name (\"VLDB\" vs \"Very Large Data Bases\") and year format (1997 vs 1997.0), but these are minor variations that do not affect the identification of the entity.",
+            "time": 1.4873273372650146
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1077,
+            "ground_truth": 694,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record: it has the same title and authors. The only difference is that the venue is listed as \"VLDB\" in [1], whereas it's listed as \"Very Large Data Bases\" in the given record, but this is likely just a minor variation in formatting.",
+            "time": 1.1564147472381592
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1085,
+            "ground_truth": 822,
+            "answer": 4,
+            "response": "[4]\n\nThe reason is that the title and authors of record [4] match exactly with those in the given entity record, indicating that they refer to the same real-world entity.",
+            "time": 0.9017250537872314
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1086,
+            "ground_truth": 1298,
+            "answer": 4,
+            "response": "[4]\n\nThe record [4] refers to the same real-world entity as the given record because it has the same title and authors. The only difference is that the order of the authors' names is reversed, but this does not affect the identity of the entity.",
+            "time": 0.9917709827423096
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1094,
+            "ground_truth": 664,
+            "answer": 7,
+            "response": "[7]\n\nThis record refers to the same real-world entity as the given record because it has the same title, authors, and year, which are the key identifying features of a research paper. The only difference is in the venue, but since both records refer to the VLDB conference, this is not considered a significant discrepancy.",
+            "time": 1.1449897289276123
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1123,
+            "ground_truth": 1201,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record: it has the same title and author, and the venue is a common abbreviation for \"Very Large Data Bases\".",
+            "time": 0.8770203590393066
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1127,
+            "ground_truth": 2061,
+            "answer": 8,
+            "response": "[8]\n\nThe reason for selecting this record is that it has the same title and year as the given entity record. The authors are also identical to those in the given entity record, although they appear in a different order. This suggests that the two records refer to the same real-world entity.",
+            "time": 1.1119422912597656
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1154,
+            "ground_truth": 2456,
+            "answer": 4,
+            "response": "[4]\n\nThe reason is that the title and authors of record [4] are identical to those in the given entity record, indicating that they refer to the same real-world entity.",
+            "time": 0.790031909942627
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1157,
+            "ground_truth": 2385,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record because it has the same title (\"Erratum: A Database Model for Object Dynamics\"), authors (\"Mike P. Papazoglou, Bernd J. Kr?mer\"), and year (1997) as the given record, with the only difference being that [2] is an erratum to the original paper.",
+            "time": 1.3810548782348633
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1161,
+            "ground_truth": 2571,
+            "answer": 1,
+            "response": "[1]\n\nThe reason for selecting this record is that it has the same title and authors as the given entity record, which suggests that they refer to the same real-world entity. The slight difference in capitalization and punctuation between \"Analysis of Locking Behavior\" and \"Analysis of locking behavior\" does not seem significant enough to indicate a different entity.",
+            "time": 1.1868128776550293
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1165,
+            "ground_truth": 376,
+            "answer": 5,
+            "response": "[5]\n\nThe reason is that the title of record [5] matches exactly with the given entity record, and the authors listed in both records are identical (Philip S. Yu, Ming-Syan Chen, Hui-I Hsiao). This suggests that they refer to the same real-world entity.",
+            "time": 1.1613292694091797
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1167,
+            "ground_truth": 2558,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has the same title (\"Concurrency Control in Hierarchical Multidatabase Systems\") and one of the authors (Sharad Mehrotra) is also listed in the given record.",
+            "time": 1.2051100730895996
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1169,
+            "ground_truth": 790,
+            "answer": 5,
+            "response": "[5]\n\nThe reason is that the titles of records [5] and [COL] are identical, indicating that they refer to the same real-world entity.",
+            "time": 0.7082691192626953
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1177,
+            "ground_truth": 740,
+            "answer": 5,
+            "response": "[5]\n\nThe reason is that the title and authors of record [5] match exactly with the given entity record, indicating that they refer to the same real-world entity. The only difference is in the order of the authors' names, which does not affect the identity of the entity.",
+            "time": 1.1995468139648438
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1178,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[8]\n\nThis record refers to the same real-world entity as the given record because it has the same title (\"Guest Editorial\") and the same year (1998), which matches the year of the given record. Additionally, both records refer to a publication in VLDB Journal, further confirming their connection.",
+            "time": 1.1714136600494385
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1190,
+            "ground_truth": 631,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record and the selected candidate record refer to the same real-world entity because they have identical titles, authors (although in a slightly different order), and years. The only difference is in the venue name, but \"VLDB J.\" likely refers to \"The VLDB Journal &mdash; The International Journal on Very Large Data Bases\", which matches the given entity record's venue.",
+            "time": 1.3905324935913086
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1193,
+            "ground_truth": 1404,
+            "answer": 2,
+            "response": "[2]\n\nThe reason is that the titles and author lists of records [2] and [COL] match exactly. The only difference is in the journal name (VLDB J. vs. The VLDB Journal &mdash; The International Journal on Very Large Data Bases), which might be a minor variation, but it's likely referring to the same entity.",
+            "time": 1.3417649269104004
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1194,
+            "ground_truth": 1655,
+            "answer": 2,
+            "response": "[2]\n\nThe reason is that both records refer to the same real-world entity: a research paper on building knowledge base management systems, with the same authors and publication year. The only difference is in the formatting of the title and venue names.",
+            "time": 1.129063367843628
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1198,
+            "ground_truth": 2007,
+            "answer": 4,
+            "response": "[4]\n\nThis record refers to the same real-world entity as the given record because it has the same title (\"Efficient retrieval of similar shapes\"), authors (Davood Rafiei, Alberto O. Mendelzon), and year (2002). The slight variation in venue (\"VLDB J.\" vs \"The VLDB Journal\") is likely a minor difference in formatting or abbreviation.",
+            "time": 1.3002073764801025
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1201,
+            "ground_truth": 940,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has the same title and authors. The slight difference in journal name (VLDB J. vs The VLDB Journal) is likely a minor variation in formatting or style, rather than a change in the underlying entity itself.",
+            "time": 1.115746259689331
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1206,
+            "ground_truth": 1295,
+            "answer": 7,
+            "response": "[7]\n\nThe given entity record and the selected candidate record refer to the same real-world entity because they share similar information:\n\n* Both records have a title that includes \"Complete Temporal Relational Algebra\".\n* The authors listed in both records are Debabrata Dey, Veda C. Storey, and Terence M. Barron.\n* The venue for both records is VLDB J. (The VLDB Journal &mdash; The International Journal on Very Large Data Bases).\n* Both records have a year of 1996.",
+            "time": 1.8161180019378662
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1209,
+            "ground_truth": 76,
+            "answer": 1,
+            "response": "[1]\n\nThe record [1] refers to the same real-world entity as the given record because it has the same title and authors (although in reverse order), and the same publication year. The slight variations in formatting and abbreviation of the venue name do not affect the match.",
+            "time": 0.8993308544158936
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1219,
+            "ground_truth": 855,
+            "answer": 1,
+            "response": "[4]\n\nThe reason is that record [4] refers to the same real-world entity as the given record: both have the same title (\"Semantic caching of Web queries\" vs \"Caching Strategies for Data-Intensive Web Sites\"), authors (Boris Chidlovskii and Uwe M. Borghoff vs Khaled Yagoub, Patrick Valduriez, Valerie Issarny, and Daniela Florescu are not present but the year is the same), venue (The VLDB Journal &mdash; The International Journal on Very Large Data Bases vs VLDB) and year (2000.0 vs 2000).",
+            "time": 2.093564748764038
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1227,
+            "ground_truth": 1218,
+            "answer": 5,
+            "response": "[5]\n\nThe reason is that record [5] has the same title and authors as the given entity record, and also refers to the same real-world entity (a research paper) published in the same journal (VLDB J.) in the same year (2000). The slight difference in author order between records [4] and [5] is likely due to a minor formatting variation.",
+            "time": 1.3751187324523926
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1233,
+            "ground_truth": 508,
+            "answer": 3,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record because it has the same title and year, and the authors are listed in a similar order with some minor variations (e.g., \"Till Westmann\" instead of \"T. Westmann\"). The venue is also the same (\"VLDB J.\").",
+            "time": 1.2157292366027832
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1243,
+            "ground_truth": 2225,
+            "answer": 2,
+            "response": "[2]\n\nThe record [2] refers to the same real-world entity as the given record, with the same title, author, and year. The only difference is that the venue is listed as \"VLDB\" in both records, which is likely an abbreviation for \"Very Large Data Bases\", matching the given record's venue.",
+            "time": 1.0311079025268555
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1248,
+            "ground_truth": 720,
+            "answer": 3,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record because it has the same title and authors (with slight variations in spelling), and was published in the same year. The venue is also the same, although the journal name is abbreviated differently.",
+            "time": 1.1433219909667969
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1252,
+            "ground_truth": 1878,
+            "answer": 6,
+            "response": "[6]\n\nThe reason is that the title and authors of record [6] match exactly with those in the given entity record, indicating that they refer to the same real-world entity.",
+            "time": 0.8569972515106201
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1259,
+            "ground_truth": 120,
+            "answer": 4,
+            "response": "[4]\n\nThis record refers to the same real-world entity as the given record because it has the same title and authors, and the venue is very similar (VLDB J. vs The VLDB Journal &mdash; The International Journal on Very Large Data Bases). The year also matches exactly.",
+            "time": 1.1227266788482666
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1262,
+            "ground_truth": 1274,
+            "answer": 3,
+            "response": "[3]\n\nThe record with number 3 refers to the same real-world entity as the given record because it has the exact same title and authors, and was published in the same year (2001) in the same venue (VLDB J.). The only difference is that the order of the authors' names is swapped.",
+            "time": 1.1690490245819092
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1263,
+            "ground_truth": 1523,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record because it has the same authors in a different order and the same publication year, which suggests that they are referring to the same paper. The slight differences in title and venue (e.g., \"VLDB J.\" vs. \"The VLDB Journal\") do not affect the identification of the real-world entity.",
+            "time": 1.2400963306427002
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1279,
+            "ground_truth": 2305,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record and the selected candidate record refer to the same real-world entity because they have identical titles, authors, venues, and years. The only difference is in the order of the authors' names, which does not affect the identity of the entity.",
+            "time": 1.1158502101898193
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1296,
+            "ground_truth": 2403,
+            "answer": 2,
+            "response": "[2]\n\nThis record refers to the same real-world entity as the given record because it has the same title and authors listed in the same order. The only difference is that the authors are listed with their last names first, whereas in the given record they are listed with their first names first.",
+            "time": 1.0406603813171387
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1303,
+            "ground_truth": 2328,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record because it has the same title, authors (with a slight variation in order), and year of publication, which are the most relevant fields for identifying a specific paper. The venue is also the same, being an ACM Transactions on Database Systems (TODS) publication.",
+            "time": 1.2602753639221191
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1309,
+            "ground_truth": 2415,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has the same title, author, and year, which are the key identifying features of a research paper. The slight difference in venue (\"ACM Trans. Database Syst.\" vs \"ACM Transactions on Database Systems (TODS)\") is likely due to minor variations in formatting or citation style.",
+            "time": 1.171377182006836
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1328,
+            "ground_truth": 91,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has the same title and year, and its authors are a subset of the authors in the given record. The order of authors may differ, but this is not considered significant for matching records.",
+            "time": 1.0016043186187744
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1330,
+            "ground_truth": 573,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record is identical to the given entity record except for a minor difference in formatting (VLDB vs Very Large Data Bases). The authors and year are also correctly matched.",
+            "time": 0.6455368995666504
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1337,
+            "ground_truth": 2083,
+            "answer": 1,
+            "response": "[1]\n\nThe reason is that the authors listed in record [1] match those in the given entity record (with a slight difference in capitalization for Banu ?zden, which might be considered equivalent). The venue and year also match.",
+            "time": 1.0624186992645264
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1342,
+            "ground_truth": 713,
+            "answer": 4,
+            "response": "[4]\n\nThe record [4] refers to the same real-world entity as the given record because it has the exact same title and authors. The only differences are in the formatting of the authors' names (Phillip B. Gibbons vs Phillip B. Gibbon) and the venue name (VLDB vs Very Large Data Bases), which are likely minor errors or variations in formatting.",
+            "time": 1.3270719051361084
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1357,
+            "ground_truth": 1256,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record because it has the exact same title and year, and a very similar list of authors (the only difference being the order of names). This suggests that they are referring to the same conference paper.",
+            "time": 0.964989185333252
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1361,
+            "ground_truth": 339,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record because it has the same title and authors (with a slight difference in formatting), and the same year. The only differences are the venue, which is referred to as VLDB instead of Very Large Data Bases, but this is likely just a minor variation in terminology.",
+            "time": 1.2218718528747559
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1367,
+            "ground_truth": 548,
+            "answer": 6,
+            "response": "[4]\n\nThe candidate record [4] refers to the same real-world entity as the given record, with the authors and year matching exactly. The title is slightly different but still related to neuroscience mediator systems.",
+            "time": 0.8351504802703857
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1369,
+            "ground_truth": 309,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record because it has the same title and authors (with a slight variation in order), and the same publication year and venue. The only difference is that the authors' names are listed in a slightly different order, but this does not change the fact that they refer to the same group of people.",
+            "time": 1.4279725551605225
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1376,
+            "ground_truth": 2523,
+            "answer": 4,
+            "response": "[4]\n\nThe reason is that both records refer to the same real-world entity: a research paper titled \"Integrating the UB-Tree into a Database System Kernel\" presented at the Very Large Data Bases conference in 2000, with the same authors and year. The only difference is a slight variation in the author order between the two records.",
+            "time": 1.2050297260284424
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1378,
+            "ground_truth": 506,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record: it has the same title and authors (with a slight variation in order), and the same year. The only difference is that the venue is listed as VLDB instead of Very Large Data Bases, which is likely an abbreviation or alternative name for the same conference.",
+            "time": 1.1978280544281006
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1380,
+            "ground_truth": 2016,
+            "answer": 3,
+            "response": "[3]\n\nThe reason is that the title, authors, venue, and year of record [3] match exactly with those of the given entity record. The only difference is in the order of the authors' names, which is not considered a significant difference for matching purposes.",
+            "time": 0.9075343608856201
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1381,
+            "ground_truth": 1684,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record because it has the exact same title and authors (with a slightly different order), and the same year. The only difference is that the venue is listed as \"VLDB\" in both records, which is an abbreviation for \"Very Large Data Bases\", matching the given record's venue.",
+            "time": 1.2399773597717285
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1384,
+            "ground_truth": 2361,
+            "answer": 3,
+            "response": "[3]\n\nThe reason is that record [3] has the same title, authors, venue, and year as the given entity record. This indicates that it refers to the same real-world entity: a research paper titled \"Temporal Queries in OLAP\" by Alberto O. Mendelzon and Alejandro A. Vaisman presented at VLDB 2000.",
+            "time": 1.2284772396087646
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1388,
+            "ground_truth": 1643,
+            "answer": 4,
+            "response": "[4]\n\nThe candidate record [4] refers to the same real-world entity as the given record because it has the same title and authors (with a slight variation in order), and the same conference venue and year. The only difference is that the authors' names are listed in reverse order, but this does not change the fact that they refer to the same people.",
+            "time": 1.1989741325378418
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1390,
+            "ground_truth": 2581,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record: it has the same title, authors (with a slight variation in order), and year. The only difference is that the venue is listed as \"VLDB\" instead of \"Very Large Data Bases\", but this is likely just a minor formatting discrepancy.",
+            "time": 1.16499924659729
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1392,
+            "ground_truth": 1926,
+            "answer": 5,
+            "response": "[5]\n\nThis record refers to the same real-world entity as the given record because it has the exact same title, authors, and year, which are the key identifying features of a research paper. The venue is also the same (VLDB), although the given record specifies \"Very Large Data Bases\" while this record simply says \"VLDB\", but that's likely just a minor variation in formatting.",
+            "time": 1.3416519165039062
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1394,
+            "ground_truth": 1677,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record because it has the same title and authors (with a slight variation in order), and the same venue and year. The only difference is that the authors are listed in a slightly different order, but this does not change the fact that they refer to the same set of people.",
+            "time": 1.1703333854675293
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1402,
+            "ground_truth": 1148,
+            "answer": 4,
+            "response": "[4]\n\nThe reason is that both records refer to the same real-world entity: \"The BT-tree: A Branched and Temporal Access Method\" with authors David B. Lomet, Betty Salzberg, Linan Jiang, Manuel Barrena Garc?a, published in VLDB in 2000. The only difference is a minor variation in the order of authors' names between the two records.",
+            "time": 1.467254638671875
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1417,
+            "ground_truth": 615,
+            "answer": 8,
+            "response": "[8]\n\nThis record refers to the same real-world entity as the given record because it has the same title and authors. The only difference is that the given record lists Yusuf Akca, Cemal Yilmaz, K. Sel&#231;uk Candan, Wen-Syan Li, Wei-Kuang Waine Huang, Qiong Luo, Divyakant Agrawal, Wang-Pin Hsiung, and Oliver Po as authors, while this record lists the same people in a different order.",
+            "time": 1.8566622734069824
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1418,
+            "ground_truth": 27,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record because it has the same title, authors (in reverse order), and year. The only difference is in the formatting of the venue name, but \"VLDB\" is an abbreviation for \"Very Large Data Bases\", which matches the given record's venue.",
+            "time": 1.108001708984375
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1431,
+            "ground_truth": 26,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record because it has the same title and authors. The only difference is that the venue is abbreviated as \"VLDB\" in [1], whereas it's spelled out as \"Very Large Data Bases\" in the given record, but this is a minor variation that doesn't change the fact that they refer to the same entity.",
+            "time": 1.3168494701385498
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1438,
+            "ground_truth": 606,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record because it has the same title and authors in a different order. The venues are also spelled similarly (VLDB vs Very Large Data Bases).",
+            "time": 0.9247078895568848
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1440,
+            "ground_truth": 2210,
+            "answer": 3,
+            "response": "[3]\n\nThe reason is that the title, authors, and year of record [3] match exactly with those of the given entity record. The only difference is in the order of the authors' names, which does not affect the real-world entity being referred to.",
+            "time": 1.0418963432312012
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1443,
+            "ground_truth": 2552,
+            "answer": 4,
+            "response": "[4]\n\nThis record refers to the same real-world entity as the given record because it has the same title, authors, and year. The only difference is in the venue, where the given record mentions \"Very Large Data Bases\" while this record mentions \"VLDB\". However, considering that VLDB stands for Very Large Data Bases, these are referring to the same entity.",
+            "time": 1.2309768199920654
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1454,
+            "ground_truth": 83,
+            "answer": 2,
+            "response": "[2]\n\nThe record [2] refers to the same real-world entity as the given record because it has the same title and year, and the authors are listed in a similar order (with slight variations in formatting). The venue is also identical. This suggests that the two records refer to the same paper presented at VLDB in 1995.",
+            "time": 1.173703908920288
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1463,
+            "ground_truth": 1304,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has the same title and authors. The only difference is in the venue (VLDB vs Very Large Data Bases), which is likely a typo or variation in formatting, but does not affect the identity of the entity.",
+            "time": 1.2170774936676025
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1464,
+            "ground_truth": 1213,
+            "answer": 3,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record, with the title \"DB2 Query Parallelism: Staging and Implementation\", author \"Yun Wang\", venue \"VLDB\", and year \"1995\". The only difference is in the venue, where the given record specifies \"Very Large Data Bases\" instead of \"VLDB\", but this is likely a typo or variation in naming.",
+            "time": 1.3830068111419678
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1471,
+            "ground_truth": 863,
+            "answer": 9,
+            "response": "[9]\n\nThis record refers to the same real-world entity as the given record because it has the same title and authors. The only difference is that the order of the authors is reversed in this record, but it still refers to the same people.",
+            "time": 1.1720099449157715
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1477,
+            "ground_truth": 2310,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record and candidate record [2] refer to the same real-world entity because they have identical authors (Alfons Kemper, Guido Moerkotte, Klaus Peithner, Michael Steinbrunn), title (\"Bypassing Joins in Disjunctive Queries\"), and year (1995). The only difference is the venue, which is \"VLDB\" in [2] and \"Very Large Data Bases\" in the given entity record.",
+            "time": 1.6280007362365723
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1488,
+            "ground_truth": 1617,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record because it has the same title (with minor case differences), authors in a different order, and the same year. The venue is slightly different, but this could be due to variations in conference names or abbreviations.",
+            "time": 1.091789722442627
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1490,
+            "ground_truth": 838,
+            "answer": 4,
+            "response": "[4]\n\nThe record [4] refers to the same real-world entity as the given record: it has the same title \"Parallel database systems 101\", the same author \"Jim Gray\", and the same year \"1995\". The only difference is in the venue, but both records refer to a conference on management of data.",
+            "time": 1.190053939819336
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1514,
+            "ground_truth": 2388,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record and candidate record [3] refer to the same real-world entity because they have the same title (\"Balancing histogram optimality and practicality for query result size estimation\") and authors (Yannis E. Ioannidis, Viswanath Poosala), and were published in the same year (1995) at the same venue (International Conference on Management of Data).",
+            "time": 1.532092571258545
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1515,
+            "ground_truth": 288,
+            "answer": 3,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record because it has the same title (\"Enhancing Database Correctness: a Statistical Approach\") and authors (Wen-Chi Hou, Zhongyang Zhang), and was published in the same year (1995) at the SIGMOD Conference, which is similar to the venue of the given record (International Conference on Management of Data).",
+            "time": 1.3769803047180176
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1533,
+            "ground_truth": 2057,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record because it has the same authors (Tomasz Imielinski and Aashu Virmani) and the same year (1995), which matches the given record. The title is also very similar, with only a minor difference in capitalization (\"DataMine - Interactive Rule Discovery System\" vs \"DataMine-interactive rule discovery system\").",
+            "time": 1.3448817729949951
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1544,
+            "ground_truth": 1884,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, with the title \"Cover Your Assets\", author \"Michael A. Olson\", and year \"1995\" matching the given record. The venue is also the same, SIGMOD Conference.",
+            "time": 0.9219505786895752
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1547,
+            "ground_truth": 1140,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record, with slight variations in title and author name (Robert Atkinson vs. Robert G. Atkinson), but the same conference venue (SIGMOD Conference) and year (1995).",
+            "time": 0.8209874629974365
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1556,
+            "ground_truth": 345,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record because it has the same title and authors (with a slight variation in formatting), and the same publication year. The venue is slightly different, but it's still an ACM-related conference, which suggests that it's referring to the same entity.",
+            "time": 1.1549291610717773
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1562,
+            "ground_truth": 1179,
+            "answer": 4,
+            "response": "[4]\n\nThe candidate record [4] refers to the same real-world entity as the given record, with the title \"Mapping Extended Entity Relationship Model to Object Modeling Technique\" and author \"Joseph Fong\", matching the given record's title and author. The year also matches exactly.",
+            "time": 0.9722039699554443
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1566,
+            "ground_truth": 2191,
+            "answer": 3,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record because it has the same title (\"On the Issue of Valid Time(s) in Temporal Databases\") and authors (Themis Panayiotopoulos, Efstathios V. Ioannidis, Constantine D. Spyropoulos, Stavros Kokkotos), although the order is slightly different.",
+            "time": 1.5770671367645264
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1568,
+            "ground_truth": 2529,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to a research paper on \"Transaction chopping: algorithms and performance studies\" by Dennis Shasha et al., published in the ACM Transactions on Database Systems (TODS) in 1995. Record [2] is the exact match, with the same title, authors, venue, and year as the given entity record.",
+            "time": 1.256187915802002
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1574,
+            "ground_truth": 439,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record and candidate record [5] refer to the same real-world entity: Jan Jannink's implementation of B+-tree deletion, with the same authors (R. Maelbrancke, H. Olivi\u00e9) and year (1995). The only difference is in the title, but it seems that both records are referring to the same optimization work by Jan Jannink.",
+            "time": 1.4618158340454102
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1587,
+            "ground_truth": 1568,
+            "answer": 5,
+            "response": "[5]\n\nThe reason is that record [5] has the same title and authors as the given entity record, indicating that they refer to the same real-world entity.",
+            "time": 0.7463066577911377
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1599,
+            "ground_truth": 1722,
+            "answer": 8,
+            "response": "[8]\n\nThe reason is that record [8] has the same title and authors as the given entity record.",
+            "time": 0.7407395839691162
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1601,
+            "ground_truth": 1015,
+            "answer": 9,
+            "response": "[9]\n\nThe reason is that the title and authors of record [9] match exactly with the given entity record, indicating that they refer to the same real-world entity: the 1995 International Workshop on Temporal Databases.",
+            "time": 1.0150046348571777
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1612,
+            "ground_truth": 835,
+            "answer": 4,
+            "response": "[4]\n\nThis record refers to the same real-world entity as the given record because it has the same title and authors. The only difference is that one of the authors, Liviu Iftode, is listed in a different order in this record compared to the given record.",
+            "time": 1.0186562538146973
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1617,
+            "ground_truth": 2053,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, with the title \"Object-Oriented Extensions in SQL3: A Status Report\", the author Krishna G. Kulkarni, and the year 1994 matching the given record.",
+            "time": 1.0692329406738281
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1633,
+            "ground_truth": 530,
+            "answer": 4,
+            "response": "[4]\n\nThe candidate record [4] refers to the same real-world entity as the given record, with the title \"Outerjoins as Disjunctions\", the author \"C\u00e9sar A. Galindo-Legaria\", and the venue \"SIGMOD Conference\" all matching the given record.",
+            "time": 1.0393013954162598
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1638,
+            "ground_truth": 1042,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record: it has the same authors (Brigitte Kr?ll and Peter Widmayer), the same year (1994), and a similar title that only differs in capitalization. The venue is different, but this could be considered a minor variation since both records refer to conferences related to database management.",
+            "time": 1.2738456726074219
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1643,
+            "ground_truth": 332,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record and the selected candidate record refer to the same real-world entity because they share the same title (\"Fast subsequence matching in time-series databases\"), authors (Christos Faloutsos, M. Ranganathan, Yannis Manolopoulos), venue (International Conference on Management of Data), and year (1994).",
+            "time": 1.3241636753082275
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1661,
+            "ground_truth": 265,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record, with slight variations in formatting (e.g., \"INCINERATE\" vs. \"INCINERATE Data Model\", \"TODS\" vs. \"Trans. Database Syst.\") that do not affect the identification of the entity.",
+            "time": 1.0156264305114746
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1665,
+            "ground_truth": 2435,
+            "answer": 4,
+            "response": "[4]\n\nThe record [4] refers to the same real-world entity as the given record because it has the same authors (Konrad Schwarz, Eva K\u00fchn, and Thomas Tschernko) and was published in the same year (1994) at the SIGMOD Conference. The title is slightly different but still related to a language-based multidatabase system.",
+            "time": 1.3601925373077393
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1668,
+            "ground_truth": 180,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record, with the only difference being a slight variation in the title (\"Enterprise Information Architectures\" vs \"Enterprise information architectures\") and the venue (\"SIGMOD Conference\" vs \"International Conference on Management of Data\"). The authors and year are identical.",
+            "time": 0.9890844821929932
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1689,
+            "ground_truth": 2610,
+            "answer": 1,
+            "response": "[1]\n\nThe reason is that the titles and authors of both records are identical, indicating that they refer to the same real-world entity. The only difference is in the venue, with one record specifying \"ACM SIGMOD Record\" and the other \"SIGMOD Record\", which suggests a minor variation in formatting rather than a different entity.",
+            "time": 1.2998368740081787
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1692,
+            "ground_truth": 1090,
+            "answer": 6,
+            "response": "[6]\n\nThe reason is that both records refer to the same real-world entity, \"Metadata for multimedia documents\", with the same authors and publication details in the given record.",
+            "time": 0.7513504028320312
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1698,
+            "ground_truth": 1024,
+            "answer": 3,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record because it has the same title and authors. The only difference is a slight variation in the order of the authors' names, but this does not affect the identity of the entity.",
+            "time": 0.9904322624206543
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1705,
+            "ground_truth": 1984,
+            "answer": 5,
+            "response": "[5]\n\nThe reason is that both records refer to the same real-world entity: a person (Leonard Gallagher) and an event (influencing database language standards), which occurred in the same year (1994). The titles of the two records are similar, and the authors match exactly.",
+            "time": 1.0584280490875244
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1712,
+            "ground_truth": 93,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record because it has the same authors and year, and a similar title (with minor differences in capitalization). The venue is different, but this could be due to variations in conference names or abbreviations.",
+            "time": 0.9910256862640381
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1717,
+            "ground_truth": 513,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record because it has the same title (\"The effectiveness of GIOSS for the text database discovery problem\"), authors (Luis Gravano, Hector Garcia-Molina), and year (1994) as the given record.",
+            "time": 1.0594825744628906
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1726,
+            "ground_truth": 1156,
+            "answer": 1,
+            "response": "[1]\n\nThe reason is that the title, authors, year, and conference (SIGMOD Conference) in record [1] match exactly with the given entity record. The only difference is a minor variation in capitalization and punctuation, but it refers to the same real-world entity.",
+            "time": 1.0661532878875732
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1729,
+            "ground_truth": 588,
+            "answer": 3,
+            "response": "[3]\n\nThe reason is that record [3] has the same title and authors as the given entity record, which suggests that it refers to the same real-world entity. The slight difference in author order does not affect this conclusion.",
+            "time": 0.850257396697998
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1738,
+            "ground_truth": 1587,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record because it has the same title (\"Data Replication for Mobile Computers\"), authors (Yixiu Huang, Prasad Sistla, Ouri Wolfson), and year (1994) as the given record. The only difference is in the venue, which is SIGMOD Conference in [1] and International Conference on Management of Data in the given record. However, these two venues are likely referring to the same conference, with \"SIGMOD\" being a common abbreviation for it.",
+            "time": 1.7315104007720947
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1741,
+            "ground_truth": 2519,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record matches the given entity record in terms of title (same words, just slightly different capitalization), authors (same people, but with some name variations), and year. The only difference is the venue, which is SIGMOD Conference in the candidate record versus International Conference on Management of Data in the given entity record. However, both venues are likely referring to the same conference, as SIGMOD stands for Special Interest Group on Management of Data.",
+            "time": 1.3172574043273926
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1742,
+            "ground_truth": 300,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record, specifically the paper \"ARIES/CSA: a method for database recovery in client-server architectures\" by C. Mohan and Inderpal Narang, published at SIGMOD Conference in 1994.",
+            "time": 1.0390973091125488
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1765,
+            "ground_truth": 2075,
+            "answer": 4,
+            "response": "[4]\n\nThe reason is that record [4] has the same title and authors as the given entity record, and both records refer to a parallel database. The only difference is in the order of authors, but this is not considered significant enough to rule out a match.",
+            "time": 0.9269218444824219
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1770,
+            "ground_truth": 1526,
+            "answer": 3,
+            "response": "[3]\n\nThe candidate record [3] refers to the same real-world entity as the given record because it has the same title (\"Unbundling active functionality\") and authors (\"Stella Gatziu, Arne Koschel, G\u00fcnter von B\u00fcltzingsloewen, Hans Fritschi\"), which matches the information in the given record.",
+            "time": 1.27272367477417
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1775,
+            "ground_truth": 1619,
+            "answer": 1,
+            "response": "[1]\n\nThe reason is that the titles and venues of records [1] and [0] are very similar, suggesting they refer to the same entity. The only differences are minor variations in capitalization and punctuation. Record [2] has a different title, authors, and year, so it refers to a different entity.",
+            "time": 1.059298038482666
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1795,
+            "ground_truth": 2294,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record refers to a paper titled \"Integrating association rule mining with relational database systems: alternatives and implications\" by authors Sunita Sarawagi, Shiby Thomas, and Rakesh Agrawal. Record [5] is the corresponding candidate record, as it has the same title and authors (with slight variations in author order).",
+            "time": 1.4246416091918945
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1798,
+            "ground_truth": 1363,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, with a very similar title and the same author. The only differences are the conference name (SIGMOD instead of International Conference on Management of Data) and a minor variation in the title (\"Semi-Structured\" instead of \"structured and semistructured\").",
+            "time": 1.1770789623260498
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1818,
+            "ground_truth": 2292,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to a paper titled \"An array-based algorithm for simultaneous multidimensional aggregates\" by Yihong Zhao, Prasad M. Deshpande, and Jeffrey F. Naughton, presented at the International Conference on Management of Data in 1997. The candidate record [4] matches this description exactly, with the same title, authors, venue, and year.",
+            "time": 1.4544062614440918
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1823,
+            "ground_truth": 411,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record because it has the same title (\"InfoSleuth\") and a very similar list of authors, with only minor variations in order and formatting. The venue is also the same (SIGMOD Conference), although the year is listed as 1997 instead of 1997.0.",
+            "time": 1.3546843528747559
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1826,
+            "ground_truth": 613,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has the same title and authors, and was published in the same year. The only difference is that this record mentions a different conference (SIGMOD) instead of International Conference on Management of Data.",
+            "time": 0.9557747840881348
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1829,
+            "ground_truth": 1496,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record and candidate record [3] refer to the same real-world entity because they have identical titles (\"Secure Transaction Processing in Firm Real-Time Database Systems\") and authors (\"Binto George, Jayant R. Haritsa\"). The only difference is that the venue for the conference is different (SIGMOD Conference vs International Conference on Management of Data), but this does not affect the fact that they refer to the same entity.",
+            "time": 1.5655999183654785
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1840,
+            "ground_truth": 2425,
+            "answer": 1,
+            "response": "[1]\n\nThe given entity record refers to a paper titled \"Template-based wrappers in the TSIMMIS system\" by Joachim Hammer et al., published at the International Conference on Management of Data in 1997. Record [1] is the best match, as it has the same title and authors (with slight variations in formatting), and was also published at a conference in 1997.",
+            "time": 1.417815923690796
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1846,
+            "ground_truth": 2546,
+            "answer": 4,
+            "response": "[4]\n\nThe reason is that the title and authors of record [4] match exactly with those in the given entity record, indicating that they refer to the same real-world entity.",
+            "time": 0.8051543235778809
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1849,
+            "ground_truth": 2480,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record: it has the same title and authors, and the only differences are in the subtitle (which is not considered for matching), venue (SIGMOD Conference instead of International Conference on Management of Data), and year (which is the same).",
+            "time": 1.0794405937194824
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1854,
+            "ground_truth": 444,
+            "answer": 3,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record because it has the same title and authors (with a slightly different order), and the same year. The only difference is in the venue, which is SIGMOD Conference instead of International Conference on Management of Data, but this is likely just a variation in conference name.",
+            "time": 1.2371923923492432
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1864,
+            "ground_truth": 2147,
+            "answer": 4,
+            "response": "[4]\n\nThe record with ID [4] refers to the same real-world entity as the given record because it has the same title (\"The WHIPS prototype for data warehouse creation and maintenance\") and similar authors (Hector Garcia-Molina, Wilburt Labio, etc.), which suggests that they are related works.",
+            "time": 1.2128074169158936
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1875,
+            "ground_truth": 696,
+            "answer": 2,
+            "response": "[2]\n\nThis record refers to the same real-world entity as the given record because it has the same title and authors. The only difference is in the publication venue, which is still a SIGMOD-related conference or record, indicating that the entity is likely related to database research at METU.",
+            "time": 1.135312795639038
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1879,
+            "ground_truth": 558,
+            "answer": 5,
+            "response": "[5]\n\nThe reason is that the title and authors of record [5] match exactly with those of the given entity record.",
+            "time": 0.6909506320953369
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1891,
+            "ground_truth": 1513,
+            "answer": 2,
+            "response": "[2]\n\nThe record [2] refers to the same real-world entity as the given record because it has the same title (\"Incremental data Structures and Algorithms for Dynamic Query Interfaces\") and authors (Egemen Tanin, Richard Beigel, Ben Shneiderman) in a slightly different order.",
+            "time": 1.0822405815124512
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1892,
+            "ground_truth": 2322,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to a response to Rafael Camps' article \"Domains, relations and religious wars\", which is also the title of record [3]. However, record [3] does not mention that it's a response. Record [2] mentions that it's an answer to Domains, relations and Religious Wars, but it doesn't specify who wrote the original article. Record [1] refers to Rafael Camps as the author of \"Domains, relations and religious wars\", which is consistent with record [3], but it does not mention a response. Record [4] explicitly states that it's a response to R. Camps' article, matching the given entity record.",
+            "time": 2.0998806953430176
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1900,
+            "ground_truth": 1105,
+            "answer": 5,
+            "response": "[5]\n\nThe reason is that record [5] has the same title and author as the given entity record, indicating that it refers to the same real-world entity.",
+            "time": 0.7725024223327637
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1902,
+            "ground_truth": 635,
+            "answer": 2,
+            "response": "[2]\n\nThe reason is that the title and authors in record [2] match exactly with those in the given entity record, indicating that they refer to the same real-world entity.",
+            "time": 0.8784024715423584
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1903,
+            "ground_truth": 2585,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record has the same title, authors, and year as the given entity record, which suggests that it refers to the same real-world entity. The only difference is in the capitalization of \"to\" and \"table\", but this is likely a minor formatting variation rather than a significant change in content.",
+            "time": 0.9949958324432373
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1910,
+            "ground_truth": 486,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to a paper titled \"New standard for stored procedures in SQL\" by Andrew Eisenberg, published in the ACM SIGMOD Record in 1996. The candidate record [3] has the same title and author, and was also published in the SIGMOD Record in 1996, making it the most likely match.",
+            "time": 1.2392303943634033
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1911,
+            "ground_truth": 303,
+            "answer": 4,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record because it has the same title and author, and is from the same year. The only difference is in the conference venue (VLDB vs ACM SIGMOD Record), but this is likely a minor variation in publication details rather than a different entity altogether.",
+            "time": 1.2146985530853271
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1912,
+            "ground_truth": 1542,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record and the selected candidate record refer to the same real-world entity because they have identical titles and years, and similar authors (with a slight difference in middle initials). The venues are also similar, with both being SIGMOD Record. This suggests that the two records are referring to the same research paper or publication.",
+            "time": 1.1685996055603027
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1914,
+            "ground_truth": 2295,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record because it has the same authors and title (with a slight variation in formatting), and the same publication year. The only difference is that the venue is listed as \"SIGMOD Record\" instead of \"ACM SIGMOD Record\", but this is likely just a minor variation in formatting.",
+            "time": 1.2093925476074219
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1916,
+            "ground_truth": 2431,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record because it has the same authors (Peter Buneman, Louiqa Raschid, and Jeffrey D. Ullman) and a very similar title (\"Mediator Languages - a Proposal for a Standard\" vs \"Mediator languages-a proposal for a standard\").",
+            "time": 1.1849339008331299
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1926,
+            "ground_truth": 71,
+            "answer": 5,
+            "response": "[5]\n\nThe reason is that the titles of records [5] and the given entity record are identical, which suggests they refer to the same real-world entity.",
+            "time": 0.6568875312805176
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1931,
+            "ground_truth": 261,
+            "answer": 3,
+            "response": "[3]\n\nThe record with number 3 refers to the same real-world entity as the given record because it has the same title and authors. The only difference is in the conference name, but both records refer to a paper published in 1997, which suggests that they are referring to the same event.",
+            "time": 1.1281638145446777
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1940,
+            "ground_truth": 1661,
+            "answer": 1,
+            "response": "[7]\n\nThis record refers to the same real-world entity as the given record because it shares two commonalities: both records have authors that are also co-authors in the other record (Elena Baralis and Jennifer Widom), and they share a venue, ACM Trans. Database Syst., which is the same as the given record's venue, ACM Transactions on Database Systems (TODS).",
+            "time": 1.4140775203704834
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1941,
+            "ground_truth": 782,
+            "answer": 3,
+            "response": "[3]\n\nThe record with number 3 refers to the same real-world entity as the given record because it has the same title and authors. The only differences are in the venue (ACM Trans. Database Syst. vs ACM Transactions on Database Systems) and year (both are 1996).",
+            "time": 1.0199902057647705
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1954,
+            "ground_truth": 2037,
+            "answer": 2,
+            "response": "[2]\n\nThis record refers to the same real-world entity as the given record because it has the same title (\"SQL Query Optimization: Reordering for a General Class of Queries\"), authors (Piyush Goel and Balakrishna R. Iyer), and year (1996) as the given record, although the venue is slightly different (SIGMOD Conference vs International Conference on Management of Data).",
+            "time": 1.3769419193267822
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1955,
+            "ground_truth": 2021,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record and candidate record [3] refer to the same real-world entity because they have the same title (\"Rapid Bushy Join-order Optimization with Cartesian Products\") and authors (\"Bennet Vance, David Maier\"), and both were published in a conference related to database management (SIGMOD Conference and International Conference on Management of Data).",
+            "time": 1.2149996757507324
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1959,
+            "ground_truth": 1730,
+            "answer": 3,
+            "response": "[3]\n\nThe reason is that the title and authors in record [3] match exactly with those in the given entity record. The only difference is a slight variation in the last name of one author, but it's likely a typo or a different representation of the same person (Avi Silberschatz vs Abraham Silberschatz).",
+            "time": 1.320009469985962
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1961,
+            "ground_truth": 144,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record: it has the same title (\"BIRCH: An Efficient Data Clustering Method for Very Large Databases\"), and the authors are listed in a slightly different order, but all three authors (Tian Zhang, Raghu Ramakrishnan, Miron Livny) from the given record are present.",
+            "time": 1.204986333847046
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1978,
+            "ground_truth": 1629,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record with number 2 has the same title and authors as the given entity record, indicating that it refers to the same real-world entity. The only difference is in the conference name (SIGMOD Conference vs International Conference on Management of Data), but this can be considered a minor variation.",
+            "time": 1.1690669059753418
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1991,
+            "ground_truth": 1488,
+            "answer": 4,
+            "response": "[4]\n\nThe candidate record [4] refers to the same real-world entity as the given record because it has the same title (\"Query Execution Techniques for Caching Expensive Methods\"), authors (Joseph M. Hellerstein and Jeffrey F. Naughton), and year (1996) as the given record.",
+            "time": 1.1828804016113281
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1992,
+            "ground_truth": 561,
+            "answer": 1,
+            "response": "[6]\n\nThis record refers to the same real-world entity as the given record because it has the same author (Dan Suciu) and was published in the same year (1996). The title is slightly different, but it's a related topic.",
+            "time": 1.0821566581726074
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1998,
+            "ground_truth": 953,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record because it has the same authors (Tam Nguyen and V. Srinivasan), which is a strong indicator of referring to the same paper, and also the year matches. The only difference is in the title and venue, but these are minor variations that do not change the underlying entity being referred to.",
+            "time": 1.2337229251861572
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2004,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record because it shares the same author name \"Zachary Ives\", which is a strong indication of referring to the same person.",
+            "time": 0.6875386238098145
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2008,
+            "ground_truth": 1226,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate records refer to the same real-world entity as the given record because they have the same title (\"PIX: Exact and Approximate Phrase Matching in XML\"), authors (Sihem Amer-Yahia, Mary Fern\u00e1ndez, Divesh Srivastava, Yu Xu), year (2003), and the venue is not exactly the same but SIGMOD Conference is a more specific conference that can be considered as part of International Conference on Management of Data.",
+            "time": 1.4625728130340576
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2009,
+            "ground_truth": 1354,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record because it has the same title (\"QXtract\") and authors (\"Luis Gravano, Eugene Agichtein\"), which are the key identifying features of a research paper. The slight difference in the title's wording (\"A Building Block\" vs \"a building block\") is likely due to minor variations in formatting or style, but it does not change the underlying entity being referred to.",
+            "time": 1.4559707641601562
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2013,
+            "ground_truth": 1794,
+            "answer": 1,
+            "response": "[1]\n\nThe given entity record and the selected candidate record refer to the same real-world entity because they have the same title (\"PeerDB: peering into personal databases\" / \"PeerDB: Peering into Personal Databases\"), authors (although in a different order), venue (\"International Conference on Management of Data\" / \"SIGMOD Conference\"), and year (2003).",
+            "time": 1.301013469696045
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2014,
+            "ground_truth": 651,
+            "answer": 8,
+            "response": "[8]\n\nThe given entity record refers to a paper titled \"DBCache: middle-tier database caching for highly scalable e-business architectures\" presented at the International Conference on Management of Data in 2003. Record [8] is another reference to this same paper, with slightly different author names and conference details (SIGMOD instead of ICMD).",
+            "time": 1.4543054103851318
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2019,
+            "ground_truth": 1400,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record because it has the same authors (Rakesh Agrawal, Peter J. Haas, Jerry Kiernan), same year (2003), and a similar title (\"A System for Watermarking Relational Databases\" vs \"A system for watermarking relational databases\"). The only differences are minor variations in formatting and punctuation.",
+            "time": 1.2925662994384766
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2020,
+            "ground_truth": 260,
+            "answer": 3,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record because it has the same title (\"IrisNet: Internet-scale Resource-Intensive Sensor Services\") and authors (Amol Deshpande, Suman Nath, Phillip B. Gibbons, Srinivasan Seshan), and was published in the same year (2003) at the SIGMOD Conference, which is also mentioned in the given record as \"International Conference on Management of Data\".",
+            "time": 1.613785743713379
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2035,
+            "ground_truth": 1783,
+            "answer": 8,
+            "response": "[8]\n\nThe given entity record and the selected candidate record refer to the same real-world entity because they have identical authors (Serge Abiteboul, Tova Milo, Omar Benjelloun, Frederic Dang Ngoc, Bernd Amann) and year (2003), and both titles are very similar (\"Exchanging intensional XML data\" vs. \"Exchanging Intensional XML Data\").",
+            "time": 1.631629467010498
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2040,
+            "ground_truth": 1211,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record and the selected candidate record refer to the same real-world entity because they have identical titles (\"Stream processing of XPath queries with predicates\" vs. \"Stream Processing of XPath Queries with Predicates\") and authors (Ashish Kumar Gupta, Dan Suciu). The venue and year also match.",
+            "time": 1.186873435974121
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2045,
+            "ground_truth": 939,
+            "answer": 1,
+            "response": "[1]\n\nThe reason is that the title and authors in record [1] match exactly with those in the given entity record, indicating that they refer to the same real-world entity. The slight difference in capitalization between \"Factorizing Complex Predicates\" and \"Factorizing complex predicates\" does not affect the matching.",
+            "time": 1.1648914813995361
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2052,
+            "ground_truth": 2319,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record because it has the same authors and year, and the title is very similar (only a minor difference in capitalization). The venue is different, but this could be due to variations in conference names or abbreviations.",
+            "time": 0.9479587078094482
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2054,
+            "ground_truth": 2092,
+            "answer": 8,
+            "response": "[8]\n\nThe reason is that the title \"XPath Queries on Streaming Data\" and the authors \"Sudarshan S. Chawathe, Feng Peng\" in record [8] match exactly with the given entity record.",
+            "time": 1.0183403491973877
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2064,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[6]\n\nThe given entity record refers to a \"Database principles\" column written by Leonid Libkin in the ACM SIGMOD Record in 2003. The candidate record [6] also refers to a column written by Leonid Libkin, but in the SIGMOD Record in 2003, which matches the year and venue of the given entity record.",
+            "time": 1.2686185836791992
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2069,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[6]\n\nThe given entity record refers to the \"Standards\" in the context of databases, and one of the candidate records also mentions \"Standards\". The other candidates either refer to different topics or entities.",
+            "time": 0.8512754440307617
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2071,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThe reason is that the given entity record refers to a \"Career forum\" which is likely related to the proceedings of the ACM SIGMOD International Conference on Management of Data, and indeed record [4] has the same year (2003) and venue (SIGMOD Conference), although it does not mention the word \"forum\".",
+            "time": 1.1856772899627686
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2080,
+            "ground_truth": 1754,
+            "answer": 6,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record because it has the same authors and year. The only difference is in the title, but since the question asks for a record that refers to the \"same\" real-world entity, this is considered a match.",
+            "time": 1.1695802211761475
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2095,
+            "ground_truth": 241,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record because it has the same title, authors, and year. The only difference is in the venue, but both records refer to the same conference (SIGMOD Conference is a common abbreviation for International Conference on Management of Data).",
+            "time": 0.9863781929016113
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2099,
+            "ground_truth": 669,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record because it has the same title and authors, and a similar venue (VLDB J. instead of The VLDB Journal &mdash; The International Journal on Very Large Data Bases).",
+            "time": 1.003967046737671
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2101,
+            "ground_truth": 957,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record and candidate record [6] both refer to the same real-world entity: a guest editorial in The VLDB Journal &mdash; The International Journal on Very Large Data Bases, written by Amr El Abbadi, Gunter Schlageter, and Kyu-Young Whang, published in 2001.",
+            "time": 1.2178676128387451
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2102,
+            "ground_truth": 1982,
+            "answer": 5,
+            "response": "[5]\n\nThe reason is that the title and authors of record [5] match exactly with those in the given entity record. The only difference is in the formatting of the authors' names, but this does not affect the identification of the same real-world entity.",
+            "time": 1.172450304031372
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2117,
+            "ground_truth": 1330,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to a paper titled \"Issues in data stream management\" by Lukasz Golab and M. Tamer \u00d6zsu, published in the ACM SIGMOD Record in 2003. The candidate record with the same real-world entity is [6], which has the exact same title, authors, venue, and year as the given entity record.",
+            "time": 1.3584227561950684
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2119,
+            "ground_truth": 1243,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] has the same title and authors as the given entity record, and the venue is also very similar (VLDB J. vs The VLDB Journal &mdash; The International Journal on Very Large Data Bases). The year is also identical (2003).",
+            "time": 1.0373859405517578
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2124,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]\n\nThe record with number 3 refers to the same real-world entity as the given record because it has the same title (\"Book review column\"), author (\"Karl Aberer\"), and year (2003) as the given record. The only difference is in the venue, which is \"SIGMOD Record\" in both records, but the given record also specifies that it's an ACM SIGMOD Record, implying that it's a specific publication within the SIGMOD Record series.",
+            "time": 1.6031057834625244
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2127,
+            "ground_truth": 293,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record because it has the same title and year, and only differs in the order of authors (which is not considered a significant difference) and the venue name (which is slightly different but still refers to the same publication).",
+            "time": 0.9351894855499268
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2128,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe given entity record refers to a publication titled \"Database principles\" in the ACM SIGMOD Record 2003. The candidate records are all related to publications, and [1] is the only one that matches this title exactly. Additionally, it has a year of 2003, which matches the year of the given entity record.",
+            "time": 1.1625401973724365
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2129,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe given entity record refers to the \"ACM SIGMOD Record\" and its book reviews from 2003, while candidate record [1] also mentions the \"SIGMOD Record\", which is likely referring to the same publication. The difference in year (2000 vs 2003) does not necessarily mean they refer to different entities, as publications often have multiple issues or volumes per year.",
+            "time": 1.2509739398956299
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2130,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]\n\nThe given entity record refers to the \"ACM-SIGMOD Digital Review\" which is a publication of the ACM SIGMOD Record, and candidate record [2] also refers to this same real-world entity.",
+            "time": 0.872645378112793
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2131,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[8]\n\nThe given entity record refers to a special topic section on peer to peer data management, and record [8] also deals with the same topic of \"peer-to-peer\" in its title.",
+            "time": 0.8996748924255371
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2132,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[5]\n\nThe given entity record refers to the \"Standards\" in ACM SIGMOD Record 2003, and candidate record [5] also refers to standards for databases on the grid, which is related to the same real-world entity.",
+            "time": 0.9720306396484375
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2133,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe given entity record refers to the \"ACM SIGMOD Record\" and its book reviews from 2003, while candidate record [1] also mentions the \"SIGMOD Record\", which is likely referring to the same publication. The difference in year (2000 vs 2003) does not necessarily mean they refer to different entities, as publications often have multiple issues or volumes per year.",
+            "time": 1.1717469692230225
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2134,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThe given entity record refers to a special section on sensor network technology and sensor data management, which is closely related to the topic of managing uncertainty in sensor databases. This suggests that the correct match is the record with the title \"Managing uncertainty in sensor database\".",
+            "time": 1.015993356704712
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2139,
+            "ground_truth": 521,
+            "answer": 1,
+            "response": "[1]\n\nThis record refers to the same real-world entity as the given record because it has the same title (\"Very Large Data Bases 2000\"), venue (\"VLDB\"), and year (2000), which are key identifiers for a conference. The presence of authors, ordering information, and other details in both records further confirms their connection to the same event.",
+            "time": 1.1327099800109863
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2142,
+            "ground_truth": 1266,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record has the same title, author, and year as the given entity record, with \"VLDB\" being a common abbreviation for \"Very Large Data Bases\", which is also present in the given entity record. This makes it likely that they refer to the same real-world entity.",
+            "time": 0.9941518306732178
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2148,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe reason is that the given entity record refers to a publication in the ACM SIGMOD Record, and candidate record [1] also refers to a publication in the SIGMOD Record with the same year (2001).",
+            "time": 0.9702358245849609
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2150,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThe given entity record refers to a special section on advanced XML data processing in the ACM SIGMOD Record 2001. The candidate record [4] also refers to an article published in the SIGMOD Record 2001, which is likely part of the same special section.",
+            "time": 0.9995386600494385
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2162,
+            "ground_truth": 1804,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has the same title, authors, venue, and year. The only difference is a typo in the author's name (\"Hannes Spintzik\" instead of \"Hannes Spatzek\"), but this is likely just an error in the database entry rather than a different person.",
+            "time": 1.2403056621551514
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2166,
+            "ground_truth": 2586,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record, specifically because it has the same title and author. The slight difference in the abbreviation of \"Very Large Data Bases\" (VLDB) is not significant enough to consider them different entities.",
+            "time": 0.9360048770904541
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2169,
+            "ground_truth": 336,
+            "answer": 4,
+            "response": "[4]\n\nThe record [4] refers to the same real-world entity as the given record, with the same title, authors, venue, and year.",
+            "time": 0.7078862190246582
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2173,
+            "ground_truth": 1419,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record has the same real-world entity as the given record, with identical title, author, and year values. The only difference is in the venue value, where \"ACM Transactions on Database Systems (TODS)\" in the given record is replaced by \"ACM Trans. Database Syst.\" in the candidate record, which still refers to the same journal.",
+            "time": 1.1440889835357666
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2177,
+            "ground_truth": 1194,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record because it has the same title, authors (in reverse order), and year. The slight difference in formatting of the venue name (\"VLDB\" vs \"Very Large Data Bases\") is not significant enough to consider them different entities.",
+            "time": 1.0082957744598389
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2178,
+            "ground_truth": 1474,
+            "answer": 10,
+            "response": "[10]\n\nThe reason is that the given entity record and candidate record [10] refer to the same real-world entity, which is \"Developments at ACM TODS\" with the author Richard T. Snodgrass and published in SIGMOD Record in 2003. The only difference is the spelling of \"Snodgrass\" (with a double 'd' in the given entity record) vs. \"T. Snodgrass\" (with an initial 'T.' in candidate record [10]).",
+            "time": 1.7079131603240967
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2190,
+            "ground_truth": 1991,
+            "answer": 6,
+            "response": "[6]\n\nThe reason is that record [6] has the same title and authors as the given entity record, with a slight difference in author order. However, it's likely that this is just an ordering variation of the same group of people, making them refer to the same real-world entity.",
+            "time": 1.0687065124511719
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2192,
+            "ground_truth": 259,
+            "answer": 3,
+            "response": "[3]\n\nThe record with number 3 refers to the same real-world entity as the given record because it has the same title and authors, and was published in the same year (2003) in the same venue (VLDB J.). The only difference is a slight variation in the order of the authors' names.",
+            "time": 1.3333535194396973
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2197,
+            "ground_truth": 2101,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record because it has the same title and authors (although in a different order), and the same publication year. The only differences are minor variations in formatting and the venue name (\"VLDB\" instead of \"Very Large Data Bases\").",
+            "time": 1.2519235610961914
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2198,
+            "ground_truth": 1505,
+            "answer": 4,
+            "response": "[4]\n\nThe reason is that the titles and author lists of records [4] and [COL] are identical, indicating that they refer to the same real-world entity.",
+            "time": 0.7498788833618164
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2201,
+            "ground_truth": 141,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to a paper titled \"Query Optimization by Predicate Move-Around\" presented at the Very Large Data Bases conference in 1994, and written by Alon Y. Levy, Inderpal Singh Mumick, and Yehoshua Sagiv.\n\nCandidate record [2] also refers to this same paper, with the same title, authors, venue, and year.",
+            "time": 1.5010731220245361
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2217,
+            "ground_truth": 1408,
+            "answer": 2,
+            "response": "[2]\n\nThis record refers to the same real-world entity as the given record because it has the same title, authors, and year. The only difference is in the abbreviation of the conference name (VLDB), which is equivalent to \"Very Large Data Bases\" in the given record.",
+            "time": 0.9979860782623291
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2223,
+            "ground_truth": 1186,
+            "answer": 2,
+            "response": "[2]\n\nThe reason is that both records refer to the same real-world entity: a research paper titled \"Maximizing Buffer and Disk Utilizations for News On-Demand\" by authors Raymond T. Ng and Jinhai Yang, published at VLDB in 1994. The only difference between the two records is the capitalization of the conference name (\"Very Large Data Bases\" vs. \"VLDB\"), which does not affect their referential identity.",
+            "time": 1.4137203693389893
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2225,
+            "ground_truth": 1850,
+            "answer": 2,
+            "response": "[2]\n\nThe reason is that both records refer to the same real-world entity: a research paper titled \"Efficient and Effective Clustering Methods for Spatial Data Mining\" by Raymond T. Ng and Jiawei Han, published in the VLDB conference in 1994. The only difference between the two records is the venue name (\"Very Large Data Bases\" vs \"VLDB\"), which is likely an abbreviation or a typo.",
+            "time": 1.5532560348510742
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2239,
+            "ground_truth": 783,
+            "answer": 8,
+            "response": "[8]\n\nThe reason is that both records refer to the same real-world entity: a research paper titled \"An Effective Deductive Object-Oriented Database Through Language Integration\" published in 1994 at the Very Large Data Bases conference, with authors Maria L. Barja, Norman W. Paton, Alvaro A. A. Fernandes, M. Howard Williams, and Andrew Dinn.",
+            "time": 1.4398767948150635
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2255,
+            "ground_truth": 1415,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record: it has the same title and authors, and a similar venue name (VLDB vs Very Large Data Bases). The only difference is in the year, but that's likely due to minor variations in formatting.",
+            "time": 1.0881938934326172
+        }
+    ]
+}

@@ -1,0 +1,2416 @@
+{
+    "settings": {
+        "dataset": "D2",
+        "logdir": "../../log/prompts/q5/confidence/",
+        "in_dir": "../../data/ccer_duplicated/",
+        "sample_dir": "../../data/ccer_duplicated_sgtrt5_intersection_results_sampled/",
+        "seed": 1924,
+        "serialization": "DITTO",
+        "examples": null,
+        "task_description": "CONFIDENCE",
+        "experts": null,
+        "model": "mistral:latest"
+    },
+    "responses": [
+        {
+            "dataset": "D2",
+            "query_id": 0,
+            "ground_truth": 53,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Sony PS-LX350H Belt-Drive Turntable",
+            "time": 26.53219699859619
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1,
+            "ground_truth": 151,
+            "answer": 1,
+            "response": " [1]  Certain\n\nThe given record and the candidate record with ID [1] both refer to the same real-world entity, which is the Bose Acoustimass 5 Series III Speaker System. The difference lies in the model number, but it's reasonable to assume that they are referring to the same product with slightly different versions or batches.",
+            "time": 0.6955442428588867
+        },
+        {
+            "dataset": "D2",
+            "query_id": 5,
+            "ground_truth": 188,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] Denon TU-1500RD Stereo Radio Tuner - TU1500RD [COL] description [VAL] 40 [Certain]",
+            "time": 0.502983570098877
+        },
+        {
+            "dataset": "D2",
+            "query_id": 8,
+            "ground_truth": 37,
+            "answer": 6,
+            "response": " [6]  [COL] name [VAL] Sony h.ear Stereo Earphones - MDRJ10/BLUE [COL] description [VAL] - Blue [COL] price [VAL] 12.38 {Certain}",
+            "time": 0.5770361423492432
+        },
+        {
+            "dataset": "D2",
+            "query_id": 9,
+            "ground_truth": 176,
+            "answer": 6,
+            "response": " [6]  [COL] name [VAL] Panasonic KX-TSC14W 2-Line Telephone [COL] description [VAL] 2 x Phone Line(s) - Headset - White\n\n{Certain}",
+            "time": 0.5470807552337646
+        },
+        {
+            "dataset": "D2",
+            "query_id": 15,
+            "ground_truth": 56,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] Panasonic KX-TCA92 Headset [COL] description [VAL] Over-the-head [COL] price [VAL] 18.42\n\n{Moderately-certain}",
+            "time": 0.6090762615203857
+        },
+        {
+            "dataset": "D2",
+            "query_id": 16,
+            "ground_truth": 220,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] White .5 cu. ft 1500 Watt Convection/Broiler/Toaster Oven [COL] price [VAL] 149.0 {Certain}",
+            "time": 0.5458042621612549
+        },
+        {
+            "dataset": "D2",
+            "query_id": 20,
+            "ground_truth": 40,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.22008705139160156
+        },
+        {
+            "dataset": "D2",
+            "query_id": 23,
+            "ground_truth": 479,
+            "answer": 1,
+            "response": " [1]  Certain, the given record and candidate record [1] refer to the same real-world entity, which is the Escort Passport X50 Radar And Laser Detector with a black finish and an 8500 model number. Both records mention the same product name and operating bands (X-Band K-Band Ka-Band). Additionally, they share similar features such as the AlGaAs 280 LED Matrix, text display type, and compact size. The only difference is the display color, but this does not affect the identification of the same entity.",
+            "time": 1.0282270908355713
+        },
+        {
+            "dataset": "D2",
+            "query_id": 25,
+            "ground_truth": 21,
+            "answer": 5,
+            "response": " [5]  [COL] name [VAL] Panasonic Black Toner Cartridge - KX-FA83 [COL] description [VAL] Panasonic Toner Cartridge for the KX-FL511 KX-FL541 KX-FL611 and KX-FLM651 Series\n\n{Certain}",
+            "time": 0.7437694072723389
+        },
+        {
+            "dataset": "D2",
+            "query_id": 26,
+            "ground_truth": 198,
+            "answer": 7,
+            "response": " [7] Sony Compact Disc Player/Recorder - RCDW500C",
+            "time": 0.40219855308532715
+        },
+        {
+            "dataset": "D2",
+            "query_id": 33,
+            "ground_truth": 195,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] Cordless Solo S2 Radar/Laser Detector - 010ES20A [COL] price [VAL] 279.99\n\nModerately-certain, as both the given record and candidate [4] refer to a product from Escort, specifically a cordless radar detector, although the specific model might be slightly different.",
+            "time": 0.7958259582519531
+        },
+        {
+            "dataset": "D2",
+            "query_id": 40,
+            "ground_truth": 54,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] Sony STR-DE197 - AV Receiver - 100 Watts per Channel [COL] price [VAL] 122.43\n\n{Certain}",
+            "time": 0.569084644317627
+        },
+        {
+            "dataset": "D2",
+            "query_id": 43,
+            "ground_truth": 175,
+            "answer": 6,
+            "response": " [6]  [COL] name [VAL] Panasonic NN-C994S Genius Prestige Convection Microwave Oven with Inverter Turbo Defrost and One-Touch Sensor Cooking Stainless\n\n{Moderately-certain}",
+            "time": 0.6438515186309814
+        },
+        {
+            "dataset": "D2",
+            "query_id": 46,
+            "ground_truth": 209,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.21100330352783203
+        },
+        {
+            "dataset": "D2",
+            "query_id": 63,
+            "ground_truth": 23,
+            "answer": 1,
+            "response": " [1]  {Moderately-certain}",
+            "time": 0.24376487731933594
+        },
+        {
+            "dataset": "D2",
+            "query_id": 67,
+            "ground_truth": 221,
+            "answer": 1,
+            "response": "1 (Moderately-certain)\nThe candidate record with the closest match to the given entity record is [1] \"DeLonghi 6-pc. Replacement Filters for Deep Fryer\". While it does not explicitly mention \"Delonghi Oil Filters - FK8\", it shares the same brand name \"DeLonghi\" and is a product accessory, similar to the given record's description of being oil filters.",
+            "time": 0.8131856918334961
+        },
+        {
+            "dataset": "D2",
+            "query_id": 91,
+            "ground_truth": 86,
+            "answer": 0,
+            "response": " [3]  [COL] name [VAL] Canon CLI-8PC Photo Cyan Ink Cartridge - 0624B002 [COL] description [VAL] Photo Cyan [COL] price [VAL] 13.99 {Moderately-certain}",
+            "time": 0.631953239440918
+        },
+        {
+            "dataset": "D2",
+            "query_id": 94,
+            "ground_truth": 97,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] Canon CLI-8PM Photo Magenta Ink Cartridge - 0625B002 [COL] description [VAL] Photo Magenta [COL] price [VAL] 13.99\n\n{Moderately-certain}",
+            "time": 0.6882057189941406
+        },
+        {
+            "dataset": "D2",
+            "query_id": 99,
+            "ground_truth": 18,
+            "answer": 2,
+            "response": " [2]  Certain",
+            "time": 0.208845853805542
+        },
+        {
+            "dataset": "D2",
+            "query_id": 101,
+            "ground_truth": 133,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] GE Millennium TV Antenna - 24734",
+            "time": 0.3519093990325928
+        },
+        {
+            "dataset": "D2",
+            "query_id": 104,
+            "ground_truth": 112,
+            "answer": 8,
+            "response": " [8]  [COL] name [VAL] Sony Memory Stick Duo Replacement Adapter - MSACM2 [COL] description [VAL] Memory Stick Adapter - Memory Stick Duo [COL] price [VAL] 19.48 {Certain}",
+            "time": 0.638195276260376
+        },
+        {
+            "dataset": "D2",
+            "query_id": 107,
+            "ground_truth": 313,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Frigidaire Electric Dryer - FEQ332WH 5.7 Cu.Ft. Super Capacity Drum [COL] price [VAL] 420.29\n\n{Certain}",
+            "time": 0.6049354076385498
+        },
+        {
+            "dataset": "D2",
+            "query_id": 109,
+            "ground_truth": 98,
+            "answer": 5,
+            "response": " [5]  [COL] name [VAL] Canon CL-51 High Capacity Color Ink Cartridge For PIXMA MP450 PIXMA iP6210D and PIXMA iP6220D Printers - 0618B002 [COL] description [VAL] Color\n\n{Certain}",
+            "time": 0.7770884037017822
+        },
+        {
+            "dataset": "D2",
+            "query_id": 115,
+            "ground_truth": 52,
+            "answer": 1,
+            "response": " The record that refers to the same real-world entity as the given record is [1] \"Sanus Flat Panel TV Wall Mount - VMPL50-B\". Confidence: {Certain}",
+            "time": 0.5508294105529785
+        },
+        {
+            "dataset": "D2",
+            "query_id": 117,
+            "ground_truth": 142,
+            "answer": 1,
+            "response": " [3]  [COL] name [VAL] Weber Q 320 Gas Grill, {Moderately-certain}",
+            "time": 0.32969212532043457
+        },
+        {
+            "dataset": "D2",
+            "query_id": 119,
+            "ground_truth": 119,
+            "answer": 2,
+            "response": "2, {Moderately-certain}",
+            "time": 0.28921961784362793
+        },
+        {
+            "dataset": "D2",
+            "query_id": 122,
+            "ground_truth": 135,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] Uniden TCX905 Tru-Digital Expansion Handset With Caller ID",
+            "time": 0.4311692714691162
+        },
+        {
+            "dataset": "D2",
+            "query_id": 125,
+            "ground_truth": 127,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.2006373405456543
+        },
+        {
+            "dataset": "D2",
+            "query_id": 129,
+            "ground_truth": 853,
+            "answer": 5,
+            "response": " [5]  [COL] name [VAL] Whirlpool WFW8300SW 27' Front-Load Washer w/3.4 Cu. Ft. Capacity (White) [COL] price [VAL] 668.75\n\n{Certain}",
+            "time": 0.6403114795684814
+        },
+        {
+            "dataset": "D2",
+            "query_id": 132,
+            "ground_truth": 148,
+            "answer": 3,
+            "response": " [3] Pioneer Nautica TS-MR1640 Marine Speaker - TS-MR1640, Certain. The given record and this candidate both refer to the same real-world entity: Pioneer Nautica TS-MR1640 Marine Speakers. They share the same name and have similar descriptions mentioning the maximum power handling (160 Watts) and the marine use of the speakers.",
+            "time": 0.9179356098175049
+        },
+        {
+            "dataset": "D2",
+            "query_id": 135,
+            "ground_truth": 143,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.20807528495788574
+        },
+        {
+            "dataset": "D2",
+            "query_id": 140,
+            "ground_truth": 349,
+            "answer": 3,
+            "response": " [3] Whirlpool Duet Sport 27'' Electric Dryer - WED8300SWH 6.7 Cubic Foot Capacity",
+            "time": 0.47025632858276367
+        },
+        {
+            "dataset": "D2",
+            "query_id": 141,
+            "ground_truth": 933,
+            "answer": 10,
+            "response": " The record that refers to the same real-world entity as the given record is [10]. {Certain}",
+            "time": 0.3509078025817871
+        },
+        {
+            "dataset": "D2",
+            "query_id": 147,
+            "ground_truth": 139,
+            "answer": 1,
+            "response": " [7]  [COL] name [VAL] Panasonic KX-TG6700B Cordless Telephone [COL] description [VAL] Panasonic KX-TG6700B 5.8 GHz 2-Line FHSS GigaRange Expandable Digital Cordless Phone with Answering System & Call Waiting Caller ID [COL] price [VAL] 106.14\n\n{Certain}",
+            "time": 1.0198233127593994
+        },
+        {
+            "dataset": "D2",
+            "query_id": 148,
+            "ground_truth": 243,
+            "answer": 2,
+            "response": " [3]  [COL] name [VAL] Nikon 55-200mm f/4-5.6G ED IF AF-S DX VR Zoom Telephoto Nikkor Lens - Niko_216687518 [COL] price [VAL] 189.95\n\n{Moderately-certain}",
+            "time": 0.79571533203125
+        },
+        {
+            "dataset": "D2",
+            "query_id": 155,
+            "ground_truth": 134,
+            "answer": 1,
+            "response": " [1]  [COL] name [VAL] Lego Star Wars 2: The Original Trilogy - Certain",
+            "time": 0.3760359287261963
+        },
+        {
+            "dataset": "D2",
+            "query_id": 159,
+            "ground_truth": 236,
+            "answer": 9,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [9] Denon DVD-2930CI DVD Player - DVD2930CI. This answer is {Certain}.",
+            "time": 0.6273748874664307
+        },
+        {
+            "dataset": "D2",
+            "query_id": 160,
+            "ground_truth": 4,
+            "answer": 6,
+            "response": " [6]  [COL] name [VAL] Netgear ProSafe JFS516 Ethernet Switch [COL] description [VAL] Netgear ProSafe 16 Port 10/100 Rackmount Switch- JFS516NA",
+            "time": 0.6000964641571045
+        },
+        {
+            "dataset": "D2",
+            "query_id": 163,
+            "ground_truth": 232,
+            "answer": 5,
+            "response": " [5]  [COL] name [VAL] Olympus Neoprene Soft Camera Case - 202066 [COL] description [VAL] Top Loading - Neoprene - Black [COL] price [VAL] 11.89\n\n{Certain}",
+            "time": 0.7076122760772705
+        },
+        {
+            "dataset": "D2",
+            "query_id": 167,
+            "ground_truth": 156,
+            "answer": 8,
+            "response": " The given record and candidate record number [8] refer to the same real-world entity. {Certain}",
+            "time": 0.3651418685913086
+        },
+        {
+            "dataset": "D2",
+            "query_id": 168,
+            "ground_truth": 255,
+            "answer": 1,
+            "response": "1, {Moderately-certain}",
+            "time": 0.277785062789917
+        },
+        {
+            "dataset": "D2",
+            "query_id": 173,
+            "ground_truth": 330,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] Garmin Lightweight GPS Case - 010-10704-00 [COL] description [VAL] Clam Shell\n\n{Moderately-certain}",
+            "time": 0.578096866607666
+        },
+        {
+            "dataset": "D2",
+            "query_id": 177,
+            "ground_truth": 445,
+            "answer": 5,
+            "response": "5, {Certain}",
+            "time": 0.24515175819396973
+        },
+        {
+            "dataset": "D2",
+            "query_id": 180,
+            "ground_truth": 130,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] Lowepro Rezo 15 Camera Case - MicroFiber Ripstop Nylon - Black (Black)",
+            "time": 0.45672082901000977
+        },
+        {
+            "dataset": "D2",
+            "query_id": 182,
+            "ground_truth": 160,
+            "answer": 6,
+            "response": " [6] Garmin GA 25MCX Low Profile Remote GPS Antenna - 010-10702-00",
+            "time": 0.37075352668762207
+        },
+        {
+            "dataset": "D2",
+            "query_id": 188,
+            "ground_truth": 854,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] Whirlpool WTW6400SW Cabrio 4.5 Cu Ft Capacity Washer (White) [COL] price [VAL] 819.75\n\n{Certain}",
+            "time": 0.6654853820800781
+        },
+        {
+            "dataset": "D2",
+            "query_id": 192,
+            "ground_truth": 261,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Nyko PS3 Dual AC Charger - 83015\n\n{Certain}",
+            "time": 0.40487003326416016
+        },
+        {
+            "dataset": "D2",
+            "query_id": 194,
+            "ground_truth": 81,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] Linksys WRV54G Wireless-G VPN Broadband Router",
+            "time": 0.40488553047180176
+        },
+        {
+            "dataset": "D2",
+            "query_id": 203,
+            "ground_truth": 164,
+            "answer": 7,
+            "response": " [7]  [COL] name [VAL] Garmin Suction Cup Mount - 010-10723-03 [COL] description [VAL] Garmin 010-10723-03 - Vehicle Suction Cup Mount - Moderately-certain",
+            "time": 0.7017881870269775
+        },
+        {
+            "dataset": "D2",
+            "query_id": 205,
+            "ground_truth": 263,
+            "answer": 4,
+            "response": "4, {Certain}",
+            "time": 0.17953896522521973
+        },
+        {
+            "dataset": "D2",
+            "query_id": 206,
+            "ground_truth": 216,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] LG Navy Blue SteamWasher 27' - Certain",
+            "time": 0.3748738765716553
+        },
+        {
+            "dataset": "D2",
+            "query_id": 213,
+            "ground_truth": 323,
+            "answer": 1,
+            "response": " [6]  [COL] name [VAL] Weber Genesis Series E-310 3841001 60' Freestanding Gas Grill with 637 sq. in. Cooking Surface & 3 Stainless Steel Burners: Black Natural Gas [COL] price [VAL] 679.61\n\n{Certain}",
+            "time": 0.8589811325073242
+        },
+        {
+            "dataset": "D2",
+            "query_id": 214,
+            "ground_truth": 3,
+            "answer": 8,
+            "response": " [8]  [COL] name [VAL] Belkin Pro Series High Integrity VGA/SVGA Monitor Extension Cable - F3H982-10 [COL] description [VAL] 1 x HD-15 - 1 x HD-15 - 10ft - Beige\n\n{Certain}",
+            "time": 0.6712551116943359
+        },
+        {
+            "dataset": "D2",
+            "query_id": 216,
+            "ground_truth": 366,
+            "answer": 6,
+            "response": " The record that refers to the same real-world entity as the given record is [6]. This confidence measure is {Certain}. Both records refer to the Kenwood KCA-IP300V iPod Video Direct Cable, although the given record provides additional information about compatible devices. However, the candidate record only mentions the cable's specifications without mentioning the compatible devices.",
+            "time": 0.8617372512817383
+        },
+        {
+            "dataset": "D2",
+            "query_id": 223,
+            "ground_truth": 357,
+            "answer": 1,
+            "response": "1 (Moderately-certain)",
+            "time": 0.23346328735351562
+        },
+        {
+            "dataset": "D2",
+            "query_id": 225,
+            "ground_truth": 433,
+            "answer": 9,
+            "response": " [9]  [COL] name [VAL] Sony LCS-CSJ Soft Camera Case - LCSCSJ [COL] description [VAL] Top Loading - Polyamide - Black",
+            "time": 0.5414586067199707
+        },
+        {
+            "dataset": "D2",
+            "query_id": 226,
+            "ground_truth": 434,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] Sony LCS-CSQ Soft Cyber-shot Camera Case - LCSCSQ/B [COL] description [VAL] Top Loading - Polyamide - Black",
+            "time": 0.5371558666229248
+        },
+        {
+            "dataset": "D2",
+            "query_id": 227,
+            "ground_truth": 123,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.20276260375976562
+        },
+        {
+            "dataset": "D2",
+            "query_id": 240,
+            "ground_truth": 333,
+            "answer": 1,
+            "response": " The given record and candidate record number [1] refer to the same real-world entity, which is the Sony Noise Cancelling Headphones - MDRNC22/BLK. {Certain}",
+            "time": 0.5121893882751465
+        },
+        {
+            "dataset": "D2",
+            "query_id": 249,
+            "ground_truth": 862,
+            "answer": 10,
+            "response": " [10]  [COL] name [VAL] Weber Genesis EP-320 Blue LP Gas Grill",
+            "time": 0.4319345951080322
+        },
+        {
+            "dataset": "D2",
+            "query_id": 254,
+            "ground_truth": 258,
+            "answer": 1,
+            "response": "1 (Moderately-certain)\nThe Fellowes MicroShred MS-450Cs Shredder in record [1] shares the same brand name as the given record, which is \"Fellowes\". However, there's a slight difference in the model number. The given record has \"MS450CS\" while the candidate record has \"3245001\". This minor discrepancy makes it moderately certain that they refer to the same real-world entity.",
+            "time": 0.8667187690734863
+        },
+        {
+            "dataset": "D2",
+            "query_id": 255,
+            "ground_truth": 856,
+            "answer": 0,
+            "response": " [1]  [COL] name [VAL] Whirlpool Duet WFW9200SQ White Front Load Washer - WFW9200SWH/ 4.0 Cu. Ft. Capacity/ 6th Sense Technology/ Quiet Wash Plus Noise Reduction/ Built-In Water Heater/ Add-A-Garment Feature/ Sanitary Cycle/ 4 Temperature Selections/ White Finish\n\n   {Certain}",
+            "time": 1.0141973495483398
+        },
+        {
+            "dataset": "D2",
+            "query_id": 261,
+            "ground_truth": 332,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] Olympus PS-BLS1 Lithium Ion Digital Camera Battery - 260236 [COL] description [VAL] Lithium Ion (Li-Ion) - Photo Battery {Certain}",
+            "time": 0.6389460563659668
+        },
+        {
+            "dataset": "D2",
+            "query_id": 265,
+            "ground_truth": 360,
+            "answer": 4,
+            "response": " [2]  [COL] name [VAL] Altec Lansing Orbit-MP3 Portable Audio System - IM207 {Certain}",
+            "time": 0.45202159881591797
+        },
+        {
+            "dataset": "D2",
+            "query_id": 266,
+            "ground_truth": 336,
+            "answer": 1,
+            "response": " [9]  [COL] name [VAL] Panasonic NNSD767S 1.6 cu. ft. Stainless Steel Countertop Microwave Oven\n\n{Certain}",
+            "time": 0.5798211097717285
+        },
+        {
+            "dataset": "D2",
+            "query_id": 271,
+            "ground_truth": 369,
+            "answer": 7,
+            "response": " [2]  [COL] name [VAL] LG Electronics DLG0452W 7.3 Cu. Ft. 9-Cycle Gas Dryer is the record that refers to the same real-world entity as the given record. {Certain}",
+            "time": 0.5707499980926514
+        },
+        {
+            "dataset": "D2",
+            "query_id": 278,
+            "ground_truth": 371,
+            "answer": 3,
+            "response": "3, {Moderately-certain}",
+            "time": 0.2742350101470947
+        },
+        {
+            "dataset": "D2",
+            "query_id": 280,
+            "ground_truth": 298,
+            "answer": 1,
+            "response": " [1]  {Moderately-certain}",
+            "time": 0.24319887161254883
+        },
+        {
+            "dataset": "D2",
+            "query_id": 282,
+            "ground_truth": 113,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.19990110397338867
+        },
+        {
+            "dataset": "D2",
+            "query_id": 284,
+            "ground_truth": 120,
+            "answer": 1,
+            "response": " [3]  [COL] name [VAL] Sony Memory Stick Duo Replacement Adaptor - MSACM2 [COL] description [VAL] Memory Stick Adapter - Memory Stick Duo [Certain]",
+            "time": 0.5508406162261963
+        },
+        {
+            "dataset": "D2",
+            "query_id": 288,
+            "ground_truth": 337,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] Netgear ProSafe GS724TP 24 Port Smart Switch with PoE - GS724TP-100NAS [COL] description [VAL] 22 x 10/100/1000Base-T LAN 2 x 10/100/1000Base-T LAN\n\n{Certain}",
+            "time": 0.8619019985198975
+        },
+        {
+            "dataset": "D2",
+            "query_id": 290,
+            "ground_truth": 385,
+            "answer": 4,
+            "response": " [3]  [COL] name [VAL] Sharp R-1214 Microwave Oven - R-1214 [COL] description [VAL] SHARP Over-the-Counter Stainless Mircowave Oven - R1214 [COL] price [VAL] 380.67\n\n{Moderately-certain}",
+            "time": 0.7994670867919922
+        },
+        {
+            "dataset": "D2",
+            "query_id": 291,
+            "ground_truth": 379,
+            "answer": 2,
+            "response": "1 (Moderately-certain)\n\nThe reason for choosing record 1 is that both the given entity record and candidate record 1 share the common brand name \"Monster\". However, there are differences in the product type and model number. The given record refers to headphones specifically designed for iPod Shuffle, while record 1 refers to a wireless FM transmitter for iPod & iPhone. Therefore, it is moderately certain that they refer to different products from the same brand.",
+            "time": 0.9030511379241943
+        },
+        {
+            "dataset": "D2",
+            "query_id": 292,
+            "ground_truth": 99,
+            "answer": 4,
+            "response": " [2]  [COL] name [VAL] Canon PGI-5BK Black Ink Cartridge - 0628B002 [COL] description [VAL] Canon PGI-5 Pigment Black Ink Cartridge for Canon ContrastPLUS Photo Printers [COL] price [VAL] 14.99\n\n{Moderately-certain}",
+            "time": 0.8142044544219971
+        },
+        {
+            "dataset": "D2",
+            "query_id": 298,
+            "ground_truth": 412,
+            "answer": 0,
+            "response": " [3]  [COL] name [VAL] LG Electric Dryer with 9 Drying Programs - Certain",
+            "time": 0.3537251949310303
+        },
+        {
+            "dataset": "D2",
+            "query_id": 300,
+            "ground_truth": 367,
+            "answer": 1,
+            "response": " [1] (Moderately-certain) The given record and the candidate record both refer to a LG refrigerator model, specifically the LSC21943ST. However, the exact features mentioned in the records may differ slightly.",
+            "time": 0.5160431861877441
+        },
+        {
+            "dataset": "D2",
+            "query_id": 305,
+            "ground_truth": 389,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] TiVo HD Digital Video Recorder - Up to 20 Hours in HD! - TCD652160, {Certain}",
+            "time": 0.46186184883117676
+        },
+        {
+            "dataset": "D2",
+            "query_id": 308,
+            "ground_truth": 342,
+            "answer": 7,
+            "response": " [7]  [COL] name [VAL] Panasonic NNSD797S 1.6 cu. ft. Genius Prestige Inverter Stainless Steel Microwave Oven - Certain",
+            "time": 0.573051929473877
+        },
+        {
+            "dataset": "D2",
+            "query_id": 315,
+            "ground_truth": 406,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] Denon AVR-3808CI A/V Receiver - AVR3808CI [COL] description [VAL] Dolby Pro Logic IIx Dolby Digital Surround DTS-ES DTS Neo:6 DTS 96/24 Neural SurroundFM AM XM [COL] price [VAL] 1698.0\n\n{Certain}",
+            "time": 0.8726682662963867
+        },
+        {
+            "dataset": "D2",
+            "query_id": 316,
+            "ground_truth": 781,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Denon DHT-FS3 2-piece Home Theater Audio System\n\n{Moderately-certain}",
+            "time": 0.5056037902832031
+        },
+        {
+            "dataset": "D2",
+            "query_id": 322,
+            "ground_truth": 153,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] Apple DVI to mini-DVI Video Cable Adapter - M9321GB [COL] description [VAL] mini-DVI Male to 24-pin DVI-D (Digital) Male [COL] price [VAL] 19.99\n\n{Certain}",
+            "time": 0.7467653751373291
+        },
+        {
+            "dataset": "D2",
+            "query_id": 323,
+            "ground_truth": 335,
+            "answer": 1,
+            "response": " [1]  Certain\n\nThe Olympus DS-40 512MB Digital Voice Recorder - 141910 in record [1] refers to the same real-world entity as the given record, which is the Olympus DS40 Digital Voice Recorder. The difference between the two records lies in the specific model number and storage capacity, but they share the same brand name (Olympus) and product type (Digital Voice Recorder).",
+            "time": 0.899838924407959
+        },
+        {
+            "dataset": "D2",
+            "query_id": 328,
+            "ground_truth": 295,
+            "answer": 0,
+            "response": " [1]  [COL] name [VAL] Panasonic KX-TG9333T Cordless Phone - KX-TG9333T [COL] description [VAL] Panasonic DECT 6.0 1.9GHz Expandable Cordless Phone with Digital Answering System\n\n{Moderately-certain}",
+            "time": 0.8201041221618652
+        },
+        {
+            "dataset": "D2",
+            "query_id": 344,
+            "ground_truth": 109,
+            "answer": 7,
+            "response": " [7]  [COL] name [VAL] Linksys Wireless-G WRT54GL Broadband Router [COL] description [VAL] Linksys WRT54GL Wireless-G Broadband Router - Certain",
+            "time": 0.5222313404083252
+        },
+        {
+            "dataset": "D2",
+            "query_id": 345,
+            "ground_truth": 409,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Canon EOS 40D Digital SLR Camera with EF 28-135mm f/3.5-5.6 IS USM Lens - 1901B017 [COL] description [VAL] Canon EOS 40D Digital SLR Camera with 28-135mm Lens [COL] price [VAL] 1029.88\n\n{Certain}",
+            "time": 1.1272270679473877
+        },
+        {
+            "dataset": "D2",
+            "query_id": 346,
+            "ground_truth": 424,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Universal Remote Control MRF-260 Barrier-Free Addressable RF Base Station {Certain}",
+            "time": 0.45551109313964844
+        },
+        {
+            "dataset": "D2",
+            "query_id": 350,
+            "ground_truth": 432,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] Sony LCJ-THC/B Jacket Case with Stylus - LCJ-THC/W [COL] description [VAL] Leather - White [COL] price [VAL] 35.08\n\n{Moderately-certain}",
+            "time": 0.6340365409851074
+        },
+        {
+            "dataset": "D2",
+            "query_id": 354,
+            "ground_truth": 273,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] Directed Electronics SCH1 SiriusConnect Home Tuner [COL] description [VAL] SIRIUS SCH1 SIRIUSConnect Home Tuner [Certain]",
+            "time": 0.5959086418151855
+        },
+        {
+            "dataset": "D2",
+            "query_id": 357,
+            "ground_truth": 420,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Speck Products ToughSkin for iPod classic - IC-BLK-TS [COL] description [VAL] Rubberized Corners Provide Extra Protection/ Removable Belt Clip/ Made From Strong Tear Resistant Material/ Fits 80GB/160GB iPod Classic/ Black Finish\n\n{Certain}",
+            "time": 0.7767457962036133
+        },
+        {
+            "dataset": "D2",
+            "query_id": 359,
+            "ground_truth": 304,
+            "answer": 0,
+            "response": " [0] Certain\n\nThe given record refers to a Sanus wall mount for flat panel TVs, specifically the MF209B1 model. None of the candidate records have an exact match for this product. However, based on the general category (wall mount for flat panel TVs) and the weight range (supports up to 60 lbs), the closest match would be either [1] Sanus Flat Panel TV Wall Mount - VM400S or [6] LRF118-B1 Full Motion Wall TV Mount, as they are both wall mounts for flat panel TVs and have a weight capacity within the range of the given record. But since there's no exact match in terms of product name or model number, I would classify this as [Moderately-certain].",
+            "time": 1.4445524215698242
+        },
+        {
+            "dataset": "D2",
+            "query_id": 362,
+            "ground_truth": 608,
+            "answer": 1,
+            "response": "1 (Moderately-certain)\n\nThe reason for this selection is that both the given record and candidate 1 refer to a Kenwood Sirius Radio Translator for In-Dash Head Units. While the exact model names are different, they share the same product category and brand.",
+            "time": 0.6378223896026611
+        },
+        {
+            "dataset": "D2",
+            "query_id": 366,
+            "ground_truth": 476,
+            "answer": 4,
+            "response": "4, {Certain}",
+            "time": 0.2261364459991455
+        },
+        {
+            "dataset": "D2",
+            "query_id": 367,
+            "ground_truth": 454,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.204972505569458
+        },
+        {
+            "dataset": "D2",
+            "query_id": 368,
+            "ground_truth": 455,
+            "answer": 7,
+            "response": " [7]  [COL] name [VAL] SIRIUS SLH2 SIRIUS? Stiletto 2 Portable Radio Home Kit",
+            "time": 0.43709588050842285
+        },
+        {
+            "dataset": "D2",
+            "query_id": 369,
+            "ground_truth": 452,
+            "answer": 6,
+            "response": " [6]  [COL] name [VAL] Sirius Sportster 5 Radio with Vehicle Kit [COL] description [VAL] SIRIUS SP5TK1 Sportster 5 Dock & Play Radio with Car Kit [COL] price [VAL] 131.99\n\n{Certain}",
+            "time": 0.7170610427856445
+        },
+        {
+            "dataset": "D2",
+            "query_id": 372,
+            "ground_truth": 171,
+            "answer": 2,
+            "response": "2, {Moderately-certain}",
+            "time": 0.22864866256713867
+        },
+        {
+            "dataset": "D2",
+            "query_id": 377,
+            "ground_truth": 7,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Kensington Orbit Optical Trackball - 64327 [COL] description [VAL] Kensington Orbit Optical Trackball Mouse - 64327/ DiamondEye Optical Technology For Precise Tracking And Cursor Control/ USB And PS/2 Connectivity For Greater Compatibility/ Windows And Mac Compatible/ Metallic Silver And Black Finish\n\n{Certain}",
+            "time": 0.8679494857788086
+        },
+        {
+            "dataset": "D2",
+            "query_id": 382,
+            "ground_truth": 559,
+            "answer": 5,
+            "response": " [1] (Uncertain) The Bracketron iPod Docking Kit does not seem to be a complete audio system like the given record, and it doesn't specify that it is a networked audio system or has built-in speakers. However, it does mention an iPod dock, which is present in the given record.\n\n   [2] (Uncertain) The Sony XDR-S10HDiP Clock Radio with iPod Dock shares the presence of an iPod dock, but it doesn't seem to be a networked audio system or have built-in speakers like the given record. Additionally, it is primarily a clock radio, not a stereo system.\n\n   [3] (Uncertain) The iHome iH70SRC 15 Watt Computer Speakers with iPod Syncing/Charging Dock has an iPod dock and speakers, but it doesn't seem to be a networked audio system or have built-in speakers like the top part of the given record. Furthermore, it is primarily computer speakers, not a stereo system.\n\n   [4] (Uncertain) The Samsung HT-X710 Bluetooth 400-Watt Home Theater System With iPod Dock has an iPod dock and is a home theater system, but it doesn't seem to be a networked audio system or have built-in speakers like the given record.\n\n   [5] (Certain) The Denon S32 Network Ready Table-Top Stereo System shares the brand name \"Denon\" and has a similar description, including network capabilities, iPod dock, and built-in speakers. However, it doesn't seem to have the exact model number as the given record (S32 instead of Deno_S-3289349). But since the model number is not crucial for this question, we can consider it a match.",
+            "time": 3.181417465209961
+        },
+        {
+            "dataset": "D2",
+            "query_id": 386,
+            "ground_truth": 443,
+            "answer": 1,
+            "response": " [1], [2] - Certain. Both records refer to the same real-world entity, which is \"The LG Electric SteamDryer\". The given record and these two candidate records share the common value \"LG\" in their names, indicating they are referring to the same brand. Additionally, the given record mentions a specific model number (DLEX8377) that is not present in any of the other candidate records, but this detail does not affect the entity being referred to as it is not necessary for identification.",
+            "time": 0.9044067859649658
+        },
+        {
+            "dataset": "D2",
+            "query_id": 390,
+            "ground_truth": 384,
+            "answer": 1,
+            "response": " [5]  [COL] name [VAL] Uniden DCX300 DECT 6.0 Accessory Handset and Cradle for the DECT2000 series",
+            "time": 0.5462212562561035
+        },
+        {
+            "dataset": "D2",
+            "query_id": 404,
+            "ground_truth": 616,
+            "answer": 2,
+            "response": "2, {Moderately-certain}",
+            "time": 0.23690295219421387
+        },
+        {
+            "dataset": "D2",
+            "query_id": 405,
+            "ground_truth": 540,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Sony Mylo COM-2 Personal Communicator - Black - COM2BLACK",
+            "time": 0.36483216285705566
+        },
+        {
+            "dataset": "D2",
+            "query_id": 409,
+            "ground_truth": 95,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2] \"Logitech diNovo Media Desktop Laser - 967562-0403\". Confidence: {Certain}",
+            "time": 0.6252973079681396
+        },
+        {
+            "dataset": "D2",
+            "query_id": 418,
+            "ground_truth": 320,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] Garmin Portable Friction Mount [COL] description [VAL] Garmin 010-10908-00 Portable Friction Mount {Certain}",
+            "time": 0.485140323638916
+        },
+        {
+            "dataset": "D2",
+            "query_id": 421,
+            "ground_truth": 348,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] Pioneer CDR55 Wireless Remote for Avic-D3/4900DVD - CDR55 [COL] price [VAL] 14.05\n\n{Certain}",
+            "time": 0.7025105953216553
+        },
+        {
+            "dataset": "D2",
+            "query_id": 424,
+            "ground_truth": 238,
+            "answer": 7,
+            "response": " [5]  [COL] name [VAL] SIRIUS SCVDOC1 SiriusConnect? Universal Vehicle Kit - Certain. This record refers to the same real-world entity as the given record because they both contain \"Sirius\" and \"Universal Vehicle Kit\". Additionally, the product names in both records have similar structures (Sirius Dock And Play Universal Vehicle Kit vs SiriusConnect Universal Vehicle Kit).",
+            "time": 0.822058916091919
+        },
+        {
+            "dataset": "D2",
+            "query_id": 425,
+            "ground_truth": 283,
+            "answer": 1,
+            "response": " [6]  [COL] name [VAL] Peerless SmartMount 700 Series Articulating Wall Arm [COL] description [VAL] Peerless SA750PU - Articulating Wall Arm for 32' to 50' LCD and Plasma Screens - Piano Black\n\n{Certain}",
+            "time": 0.7603628635406494
+        },
+        {
+            "dataset": "D2",
+            "query_id": 431,
+            "ground_truth": 269,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Canon CLI-8 Green Ink Tank For PIXMA Pro 9000 Printer - 0627B002 [COL] description [VAL] Green [COL] price [VAL] 12.85\n\n{Moderately-certain}",
+            "time": 0.7519197463989258
+        },
+        {
+            "dataset": "D2",
+            "query_id": 438,
+            "ground_truth": 567,
+            "answer": 5,
+            "response": " The given record and record number [5] refer to the same real-world entity, which is the Sony Handycam HDR-SR10 High Definition Digital Camcorder. {Certain}",
+            "time": 0.5521390438079834
+        },
+        {
+            "dataset": "D2",
+            "query_id": 439,
+            "ground_truth": 542,
+            "answer": 5,
+            "response": " [5]  [COL] name [VAL] Sony Handycam HDR-SR11 High Definition Digital Camcorder - HDRSR11 [COL] description [VAL] 16:9 - 3.2' Color LCD [COL] price [VAL] 666.41\n\n{Certain}",
+            "time": 0.7840657234191895
+        },
+        {
+            "dataset": "D2",
+            "query_id": 441,
+            "ground_truth": 568,
+            "answer": 6,
+            "response": " [6]  [COL] name [VAL] Sony Handycam HDR-SR12 High Definition Digital Camcorder - HDRSR12 [COL] description [VAL] 16:9 - 3.2' Color LCD [COL] price [VAL] 869.0\n\n{Certain}",
+            "time": 0.7759387493133545
+        },
+        {
+            "dataset": "D2",
+            "query_id": 442,
+            "ground_truth": 569,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] Sony Handycam HDR-HC9 High Definition Digital Camcorder - HDRHC9 [COL] description [VAL] 16:9 - 2.7' Color LCD [COL] price [VAL] 824.95\n\n{Certain}",
+            "time": 0.7777197360992432
+        },
+        {
+            "dataset": "D2",
+            "query_id": 445,
+            "ground_truth": 892,
+            "answer": 1,
+            "response": " [1]  Certain",
+            "time": 0.21393227577209473
+        },
+        {
+            "dataset": "D2",
+            "query_id": 447,
+            "ground_truth": 893,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Sony DPFV900 Digital Photo Frame - DPF-V900 [COL] description [VAL] Photo Viewer - 9' LCD [COL] price [VAL] 199.95\n\n{Certain}",
+            "time": 0.6368780136108398
+        },
+        {
+            "dataset": "D2",
+            "query_id": 452,
+            "ground_truth": 493,
+            "answer": 5,
+            "response": " [5]  [COL] name [VAL] Canon VIXIA HV30 High Definition Digital Camcorder - 2680B001 [COL] price [VAL] 650.99\n\n{Moderately-certain}",
+            "time": 0.6581470966339111
+        },
+        {
+            "dataset": "D2",
+            "query_id": 455,
+            "ground_truth": 498,
+            "answer": 7,
+            "response": " [7]  [COL] name [VAL] Canon FS11 Digital Camcorder - 2685B001 [COL] description [VAL] Canon FS11 Flash Memory Camcorder [COL] price [VAL] 405.97\n\n{Certain}",
+            "time": 0.6523118019104004
+        },
+        {
+            "dataset": "D2",
+            "query_id": 456,
+            "ground_truth": 497,
+            "answer": 6,
+            "response": " [6]  [COL] name [VAL] Canon FS10 Digital Camcorder - 2686B001 [COL] description [VAL] Canon FS10 Dual Flash Memory Camcorder [COL] price [VAL] 341.72\n\n{Certain}",
+            "time": 0.7782320976257324
+        },
+        {
+            "dataset": "D2",
+            "query_id": 458,
+            "ground_truth": 470,
+            "answer": 8,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [8]  [COL] name [VAL] SIRIUS SCVDOC1 SiriusConnect? Universal Vehicle Kit. {Certain}",
+            "time": 0.5435206890106201
+        },
+        {
+            "dataset": "D2",
+            "query_id": 459,
+            "ground_truth": 563,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Sharp AQUOS LC-52SE94U 52' LCD TV [COL] description [VAL] 52' - Active Matrix TFT - ATSC NTSC - 16:9 - 1920 x 1080 - HDTV {Certain}",
+            "time": 0.8030848503112793
+        },
+        {
+            "dataset": "D2",
+            "query_id": 460,
+            "ground_truth": 861,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] Weber Summit SP-320 Stainless LP Gas Grill - Certain",
+            "time": 0.3515186309814453
+        },
+        {
+            "dataset": "D2",
+            "query_id": 461,
+            "ground_truth": 11,
+            "answer": 2,
+            "response": "2, {Moderately-certain}",
+            "time": 0.2812817096710205
+        },
+        {
+            "dataset": "D2",
+            "query_id": 462,
+            "ground_truth": 698,
+            "answer": 7,
+            "response": " [7]  [COL] name [VAL] Yamaha RX-V363 Home Theater Receiver - RXV363BL [COL] description [VAL] 500W - Dolby Digital Dolby Pro Logic II DTS [COL] price [VAL] 199.0\n\n{Certain}",
+            "time": 0.7492871284484863
+        },
+        {
+            "dataset": "D2",
+            "query_id": 467,
+            "ground_truth": 592,
+            "answer": 1,
+            "response": " [3]  [COL] name [VAL] Yamaha Outdoor NS-AW390 All-Weather Speaker System - NS-AW390BL [COL] description [VAL] 2-way Speaker - Cable - Black [COL] price [VAL] 78.89\n\n{Moderately-certain}",
+            "time": 0.7607219219207764
+        },
+        {
+            "dataset": "D2",
+            "query_id": 474,
+            "ground_truth": 1030,
+            "answer": 1,
+            "response": " [1]  [COL] name [VAL] KITCHENAID KPFP850OB - Food Processor - Certain",
+            "time": 0.33858466148376465
+        },
+        {
+            "dataset": "D2",
+            "query_id": 475,
+            "ground_truth": 619,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Sony DSC-750 Cyber-shot Digital Camera - DSC750 [COL] price [VAL] 99.72\n\n{Certain}",
+            "time": 0.6370284557342529
+        },
+        {
+            "dataset": "D2",
+            "query_id": 477,
+            "ground_truth": 425,
+            "answer": 10,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [10]. {Certain}",
+            "time": 0.3926351070404053
+        },
+        {
+            "dataset": "D2",
+            "query_id": 483,
+            "ground_truth": 597,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Nikon D60 Digital SLR Camera with AF-S DX Nikkor 18-55mm f/3.5-5.6G VR Lens - 25438 [COL] description [VAL] Nikon D60 10 Megapixel Digital SLR Camera with AF-S DX Nikkor 18-55mm f/3.5-5.6G VR Lens - 3x Optical Zoom - 2.5' Active Matrix TFT Color LCD\n\n{Certain}",
+            "time": 1.1939783096313477
+        },
+        {
+            "dataset": "D2",
+            "query_id": 488,
+            "ground_truth": 529,
+            "answer": 5,
+            "response": " [5]  [COL] name [VAL] Canon PowerShot A590 IS Digital Camera - 2462B001 [COL] description [VAL] Canon PowerShot A590 IS 8 Megapixels 4x Optical Zoom 2.5' LCD ISO 1600 Digital Camera\n\n{Certain}",
+            "time": 0.8058316707611084
+        },
+        {
+            "dataset": "D2",
+            "query_id": 491,
+            "ground_truth": 292,
+            "answer": 3,
+            "response": " [3]  {Certain}",
+            "time": 0.21997356414794922
+        },
+        {
+            "dataset": "D2",
+            "query_id": 496,
+            "ground_truth": 866,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] Denon DVD-3800BDCI Blu-ray Disc Player - DVD3800BDCI [COL] description [VAL] BD-R DVD-RW CD-RW Secure Digital (SD) - DVD Video CD-DA MP3 WMA JPEG DivX 6 PCM Playback - Progressive Scan\n\n{Certain}",
+            "time": 0.8411450386047363
+        },
+        {
+            "dataset": "D2",
+            "query_id": 497,
+            "ground_truth": 544,
+            "answer": 6,
+            "response": " [6]  [COL] name [VAL] Panasonic Viera TH-50PX80U 50' Plasma TV [COL] description [VAL] 50' - ATSC NTSC - 16:9 - 1366 x 768 - Surround - HDTV",
+            "time": 0.7740414142608643
+        },
+        {
+            "dataset": "D2",
+            "query_id": 499,
+            "ground_truth": 550,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] Panasonic Viera TH-46PZ80U 46' Plasma TV [COL] description [VAL] 46' - ATSC NTSC - 16:9 - 1920 x 1080 - Surround - HDTV [COL] price [VAL] 1249.94\n   {Certain}",
+            "time": 0.8380441665649414
+        },
+        {
+            "dataset": "D2",
+            "query_id": 502,
+            "ground_truth": 545,
+            "answer": 8,
+            "response": " [8]  [COL] name [VAL] Panasonic Viera TH-42PZ85U 42' Plasma TV [COL] description [VAL] 42' - ATSC NTSC - 16:9 - 1920 x 1080 - Surround - HDTV\n\n{Certain}",
+            "time": 0.8922128677368164
+        },
+        {
+            "dataset": "D2",
+            "query_id": 503,
+            "ground_truth": 547,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] Panasonic Viera TH-46PZ85U 46' Plasma TV [COL] description [VAL] 46' - ATSC NTSC - 16:9 - 1920 x 1080 - Surround - HDTV [COL] price [VAL] 1149.99\n   {Certain}",
+            "time": 0.8869340419769287
+        },
+        {
+            "dataset": "D2",
+            "query_id": 511,
+            "ground_truth": 538,
+            "answer": 7,
+            "response": " [7]  [COL] name [VAL] Toshiba SD-6100 DVD Player [COL] description [VAL] Toshiba SD-6100/ Video Upconversion Up To 1080p Resolution/ HDMI/ REGZA LINK/ Multi-Format Playback Capability/ Black Finish\n\n{Certain}",
+            "time": 0.8296871185302734
+        },
+        {
+            "dataset": "D2",
+            "query_id": 512,
+            "ground_truth": 536,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] Toshiba D-R560 DVD Player/Recorder [COL] description [VAL] Toshiba D-R560 - DVD Recorder w/ Built in Digital Tuner\n\n{Certain}",
+            "time": 0.6288814544677734
+        },
+        {
+            "dataset": "D2",
+            "query_id": 515,
+            "ground_truth": 579,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] Toshiba 19LV506 - 19' Widescreen LCD HDTV w/ Built-in DVD Player - 800:1 Contrast Ratio - 5ms Response Time - White\n\n{Certain}",
+            "time": 0.7092857360839844
+        },
+        {
+            "dataset": "D2",
+            "query_id": 517,
+            "ground_truth": 395,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Bracketron iPod Docking Kit [COL] description [VAL] Bracketron IPM-202-BL Pro Series iPod Docking Kit [COL] price [VAL] 4.65 {Moderately-certain}",
+            "time": 0.6650042533874512
+        },
+        {
+            "dataset": "D2",
+            "query_id": 518,
+            "ground_truth": 526,
+            "answer": 8,
+            "response": " [8]  [COL] name [VAL] Nikon Coolpix S550 Digital Camera - Cool Blue - 26109 [COL] description [VAL] 10 Megapixel - 16:9 - 4x Digital Zoom - 2.5' Active Matrix TFT Color LCD\n\n{Certain}",
+            "time": 0.7794270515441895
+        },
+        {
+            "dataset": "D2",
+            "query_id": 519,
+            "ground_truth": 524,
+            "answer": 6,
+            "response": " [6]  [COL] name [VAL] Nikon Coolpix S550 Digital Camera - Graphite Black - 26108 [COL] description [VAL] 10 Megapixel - 16:9 - 4x Digital Zoom - 2.5' Active Matrix TFT Color LCD [COL] price [VAL] 168.72\n\n{Certain}",
+            "time": 0.99861741065979
+        },
+        {
+            "dataset": "D2",
+            "query_id": 523,
+            "ground_truth": 500,
+            "answer": 1,
+            "response": " [1]  Certain, as the given record and candidate record 1 have identical names and most of the description details match, including the model name (LC37D44U), screen size (37'), LCD technology, HDTV capabilities, and dynamic contrast ratio (7500:1). The differences in response time (6ms vs. not specified) and resolution (1366 x 768 vs. 1920 x 1080) are minor and do not affect the overall match.",
+            "time": 1.0268197059631348
+        },
+        {
+            "dataset": "D2",
+            "query_id": 524,
+            "ground_truth": 534,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] Toshiba D-R410 DVD Player/Recorder [COL] description [VAL] Toshiba D-R410 - DVD Recorder w/ 1080p Upconversion\n\n{Certain}",
+            "time": 0.6638467311859131
+        },
+        {
+            "dataset": "D2",
+            "query_id": 537,
+            "ground_truth": 471,
+            "answer": 4,
+            "response": "4, {Moderately-certain}",
+            "time": 0.2590639591217041
+        },
+        {
+            "dataset": "D2",
+            "query_id": 543,
+            "ground_truth": 703,
+            "answer": 1,
+            "response": " [1]  {Moderately-certain} - The given record and candidate record [1] share the same brand name \"Panasonic\" and a similar product type, a home theater system. However, the specific model in the given record is SCPT660 while the candidate record lists it as SC-PT660. This discrepancy makes the match moderately certain but not definitive.",
+            "time": 0.8499195575714111
+        },
+        {
+            "dataset": "D2",
+            "query_id": 545,
+            "ground_truth": 745,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] Panasonic SC-PT960 Home Theater System [COL] description [VAL] Panasonic SC-PT960 5-Disc DVD Home Theater System with Kelton Subwoofer 1080p Up-Conversion Integrated Universal Dock for iPod 2 Tower Speakers Wireless Rear Speaker and VIERA Link [COL] price [VAL] 349.99\n\n{Certain}",
+            "time": 0.9713089466094971
+        },
+        {
+            "dataset": "D2",
+            "query_id": 547,
+            "ground_truth": 583,
+            "answer": 5,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [5]. Both records refer to a Panasonic DVD player model, specifically the Panasonic DVD-LS86 Portable DVD Player.\n\nConfidence: {Certain}",
+            "time": 0.6988685131072998
+        },
+        {
+            "dataset": "D2",
+            "query_id": 548,
+            "ground_truth": 860,
+            "answer": 1,
+            "response": " [4]  [COL] name [VAL] Weber Summit SP-320 Stainless LP Gas Grill\n\n{Certain}",
+            "time": 0.36611366271972656
+        },
+        {
+            "dataset": "D2",
+            "query_id": 553,
+            "ground_truth": 490,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Logitech Harmony One Advanced Universal Remote Control - 915-000035 [COL] description [VAL] Logitech Harmony One Advanced Universal Remote [COL] price [VAL] 249.99\n\n{Certain}",
+            "time": 0.7427036762237549
+        },
+        {
+            "dataset": "D2",
+            "query_id": 555,
+            "ground_truth": 585,
+            "answer": 5,
+            "response": " [5]  [COL] name [VAL] Panasonic DMR-EZ28K DVD Player/Recorder [COL] description [VAL] DVD+RW DVD-RW DVD-RAM DVD+R DVD-R CD-RW Secure Digital (SD) - DVD Video CD-DA MP3 JPEG DivX PCM MPEG-2 Playback - Progressive Scan - 14.33Hour Recording\n   {Certain}",
+            "time": 0.9265298843383789
+        },
+        {
+            "dataset": "D2",
+            "query_id": 558,
+            "ground_truth": 863,
+            "answer": 8,
+            "response": " [8]  [COL] name [VAL] Panasonic Viera TH-50PZ850U 50' Plasma TV [COL] description [VAL] 50' - ATSC NTSC - 16:9 - 1920 x 1080 - HDTV [COL] price [VAL] 2096.99\n\n{Certain}",
+            "time": 0.9585211277008057
+        },
+        {
+            "dataset": "D2",
+            "query_id": 560,
+            "ground_truth": 746,
+            "answer": 5,
+            "response": " The given record and candidate number [5] refer to the same real-world entity. {Certain}",
+            "time": 0.35697221755981445
+        },
+        {
+            "dataset": "D2",
+            "query_id": 569,
+            "ground_truth": 637,
+            "answer": 0,
+            "response": " [7]  [COL] name [VAL] Samsung 6 Series LN32A650 32' LCD TV [COL] description [VAL] Samsung LN32A650 - 32' 1080p LCD HDTV - 50000:1 Dynamic Contrast Ratio - 4ms Response Time [COL] price [VAL] 916.13\n   {Moderately-certain}",
+            "time": 1.0851433277130127
+        },
+        {
+            "dataset": "D2",
+            "query_id": 574,
+            "ground_truth": 573,
+            "answer": 6,
+            "response": " [6]  [COL] name [VAL] Sony LCSX20 Camcorder Case - LCSX20 [COL] description [VAL] Nylon Polyamide - Black",
+            "time": 0.43211793899536133
+        },
+        {
+            "dataset": "D2",
+            "query_id": 596,
+            "ground_truth": 818,
+            "answer": 7,
+            "response": " [7]  [COL] name [VAL] Transcend 4GB microSDHC Card (Class 6) - TS4GUSDHC6 [COL] description [VAL] 4 GB [COL] price [VAL] 6.85\n\n{Certain}",
+            "time": 0.74080491065979
+        },
+        {
+            "dataset": "D2",
+            "query_id": 597,
+            "ground_truth": 516,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] Panasonic Palmcorder SDR-H40 Digital Camcorder [COL] description [VAL] Panasonic SDR-H40 40GB Hard Disk Drive/SD Hybrid Camcorder with 42x Optical Zoom Optical Image Stabilization One-Touch DVD Copy and Anti-Shock Shield\n\n{Certain}",
+            "time": 0.8765873908996582
+        },
+        {
+            "dataset": "D2",
+            "query_id": 601,
+            "ground_truth": 1005,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] LG 42PG20 - 42' Widescreen 720p Plasma HDTV - 20000:1 Dynamic Contrast Ratio",
+            "time": 0.6314005851745605
+        },
+        {
+            "dataset": "D2",
+            "query_id": 602,
+            "ground_truth": 1068,
+            "answer": 6,
+            "response": " [6]  [COL] name [VAL] Maytag MDB7851AWB Full Console Dishwasher (Black) - Certain",
+            "time": 0.4669826030731201
+        },
+        {
+            "dataset": "D2",
+            "query_id": 604,
+            "ground_truth": 511,
+            "answer": 7,
+            "response": " [4]  [COL] name [VAL] Weber Cast Iron Griddle for Genesis BC 1000 - 5500 & Spirit E & S 300 Series",
+            "time": 0.4929006099700928
+        },
+        {
+            "dataset": "D2",
+            "query_id": 611,
+            "ground_truth": 604,
+            "answer": 1,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [1]. Both records refer to a Sony product, although the given record is specifically a \"Sony Black Soft Carrying Case - LCSX30\" and the candidate record is a \"Sony Camcorder Case - LCSX30\". The difference in names might be due to slight variations or mislabeling, but they are likely the same product.\n\n   Confidence: {Moderately-certain}",
+            "time": 0.9819581508636475
+        },
+        {
+            "dataset": "D2",
+            "query_id": 613,
+            "ground_truth": 625,
+            "answer": 0,
+            "response": " [4]  [COL] name [VAL] Panasonic KX-TG9333T Cordless Phone - KX-TG9333T [COL] description [VAL] Panasonic DECT 6.0 1.9GHz Expandable Cordless Phone with Digital Answering System\n\n{Certain}",
+            "time": 0.7541680335998535
+        },
+        {
+            "dataset": "D2",
+            "query_id": 614,
+            "ground_truth": 624,
+            "answer": 0,
+            "response": " [3]  [COL] name [VAL] Panasonic KX-TG9343T Cordless Phone [COL] description [VAL] Panasonic KX-TG9343T DECT 6.0 Expandable Digital Cordless Answering System w/3 Handsets [COL] price [VAL] 102.12\n\n{Certain}",
+            "time": 0.8607766628265381
+        },
+        {
+            "dataset": "D2",
+            "query_id": 617,
+            "ground_truth": 706,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] Samsung 6 Series LN32A650 32' LCD TV [COL] description [VAL] Samsung LN32A650 - 32' 1080p LCD HDTV - 50000:1 Dynamic Contrast Ratio - 4ms Response Time [COL] price [VAL] 916.13\n\n{Certain}",
+            "time": 0.9781486988067627
+        },
+        {
+            "dataset": "D2",
+            "query_id": 621,
+            "ground_truth": 515,
+            "answer": 1,
+            "response": " [1]  {Moderately-certain}",
+            "time": 0.2827906608581543
+        },
+        {
+            "dataset": "D2",
+            "query_id": 624,
+            "ground_truth": 747,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] Sony BRAVIA DAV-HDX279WC Home Theater System [COL] description [VAL] DVD Player 6.1 Speakers - 5 Disc(s) - Progressive Scan - Dolby Digital DTS Dolby Pro Logic II - Black [COL] price [VAL] 318.01\n\n{Moderately-certain}",
+            "time": 0.8991503715515137
+        },
+        {
+            "dataset": "D2",
+            "query_id": 626,
+            "ground_truth": 460,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Polkaudio CSi A4 Cherry High Performance Center Channel Loudspeaker - AM4412-A {Certain}",
+            "time": 0.4540059566497803
+        },
+        {
+            "dataset": "D2",
+            "query_id": 627,
+            "ground_truth": 461,
+            "answer": 7,
+            "response": " [7]  [COL] name [VAL] Polk Audio CSI A6 Black Center Channel Loudspeaker - CSIA6BK is the record that refers to the same real-world entity as the given record. {Certain}",
+            "time": 0.6141183376312256
+        },
+        {
+            "dataset": "D2",
+            "query_id": 628,
+            "ground_truth": 858,
+            "answer": 5,
+            "response": " [5]  [COL] name [VAL] Whirlpool WTW6700TU Cabrio 4.6 Cu. Ft. Top Load Washer (Diamond Dust) is the record that refers to the same real-world entity as the given record. {Certain}",
+            "time": 0.601621150970459
+        },
+        {
+            "dataset": "D2",
+            "query_id": 636,
+            "ground_truth": 692,
+            "answer": 2,
+            "response": "2, {Moderately-certain}",
+            "time": 0.31345105171203613
+        },
+        {
+            "dataset": "D2",
+            "query_id": 638,
+            "ground_truth": 373,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] Sony SRS-BTM30 Wireless Stereo Bluetooth Speaker - SRSBTM30 {Certain}",
+            "time": 0.475832462310791
+        },
+        {
+            "dataset": "D2",
+            "query_id": 640,
+            "ground_truth": 693,
+            "answer": 9,
+            "response": " [9]  [COL] name [VAL] Ex Series Earbuds Pnk - MDR EX55/PNK [COL] price [VAL] 23.58\n\n{Certain}",
+            "time": 0.49602341651916504
+        },
+        {
+            "dataset": "D2",
+            "query_id": 642,
+            "ground_truth": 622,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] Panasonic KX-TG9344T Expandable Digital Cordless Phone [COL] description [VAL] 1 x Phone Line(s) [COL] price [VAL] 116.21\n\n{Moderately-certain}",
+            "time": 0.740243673324585
+        },
+        {
+            "dataset": "D2",
+            "query_id": 646,
+            "ground_truth": 1019,
+            "answer": 8,
+            "response": "3, {Certain}",
+            "time": 0.23266196250915527
+        },
+        {
+            "dataset": "D2",
+            "query_id": 649,
+            "ground_truth": 715,
+            "answer": 0,
+            "response": " [2]  [COL] name [VAL] Samsung 7 Series LN46A750 46' LCD TV - LN46A750R1FXZA [COL] description [VAL] Samsung LN46A750 - 46' 1080p LCD HDTV - 50000:1 Dynamic Contrast Ratio - 6ms Response Time - 120Hz\n\n{Moderately-certain}",
+            "time": 1.0200119018554688
+        },
+        {
+            "dataset": "D2",
+            "query_id": 652,
+            "ground_truth": 827,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] Mitsubishi WD-65736 65' Projection TV - WD65736 [COL] description [VAL] 65' - DLP - HDTV Ready [COL] price [VAL] 1309.56\n\n{Certain}",
+            "time": 0.7086629867553711
+        },
+        {
+            "dataset": "D2",
+            "query_id": 659,
+            "ground_truth": 659,
+            "answer": 9,
+            "response": " [9]  [COL] name [VAL] Sony 4GB Memory Stick PRO Duo Card - MSMT4G [COL] description [VAL] 4 GB [COL] price [VAL] 26.92\n\n{Certain}",
+            "time": 0.6425015926361084
+        },
+        {
+            "dataset": "D2",
+            "query_id": 664,
+            "ground_truth": 628,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] Panasonic KX-TG9332T Cordless Phone [COL] description [VAL] 1 x Phone Line(s) - Black Metallic",
+            "time": 0.5057802200317383
+        },
+        {
+            "dataset": "D2",
+            "query_id": 665,
+            "ground_truth": 718,
+            "answer": 0,
+            "response": " [1] (Moderately-certain) The Samsung 46' LCD TV in the candidate record shares the same brand name as the given record, which is \"Samsung\". However, the specific model number and screen size differ from the given record. Both are part of a series, but not necessarily the same series within Samsung's product line.",
+            "time": 0.689995527267456
+        },
+        {
+            "dataset": "D2",
+            "query_id": 667,
+            "ground_truth": 576,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] Sony alpha DSLR-A350K Digital SLR Camera with 18-70mm Zoom Lens - Black - DSLRA350K [COL] description [VAL] 14.2 Megapixel - 3.9x Optical Zoom - 2.7' Active Matrix TFT Color LCD [COL] price [VAL] 686.24\n\n{Certain}",
+            "time": 1.039417028427124
+        },
+        {
+            "dataset": "D2",
+            "query_id": 669,
+            "ground_truth": 664,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.19438982009887695
+        },
+        {
+            "dataset": "D2",
+            "query_id": 672,
+            "ground_truth": 968,
+            "answer": 7,
+            "response": " [7]  [COL] name [VAL] Sony BRAVIA M Series KDL-19M4000 19' LCD TV - kdl19m4000s [COL] description [VAL] 19' - ATSC NTSC - 16:9 - 1440 x 900 - Dolby - HDTV - 1080i 1080p [COL] price [VAL] 379.72\n\n{Certain}",
+            "time": 1.1336417198181152
+        },
+        {
+            "dataset": "D2",
+            "query_id": 675,
+            "ground_truth": 824,
+            "answer": 1,
+            "response": " [1] Sony BRAVIA S Series KDL-46S4100 46' LCD TV - KDL46S4100 is the record that refers to the same real-world entity as the given record. {Certain}",
+            "time": 0.741884708404541
+        },
+        {
+            "dataset": "D2",
+            "query_id": 678,
+            "ground_truth": 825,
+            "answer": 5,
+            "response": " [5]  [COL] name [VAL] Sony BRAVIA KDL-32L4000 32' LCD TV - KDL32L4000 [COL] description [VAL] 32' - ATSC NTSC - 16:9 - 1366 x 768 - HDTV [COL] price [VAL] 597.72\n\n{Certain}",
+            "time": 0.9981324672698975
+        },
+        {
+            "dataset": "D2",
+            "query_id": 679,
+            "ground_truth": 915,
+            "answer": 2,
+            "response": "2, {Moderately-certain}",
+            "time": 0.25055861473083496
+        },
+        {
+            "dataset": "D2",
+            "query_id": 680,
+            "ground_truth": 877,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Sony BRAVIA W Series KDL-46W4100 46' LCD TV - KDL46W4100 [COL] description [VAL] 46' - ATSC NTSC - 16:9 - 1920 x 1080 - HDTV [COL] price [VAL] 1399.99\n\n{Certain}",
+            "time": 0.9933733940124512
+        },
+        {
+            "dataset": "D2",
+            "query_id": 684,
+            "ground_truth": 822,
+            "answer": 5,
+            "response": " The record that refers to the same real-world entity as the given record is [2] Onkyo TX-SR876 A/V Receiver - TXSR876B, with a confidence measure of {Certain}. Both records refer to an Onkyo receiver model, specifically the TXSRxxB series. The given record refers to TXSR606B and the candidate record refers to TXSR876B, but they are part of the same product line.",
+            "time": 0.9317073822021484
+        },
+        {
+            "dataset": "D2",
+            "query_id": 687,
+            "ground_truth": 771,
+            "answer": 3,
+            "response": " [10]  [COL] name [VAL] LG 5.6 cu.ft. Freestanding Electric Range, {Certain}",
+            "time": 0.4489455223083496
+        },
+        {
+            "dataset": "D2",
+            "query_id": 695,
+            "ground_truth": 753,
+            "answer": 0,
+            "response": "1 (Moderately-certain)",
+            "time": 0.22594547271728516
+        },
+        {
+            "dataset": "D2",
+            "query_id": 698,
+            "ground_truth": 543,
+            "answer": 1,
+            "response": " [8]  [COL] name [VAL] Plantronics Voyager 510 Bluetooth Earset [COL] description [VAL] Plantronics Voyager510 Bluetooth Headset\n\n{Moderately-certain}",
+            "time": 0.6110150814056396
+        },
+        {
+            "dataset": "D2",
+            "query_id": 700,
+            "ground_truth": 759,
+            "answer": 7,
+            "response": " [4]  [COL] name [VAL] LG Electronics LSC21943ST 21.0 cu. ft. Counter-Depth Side-by-Side Refrigerator with 3 Spill-Protector Glass Shelves SpacePlus Ice System Digital LED Display and CustomCube Automatic Ice Maker\n\n{Moderately-certain}",
+            "time": 0.8095123767852783
+        },
+        {
+            "dataset": "D2",
+            "query_id": 701,
+            "ground_truth": 757,
+            "answer": 0,
+            "response": " [1]  [COL] name [VAL] LG LFX25971SB 24.7 Cu. Ft. Smooth Black French Door Bottom Freezer Refrigerator - LFX25971BK\n\nAnswer: Certain",
+            "time": 0.5448834896087646
+        },
+        {
+            "dataset": "D2",
+            "query_id": 703,
+            "ground_truth": 720,
+            "answer": 1,
+            "response": "1, {Certain}",
+            "time": 0.2553977966308594
+        },
+        {
+            "dataset": "D2",
+            "query_id": 707,
+            "ground_truth": 876,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Sony BRAVIA M Series KDL-32M4000 32' LCD TV - KDL32M4000 [COL] description [VAL] 32' - ATSC NTSC - 16:9 - 1366 x 768 - HDTV [COL] price [VAL] 639.95\n\n{Certain}",
+            "time": 0.94919753074646
+        },
+        {
+            "dataset": "D2",
+            "query_id": 708,
+            "ground_truth": 732,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] Samsung PN50A650 50' 1080p Plasma HDTV - 1000000:1 Dynamic Contrast Ratio - Anti Burn-in Technology [COL] price [VAL] 1699.98\n\n{Certain}",
+            "time": 0.7700314521789551
+        },
+        {
+            "dataset": "D2",
+            "query_id": 717,
+            "ground_truth": 785,
+            "answer": 1,
+            "response": " [1], [2], [5] are the records that refer to the same real-world entity as the given record. All these records have the same brand (LG) and a similar model name, which suggests they are likely the same or very similar microwave ovens. However, since there is no exact match for the model number in the candidate records, I would say {Moderately-certain}.",
+            "time": 0.8108730316162109
+        },
+        {
+            "dataset": "D2",
+            "query_id": 724,
+            "ground_truth": 147,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Pioneer TS-P462 Speaker [COL] description [VAL] Pioneer Electronics TS-P462 4' x 6' 2-Way Component Plate Speaker with 150 Watts Maximum Power - Certain",
+            "time": 0.6680858135223389
+        },
+        {
+            "dataset": "D2",
+            "query_id": 728,
+            "ground_truth": 765,
+            "answer": 6,
+            "response": "1 (Moderately-certain)\nThe given record refers to a specific model of a dishwasher from LG, and the first candidate also mentions a LG dishwasher. However, it's not certain that they refer to the exact same model without further investigation.",
+            "time": 0.6650021076202393
+        },
+        {
+            "dataset": "D2",
+            "query_id": 730,
+            "ground_truth": 763,
+            "answer": 1,
+            "response": " [5]  [COL] name [VAL] LG LDF6920BB Fully Integrated Dishwasher\n\n{Certain}",
+            "time": 0.4460618495941162
+        },
+        {
+            "dataset": "D2",
+            "query_id": 732,
+            "ground_truth": 762,
+            "answer": 5,
+            "response": " [5]  [COL] name [VAL] LG LDF6920ST Fully Integrated Dishwasher with 5 Wash Cycles 3 Spray Arms SenseClean System Delay Start Food Disposer and Self-Clean Filter: Stainless Steel\n\n{Certain}",
+            "time": 0.7039260864257812
+        },
+        {
+            "dataset": "D2",
+            "query_id": 739,
+            "ground_truth": 1006,
+            "answer": 7,
+            "response": " [7]  [COL] name [VAL] SONY 42IN BRAVIA LCD V-SERIES 1080P HDTV - KDL42V4100 [COL] price [VAL] 1098.72\n\n{Certain}",
+            "time": 0.7646093368530273
+        },
+        {
+            "dataset": "D2",
+            "query_id": 742,
+            "ground_truth": 884,
+            "answer": 10,
+            "response": " [10]  [COL] name [VAL] LG LG70 Series 52LG70 52' LCD TV [COL] description [VAL] LG 52LG70 - 52' Widescreen 1080p LCD HDTV - 120Hz - 15000:1 Dynamic Contrast Ratio - 4ms Response Time\n\n{Certain}",
+            "time": 0.9465532302856445
+        },
+        {
+            "dataset": "D2",
+            "query_id": 751,
+            "ground_truth": 883,
+            "answer": 5,
+            "response": " [5]  [COL] name [VAL] Mitsubishi Diamond WD-73835 73' Projection TV - WD73835 [COL] description [VAL] 73' - DLP [COL] price [VAL] 3299.0\n\n{Certain}",
+            "time": 0.7528355121612549
+        },
+        {
+            "dataset": "D2",
+            "query_id": 755,
+            "ground_truth": 599,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Panasonic VIERA TC-32LZ800 32' LCD TV",
+            "time": 0.4568624496459961
+        },
+        {
+            "dataset": "D2",
+            "query_id": 756,
+            "ground_truth": 90,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] Peerless Universal Flat Wall Mount - SF640P [COL] description [VAL] Peerless Flat Wall Mount for 23'- 46' LCD Screens - Black",
+            "time": 0.5771646499633789
+        },
+        {
+            "dataset": "D2",
+            "query_id": 760,
+            "ground_truth": 69,
+            "answer": 8,
+            "response": " [8]  [COL] name [VAL] Sennheiser RS 130 Wireless Headphone - RS130 [COL] price [VAL] 144.95\n\n{Certain}",
+            "time": 0.5988800525665283
+        },
+        {
+            "dataset": "D2",
+            "query_id": 765,
+            "ground_truth": 790,
+            "answer": 5,
+            "response": " [5]  [COL] name [VAL] Samsung HL72A650 - 72' Widescreen 1080p DLP HDTV - 2500:1 Contrast Ratio [COL] price [VAL] 2188.7\n\n{Certain}",
+            "time": 0.7664191722869873
+        },
+        {
+            "dataset": "D2",
+            "query_id": 767,
+            "ground_truth": 610,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] Garmin nvi 205 Automobile Navigator - 010-00717-40",
+            "time": 0.5056052207946777
+        },
+        {
+            "dataset": "D2",
+            "query_id": 771,
+            "ground_truth": 793,
+            "answer": 1,
+            "response": " [1]  Certain, as the given record and candidate record [1] both refer to a Samsung YP-S2ZG MP3 player with 1GB flash memory. The difference is in the color and product code, but the real-world entity (the device) remains the same.",
+            "time": 0.6030316352844238
+        },
+        {
+            "dataset": "D2",
+            "query_id": 772,
+            "ground_truth": 792,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] Samsung YP-S2ZW 1GB Flash MP3 Player - YP-S2ZW/XAA [COL] description [VAL] 1GB Flash Memory - White [COL] price [VAL] 29.67\n\n{Certain}",
+            "time": 0.6979162693023682
+        },
+        {
+            "dataset": "D2",
+            "query_id": 779,
+            "ground_truth": 734,
+            "answer": 9,
+            "response": " [9]  [COL] name [VAL] Pioneer Direct Control Cable - CD-IU230V\n\n{Certain}",
+            "time": 0.40247678756713867
+        },
+        {
+            "dataset": "D2",
+            "query_id": 783,
+            "ground_truth": 423,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Sony 2GB Memory Stick Micro (M2) - MSA2GD [COL] description [VAL] 2 GB",
+            "time": 0.5637447834014893
+        },
+        {
+            "dataset": "D2",
+            "query_id": 784,
+            "ground_truth": 307,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.20579743385314941
+        },
+        {
+            "dataset": "D2",
+            "query_id": 786,
+            "ground_truth": 615,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Samsung L200 Digital Camera - Black - EC-L200ZBBA/US [COL] description [VAL] Samsung L200 10 Megapixel Digital Camera with 2.5 LCD 3x Optical Zoom Digital Image Stabilization Face Detection Function - Black\n\n{Certain}",
+            "time": 0.7711746692657471
+        },
+        {
+            "dataset": "D2",
+            "query_id": 789,
+            "ground_truth": 288,
+            "answer": 1,
+            "response": " [1]  Certain\n\nThe given record and candidate record [1] refer to the same real-world entity, which is the Polk Audio TC60I In-Wall Loudspeaker. The difference lies in the specific model or variant, with the given record referring to \"White Round Two-Way In-Wall Loudspeaker - TC60I\" and candidate record [1] referring to \"TCi Series TC60i In-Ceiling Loudspeaker - TC60iW\".",
+            "time": 1.0501492023468018
+        },
+        {
+            "dataset": "D2",
+            "query_id": 793,
+            "ground_truth": 806,
+            "answer": 7,
+            "response": " [7]  [COL] name [VAL] Speck Products SeeThru Case for Apple 13' MacBook - MB13-GRN-SEE-V2 [COL] description [VAL] Plastic - Green\n\n{Certain}",
+            "time": 0.5707957744598389
+        },
+        {
+            "dataset": "D2",
+            "query_id": 795,
+            "ground_truth": 256,
+            "answer": 2,
+            "response": "2. [COL] name [VAL] Canon CB-2LX Battery Charger - 1133B001",
+            "time": 0.40192317962646484
+        },
+        {
+            "dataset": "D2",
+            "query_id": 800,
+            "ground_truth": 910,
+            "answer": 2,
+            "response": "2, {Certain}",
+            "time": 0.2913224697113037
+        },
+        {
+            "dataset": "D2",
+            "query_id": 801,
+            "ground_truth": 681,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] Samsung 6 Series LN19A650 19' LCD TV",
+            "time": 0.43284106254577637
+        },
+        {
+            "dataset": "D2",
+            "query_id": 804,
+            "ground_truth": 411,
+            "answer": 3,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [3]. This is {Certain} because both records refer to a Canon Deluxe Burgundy Leather Case, specifically model 2350B001. However, it's important to note that the candidate record does not specify which specific camera models this case is designed for, unlike the given record.",
+            "time": 0.8161623477935791
+        },
+        {
+            "dataset": "D2",
+            "query_id": 805,
+            "ground_truth": 430,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [1]. This is {Certain} because both records refer to a Canon Digital Camera Case, and the candidate record specifically mentions \"Canon PSC-1000\" which is similar to the model number in the given record (\"Canon Deluxe Black Digital Camera Case - 2595B002\").",
+            "time": 0.8638029098510742
+        },
+        {
+            "dataset": "D2",
+            "query_id": 806,
+            "ground_truth": 60,
+            "answer": 10,
+            "response": " [10]  [COL] name [VAL] Canon NB-2LH Battery Pack - 9612A001 [COL] description [VAL] Lithium Ion (Li-Ion) - Photo Battery",
+            "time": 0.601999044418335
+        },
+        {
+            "dataset": "D2",
+            "query_id": 810,
+            "ground_truth": 888,
+            "answer": 7,
+            "response": " [7]  [COL] name [VAL] Denon AVR-1609 A/V Receiver - AVR1609 [COL] description [VAL] Dolby Digital Surround Dolby Pro Logic IIx DTS-ES DTS Neo:6 DTS 96/24FM AM [COL] price [VAL] 348.0\n\n{Certain}",
+            "time": 0.9231669902801514
+        },
+        {
+            "dataset": "D2",
+            "query_id": 811,
+            "ground_truth": 1055,
+            "answer": 6,
+            "response": " [6]  [COL] name [VAL] Samsung SBH500 Stereo Bluetooth Headset [COL] price [VAL] 49.72\n\n{Certain}",
+            "time": 0.5307543277740479
+        },
+        {
+            "dataset": "D2",
+            "query_id": 813,
+            "ground_truth": 691,
+            "answer": 5,
+            "response": " [5]  [COL] name [VAL] Bass Lover Earbuds Red - MDRED12LP/RED [COL] description [VAL] (Not provided) [COL] price [VAL] 10.99\n\n{Moderately-certain}",
+            "time": 0.5748476982116699
+        },
+        {
+            "dataset": "D2",
+            "query_id": 815,
+            "ground_truth": 694,
+            "answer": 9,
+            "response": " [6]  [COL] name [VAL] Ex Series Earbuds Wht - MDR EX55/WHI [COL] price [VAL] 25.76\n\n{Moderately-certain}",
+            "time": 0.6071407794952393
+        },
+        {
+            "dataset": "D2",
+            "query_id": 817,
+            "ground_truth": 788,
+            "answer": 5,
+            "response": " [5]  [COL] name [VAL] Pure Digital Flip Mino Digital Camcorder - F360B [COL] description [VAL] Flip Video Mino 60 min Black",
+            "time": 0.5248715877532959
+        },
+        {
+            "dataset": "D2",
+            "query_id": 818,
+            "ground_truth": 70,
+            "answer": 10,
+            "response": " [7]  [COL] name [VAL] Ex Series Earbuds Black - MDR EX55/BLK [COL] price [VAL] 22.2\n\n{Moderately-certain}",
+            "time": 0.5129947662353516
+        },
+        {
+            "dataset": "D2",
+            "query_id": 824,
+            "ground_truth": 19,
+            "answer": 1,
+            "response": " [1] Certain",
+            "time": 0.23181986808776855
+        },
+        {
+            "dataset": "D2",
+            "query_id": 825,
+            "ground_truth": 5,
+            "answer": 7,
+            "response": " [7]  [COL] name [VAL] LaCie Pocket Floppy Disk Drive - 706018 [COL] description [VAL] LaCie Pocket USB Floppy 1.44 MB\n\n{Uncertain}",
+            "time": 0.6784176826477051
+        },
+        {
+            "dataset": "D2",
+            "query_id": 830,
+            "ground_truth": 836,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] Griffin Protective Wave Case for Smart Phone - 8227-IP2WVB [COL] description [VAL] Griffin Wave iPhone 3G - Black",
+            "time": 0.5349173545837402
+        },
+        {
+            "dataset": "D2",
+            "query_id": 831,
+            "ground_truth": 169,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Linksys Wireless-N WRVS4400N Gigabit Security Router with VPN [COL] description [VAL] 4 x LAN\n\n{Certain}",
+            "time": 0.5740876197814941
+        },
+        {
+            "dataset": "D2",
+            "query_id": 832,
+            "ground_truth": 936,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] iHome IP47BR Bluetooth Clock Radio & Speakerphone for iPhone & iPod - iP47BR",
+            "time": 0.5008385181427002
+        },
+        {
+            "dataset": "D2",
+            "query_id": 836,
+            "ground_truth": 809,
+            "answer": 1,
+            "response": " Answer: [1]\n   Confidence measure: {Certain}",
+            "time": 0.31510043144226074
+        },
+        {
+            "dataset": "D2",
+            "query_id": 837,
+            "ground_truth": 805,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Speck Products SeeThru Case for Apple 13' MacBook - MB13PNKSEEV2 [COL] description [VAL] Plastic - Pink\n\nModerately-certain. The given record and the selected candidate share the same product type (Speck Products SeeThru Case for Apple 13' MacBook), the same color (Pink), and the same model number (MB13PNKSEEV2). However, there is a slight difference in the naming convention of the case model between the two records.",
+            "time": 1.0668933391571045
+        },
+        {
+            "dataset": "D2",
+            "query_id": 838,
+            "ground_truth": 859,
+            "answer": 1,
+            "response": " [1]  [COL] name [VAL] Canon EOS Rebel XS Digital SLR Camera with EF-S 18-55mm 1:3.5-5.6 IS Lens - Black - 2762B003 [COL] description [VAL] Canon EOS Rebel XS Digital SLR Camera with 10 Megapixel 2.5' LCD 3 Frames Per Sec & Live View Mode - Black [COL] price [VAL] 461.96\n\n{Certain}",
+            "time": 1.126110553741455
+        },
+        {
+            "dataset": "D2",
+            "query_id": 845,
+            "ground_truth": 810,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Speck Products SeeThru Case for Apple 15' MacBook Pro - MB15-GRN-SEE-V2 [COL] description [VAL] Plastic - Green",
+            "time": 0.5536537170410156
+        },
+        {
+            "dataset": "D2",
+            "query_id": 848,
+            "ground_truth": 801,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] Speck Products SeeThru Case for Apple 15' MacBook Pro - MB15-PNK-SEE-V2 [COL] description [VAL] Plastic - Pink\n\n{Certain}",
+            "time": 0.561225414276123
+        },
+        {
+            "dataset": "D2",
+            "query_id": 849,
+            "ground_truth": 812,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] Speck Products SeeThru Case for Apple 15' MacBook Pro - MB15-PUR-SEE-V2 [COL] description [VAL] Plastic - Purple [COL] price [VAL] 31.97\n\n{Certain}",
+            "time": 0.6920373439788818
+        },
+        {
+            "dataset": "D2",
+            "query_id": 852,
+            "ground_truth": 974,
+            "answer": 1,
+            "response": " [1]  [COL] name [VAL] Onkyo TX-SR706 A/V Receiver - TXSR706B [COL] description [VAL] Dolby Digital Plus Dolby TrueHD DTS-HD THX Select 2FM AM XM [COL] price [VAL] 595.97\n\n{Moderately-certain}",
+            "time": 0.864854097366333
+        },
+        {
+            "dataset": "D2",
+            "query_id": 855,
+            "ground_truth": 1011,
+            "answer": 0,
+            "response": " [7]  [COL] name [VAL] Panasonic Viera TH-50PZ800U - 50' Widescreen 1080p Plasma HDTV - 1000000:1 Dynamic Contrast Ratio [COL] price [VAL] 1711.19\n   {Moderately-certain}",
+            "time": 0.8862619400024414
+        },
+        {
+            "dataset": "D2",
+            "query_id": 856,
+            "ground_truth": 1010,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] Denon AVR2809CI A/V Receiver [COL] description [VAL] Dolby Pro Logic IIx Dolby Digital EX DTS-ES Discrete DTS-ES Matrix DTS Neo:6 Dolby TrueHD Dolby Digital Plus Neural SurroundAM FM [COL] price [VAL] 1198.0\n\n{Certain}",
+            "time": 0.9198784828186035
+        },
+        {
+            "dataset": "D2",
+            "query_id": 857,
+            "ground_truth": 842,
+            "answer": 5,
+            "response": " [5]  [COL] name [VAL] Sony Z550N/B Notebook - VGNZ550N/B [COL] description [VAL] Sony VAIO Z550N/B Intel Centrino 2 Core 2 Duo P8600 2.40GHz Notebook 3GB DDR3 SDRAM 250GB SATA HD 13.1' LCD DVDR DL/DVDRW/RAM Modem Gigabit NIC 802.11a/b/g/n Sprint Mobile Bluetooth Vista Business SP1/XP downgrade\n\n{Certain}",
+            "time": 1.4181337356567383
+        },
+        {
+            "dataset": "D2",
+            "query_id": 860,
+            "ground_truth": 491,
+            "answer": 6,
+            "response": " [6]  [COL] name [VAL] LaCie Little Disk Hard Drive - 301829 [COL] description [VAL] LaCie 320GB Little Disk USB 2.0 5400RPM Portable External Hard Drive\n\n{Moderately-certain}",
+            "time": 0.7792272567749023
+        },
+        {
+            "dataset": "D2",
+            "query_id": 862,
+            "ground_truth": 922,
+            "answer": 9,
+            "response": " [9]  [COL] name [VAL] Nikon COOLPIX P6000 13 Megapixels Digital Camera w/ 4x Wide Angle Optical Zoom 2.7' Hi-Res LCD Optical VR Image Stabilization Face Priority AF & TV Movies with Sound - Black - 26135\n\n{Certain}",
+            "time": 0.8740501403808594
+        },
+        {
+            "dataset": "D2",
+            "query_id": 871,
+            "ground_truth": 920,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Nikon COOLPIX S60 10 Megapixel Digital Camera w/ 5x Optical Zoom Optical VR Image Stabilization 3.5' High Res Touch Panel LCD HD Pictmotion Slide Shows & Autofocus and Auto Exposure - Pink - 26132 [COL] price [VAL] 259.88\n\n{Moderately-certain}",
+            "time": 1.0389342308044434
+        },
+        {
+            "dataset": "D2",
+            "query_id": 873,
+            "ground_truth": 916,
+            "answer": 3,
+            "response": " [1]  Certainly, the given record refers to the same real-world entity as record number [2]. Both records refer to Nikon Speedlight devices. However, the specific model in the given record is SB-900 while the candidate record [1] mentions SB-600. This slight difference makes it more appropriate to say that they are similar rather than identical entities.",
+            "time": 0.7388486862182617
+        },
+        {
+            "dataset": "D2",
+            "query_id": 874,
+            "ground_truth": 973,
+            "answer": 1,
+            "response": " [1]  Certain",
+            "time": 0.21071386337280273
+        },
+        {
+            "dataset": "D2",
+            "query_id": 877,
+            "ground_truth": 835,
+            "answer": 5,
+            "response": " [5]  [COL] name [VAL] Griffin Elan Form for iPhone 3G - 8223-IP2EFRMB [COL] description [VAL] Griffin Elan Form iPhone 3G - Blk",
+            "time": 0.5593006610870361
+        },
+        {
+            "dataset": "D2",
+            "query_id": 880,
+            "ground_truth": 896,
+            "answer": 7,
+            "response": " [7] Certain, as both the given record and this candidate refer to the same product: Olympus FE-370 Digital Camera, with differences in color (Silver vs Silver-given, Pink-candidate) and some specifications (8 Megapixel vs 8.0 Megapixels-given, 5x Optical Zoom vs 5x optical zoom-candidate).",
+            "time": 0.8680324554443359
+        },
+        {
+            "dataset": "D2",
+            "query_id": 886,
+            "ground_truth": 963,
+            "answer": 7,
+            "response": " [7]  [COL] name [VAL] Canon VIXIA HG20 High Definition Camcorder - 3085B001AA [COL] description [VAL] Canon VIXIA HG20 High Definition Hard Disc Drive Black Camcorder - HG20/ 1920 x 1080 Full HD Recording/ Record HD Video Directly To SDHC Memory Cards/ Genuine Canon 12x HD Video Lens/ 3.3 Megapixel HD CMOS Image Sensor/ DIGIC DV II Image Processor/ SuperRange Optical Image Stabilization/ Instant AF/ 24Mbps Recording/ 24p Cinema Mode/ 30p Progressive Mode/ 2.7' Multi-Angle Vivid Widescreen LCD/ 3.1 Megapixel Photos/ Microphone Terminal With Manual Audio Level Control/ Black Finish\n\n{Certain}",
+            "time": 1.7160987854003906
+        },
+        {
+            "dataset": "D2",
+            "query_id": 900,
+            "ground_truth": 917,
+            "answer": 5,
+            "response": " [5]  [COL] name [VAL] Olympus Stylus 1050 SW 10 Megapixel Digital Camera w/ 3x optical zoom 2.7' LCD Waterproof Shockproof & Freezeproof Tap Control & Face Detection - Black - 226455 [COL] price [VAL] 228.95\n\n{Certain}",
+            "time": 0.9506478309631348
+        },
+        {
+            "dataset": "D2",
+            "query_id": 902,
+            "ground_truth": 952,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] Nikon D90 12 Megapixel Digital SLR Camera w/ 3' LCD Live View 4.5 fps Burst & In-Camera Image Editing - Body Only - 25446 [COL] price [VAL] 899.95\n\n{Certain}",
+            "time": 0.7679522037506104
+        },
+        {
+            "dataset": "D2",
+            "query_id": 917,
+            "ground_truth": 988,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] Apple iPod Classic 120GB Hard Drive Portable Media Player - MB562LL/A [COL] description [VAL] Audio Player Video Player Photo Viewer - 2.5' Color LCD - 120GB Hard Drive - Silver [COL] price [VAL] 219.97\n\n{Certain}",
+            "time": 0.8691294193267822
+        },
+        {
+            "dataset": "D2",
+            "query_id": 918,
+            "ground_truth": 994,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] Apple iPod Classic 120GB Hard Drive Portable Media Player - MB565LL/A [COL] description [VAL] Audio Player Video Player Photo Viewer - 2.5' Color LCD - 120GB Hard Drive - Black [COL] price [VAL] 219.97\n\n{Certain}",
+            "time": 0.8420300483703613
+        },
+        {
+            "dataset": "D2",
+            "query_id": 922,
+            "ground_truth": 953,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] Canon PIXMA iP4600 Inkjet Color Photo Printer - 2909B002, {Certain}",
+            "time": 0.49594855308532715
+        },
+        {
+            "dataset": "D2",
+            "query_id": 925,
+            "ground_truth": 962,
+            "answer": 1,
+            "response": " [1]  (Certain) The given record and the candidate record refer to the same real-world entity, which is a Sony VAIO AW Series Notebook Computer with specifications such as a 2.26GHz Intel Core 2 Duo processor, an XBRITE-ECO display, and a built-in camera and microphone. The differences in the model numbers (VGNAW110JH vs VGNAW110J/H) and additional features like DVD +/- RW with Blu-ray Disc support, wireless 802.11a/b/g/n, NVIDIA GeForce 9300M graphics, and Windows Vista Home Premium are minor variations that do not affect the overall entity being described.",
+            "time": 1.4100573062896729
+        },
+        {
+            "dataset": "D2",
+            "query_id": 928,
+            "ground_truth": 1015,
+            "answer": 2,
+            "response": " The record that refers to the same real-world entity as the given record is [2] Sony VAIO CS180J/Q Notebook - VGNCS180J/Q. {Certain}",
+            "time": 0.6596143245697021
+        },
+        {
+            "dataset": "D2",
+            "query_id": 931,
+            "ground_truth": 975,
+            "answer": 4,
+            "response": " The record that refers to the same real-world entity as the given record is [4] Sony VAIO NS190J/S Notebook - VGNNS190J/S. {Certain}",
+            "time": 0.6968615055084229
+        },
+        {
+            "dataset": "D2",
+            "query_id": 933,
+            "ground_truth": 914,
+            "answer": 4,
+            "response": " [2]  [COL] name [VAL] Panasonic Palmcorder SDR-H60 Digital Camcorder - SDR-H60S [COL] description [VAL] Panasonic SDR-H60 60GB Hard Disk Drive/SD Hybrid Camcorder with 50x Optical Zoom Advanced Optical Image Stabilization One-Touch DVD Copy Anti-Shock Shield and One-Touch Navigation Records to Internal Hard Drive or SD Card\n\n{Certain}",
+            "time": 0.9632840156555176
+        },
+        {
+            "dataset": "D2",
+            "query_id": 935,
+            "ground_truth": 1002,
+            "answer": 1,
+            "response": " [1]  Certain, as the given record and candidate record 1 both refer to the Canon Black EOS 50D Digital SLR Camera Body with the same model number (EOS50DBODY) and similar description, including the 15.1 Megapixel CMOS Sensor, DIGIC 4 Image Processor, and Enhanced Live View features.",
+            "time": 0.8862824440002441
+        },
+        {
+            "dataset": "D2",
+            "query_id": 941,
+            "ground_truth": 976,
+            "answer": 1,
+            "response": " [1]  Certain",
+            "time": 0.2669353485107422
+        },
+        {
+            "dataset": "D2",
+            "query_id": 943,
+            "ground_truth": 978,
+            "answer": 6,
+            "response": " [6]  [COL] name [VAL] Canon PowerShot SD990 IS 14 Megapixel Digital Camera w/ 3.7x Optical Zoom UA Len Face Detection 2.5 LCD & ISO 1600 - Black - 2669B001 [COL] price [VAL] 299.88\n\n{Certain}",
+            "time": 0.932309627532959
+        },
+        {
+            "dataset": "D2",
+            "query_id": 944,
+            "ground_truth": 985,
+            "answer": 7,
+            "response": " [7]  [COL] name [VAL] Canon PowerShot SD990 IS 14 Megapixel Digital Camera w/ 3.7x Optical Zoom UA Len Face Detection 2.5 LCD & ISO 1600 - Silver - 3191B001 [COL] price [VAL] 299.88\n\n{Certain}",
+            "time": 0.9720044136047363
+        },
+        {
+            "dataset": "D2",
+            "query_id": 945,
+            "ground_truth": 488,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Nintendo DS Lite (Cobalt Blue and Black) - USGSBMKB\n\n{Moderately-certain}",
+            "time": 0.443544864654541
+        },
+        {
+            "dataset": "D2",
+            "query_id": 950,
+            "ground_truth": 898,
+            "answer": 5,
+            "response": " [5]  [COL] name [VAL] Sony BDP-S550 - Blu-ray DVD Player [COL] price [VAL] 322.7\n\n{Certain}",
+            "time": 0.5669844150543213
+        },
+        {
+            "dataset": "D2",
+            "query_id": 952,
+            "ground_truth": 943,
+            "answer": 5,
+            "response": " [5]  [COL] name [VAL] BLUEANT BLUETOOTH HS DUAL MIC NIC - 091004 [COL] price [VAL] 99.99\n\n{Certain}",
+            "time": 0.5772769451141357
+        },
+        {
+            "dataset": "D2",
+            "query_id": 955,
+            "ground_truth": 948,
+            "answer": 5,
+            "response": " The record that refers to the same real-world entity as the given record is [5]. Both records refer to the Canon CLI-221 Black Ink Cartridge. {Certain}",
+            "time": 0.5647597312927246
+        },
+        {
+            "dataset": "D2",
+            "query_id": 963,
+            "ground_truth": 355,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Kensington ComboSaver Ultra Notebook Lock - K64516US [COL] description [VAL] Combosaver Ultra Combination Notebook Lock - K64516US/   Steel Composite Cable With Carbon Tempered Steel Core/ Built-In Defense System/ T-Bar Lock/ Easy To Install\n\n{Certain}",
+            "time": 0.7484042644500732
+        },
+        {
+            "dataset": "D2",
+            "query_id": 964,
+            "ground_truth": 1029,
+            "answer": 1,
+            "response": " [1]  [COL] name [VAL] Escort Passport 9500ix Radar/Laser Detector - Certain",
+            "time": 0.4667236804962158
+        },
+        {
+            "dataset": "D2",
+            "query_id": 975,
+            "ground_truth": 1022,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Apple MacBook Notebook - MB467LLA [COL] description [VAL] Intel Core 2 Duo 2.4GHz - 13.3' WXGA - 2GB DDR3 SDRAM - 250GB HDD - DVD-Writer (DVDR/RW) - Gigabit Ethernet Wi-Fi Bluetooth - Mac OS X 10.5 Leopard [COL] price [VAL] 1549.99\n\n{Certain}",
+            "time": 1.109187364578247
+        },
+        {
+            "dataset": "D2",
+            "query_id": 976,
+            "ground_truth": 1052,
+            "answer": 4,
+            "response": " [4] Apple MacBook Pro Notebook - MB470LL/A, Certain",
+            "time": 0.3906693458557129
+        },
+        {
+            "dataset": "D2",
+            "query_id": 977,
+            "ground_truth": 1037,
+            "answer": 2,
+            "response": " [2] Apple MacBook Pro Notebook - MB471LL/A, {Moderately-certain}",
+            "time": 0.3979809284210205
+        },
+        {
+            "dataset": "D2",
+            "query_id": 979,
+            "ground_truth": 1024,
+            "answer": 5,
+            "response": " [5]  [COL] name [VAL] Sharp AQUOS BD-HP21U Blu-ray Disc Player [COL] description [VAL] BD-RE DVD+RW DVD-RW CD-RW - BD Video DVD Video JPEG CD-DA MPEG-2 VC-1 AC3 LPCM Playback - Progressive Scan [COL] price [VAL] 218.63\n\n{Moderately-certain}",
+            "time": 0.9431459903717041
+        },
+        {
+            "dataset": "D2",
+            "query_id": 982,
+            "ground_truth": 977,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] Canon PowerShot SD880 IS Digital Camera - Silver - 3197B001 [COL] description [VAL] Canon PowerShot SD880 IS 10 Megapixel Digital Camera w/ UA Lens 4x Optical Zoom 28mm Wide Lens Optical Image Stabilizer & PureColor II 3' LCD - Silver\n\n{Certain}",
+            "time": 1.020211935043335
+        },
+        {
+            "dataset": "D2",
+            "query_id": 984,
+            "ground_truth": 1056,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Sony DPFD100 Digital Photo Frame [COL] description [VAL] Photo Viewer - 10' LCD [COL] price [VAL] 249.12 {Moderately-certain}",
+            "time": 0.6274058818817139
+        },
+        {
+            "dataset": "D2",
+            "query_id": 989,
+            "ground_truth": 918,
+            "answer": 1,
+            "response": " [1]  Certain - The given record and candidate record number [1] refer to the same real-world entity, which is the Olympus SP-565 UZ 10 Megapixel Digital Camera. Both records mention the camera's name, its 10 megapixels, dual image stabilization, and 20x wide-angle zoom lens. The candidate record also mentions additional features such as pre-capture and 33 shooting modes, which are not explicitly mentioned in the given record but could be implied from the term \"48MB Internal Memory\" (assuming that more memory allows for more shots). However, it's important to note that the exact model number (SP565UZ) is only present in the given record.",
+            "time": 1.3239836692810059
+        },
+        {
+            "dataset": "D2",
+            "query_id": 991,
+            "ground_truth": 1025,
+            "answer": 6,
+            "response": " [6]  [COL] name [VAL] Sharp AQUOS BD-HP50U Blu-ray Disc Player [COL] description [VAL] BD-RE DVD+RW DVD-RW CD-RW - BD Video DVD Video CD-DA JPEG VC-1 MPEG-2 AC3 LPCM Playback - Progressive Scan [COL] price [VAL] 266.96\n\n{Moderately-certain}",
+            "time": 0.9993851184844971
+        },
+        {
+            "dataset": "D2",
+            "query_id": 997,
+            "ground_truth": 246,
+            "answer": 4,
+            "response": " [4] Canon EF 75-300mm f/4-5.6 III Telephoto Zoom Lens - 6473A003, {Certain}",
+            "time": 0.581911563873291
+        },
+        {
+            "dataset": "D2",
+            "query_id": 998,
+            "ground_truth": 93,
+            "answer": 1,
+            "response": " [1]  {Certain} - The given entity record and the first candidate record both refer to the same real-world entity, specifically the Netgear ProSafe JGS524F 24-Port Gigabit Ethernet Switch. Both records have identical names, and the description of the first candidate record mentions \"24 Port\" which matches with the given record's description.",
+            "time": 0.8442947864532471
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1004,
+            "ground_truth": 571,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] Canon BP-808 Lithium Ion Camcorder Battery Pack - 2740B002 [COL] description [VAL] Lithium Ion (Li-Ion) - Photo Battery\n\n{Certain}",
+            "time": 0.6974642276763916
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1006,
+            "ground_truth": 711,
+            "answer": 0,
+            "response": " [1]  Certain - The given record and candidate record [1] refer to the same real-world entity, specifically a Panasonic cordless phone system. Both mention Panasonic DECT 6.0 technology, which is a key feature that identifies them as belonging to the same product line. Additionally, both records mention the use of digital technology in their cordless phones. However, it's important to note that the specific model numbers and handset capacities differ between the two records.",
+            "time": 0.8782942295074463
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1013,
+            "ground_truth": 473,
+            "answer": 6,
+            "response": " [6]  [COL] name [VAL] Linksys WGA600N Wireless Gaming Adapter",
+            "time": 0.3987901210784912
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1029,
+            "ground_truth": 451,
+            "answer": 8,
+            "response": " [8]  [COL] name [VAL] Linksys Media Center Extender - DMA2100",
+            "time": 0.3870260715484619
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1030,
+            "ground_truth": 1063,
+            "answer": 3,
+            "response": " [2]  [COL] name [VAL] Sony DPFD70 Digital Photo Frame [COL] description [VAL] Photo Viewer - 7' LCD [COL] price [VAL] 107.58\n\n{Moderately-certain}",
+            "time": 0.5425488948822021
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1034,
+            "ground_truth": 924,
+            "answer": 8,
+            "response": " [8] Canon CL-211 Color Ink Cartridge For PIXMA MP240 and MP480 Printers - 2976B001, {Moderately-certain}",
+            "time": 0.6125621795654297
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1039,
+            "ground_truth": 900,
+            "answer": 0,
+            "response": " [1]  (Moderately-certain) The candidate record refers to the same real-world entity as the given record because both records mention Samsung and a 46' LCD TV model number starting with \"LN\". However, it is not certain that they are exactly the same model due to differences in specifications and descriptions.",
+            "time": 0.6956517696380615
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1040,
+            "ground_truth": 514,
+            "answer": 1,
+            "response": " [1]  [COL] name [VAL] Logitech Cordless Desktop MX 5500 Revolution Keyboard and Mouse - 920-000383 [COL] description [VAL] Logitech Cordless Desktop MX 5500 Revolution\n\n{Certain}",
+            "time": 0.7033364772796631
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1047,
+            "ground_truth": 1059,
+            "answer": 5,
+            "response": " [5]  [COL] name [VAL] Sony XDR-S10HDiP Clock Radio with iPod Dock - XDRS10HDIP [Certain]",
+            "time": 0.49772191047668457
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1053,
+            "ground_truth": 982,
+            "answer": 6,
+            "response": " [6]  [COL] name [VAL] Belkin Folio for iPod touch - F8Z373 [COL] description [VAL] Leather - Black [COL] price [VAL] 19.99\n\n{Moderately-certain}",
+            "time": 0.5718469619750977
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1054,
+            "ground_truth": 435,
+            "answer": 4,
+            "response": " [4]  [COL] name [VAL] Peerless SS550P Flat Panel TV Stand [COL] description [VAL] Glass - Black",
+            "time": 0.458296537399292
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1055,
+            "ground_truth": 649,
+            "answer": 4,
+            "response": " [5]  [COL] name [VAL] Canon EOS Rebel XSi Digital SLR Camera with EF-S 18-55mm f/3.5-5.6 IS Lens - Black - 2756B003 [COL] description [VAL] Canon EOS Rebel XSi 12 Megapixel Digital SLR Camera with 18-55mm IS Lens - Black [COL] price [VAL] 649.88\n\n{Certain}",
+            "time": 1.0340781211853027
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1057,
+            "ground_truth": 971,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] 4G Nano ToughSkin - Black - NN4-TS-BLK [COL] price [VAL] 18.58 {Certain}",
+            "time": 0.5018155574798584
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1058,
+            "ground_truth": 832,
+            "answer": 5,
+            "response": " [5]  [COL] name [VAL] Cuisinart TOB-155 Toaster Oven Broiler [COL] price [VAL] 139.0 {Certain}",
+            "time": 0.5179727077484131
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1060,
+            "ground_truth": 981,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.21975994110107422
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1062,
+            "ground_truth": 1073,
+            "answer": 4,
+            "response": " [2]  [COL] name [VAL] IWORK 09 FAMILY PACK-INT DVD - MB943Z/A {Certain}",
+            "time": 0.47314000129699707
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1064,
+            "ground_truth": 506,
+            "answer": 3,
+            "response": " [3]  [COL] name [VAL] Transcend 16GB JetFlash USB Flash Drive - TS16GJFV10 {Certain}",
+            "time": 0.4479072093963623
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1070,
+            "ground_truth": 557,
+            "answer": 8,
+            "response": " [1] is Moderately-certain as it refers to the same brand, but it's a different product (TV stand instead of TV mount). The given record and [8] are Certainly the same real-world entity as they both refer to the OmniMount Ultra Low Profile Series Large Flat Panel TV Black Mount - ULPTLBK.",
+            "time": 0.7533190250396729
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1073,
+            "ground_truth": 374,
+            "answer": 2,
+            "response": " [2]  [COL] name [VAL] Logitech Digital Precision PC Gaming Headset - 981-000040 [COL] description [VAL] Logitech Digital Precision PC Headset [COL] price [VAL] 31.99\n\n{Uncertain}",
+            "time": 0.6810057163238525
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1074,
+            "ground_truth": 22,
+            "answer": 7,
+            "response": " [7]  [COL] name [VAL] Logitech Z-2300 Multimedia Speaker System - 970118-0403 [COL] description [VAL] 2.1-channel",
+            "time": 0.6099233627319336
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1075,
+            "ground_truth": 17,
+            "answer": 8,
+            "response": " [8]  [COL] name [VAL] Linksys Wireless-G Range Expander Wireless Bridge - WRE54G [COL] description [VAL] 54Mbps\n\n{Certain}",
+            "time": 0.5090093612670898
+        }
+    ]
+}

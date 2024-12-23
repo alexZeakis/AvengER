@@ -1,0 +1,17 @@
+#!/bin/bash
+
+# List of directories
+directories=("D2" "D3" "D4" "D5" "D6" "D7" "D8" "D9" )
+
+# Loop over each directory and run the Python script
+for dir in "${directories[@]}"; do
+    echo "Processing directory: $dir"
+    
+    python create_description.py \
+    --dataset "$dir" \
+    --model "llama3.1:latest" \
+    --logdir "../../../log/descriptions/"  \
+    --in_dir "../../../data/ccer/duplicated/original/" \
+    --out_dir "../../../data/ccer/duplicated/llm/" \
+    
+done

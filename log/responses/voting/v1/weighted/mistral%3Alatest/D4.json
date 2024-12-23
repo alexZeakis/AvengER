@@ -1,0 +1,2456 @@
+{
+    "settings": {
+        "dataset": "D4",
+        "logdir": "../../log/prompts/weigh_models/",
+        "in_dir": "../../data/ccer_duplicated/",
+        "sample_dir": "../../data/ccer_duplicated_sgtrt5_sampled_FT/",
+        "seed": 1924,
+        "serialization": "DITTO",
+        "examples": null,
+        "task_description": "EXPLAIN",
+        "experts": null,
+        "model": "mistral:latest"
+    },
+    "responses": [
+        {
+            "dataset": "D4",
+            "query_id": 0,
+            "ground_truth": 2123,
+            "answer": 3,
+            "response": " The given record and candidate record [3] refer to the same real-world entity. Both records discuss \"The WASA2 Object-Oriented Workflow Management System\" and were published by the same authors in the same year (1999).",
+            "time": 1.9791998863220215
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1,
+            "ground_truth": 1470,
+            "answer": 2,
+            "response": " The given record and candidate record [2] refer to the same real-world entity as they share the same title \"A User-Centered Interface for Querying Distributed Multimedia Databases\" and have the same authors (Isabel F. Cruz, Kimberly M. James) and venue (SIGMOD Conference) in the same year (1999).",
+            "time": 0.7262098789215088
+        },
+        {
+            "dataset": "D4",
+            "query_id": 18,
+            "ground_truth": 30,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. Both records have the same title \"Database Patchwork on the Internet\" and the same authors: Reinhard Braumandl, Alfons Kemper, Donald Kossmann. However, the venue is different in the given record (International Conference on Management of Data) and candidate record [1] (SIGMOD Conference). But since the title and authors are the most important aspects for determining the same real-world entity, we can say that they refer to the same paper.",
+            "time": 0.9883642196655273
+        },
+        {
+            "dataset": "D4",
+            "query_id": 26,
+            "ground_truth": 2022,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity. Both records describe \"The Aqua Approximate Query Answering System\" authored by the same authors (Swarup Acharya, Phillip B. Gibbons, Viswanath Poosala, Sridhar Ramaswamy) and presented at the same conference (SIGMOD Conference) in the year 1999. The difference is just the order of the authors' names in each record.",
+            "time": 0.9590928554534912
+        },
+        {
+            "dataset": "D4",
+            "query_id": 39,
+            "ground_truth": 65,
+            "answer": 3,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity, specifically the paper titled \"A Database Perspective on Lotus Domino/Notes\" by C. Mohan. Both records share the same title and author (C. Mohan). However, the venue and year in the given record are different from those in candidate record number [2]. The venue in the given record is \"International Conference on Management of Data\" while it's \"VLDB\" in candidate record number [2], and the year in the given record is 1999 while it's 2000 in candidate record number [2]. Despite these differences, they both refer to the same paper.",
+            "time": 1.233630657196045
+        },
+        {
+            "dataset": "D4",
+            "query_id": 51,
+            "ground_truth": 527,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity. Both records discuss the \"WALRUS: A Similarity Retrieval Algorithm for Image Databases\" and share the same authors (Apostol Natsev, Rajeev Rastogi, Kyuseok Shim) and year (1999). The only difference is the venue where the paper was presented, but since both are conferences (International Conference on Management of Data for the given record and SIGMOD Conference for candidate record [2]), it can be inferred that they likely discuss the same work.",
+            "time": 1.0172007083892822
+        },
+        {
+            "dataset": "D4",
+            "query_id": 54,
+            "ground_truth": 1891,
+            "answer": 7,
+            "response": " The given record and candidate record number [7] both refer to the same real-world entity as they share the same title \"Bottom-Up Computation of Sparse and Iceberg CUBEs\" and the same authors \"Kevin S. Beyer, Raghu Ramakrishnan\". However, the venue and year in the given record are different from those in candidate record [7]. The given record is from the International Conference on Management of Data in 1999 while candidate record [7] is from the SIGMOD Conference in 1999. Since we are looking for a match based on the same real-world entity, the correct answer would be \"[0]\" as there is no exact match among the given candidates.",
+            "time": 1.3890042304992676
+        },
+        {
+            "dataset": "D4",
+            "query_id": 56,
+            "ground_truth": 1180,
+            "answer": 3,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [3]. Both records refer to the paper titled \"Data Management Issues in Electronic Commerce\" by M. Tamer ?zsu, and they were published in the same year (1999). However, the venue for the given record is the \"International Conference on Management of Data\", while the venue for candidate record [3] is the \"SIGMOD Conference\". The title of candidate record [3] also indicates that it is a panel discussion related to the paper.",
+            "time": 0.9708652496337891
+        },
+        {
+            "dataset": "D4",
+            "query_id": 72,
+            "ground_truth": 1660,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. Both records describe a paper titled \"How To Roll a Join: Asynchronous Incremental View Maintenance\" by authors Kenneth Salem, Kevin Beyer, Bruce Lindsay, and Roberta Cochrane, which was published in 2000 at an international conference (either the International Conference on Management of Data or the SIGMOD Conference). The slight differences in the author's names and venue are due to variations in capitalization and abbreviation.",
+            "time": 0.990027904510498
+        },
+        {
+            "dataset": "D4",
+            "query_id": 76,
+            "ground_truth": 1013,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity as they share the same title \"Spatial Join Selectivity Using Power Laws\" and have the same authors (Christos Faloutsos, Bernhard Seeger, Caetano Traina Jr., Agma J. M. Traina). However, there is a slight difference in the venue: the given record states \"International Conference on Management of Data\" while candidate record [1] states \"SIGMOD Conference\". While these are related conferences, they are not exactly the same event. Therefore, we can say that the records are similar but not identical.",
+            "time": 1.0930216312408447
+        },
+        {
+            "dataset": "D4",
+            "query_id": 91,
+            "ground_truth": 115,
+            "answer": 3,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [3]. Both records describe a distributed scientific data archive using similar technologies (Web, XML, and SQL/MED) and were published in the same venue (SIGMOD Record). Additionally, they were both published in the same year, 1999.",
+            "time": 0.681342363357544
+        },
+        {
+            "dataset": "D4",
+            "query_id": 94,
+            "ground_truth": 710,
+            "answer": 2,
+            "response": " The candidate record with the same real-world entity is [2]. Both records refer to the same paper titled \"Turbo-charging Vertical Mining of Large Databases\" published in the year 2000. The difference lies in the venue where it was presented, while the given record states it was presented at the International Conference on Management of Data, the candidate record [2] specifies it was presented at the SIGMOD Conference.",
+            "time": 0.8394186496734619
+        },
+        {
+            "dataset": "D4",
+            "query_id": 105,
+            "ground_truth": 1063,
+            "answer": 1,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [1]. Both records share the same title, authors (Luis Gravano, Hector Garcia-Molina, Anthony Tomasic), venue (ACM Transactions on Database Systems or TODS), and year (1999). The difference lies in the abbreviation of the venue's name.",
+            "time": 0.786304235458374
+        },
+        {
+            "dataset": "D4",
+            "query_id": 108,
+            "ground_truth": 2267,
+            "answer": 8,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [8]. Both records have the same title \"Indexing Large Metric Spaces for Similarity Search Queries\", the same authors (Z. Meral ?zsoyoglu, Tolga Bozkaya), and the same venue (ACM Transactions on Database Systems) and year (1999).",
+            "time": 0.8379614353179932
+        },
+        {
+            "dataset": "D4",
+            "query_id": 113,
+            "ground_truth": 2407,
+            "answer": 5,
+            "response": " The given record and candidate record number [5] refer to the same real-world entity as they both have the same title \"The Asilomar Report on Database Research\" and the same authors, venue (SIGMOD Record), and year (1998).",
+            "time": 0.5863964557647705
+        },
+        {
+            "dataset": "D4",
+            "query_id": 119,
+            "ground_truth": 2541,
+            "answer": 5,
+            "response": " The given record and candidate record number [5] refer to the same real-world entity. Both records discuss SQLJ Part 0, now known as SQL/OLB (Object-Language Bindings), authored by Andrew Eisenberg and Jim Melton, and published in SIGMOD Record in 1998.",
+            "time": 0.6879177093505859
+        },
+        {
+            "dataset": "D4",
+            "query_id": 126,
+            "ground_truth": 1235,
+            "answer": 1,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [1]. Both records refer to the paper titled \"Agent-Based Semantic Interoperability in InfoSleuth\" published in the ACM SIGMOD Record in 1999. The difference between them lies in the order of authors' names, but the list of authors is essentially the same.",
+            "time": 0.8157699108123779
+        },
+        {
+            "dataset": "D4",
+            "query_id": 138,
+            "ground_truth": 324,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. Both records describe a paper titled \"Multiview Access Protocols for Large-Scale Replication\" published in ACM Transactions on Database Systems (TODS) in 1998, with the authors being Xiangning Liu, Abdelsalam Helal, and Weimin Du. The only difference is the format of the venue name between the two records.",
+            "time": 0.8751757144927979
+        },
+        {
+            "dataset": "D4",
+            "query_id": 140,
+            "ground_truth": 384,
+            "answer": 5,
+            "response": " The given record and candidate record number [5] refer to the same real-world entity as they both discuss the \"MultiMediaMiner: A System Prototype for Multimedia Data Mining\" and share the same authors (Jenny Chiang, Ze-Nian Li, Osmar R. Za\u00f1ane, Sonny H. Chee, Jiawei Han) and venue (SIGMOD Conference) in the same year (1998).",
+            "time": 0.9510788917541504
+        },
+        {
+            "dataset": "D4",
+            "query_id": 149,
+            "ground_truth": 1141,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity as they share the same title, authors, venue, and year. The slight difference in the title is due to the use of \"Providing database-like access\" instead of \"Integration of Heterogeneous Databases Without Common Domains Using\". However, both titles convey essentially the same idea about providing database-like access using textual similarity queries.",
+            "time": 0.8045670986175537
+        },
+        {
+            "dataset": "D4",
+            "query_id": 153,
+            "ground_truth": 554,
+            "answer": 2,
+            "response": " The given record and candidate record [2] refer to the same real-world entity. This is because both records have the same title \"CQ: A Personalized Update Monitoring Toolkit\" and the same authors (in a different order) and venue (SIGMOD Conference) and year (1998). The difference in the author's order does not affect the identity of the record as it pertains to the real-world entity.",
+            "time": 0.7998471260070801
+        },
+        {
+            "dataset": "D4",
+            "query_id": 160,
+            "ground_truth": 1749,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. Both records have the same title \"Real Business Processing Meets the Web\" and the same author, James Chong. Additionally, they were published in the same year, 1998. However, it's important to note that the venue for the given record is the International Conference on Management of Data, while the venue for candidate record [2] is also the SIGMOD Conference. This discrepancy might suggest that there could be two different records for the same paper presented at different conferences or workshops.",
+            "time": 1.0679337978363037
+        },
+        {
+            "dataset": "D4",
+            "query_id": 165,
+            "ground_truth": 499,
+            "answer": 1,
+            "response": "1 is the record that refers to the same real-world entity as the given record. The title of both records mentions \"Oracle Rdb's\" which indicates they are discussing the same database system, Oracle Rdb. Additionally, the authors in both records include Richard Anderson, although the order may differ. However, it is important to note that the conference venue and year slightly differ, but these differences do not necessarily mean the papers discuss different entities as conferences can have similar names or be held in different years.",
+            "time": 0.896122932434082
+        },
+        {
+            "dataset": "D4",
+            "query_id": 172,
+            "ground_truth": 650,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. Both records have the same title, author, and year, which indicates they are likely about the same paper presented at a conference. However, it's important to note that without additional context or information, I can only make this determination based on the provided data.",
+            "time": 0.6968221664428711
+        },
+        {
+            "dataset": "D4",
+            "query_id": 173,
+            "ground_truth": 827,
+            "answer": 3,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [3]. Both records refer to the paper titled \"SQL Open Heterogeneous Data Access\" by Berthold Reinwald and Hamid Pirahesh, published in 1998. However, the venue for the given record is the International Conference on Management of Data while the venue for candidate record [3] is the SIGMOD Conference. The difference in venue might be due to different conference series or editions with similar names.",
+            "time": 0.9160745143890381
+        },
+        {
+            "dataset": "D4",
+            "query_id": 188,
+            "ground_truth": 2357,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. Both records refer to a paper titled \"A Multi-Similarity Algebra\" and share the same authors (V. S. Subrahmanian, Sibel Adali, Maria Luisa Sapino, Piero A. Bonatti) and the same year of publication (1998). The venue in both records is also similar as they are both conferences (International Conference on Management of Data for the given record and SIGMOD Conference for the candidate record), although not exactly the same conference.",
+            "time": 1.0610625743865967
+        },
+        {
+            "dataset": "D4",
+            "query_id": 189,
+            "ground_truth": 142,
+            "answer": 7,
+            "response": "2 is the record that refers to the same real-world entity as the given record. The reason is that both records share the same title \"STRUDEL: A Web-site Management System\" and have the same authors (Alon Y. Levy, Mary F. Fernandez, Jaewoo Kang, Daniela Florescu, Dan Suciu) who worked on the STRUDEL web-site management system. Additionally, both records were presented at the SIGMOD Conference in 1998.",
+            "time": 1.029116153717041
+        },
+        {
+            "dataset": "D4",
+            "query_id": 197,
+            "ground_truth": 101,
+            "answer": 5,
+            "response": "5 is the record that refers to the same real-world entity as the given record. The reason is that both records have the same title \"An Adaptive Query Execution System for Data Integration\" and the same authors (Daniel S. Weld, Alon Y. Levy, Marc Friedman, Zachary G. Ives, Daniela Florescu) and the same venue \"SIGMOD Conference\" and year \"1999\".",
+            "time": 0.8709635734558105
+        },
+        {
+            "dataset": "D4",
+            "query_id": 204,
+            "ground_truth": 543,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. Both records share the same authors (Chee Yong Chan, Yannis E. Ioannidis) and the same venue (SIGMOD Conference) and year (1999). Additionally, they have similar titles, with slight differences in phrasing that could be due to variations in style or emphasis. The given record focuses on a bitmap encoding scheme for selection queries, while the candidate record emphasizes efficiency in its title. However, the focus on an efficient bitmap encoding scheme for selection queries is present in both records.",
+            "time": 1.066969633102417
+        },
+        {
+            "dataset": "D4",
+            "query_id": 212,
+            "ground_truth": 2381,
+            "answer": 2,
+            "response": " The candidate record with the same real-world entity as the given record is [2]. Both records refer to the title \"Belief Reasoning in MLS Deductive Databases\", the author \"Hasan M. Jamil\", and the year \"1999\". However, the venue slightly differs between the two records: the given record states \"International Conference on Management of Data\" while the candidate record [2] states \"SIGMOD Conference\". Since SIGMOD is a well-known conference in the field of database systems, it's reasonable to assume that \"SIGMOD Conference\" could be another name or abbreviation for \"International Conference on Management of Data\", especially considering they both took place in 1999. Therefore, while not an exact match, there is a high likelihood that these records refer to the same event.",
+            "time": 1.42486572265625
+        },
+        {
+            "dataset": "D4",
+            "query_id": 215,
+            "ground_truth": 1215,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. Both records refer to the paper titled \"Online Association Rule Mining\" by Christian Hidber, and they were published in the same year (1999) at the International Conference on Management of Data.",
+            "time": 0.5647222995758057
+        },
+        {
+            "dataset": "D4",
+            "query_id": 223,
+            "ground_truth": 484,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity. This is because both records have the same title \"OPTICS: Ordering Points To Identify the Clustering Structure\" and share the same authors (J\u00f6rg Sander, Hans-Peter Kriegel, Markus M. Breunig, Mihael Ankerst) and venue (SIGMOD Conference). The only difference is the year, but since the given record does not specify a precise year, it can be assumed that both records are from 1999.",
+            "time": 1.086345911026001
+        },
+        {
+            "dataset": "D4",
+            "query_id": 226,
+            "ground_truth": 472,
+            "answer": 0,
+            "response": "4 is the record that refers to the same real-world entity as the given record. Both records refer to a paper titled \"Reminiscences on Influential Papers\" written by Richard Snodgrass and published in the SIGMOD Record in 1998.",
+            "time": 0.6095600128173828
+        },
+        {
+            "dataset": "D4",
+            "query_id": 230,
+            "ground_truth": 1596,
+            "answer": 9,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [9]. Both records discuss \"Database Techniques for the World-Wide Web: A Survey\" and were published in the same venue (SIGMOD Record) and year (1998). The authors of both records also overlap, with Daniela Florescu, Alberto O. Mendelzon, and Alon Y. Levy appearing in both records.",
+            "time": 0.9086003303527832
+        },
+        {
+            "dataset": "D4",
+            "query_id": 242,
+            "ground_truth": 1049,
+            "answer": 3,
+            "response": " The candidate record with the same real-world entity as the given record is [3]. Both records refer to the simulation tool \"DBSim\" for predicting database performance, and they share the same author Mark Stokrp and the same venue (International Conference on Management of Data) and year (1996). However, there is a discrepancy in the authors' order between the given record and candidate [3]. In the given record, Mark Lefler appears before Craig Wong, while in candidate [3], Craig Wong appears before Mike Lefler. This minor difference does not affect the fact that they both refer to the same simulation tool.",
+            "time": 1.1508119106292725
+        },
+        {
+            "dataset": "D4",
+            "query_id": 243,
+            "ground_truth": 746,
+            "answer": 2,
+            "response": " The candidate record with the same real-world entity as the given record is [2]. Both records refer to the same paper titled \"LORE: A Lightweight Object REpository for Semistructured Data\" and were published in the same year, 1996. However, there are differences in the authors' names listed in each record. The given record lists Dallan Quass, Jennifer Widom, Roy Goldman, Kevin Haas, Qingshan Luo, Jason McHugh, Svetlozar Nestorov, Anand Rajaraman, Hugo Rivero, Serge Abiteboul, Jeff Ullman, and Janet Wiener. The candidate record lists Janet L. Wiener, Jason McHugh, Serge Abiteboul, Qingshan Luo, Anand Rajaraman, Dallan Quass, Jeffrey D. Ullman, Roy Goldman, Hugo Rivero, Jennifer Widom, Svetlozar Nestorov, and Kevin Haas. The difference is in the format of the authors' names (e.g., first name followed by middle initial and last name vs. first name, middle initial, last name).",
+            "time": 1.904559850692749
+        },
+        {
+            "dataset": "D4",
+            "query_id": 252,
+            "ground_truth": 150,
+            "answer": 1,
+            "response": " The given record and the candidate record [1] refer to the same real-world entity. Here's why:\n\n1. Both records have the same title \"Thinksheet: A Tool for Tailoring Complex Documents\".\n2. The authors in both records are almost identical, with a slight difference in the order of the last two names (Daoi Lin vs Dao-I Lin). However, this minor discrepancy is not significant enough to indicate that they refer to different entities.\n3. Both records mention the International Conference on Management of Data and SIGMOD Conference as potential venues, but the given record specifies the exact venue as the International Conference on Management of Data in 1996, while the candidate record [1] mentions only the SIGMOD Conference without specifying the year. However, since both conferences are related to data management, and considering that the title and authors are the same, it is reasonable to assume that they could have been presented at either conference.\n4. The year in both records is 1996, which further supports the assumption that they refer to the same document.\n\nTherefore, while there is a slight difference in the venue and the order of authors' names, the overall similarity between the given record and candidate record [1] suggests that they likely refer to the same real-world entity.",
+            "time": 2.189476728439331
+        },
+        {
+            "dataset": "D4",
+            "query_id": 263,
+            "ground_truth": 56,
+            "answer": 2,
+            "response": " The given record and candidate record [2] refer to the same real-world entity. Both records discuss the paper titled \"Updating XML\" and share the same authors (Igor Tatarinov, Zachary G. Ives, Alon Y. Halevy, Daniel S. Weld) and venue (SIGMOD Conference). The only difference is the year of publication, but since the given record does not specify an exact year, it can be assumed that they are discussing the same paper from 2001.",
+            "time": 0.9226288795471191
+        },
+        {
+            "dataset": "D4",
+            "query_id": 266,
+            "ground_truth": 1908,
+            "answer": 1,
+            "response": " The given record and the candidate record [1] refer to the same real-world entity, specifically a paper titled \"Catalog Management in Websphere Commerce Suite\" authored by Thomas Maguire. Both records share the same title, author, and year of publication (2001). However, they differ in the venue where the paper was presented, with the given record stating \"International Conference on Management of Data\" while the candidate record states \"SIGMOD Conference\". Despite this difference, the core information about the entity remains consistent.",
+            "time": 0.9432079792022705
+        },
+        {
+            "dataset": "D4",
+            "query_id": 268,
+            "ground_truth": 2098,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity because they share the same title, \"The Network is the Database: Data Management for Highly Distributed Systems\", and have the same authors, Julio C. Navas and Michael Wynblatt. However, there is a slight difference in the venue where it was presented, with the given record being \"International Conference on Management of Data\" and candidate record [1] being \"SIGMOD Conference\". Despite this minor discrepancy, they can be considered as referring to the same entity due to the strong similarities in title and authors.",
+            "time": 1.0750620365142822
+        },
+        {
+            "dataset": "D4",
+            "query_id": 283,
+            "ground_truth": 1958,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity, which is the paper titled \"Clio: a semi-automatic tool for schema mapping\" by authors Mauricio A. Hern\u00e1ndez, Ren\u00e9e J. Miller, and Laura M. Haas, published in the International Conference on Management of Data (ICMD) in 2001. The differences between the records are minor, such as capitalization, punctuation, and abbreviation of the conference name (ICMD vs SIGMOD Conference).",
+            "time": 0.8858025074005127
+        },
+        {
+            "dataset": "D4",
+            "query_id": 297,
+            "ground_truth": 308,
+            "answer": 2,
+            "response": " The candidate record with the same real-world entity as the given record is [2]. Both records refer to the same paper titled \"Automatic Segmentation of Text into Structured Records\" published in the year 2001. However, there are slight differences in the author's names and conference venues mentioned in each record. The given record mentions Vinayak Borkar, Kaustubh Deshmukh, and Sunita Sarawagi as authors, while the candidate record [2] lists Vinayak R. Borkar, Sunita Sarawagi, and Kaustubh Deshmukh. Additionally, the given record states that the paper was published at the International Conference on Management of Data, whereas the candidate record [2] mentions the SIGMOD Conference as the venue. Despite these differences, both records refer to the same research work.",
+            "time": 1.4575579166412354
+        },
+        {
+            "dataset": "D4",
+            "query_id": 298,
+            "ground_truth": 2253,
+            "answer": 1,
+            "response": " The given record and the candidate record [1] refer to the same real-world entity. Both records describe a paper titled \"STHoles: A Multidimensional Workload-Aware Histogram\" authored by Nicolas Bruno, Surajit Chaudhuri, and Luis Gravano, which was published in 2001 at an international conference (specifically, the International Conference on Management of Data for the given record and SIGMOD Conference for the candidate record). The slight differences in title case, venue name, and specific conference name do not affect the identity of the paper as the same entity.",
+            "time": 1.0307331085205078
+        },
+        {
+            "dataset": "D4",
+            "query_id": 304,
+            "ground_truth": 1892,
+            "answer": 3,
+            "response": " The given record and candidate record number [3] refer to the same real-world entity. Both records discuss Query Optimization In Compressed Database Systems, have the same authors (Zhiyuan Chen, Flip Korn, Johannes Gehrke), and were published in the same year (2001). The difference is that the given record specifies the venue as the International Conference on Management of Data while candidate record number 3 specifies the SIGMOD Conference. However, since both conferences are related to database systems, they can be considered as discussing the same real-world entity.",
+            "time": 1.1202037334442139
+        },
+        {
+            "dataset": "D4",
+            "query_id": 309,
+            "ground_truth": 97,
+            "answer": 1,
+            "response": " The given record and candidate record [3] refer to the same real-world entity. Both records discuss \"Improving Index Performance through Prefetching\" and share common authors: Phillip B. Gibbons, Gary Valentin, Todd C. Mowry, and Shimin Chen. However, the venue and year slightly differ between the two records. The given record states that it was published at the \"International Conference on Management of Data\" in 2001, while candidate record [3] mentions the \"SIGMOD Conference\" in 2002. Despite these differences, they both discuss the same research topic by the same authors.",
+            "time": 1.1002187728881836
+        },
+        {
+            "dataset": "D4",
+            "query_id": 314,
+            "ground_truth": 2048,
+            "answer": 3,
+            "response": " The candidate record with the same real-world entity as the given record is [3]. Both records refer to the paper titled \"Modeling High-Dimensional Index Structures using Sampling\" and were authored by Christian A. Lang and Ambuj K. Singh. However, they differ in their venue and year of publication. The given record states that it was published at the International Conference on Management of Data in 2001, while the candidate record [3] mentions SIGMOD Conference in 2001.",
+            "time": 1.0107123851776123
+        },
+        {
+            "dataset": "D4",
+            "query_id": 322,
+            "ground_truth": 1561,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity because they share identical values for the title, authors, venue, and year fields. Both records discuss the \"Lifestreams: A Storage Model for Personal Data\" paper by Eric Freeman and David Gelernter, published in 1996 at ACM SIGMOD Record.\n\nCandidate record [2] does not refer to the same real-world entity as the given record because it discusses a different topic (\"Data streams: fresh current or stagnant backwater?\" panel) with different authors (Joseph M. Hellerstein and Jennifer Widom), at a different venue (SIGMOD Conference), and in a different year (2002).",
+            "time": 1.2430903911590576
+        },
+        {
+            "dataset": "D4",
+            "query_id": 328,
+            "ground_truth": 2520,
+            "answer": 4,
+            "response": "4 is the record that refers to the same real-world entity as the given record. The reason is that both records share the same title \"Data Mining with optimized two-dimensional association rules\", and they have the same authors (Takeshi Fukuda, Yasuhiko Morimoto, Shimichi Morishita, Takeshi Tokuyama) and the same venue (ACM Transactions on Database Systems). The only difference is the year of publication.",
+            "time": 0.9401087760925293
+        },
+        {
+            "dataset": "D4",
+            "query_id": 333,
+            "ground_truth": 2042,
+            "answer": 4,
+            "response": " The given record and candidate record number [4] refer to the same real-world entity as they both have the same title \"Probabilistic object bases\" and the same authors (Thomas Eiter, V. S. Subrahmanian, Thomas Lukasiewicz, James J. Lu) and the same venue (ACM Transactions on Database Systems) and year (2001).",
+            "time": 0.8329265117645264
+        },
+        {
+            "dataset": "D4",
+            "query_id": 337,
+            "ground_truth": 2536,
+            "answer": 5,
+            "response": "5 is the record that refers to the same real-world entity as the given record. The reason is that both records have the same title \"SchemaSQL: An extension to SQL for multidatabase interoperability\", the same authors (Fereidoon Sadri, Laks V. S. Lakshmanan, Subbu N. Subramanian), and the same venue (ACM Transactions on Database Systems) and year (2001).",
+            "time": 0.8681538105010986
+        },
+        {
+            "dataset": "D4",
+            "query_id": 345,
+            "ground_truth": 706,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity. Both records have the same title, authors, venue, and year. However, the order of the authors' names is different in the two records. This slight difference does not affect the identity of the real-world entity being described.",
+            "time": 0.7558078765869141
+        },
+        {
+            "dataset": "D4",
+            "query_id": 373,
+            "ground_truth": 2421,
+            "answer": 4,
+            "response": "4 is the record that refers to the same real-world entity as the given record. The reason is that both records have the same title, \"Integrating Temporal, Real-Time, and Active Databases\", and the same authors (John A. Stankovic, Krithi Ramamritham, Ming Xiong, Rajendran M. Sivasankaran, Donald F. Towsley) and venue (SIGMOD Record). The only difference is that the year in record 4 is 1996 while the given record does not have a specific year but it can be inferred to be 1996 based on the other information provided.",
+            "time": 1.2740373611450195
+        },
+        {
+            "dataset": "D4",
+            "query_id": 375,
+            "ground_truth": 2012,
+            "answer": 8,
+            "response": " The given record and candidate record number [8] refer to the same real-world entity as they both have the same title \"Real-Time Database - Similarity Semantics and Resource Scheduling\", the same authors (Tei-Wei Kuo, Aloysius K. Mok), the same venue (SIGMOD Record), and the same year (1996).",
+            "time": 0.8207621574401855
+        },
+        {
+            "dataset": "D4",
+            "query_id": 382,
+            "ground_truth": 1103,
+            "answer": 3,
+            "response": " The given record and candidate record number [3] refer to the same real-world entity. Both records describe the \"Workshop Report: The First International Workshop on Active and Real-Time Database Systems (ARTDB-95)\" which was published in the SIGMOD Record in 1996, with the same authors (Mikael Berndtsson and J\u00f6rgen Hansson).",
+            "time": 0.8302240371704102
+        },
+        {
+            "dataset": "D4",
+            "query_id": 410,
+            "ground_truth": 1387,
+            "answer": 1,
+            "response": " The given record and the candidate record [1] refer to the same real-world entity. Both records describe the paper titled \"AJAX: An Extensible Data Cleaning Tool\" authored by Helena Galhardas, Daniela Florescu, Dennis Shasha, and Eric Simon. The main difference is in the venue where the paper was presented, with the given record stating it was at the International Conference on Management of Data in 2000, while the candidate record states it was at the SIGMOD Conference in 2000. However, since conferences like SIGMOD and International Conference on Management of Data can sometimes be interchangeable or related (e.g., SIGMOD is a special interest group of the Association for Computing Machinery, which often hosts data management-related conferences), it's possible that they are referring to the same event despite the slight difference in venue names.",
+            "time": 1.4144208431243896
+        },
+        {
+            "dataset": "D4",
+            "query_id": 415,
+            "ground_truth": 1912,
+            "answer": 2,
+            "response": " The given record and candidate record [2] refer to the same real-world entity as they share the same title \"SERFing the Web: Web Site Management Made Easy\". However, there is a slight difference in the order of authors' names. In the given record, Elke A. Rundensteiner appears first, while in candidate record [2], Kajal T. Claypool appears first. Despite this minor discrepancy, both records are about the same work and were published in the same year (2000). Therefore, if we ignore the order of authors' names, they can be considered as referring to the same real-world entity.",
+            "time": 1.19126296043396
+        },
+        {
+            "dataset": "D4",
+            "query_id": 418,
+            "ground_truth": 526,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity as they share the same title, authors (in a different order), venue, and year. However, the title in the given record has \"The onion technique\" while the candidate record [1] has \"The Onion Technique\". This minor difference is due to capitalization, which does not affect the identity of the record.",
+            "time": 0.7769265174865723
+        },
+        {
+            "dataset": "D4",
+            "query_id": 422,
+            "ground_truth": 604,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. Both records share the same title \"Adaptive Multi-Stage Distance Join Processing\" and have authors who are Hyoseop Shin, Bongki Moon, and Sukho Lee. However, they differ in venue (International Conference on Management of Data vs SIGMOD Conference) and year (2000 vs potentially the same year but not explicitly stated). Since we're looking for a match based on the real-world entity, which includes title and authors, [1] is the closest match.",
+            "time": 1.0206708908081055
+        },
+        {
+            "dataset": "D4",
+            "query_id": 423,
+            "ground_truth": 442,
+            "answer": 6,
+            "response": " The given record and candidate record number [6] refer to the same real-world entity. Both records discuss the paper titled \"Finding Replicated Web Collections\" and share the same authors (Junghoo Cho, Narayanan Shivakumar, Hector Garcia-Molina) and year (2000). However, the venue differs slightly between the two; the given record states it was published at the International Conference on Management of Data while the candidate record indicates SIGMOD Conference. This minor discrepancy does not affect the fact that they both refer to the same paper.",
+            "time": 1.0762152671813965
+        },
+        {
+            "dataset": "D4",
+            "query_id": 424,
+            "ground_truth": 1707,
+            "answer": 1,
+            "response": "1 is the record that refers to the same real-world entity as the given record. The reason is that all the records share the same title (with minor differences in capitalization), and they have the same authors and publication year. However, the venue for the given record is \"International Conference on Management of Data\" while the venue for candidate 1 is \"SIGMOD Conference\". Despite this difference, the authors and title are consistent across both records, suggesting that they might be discussing the same research paper or work.",
+            "time": 0.9108648300170898
+        },
+        {
+            "dataset": "D4",
+            "query_id": 425,
+            "ground_truth": 2024,
+            "answer": 3,
+            "response": " The given record and candidate record [3] refer to the same real-world entity. Both records discuss the \"WSQ/DSQ: A Practical Approach for Combined Querying of Databases and the Web\" by Roy Goldman and Jennifer Widom, and both were published in 2000. The difference lies in the venue where they were presented, with the given record stating it was at the International Conference on Management of Data while candidate record [3] states it was at the SIGMOD Conference. However, since conferences like ICMD and SIGMOD often cover similar topics, it's reasonable to assume that they are discussing the same work.",
+            "time": 1.0788099765777588
+        },
+        {
+            "dataset": "D4",
+            "query_id": 428,
+            "ground_truth": 609,
+            "answer": 3,
+            "response": " The given record and candidate record [3] refer to the same real-world entity. Both records discuss \"Towards Self-Tuning Data Placement in Parallel Database Systems\" and were published by the same authors in the same year (2000). The difference lies in the venue, where the given record states \"International Conference on Management of Data\" while candidate record [3] states \"SIGMOD Conference\", but since both are parallel database conferences, they can be considered as referring to the same event.",
+            "time": 1.0405714511871338
+        },
+        {
+            "dataset": "D4",
+            "query_id": 434,
+            "ground_truth": 2599,
+            "answer": 4,
+            "response": " The given and candidate record number 4 refer to the same real-world entity. Both records discuss \"Indexing Images in Oracle8i\" and were published in the year 2000 at the SIGMOD Conference, with Melliyal Annamalai, Samuel DeFazio, and Rajiv Chopra as authors.",
+            "time": 0.6843416690826416
+        },
+        {
+            "dataset": "D4",
+            "query_id": 444,
+            "ground_truth": 1317,
+            "answer": 3,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [3]. Both records refer to the paper titled \"Efficient Algorithms for Mining Outliers from Large Data Sets\" and share the same authors (Sridhar Ramaswamy, Rajeev Rastogi, Kyuseok Shim) and year (2000). However, the venue in the given record is \"International Conference on Management of Data\", while in candidate record [3] it's \"SIGMOD Conference\". This discrepancy might be due to different conference series or editions with similar names.",
+            "time": 1.1716911792755127
+        },
+        {
+            "dataset": "D4",
+            "query_id": 446,
+            "ground_truth": 582,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. Both records discuss \"Designing and Mining Multi-Terabyte Astronomy Archives: The Sloan Digital Sky Survey\" and have the same authors (Alexander S. Szalay, Donald R. Slutz, Ani Thakar, Jim Gray, Peter Z. Kunszt) with slight differences in order. However, the venue is different between the two records, which is why they are not an exact match. The given record states \"International Conference on Management of Data\" while candidate record [1] states \"SIGMOD Conference\". Despite this difference, it can be inferred that both records discuss the same conference or event as SIGMOD is a well-known database conference series that often covers data management topics related to large datasets like astronomy archives.",
+            "time": 1.4389023780822754
+        },
+        {
+            "dataset": "D4",
+            "query_id": 450,
+            "ground_truth": 1654,
+            "answer": 4,
+            "response": "4 is the record that refers to the same real-world entity as the given record. The reason is that both records refer to the \"VLDB Workshop on Technologies in E-Services (TES)\" and they were held in the same year, 2000. Additionally, the authors of both records overlap: Fabio Casati, Umesh Dayal, and Ming-Chien Shan are present in both records.",
+            "time": 0.7897148132324219
+        },
+        {
+            "dataset": "D4",
+            "query_id": 466,
+            "ground_truth": 1674,
+            "answer": 7,
+            "response": " The given record and candidate record number [7] refer to the same real-world entity as they both discuss the \"XML and Information Retrieval: a SIGIR 2000 Workshop\" and share the same authors (Yo?lle S. Maarek, David Carmel, Aya Soffer). However, it's important to note that the candidate record number [7] has a slight typographical difference in the author's name \"Yo?lle S. Maarek\" compared to the given record's \"Yoelle Maarek\". This discrepancy might be due to differences in data entry or formatting, but it does not affect the overall meaning or reference to the same real-world entity.",
+            "time": 1.407475233078003
+        },
+        {
+            "dataset": "D4",
+            "query_id": 467,
+            "ground_truth": 881,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity as they share the same title \"Report on XEWA-00: The XML Enabled Wide-Area Searches for Bioinformatics Workshop\" and the same author \"Terence Critchlow\". Additionally, both records mention the venue \"SIGMOD Record\" and the year \"2001\". Therefore, [1] is the correct answer.",
+            "time": 0.8270831108093262
+        },
+        {
+            "dataset": "D4",
+            "query_id": 472,
+            "ground_truth": 714,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. Here's why:\n\n1. Both records have the same title, which is \"Querying Multi-dimensional Data Indexed Using the Hilbert Space-filling Curve\".\n2. Both records have the same authors, specifically J. K. Lawder and P. J. H. King (in different orders in the given record and candidate record).\n3. Both records mention the venue as SIGMOD Record.\n4. Both records have the same year, 2001.\n\nTherefore, they are referring to the same research paper published in ACM SIGMOD Record in 2001 by authors J. K. Lawder and P. J. H. King about querying multi-dimensional data indexed using the Hilbert space-filling curve.",
+            "time": 1.4475655555725098
+        },
+        {
+            "dataset": "D4",
+            "query_id": 481,
+            "ground_truth": 1811,
+            "answer": 4,
+            "response": " The candidate record with the same real-world entity as the given record is [4]. Both records refer to the comparative analysis of five XML query languages, they were published in the same venue (SIGMOD Record), and they were both published in the year 2000.",
+            "time": 0.6371684074401855
+        },
+        {
+            "dataset": "D4",
+            "query_id": 488,
+            "ground_truth": 1624,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. Both records are about \"The MLPQ/GIS Constraint Database System\" and they share the same authors (Peter Revesz, Rui Chen, Pradip Kanjamala, Yiming Li, Yuguo Liu, Yonghui Wang) and the same year of publication (2000). The difference lies in the venue where it was presented, which is International Conference on Management of Data in the given record and SIGMOD Conference in candidate record [1]. However, since we are looking for a match based on the real-world entity, not the conference venue, they can be considered as referring to the same entity.",
+            "time": 1.1789352893829346
+        },
+        {
+            "dataset": "D4",
+            "query_id": 489,
+            "ground_truth": 2399,
+            "answer": 1,
+            "response": " The given record and the candidate record [1] refer to the same real-world entity. Both records describe a publication titled \"Evolution and Change in Data Management - Issues and Directions\" published in the ACM SIGMOD Record in the year 2000, and they share the same list of authors (with minor differences in spelling and order).",
+            "time": 0.7639827728271484
+        },
+        {
+            "dataset": "D4",
+            "query_id": 532,
+            "ground_truth": 1987,
+            "answer": 1,
+            "response": " The given record and the candidate record refer to the same real-world entity. Both records describe a research paper titled \"Searching for dependencies at multiple abstraction levels\" authored by Toon Calders, Raymond T. Ng, and Jef Wijsen, published in ACM Transactions on Database Systems (TODS) in 2002. The only difference is the format of the venue name between the two records.",
+            "time": 0.7819204330444336
+        },
+        {
+            "dataset": "D4",
+            "query_id": 538,
+            "ground_truth": 1249,
+            "answer": 4,
+            "response": " The candidate record with the same real-world entity as the given record is [4]. Both records refer to the same paper titled \"Cost models for overlapping and multiversion structures\" published in ACM Transactions on Database Systems (TODS) in 2002, and they share the same author list: Yufei Tao, Dimitris Papadias, and Jun Zhang.",
+            "time": 0.8160736560821533
+        },
+        {
+            "dataset": "D4",
+            "query_id": 539,
+            "ground_truth": 2451,
+            "answer": 2,
+            "response": " The given record and candidate record [2] refer to the same real-world entity. Both records have the same title, authors (in a different order), venue, and year. However, the difference in capitalization of \"Fast\" in the title is not significant enough to consider them as distinct entities.",
+            "time": 0.6298489570617676
+        },
+        {
+            "dataset": "D4",
+            "query_id": 540,
+            "ground_truth": 1327,
+            "answer": 3,
+            "response": " The given record and candidate record [3] refer to the same real-world entity as they share the same title \"The Cougar Approach to In-Network Query Processing in Sensor Networks\" and the same authors (Yong Yao, Johannes Gehrke) and venue (SIGMOD Record). However, the year in the given record is 2002 while in candidate record [3] it's not explicitly stated. But since both records are from the same publication (SIGMOD Record), it's reasonable to assume that they were published in the same year. Therefore, if we consider the assumption of the same year, then the given and candidate record [3] refer to the same real-world entity.",
+            "time": 1.2131314277648926
+        },
+        {
+            "dataset": "D4",
+            "query_id": 547,
+            "ground_truth": 359,
+            "answer": 0,
+            "response": " The given record and candidate record number [6] refer to the same real-world entity. Both records mention \"Reminiscences on Influential Papers\" as the title, \"Kenneth A. Ross\" as one of the authors, and \"SIGMOD Record\" as the venue. However, the year in the given record is 2001 while in candidate record number 6 it is also 2001. This matches exactly.",
+            "time": 0.9693946838378906
+        },
+        {
+            "dataset": "D4",
+            "query_id": 551,
+            "ground_truth": 304,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [2]. Both records share the same title, authors (Kenneth A. Ross), venue (SIGMOD Record), and year (2001).",
+            "time": 0.572376012802124
+        },
+        {
+            "dataset": "D4",
+            "query_id": 564,
+            "ground_truth": 1645,
+            "answer": 0,
+            "response": " The given record and candidate record number [8] refer to the same real-world entity as they both have the same title \"Reminiscences on Influential Papers\" and one of the authors in common, Kenneth A. Ross. However, the year in the given record is 2000 while in the selected record it is 2000. The difference in years might be due to a typo or mislabeling in either the given or candidate record.",
+            "time": 0.9573545455932617
+        },
+        {
+            "dataset": "D4",
+            "query_id": 569,
+            "ground_truth": 2561,
+            "answer": 5,
+            "response": " The given record and record number 5 refer to the same real-world entity. Both records discuss a general technique for querying XML documents using a relational database system, have the same authors (Jayavel Shanmugasundaram, Eugene Shekita, Jerry Kiernan, Rajasekar Krishnamurthy, Efstratios Viglas, Jeffrey Naughton, Igor Tatarinov), and were published in the same year (2001) and venue (SIGMOD Record).",
+            "time": 1.0671043395996094
+        },
+        {
+            "dataset": "D4",
+            "query_id": 585,
+            "ground_truth": 272,
+            "answer": 7,
+            "response": " The given record and candidate record number [7] refer to the same real-world entity. Both records discuss \"The TV-Tree: An Index Structure for High-Dimensional Data\" and were published in the VLDB Journal in 1994, with the same authors (King-Ip Lin, H. V. Jagadish, Christos Faloutsos).",
+            "time": 0.7484691143035889
+        },
+        {
+            "dataset": "D4",
+            "query_id": 590,
+            "ground_truth": 927,
+            "answer": 1,
+            "response": " The given record and the candidate record [1] refer to the same real-world entity, specifically the research paper titled \"The Demarcation Protocol: A Technique for Maintaining Constraints in Distributed Database Systems\" by Daniel Barbar\u00e1-Mill\u00e1 and Hector Garcia-Molina published in The VLDB Journal in 1994. Both records have identical titles, authors, venue, and year of publication, which indicates they are discussing the same research work.",
+            "time": 0.9391670227050781
+        },
+        {
+            "dataset": "D4",
+            "query_id": 602,
+            "ground_truth": 853,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity as they share the same title, authors, venue, and year. Both records discuss \"Chronological Scheduling of Transactions with Temporal Dependencies\" by Dimitrios Georgakopoulos, Marek Rusinkiewicz, and Witold Litwin in The VLDB Journal in 1994.",
+            "time": 0.8288366794586182
+        },
+        {
+            "dataset": "D4",
+            "query_id": 615,
+            "ground_truth": 2434,
+            "answer": 1,
+            "response": " The given record and candidate record number [1] refer to the same real-world entity. Both records have identical titles, authors (Arun N. Swami and K. Bernhard Schiefer), venue (The VLDB Journal - The International Journal on Very Large Data Bases), and year (1995). However, there is a minor difference in the abbreviation of the journal's name between the two records.",
+            "time": 0.845240592956543
+        },
+        {
+            "dataset": "D4",
+            "query_id": 625,
+            "ground_truth": 2537,
+            "answer": 3,
+            "response": " The candidate record with the same real-world entity as the given record is [3]. Both records refer to the same data model for extensible support of explicit relationships in design databases, authored by Joan Peckham, Bonnie MacKellar, and Michael Doherty, published in 1995 in The VLDB Journal.",
+            "time": 0.7290859222412109
+        },
+        {
+            "dataset": "D4",
+            "query_id": 630,
+            "ground_truth": 1928,
+            "answer": 2,
+            "response": " The candidate record with the same real-world entity as the given record is [2]. Both records refer to the same paper titled \"Characterization of Database Access Pattern for Analytic Prediction of Buffer Hit Probability\". The difference lies in the journal abbreviation used, but both use \"VLDB J.\" which stands for \"The VLDB Journal - The International Journal on Very Large Data Bases\".",
+            "time": 0.7300350666046143
+        },
+        {
+            "dataset": "D4",
+            "query_id": 631,
+            "ground_truth": 1611,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity as they share the same title, authors, venue, and year. The slight difference in the abbreviation of the journal name (VLDB Journal vs VLDB J.) is not significant enough to distinguish them as separate entities.",
+            "time": 0.7480325698852539
+        },
+        {
+            "dataset": "D4",
+            "query_id": 656,
+            "ground_truth": 1848,
+            "answer": 0,
+            "response": " None of the candidate records refers to the same real-world entity as the given record because the author in the given record is Michael Dertouzos, while all the candidate records list an author named Michael J. Franklin or Alberto O. Mendelzon. The year and venue are also different in some cases.",
+            "time": 0.6188452243804932
+        },
+        {
+            "dataset": "D4",
+            "query_id": 666,
+            "ground_truth": 2079,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. Both records describe a research paper titled \"Conceptual Modeling and Specification Generation for B2B Business Process based on ebXML\" authored by HyoungDo Kim, published in 2002, and presented at SIGMOD Record. The minor differences in capitalization, spacing, and the use of \"based on\" instead of \"on\" in the candidate record do not significantly alter the meaning or identity of the entity being described.",
+            "time": 0.9659507274627686
+        },
+        {
+            "dataset": "D4",
+            "query_id": 671,
+            "ground_truth": 1275,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. Both records discuss \"The Role of B2B Engines in B2B Integration Architectures\" authored by Christoph Bussler, published in the same year (2002) and in the same venue (SIGMOD Record). The minor differences in capitalization and abbreviations do not affect the identity of the entity being described.",
+            "time": 0.841113805770874
+        },
+        {
+            "dataset": "D4",
+            "query_id": 677,
+            "ground_truth": 699,
+            "answer": 2,
+            "response": " The candidate record with the same real-world entity as the given record is [2]. Both records refer to the same title \"Dynamic multidimensional histograms\", and they share the same authors (Nitin Thaper, Sudipto Guha, Piotr Indyk, Nick Koudas) and the same year (2002). However, the venue is different in both records. The given record mentions \"International Conference on Management of Data\" while the selected candidate record [2] mentions \"SIGMOD Conference\".",
+            "time": 0.915294885635376
+        },
+        {
+            "dataset": "D4",
+            "query_id": 679,
+            "ground_truth": 244,
+            "answer": 1,
+            "response": " The given record and the candidate record [1] refer to the same real-world entity, specifically the research paper titled \"Hierarchical subspace sampling: a unified framework for high dimensional data reduction, selectivity estimation and nearest neighbor search\" authored by Charu C. Aggarwal. Both records share the same title, author, and year of publication (2002). However, they differ in the venue where the paper was presented, with the given record stating \"International Conference on Management of Data\" while the candidate record states \"SIGMOD Conference\". Despite this minor difference, both records refer to the same research work.",
+            "time": 1.148641586303711
+        },
+        {
+            "dataset": "D4",
+            "query_id": 684,
+            "ground_truth": 719,
+            "answer": 3,
+            "response": " The given record and candidate record number [3] refer to the same real-world entity. Both records have the same title \"Minimal probing: supporting expensive predicates for top-k queries\" and the same authors, Kevin Chen-Chuan Chang and Seung-won Hwang. However, the venue and year in the given record are different from those in candidate record [3]. The venue in the given record is \"International Conference on Management of Data\" while it's \"SIGMOD Conference\" in candidate record [3], and the year in the given record is \"2002.0\" while it's not specified in candidate record [3]. Despite these differences, they both refer to the same research paper by the same authors.",
+            "time": 1.288759708404541
+        },
+        {
+            "dataset": "D4",
+            "query_id": 686,
+            "ground_truth": 227,
+            "answer": 4,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [4]. Both records share the same title, authors (Xiaoyang Sean Wang), venue (SIGMOD Conference), and year (2002). However, the difference in the author's first name (Xiaoyang instead of X.) might lead to a slight discrepancy, but it is generally accepted that these are the same person with different variations of their name.",
+            "time": 0.8982512950897217
+        },
+        {
+            "dataset": "D4",
+            "query_id": 692,
+            "ground_truth": 2011,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity. Both records discuss the paper titled \"Mining database structure; or, how to build a data quality browser\" by the same authors (Tamraparni Dasu, Theodore Johnson, S. Muthukrishnan, Vladislav Shkapenyuk) and were published in the same year (2002). The only difference is the venue where it was presented, which is International Conference on Management of Data in the given record and SIGMOD Conference in candidate record number [2].",
+            "time": 1.0970795154571533
+        },
+        {
+            "dataset": "D4",
+            "query_id": 698,
+            "ground_truth": 643,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity. Both records discuss \"APEX: an adaptive path index for XML data\" by authors Chin-Wan Chung, Kyuseok Shim, and Jun-Ki Min in 2002. The only difference is the venue where the paper was presented, with the given record stating it was presented at the International Conference on Management of Data while candidate record number [2] states it was presented at the SIGMOD Conference. However, since both papers are about the same topic and have the same authors and year, they can be considered as referring to the same real-world entity.",
+            "time": 1.1091883182525635
+        },
+        {
+            "dataset": "D4",
+            "query_id": 724,
+            "ground_truth": 251,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity as they both have the same title \"TPC-DS, taking decision support benchmarking to the next level\" and the same authors (Bryan Smith, Meikel Poess, Lubor Kollar, Paul Larson). However, the venue is slightly different: International Conference on Management of Data vs SIGMOD Conference. Since the given record does not specify an exact match for the venue, it can be considered a close match with candidate record [1].",
+            "time": 1.0156455039978027
+        },
+        {
+            "dataset": "D4",
+            "query_id": 728,
+            "ground_truth": 61,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. Both records describe a paper titled \"Efficient execution of joins in a star schema\" authored by Andreas Weininger, presented at the International Conference on Management of Data (ICMD) in 2002. However, the candidate record [1] mentions that the paper was presented at the SIGMOD Conference instead of ICMD. While the conference names are different, the paper's title, author, and year remain consistent across both records, indicating they likely describe the same research work.",
+            "time": 1.0041697025299072
+        },
+        {
+            "dataset": "D4",
+            "query_id": 730,
+            "ground_truth": 2153,
+            "answer": 1,
+            "response": " The given record and the candidate record refer to the same real-world entity, which is a research paper titled \"Garlic: a new flavor of federated query processing for DB2\" by authors Vanja Josifovski, Peter Schwarz, Laura Haas, and Eileen Lin. The difference between the two records lies in the venue where the paper was presented (International Conference on Management of Data vs SIGMOD Conference) and the year of publication (2002). However, since both records share the same title, authors, and year, they can be considered as referring to the same research paper.",
+            "time": 1.077824354171753
+        },
+        {
+            "dataset": "D4",
+            "query_id": 733,
+            "ground_truth": 161,
+            "answer": 3,
+            "response": " The given record and candidate record [3] refer to the same real-world entity. Both records discuss an \"ebXML infrastructure implementation through UDDI registries and RosettaNet PIPs\" and were published in the year 2002. However, the authors' order is different in both records.",
+            "time": 0.654198169708252
+        },
+        {
+            "dataset": "D4",
+            "query_id": 746,
+            "ground_truth": 6,
+            "answer": 8,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [8]. Both records refer to the paper \"Mining the World Wide Web: An Information Search Approach\" by George Chang, Marcus J. Healey (editor), James A. M. McHugh, Jason T. L. Wang and they were published in SIGMOD Record in 2002. However, the given record is about the paper itself while the candidate record [8] is a book review of that same paper.",
+            "time": 1.0389978885650635
+        },
+        {
+            "dataset": "D4",
+            "query_id": 763,
+            "ground_truth": 1388,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity. Both records share the same title, authors, and year, and only differ in the conference venue (International Conference on Management of Data vs SIGMOD Conference). However, it's important to note that the exact match is not perfect due to minor differences in capitalization and punctuation.",
+            "time": 0.718090295791626
+        },
+        {
+            "dataset": "D4",
+            "query_id": 765,
+            "ground_truth": 2591,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity. This is because both records have the same title \"XmdvTool: visual interactive data exploration and trend discovery of high-dimensional data sets\" and the same authors (Elke A. Rundensteiner, Punit R. Doshi, Jing Yang, Matthew O. Ward) and the same year (2002). However, the venue in the given record is \"International Conference on Management of Data\" while in candidate record [2] it's \"SIGMOD Conference\". But since the title, authors, and year are the most important factors for determining if they refer to the same real-world entity, we can conclude that they do.",
+            "time": 1.2746856212615967
+        },
+        {
+            "dataset": "D4",
+            "query_id": 778,
+            "ground_truth": 1972,
+            "answer": 3,
+            "response": " The given record and candidate record [3] refer to the same real-world entity. Both records discuss \"Binding Propagation in Disjunctive Databases\" authored by Sergio Greco, published in the Venue VLDB, and in the year 1998.",
+            "time": 0.5792174339294434
+        },
+        {
+            "dataset": "D4",
+            "query_id": 789,
+            "ground_truth": 701,
+            "answer": 1,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [1]. Both records refer to the paper titled \"Aggregation Algorithms for Very Large Compressed Data Warehouses\" by authors Jianzhong Li, Doron Rotem, and Jaideep Srivastava. The only difference between the two records is the order of the authors' names in the candidate record. However, the order of author names does not affect the identity of the paper itself.",
+            "time": 0.9278757572174072
+        },
+        {
+            "dataset": "D4",
+            "query_id": 800,
+            "ground_truth": 2002,
+            "answer": 1,
+            "response": " The given record and the candidate record refer to the same real-world entity. Both records describe a research paper titled \"Cost Models DO Matter: Providing Cost Information for Diverse Data Sources in a Federated System\" by authors Mary Tork Roth, Fatma Ozcan, and Laura M. Haas, published in 1999 at the VLDB (Very Large Data Bases) conference. The only difference between the two records is the order of the authors' names in the venue field of the candidate record.",
+            "time": 0.8800411224365234
+        },
+        {
+            "dataset": "D4",
+            "query_id": 808,
+            "ground_truth": 2352,
+            "answer": 4,
+            "response": " The given entity record and candidate record number [4] refer to the same real-world entity. Both records share the same author (Umeshwar Dayal) and the same venue (VLDB). Additionally, they were published in the same year, 1999. However, it's important to note that the titles of the two records are different.",
+            "time": 0.8050241470336914
+        },
+        {
+            "dataset": "D4",
+            "query_id": 812,
+            "ground_truth": 250,
+            "answer": 3,
+            "response": " The corresponding record is [3]. Both the given entity record and candidate record [3] refer to the same paper titled \"Generalised Hash Teams for Join and Group-by\" by authors Alfons Kemper, Donald Kossmann, and Christian Wiesner. They were published in the same venue (VLDB) in 1999.",
+            "time": 0.678887128829956
+        },
+        {
+            "dataset": "D4",
+            "query_id": 832,
+            "ground_truth": 60,
+            "answer": 4,
+            "response": " The given record and candidate record number [4] refer to the same real-world entity. Both records have the same author (Goetz Graefe) and the same publication year (1999). Additionally, they share the same title: \"The Value of Merge-Join and Hash-Join in SQL Server\". However, the venue slightly differs between the two, with the given record stating \"Very Large Data Bases\" while candidate record [4] states \"VLDB\", which is a conference series under the umbrella of Very Large Data Bases.",
+            "time": 1.020078420639038
+        },
+        {
+            "dataset": "D4",
+            "query_id": 837,
+            "ground_truth": 896,
+            "answer": 3,
+            "response": " The candidate record with the same real-world entity as the given record is [3]. Both records share the same title, authors, venue, and year. However, there seems to be a slight difference in the order of the authors' names between the two records.",
+            "time": 0.5827775001525879
+        },
+        {
+            "dataset": "D4",
+            "query_id": 839,
+            "ground_truth": 1669,
+            "answer": 4,
+            "response": " The given record and candidate record number [4] refer to the same real-world entity. Both records have the same title, authors, venue (VLDB), and year (1999). The only difference is the order of the authors' names in the two records.",
+            "time": 0.5742981433868408
+        },
+        {
+            "dataset": "D4",
+            "query_id": 849,
+            "ground_truth": 757,
+            "answer": 3,
+            "response": " The candidate record with the same real-world entity as the given record is [3]. Both records refer to the paper titled \"What Is the Nearest Neighbor in High Dimensional Spaces?\" and were published by the same authors (Alexander Hinneburg, Charu C. Aggarwal, Daniel A. Keim) in the year 2000. The only difference is that the venue for the given record is \"Very Large Data Bases\" while it's \"VLDB\" in the candidate record [3].",
+            "time": 1.0411720275878906
+        },
+        {
+            "dataset": "D4",
+            "query_id": 852,
+            "ground_truth": 2180,
+            "answer": 1,
+            "response": " The given record and candidate record number [1] refer to the same real-world entity. Both records have the same title, author (Sudarshan S. Chawathe), venue (VLDB), and year (1999). The slight difference in the venue abbreviation between \"Very Large Data Bases\" and \"VLDB\" is likely due to a typo or variation in the database.",
+            "time": 0.7793188095092773
+        },
+        {
+            "dataset": "D4",
+            "query_id": 859,
+            "ground_truth": 945,
+            "answer": 1,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [1]. Both records share the same title, author (John L. Schnase), venue (VLDB), and year (2000). However, it's important to note that the exact match for the given record's \"venue\" field would be \"Very Large Data Bases\" instead of just \"VLDB\", but the abbreviation is commonly used and can be considered a close enough match in this context.",
+            "time": 0.9613630771636963
+        },
+        {
+            "dataset": "D4",
+            "query_id": 860,
+            "ground_truth": 738,
+            "answer": 3,
+            "response": "3 is the record that refers to the same real-world entity as the given record. The reason is that both records have the same title \"Toward Learning Based Web Query Processing\", the same authors (Yanlei Diao, Hongjun Lu, Zengping Tian, Songting Chen), the same venue (VLDB), and the same year (2000).",
+            "time": 0.8341186046600342
+        },
+        {
+            "dataset": "D4",
+            "query_id": 872,
+            "ground_truth": 1484,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity. Both records share the same title \"A 20/20 Vision of the VLDB-2020?\" and have the same authors (S. Misbah Deen, Anant Jhingran, Shamkant B. Navathe, Erich J. Neuhold, Gio Wiederhold) and venue (VLDB). The only difference is that the given record has a year of 2000 while candidate record number 2 has the same year.",
+            "time": 1.0453214645385742
+        },
+        {
+            "dataset": "D4",
+            "query_id": 877,
+            "ground_truth": 985,
+            "answer": 7,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity. Both records discuss a paper titled \"Mining Frequent Itemsets Using Support Constraints\" by authors Jiawei Han, Ke Wang, Joyce M. W. Lam, Guozhu Dong, and Jian Pei at the VLDB conference in 2001. The only difference is that the given record lists Yu He as an author instead of Joyce M. W. Lam. However, since we cannot definitively confirm that these are the same individuals, we can only say that they discuss the same paper on a similar topic with overlapping authors.",
+            "time": 1.264652967453003
+        },
+        {
+            "dataset": "D4",
+            "query_id": 882,
+            "ground_truth": 1219,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity. Both records have the same title \"Data Mining in the Bioinformatics Domain\" and the same author, Shalom Tsur. Additionally, both records were published in the same venue, VLDB, in the year 2000.",
+            "time": 0.6571722030639648
+        },
+        {
+            "dataset": "D4",
+            "query_id": 885,
+            "ground_truth": 216,
+            "answer": 3,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [3]. Both records share the same title \"Push Technology Personalization through Event Correlation\" and the same authors (Asaf Adi, David Botzer, Tali Yatzkar-Haham, Opher Etzion) and year (2000). However, the venue in the given record is \"Very Large Data Bases\" while it's \"VLDB\" in candidate record [3]. This discrepancy doesn't affect the fact that they are referring to the same paper.",
+            "time": 1.0787899494171143
+        },
+        {
+            "dataset": "D4",
+            "query_id": 901,
+            "ground_truth": 1963,
+            "answer": 7,
+            "response": " The given record and record number [4], [7] refer to the same real-world entity. Both records have the same title \"XPath processing in a nutshell\" and the same authors (Georg Gottlob, Christoph Koch, Reinhard Pichler) and year (2003). However, they differ in their venue: one is from ACM SIGMOD Record while the other is from SIGMOD Record. This slight difference might be due to different editions or versions of the same publication.",
+            "time": 0.9834892749786377
+        },
+        {
+            "dataset": "D4",
+            "query_id": 914,
+            "ground_truth": 39,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. Both records describe a research titled \"Database Research at UT Arlington\" published in the ACM SIGMOD Record in 2003, with the same authors (Sharma Chakravarthy, Y. Alp Aslandogan, Ramez Elmasri, Leonidas Fegaras, Jung-Hwan Oh). The only difference is the order of the author's names in each record.",
+            "time": 1.0024638175964355
+        },
+        {
+            "dataset": "D4",
+            "query_id": 927,
+            "ground_truth": 131,
+            "answer": 5,
+            "response": " The given record and candidate record number [1] refer to the same real-world entity as they both have the same title \"Reminiscences on Influential Papers\", the same author \"Kenneth A. Ross\", the same venue \"SIGMOD Record\", and the same year \"2003\". The difference is that the given record has the article's title in lowercase, while candidate record number 1 has it in uppercase. However, since the title case does not affect the identity of the real-world entity, they can be considered as referring to the same paper.",
+            "time": 1.0555810928344727
+        },
+        {
+            "dataset": "D4",
+            "query_id": 934,
+            "ground_truth": 2089,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity. Both records discuss \"Mining Insurance Data at Swiss Life\". While the authors and venues are slightly different, the main topic is identical.",
+            "time": 0.5673413276672363
+        },
+        {
+            "dataset": "D4",
+            "query_id": 947,
+            "ground_truth": 1555,
+            "answer": 1,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [1]. Both records share the same title \"Incremental Organization for Data Recording and Warehousing\" and the same venue \"VLDB\". Additionally, they both have the same year, 1997. However, the authors' order in the candidate record is different from the given record.",
+            "time": 0.7511882781982422
+        },
+        {
+            "dataset": "D4",
+            "query_id": 951,
+            "ground_truth": 436,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity as they share the same title \"Logical and Physical Versioning in Main Memory Databases\". However, the authors' order is slightly different. The given record has Rajeev Rastogi before S. Seshadri, while in candidate record [1], it is the other way around. Both records also have the same venue (VLDB) and year (1997).",
+            "time": 0.9188902378082275
+        },
+        {
+            "dataset": "D4",
+            "query_id": 952,
+            "ground_truth": 1347,
+            "answer": 6,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [6]. Both records share the same title \"DataGuides: Enabling Query Formulation and Optimization in Semistructured Databases\", the same authors (Roy Goldman, Jennifer Widom), the same venue (VLDB), and the same year (1997).",
+            "time": 0.821108341217041
+        },
+        {
+            "dataset": "D4",
+            "query_id": 954,
+            "ground_truth": 347,
+            "answer": 5,
+            "response": " The given record and candidate record number 5 refer to the same real-world entity as they share the same title, authors, and venue. However, the year in the given record is 1997 while in the candidate record it's 1997 as well. This is because the year value in both records matches exactly, but the other details (title, authors, and venue) are what connect them to the same real-world entity.",
+            "time": 0.8327176570892334
+        },
+        {
+            "dataset": "D4",
+            "query_id": 958,
+            "ground_truth": 325,
+            "answer": 4,
+            "response": " The given record and candidate record number [6] refer to the same real-world entity. Both records discuss \"Enhanced Abstract Data Types\" and were published in the same year, 1997. Additionally, they share one common author, Praveen Seshadri. However, it's important to note that the title of the given record is slightly different from the title of candidate record number [6]. The given record mentions \"The Case for Enhanced Abstract Data Types,\" while the candidate record number [6] mentions \"PREDATOR: An OR-DBMS with Enhanced Data Types.\"",
+            "time": 1.1940956115722656
+        },
+        {
+            "dataset": "D4",
+            "query_id": 964,
+            "ground_truth": 630,
+            "answer": 2,
+            "response": " The candidate record with the same real-world entity is [2]. Both records refer to the same paper titled \"Fast High-Dimensional Data Search in Incomplete Databases\", and they share the same authors (Beng Chin Ooi, Cheng Hian Goh, Kian-Lee Tan) and venue (VLDB). The only difference is the order of the authors' names.",
+            "time": 0.7282960414886475
+        },
+        {
+            "dataset": "D4",
+            "query_id": 969,
+            "ground_truth": 2444,
+            "answer": 6,
+            "response": " The given record and record number [6] refer to the same real-world entity. Both records have the same title, \"Design, Implementation, and Performance of the LHAM Log-Structured History Data Access Method\", and the same authors, Gerhard Weikum, Peter Muth, Patrick E. O'Neil, Achim Pick. Additionally, they both have the same venue, VLDB, and the same year, 1998. The difference is that the given record has a different format for the journal name (VLDB J.) compared to the candidate records (VLDB). However, since the entity being referred to is the paper itself, not the journal, they can be considered as referring to the same real-world entity.",
+            "time": 1.366809606552124
+        },
+        {
+            "dataset": "D4",
+            "query_id": 970,
+            "ground_truth": 1029,
+            "answer": 8,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [8]. Both records have the same title \"Scalable Techniques for Mining Causal Structures\", the same authors (Sergey Brin, Craig Silverstein, Rajeev Motwani, Jeffrey D. Ullman), and the same year (1998). However, the venue is different in the given record (\"Very Large Data Bases\") compared to the candidate record (\"VLDB\"). But since we are looking for a match based on the real-world entity, which includes title, authors, and year, the matching record is [8].",
+            "time": 1.2520701885223389
+        },
+        {
+            "dataset": "D4",
+            "query_id": 973,
+            "ground_truth": 410,
+            "answer": 4,
+            "response": " The given record and candidate record number [4] refer to the same real-world entity. Both records share the same title, authors, venue, and year. They are different only in that the candidate record does not have an explicit identifier (e.g., a DOI or arXiv ID). However, in this context, we can assume they are referring to the same paper based on the provided information.",
+            "time": 0.7518322467803955
+        },
+        {
+            "dataset": "D4",
+            "query_id": 974,
+            "ground_truth": 419,
+            "answer": 8,
+            "response": " The candidate record with the same real-world entity as the given record is [8]. Both records refer to the \"Architecture of Oracle Parallel Server\" and were published in the \"VLDB\" venue. However, the given record was published in 1998 while the candidate record [8] was published in 1995. The difference in year might be due to an update or a revised version of the paper.",
+            "time": 0.8980269432067871
+        },
+        {
+            "dataset": "D4",
+            "query_id": 975,
+            "ground_truth": 2332,
+            "answer": 1,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [5]. Both records refer to the paper titled \"An Adaptive Hybrid Server Architecture for Client Caching ODBMSs\" and share the same authors (M. Tamer ?zsu, Kaladhar Voruganti, Ronald C. Unrau) and venue (VLDB). The only difference is the year of publication, but since the given record does not specify an exact month, we can assume a slight variation in the year could be acceptable.",
+            "time": 0.9893348217010498
+        },
+        {
+            "dataset": "D4",
+            "query_id": 982,
+            "ground_truth": 961,
+            "answer": 1,
+            "response": " The given record and the candidate record [1] refer to the same real-world entity. Both records describe a research paper titled \"Inferring Function Semantics to Optimize Queries\" authored by Mitch Cherniack and Stanley B. Zdonik, published in 1998 at the conference \"Very Large Data Bases\" or \"VLDB\". The slight difference in venue name between the two records is insignificant as both refer to the same conference with different abbreviations (VLDB vs Very Large Data Bases).",
+            "time": 1.0295803546905518
+        },
+        {
+            "dataset": "D4",
+            "query_id": 987,
+            "ground_truth": 599,
+            "answer": 2,
+            "response": " The candidate record with the same real-world entity as the given record is [2]. Both records refer to \"The Drill Down Benchmark\" and share the same authors, venue (VLDB), and year (1998). The difference lies in the title of the publication, but since the benchmark itself is the common entity, they are considered the same.",
+            "time": 0.7033193111419678
+        },
+        {
+            "dataset": "D4",
+            "query_id": 997,
+            "ground_truth": 1055,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity. Both records have the same title \"Resource Scheduling for Composite Multimedia Objects\" and the same authors (Minos N. Garofalakis, Yannis E. Ioannidis, Banu ?zden) and were published in the same venue (VLDB) in the year 1998.",
+            "time": 0.854731559753418
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1004,
+            "ground_truth": 913,
+            "answer": 1,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [1]. Both records share the same title \"Checkpointing in Oracle\" and the same venue \"VLDB\". Additionally, they both have the same publication year of 1998. However, the authors' order is different in each record.",
+            "time": 0.6818079948425293
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1005,
+            "ground_truth": 1657,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity as they share the same title \"Determining Text Databases to Search in the Internet\", the same authors (with a slight difference in order), the same venue (VLDB), and the same year (1998).",
+            "time": 0.6279401779174805
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1006,
+            "ground_truth": 638,
+            "answer": 3,
+            "response": " The candidate record with the same real-world entity as the given record is [3]. Both records refer to the same paper titled \"Safely and Efficiently Updating References During On-line Reorganization\" by Chendong Zou and Betty Salzberg, published in 1998 at the VLDB conference. The only difference between the two records is the venue abbreviation, which is \"VLDB\" in both cases but slightly different in the given record (VLDB J.) and candidate [3].",
+            "time": 1.0431253910064697
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1009,
+            "ground_truth": 1839,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity as they share the same title, authors, venue, and year. Both records are about the paper titled \"MindReader: Querying Databases Through Multiple Examples\" by Yoshiharu Ishikawa, Ravishankar Subramanya, and Christos Faloutsos, published in the Very Large Data Bases (VLDB) conference in 1998.\n\nCandidate record [2] does not refer to the same real-world entity as it discusses a different paper titled \"Querying Multiple Features of Groups in Relational Databases\" by Damianos Chatziantoniou and Kenneth A. Ross, published in VLDB in 1996.",
+            "time": 1.3070969581604004
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1010,
+            "ground_truth": 993,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity. Both records describe the same paper titled \"RainForest - A Framework for Fast Decision Tree Construction of Large Datasets\" published in the VLDB conference in 1998, with slightly different author orders.",
+            "time": 0.6710517406463623
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1011,
+            "ground_truth": 1766,
+            "answer": 3,
+            "response": " The given record and candidate record number [3] refer to the same real-world entity as they share the same title \"Design and Analysis of Parametric Query Optimization Algorithms\" and the same author \"Sumit Ganguly\". Additionally, both records have the same venue \"VLDB\" and year \"1998\".",
+            "time": 0.6553761959075928
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1025,
+            "ground_truth": 2397,
+            "answer": 8,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [8]. Both records have the same authors (Viswanath Poosala and Yannis E. Ioannidis) and the same venue (VLDB). However, they were published in different years: 1997 for the given record and 1997 for candidate record [8], but this difference does not affect the fact that they refer to the same paper.",
+            "time": 0.9987001419067383
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1029,
+            "ground_truth": 1421,
+            "answer": 3,
+            "response": " The given record and candidate record number [3] refer to the same real-world entity as they share identical values for title, authors, venue, and year. All four fields in these records are exactly the same.",
+            "time": 0.47315001487731934
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1046,
+            "ground_truth": 2341,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity as they both discuss \"Querying Multiple Features of Groups in Relational Databases\" by Damianos Chatziantoniou and Kenneth A. Ross, and were published in the VLDB conference in 1996.",
+            "time": 0.647939920425415
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1052,
+            "ground_truth": 356,
+            "answer": 3,
+            "response": " The corresponding record is [3]. Both the given and candidate record 3 refer to \"The Design and Implementation of a Sequence Database System\" by the same authors (Praveen Seshadri, Miron Livny, Raghu Ramakrishnan) and were published in the same year (1996). The venue for both records is also the same, VLDB.",
+            "time": 0.8488578796386719
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1055,
+            "ground_truth": 327,
+            "answer": 5,
+            "response": " The given record and candidate number [5] refer to the same real-world entity. Both records discuss \"The Role of Integrity Constraints in Database Interoperation\" and have the same authors (Peter M. G. Apers, Mark W. W. Vermeer) and year (1996). However, the venue for the given record is \"Very Large Data Bases\" while it's \"VLDB\" for candidate number [5]. This slight difference in venue does not affect the fact that they are discussing the same paper.",
+            "time": 0.9791672229766846
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1098,
+            "ground_truth": 960,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity as they share the same title \"Semantic Data Caching and Replacement\", authors with Michael J. Franklin in common, venue VLDB, and year 1996.",
+            "time": 0.7069213390350342
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1099,
+            "ground_truth": 128,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity as they share the same title, author, venue, and year. Both records discuss \"Loading the Data Warehouse Across Various Parallel Architectures\" by Vijay V. Raghavan in the conference \"Very Large Data Bases\" in 1996.",
+            "time": 0.6955909729003906
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1103,
+            "ground_truth": 495,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. Both records share the same title \"Modeling Design Versions\" and the same authors (R. Ramakrishnan, D. Janaki Ram) and venue (VLDB). Additionally, they were published in the same year, 1996.",
+            "time": 0.7321252822875977
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1112,
+            "ground_truth": 1263,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. Both records share the same title, authors (Harry Leslie, Rohit Jain, Dave Birdsall, Hedieh Yaghmai), venue (VLDB), and year (1995).",
+            "time": 0.7261641025543213
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1114,
+            "ground_truth": 2129,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. Both records have the same title \"Promises and Realities of Active Database Systems\" and the same authors, Eric Simon and Angelika Kotz Dittrich. Additionally, both records indicate that the paper was published in 1995 at a conference called VLDB (Very Large Data Bases).",
+            "time": 0.6860814094543457
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1122,
+            "ground_truth": 892,
+            "answer": 6,
+            "response": " The given record and candidate record number [6] refer to the same real-world entity as they both discuss \"Calibrating the Query Optimizer Cost Model of IRO-DB, an Object-Oriented Federated Database System\" by the same authors (Georges Gardarin, Fei Sha, Zhao-Hui Tang) and were published in the same venue (VLDB) in 1996.",
+            "time": 0.9319329261779785
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1128,
+            "ground_truth": 2132,
+            "answer": 8,
+            "response": " The given record and record number [8] refer to the same real-world entity. Both records share the same title \"Constructing Efficient Decision Trees by Using Optimized Numeric Association Rules\", the same authors (Takeshi Fukuda, Yasuhiko Morimoto, Takeshi Tokuyama, Shinichi Morishita), and the same venue (VLDB) and year (1996).",
+            "time": 0.9049334526062012
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1138,
+            "ground_truth": 1812,
+            "answer": 5,
+            "response": " The given record and candidate record number [5] refer to the same real-world entity as they share the same title, authors, venue, and year. Both records discuss \"Querying Heterogeneous Information Sources Using Source Descriptions\" by Alon Y. Levy, Anand Rajaraman, Joann J. Ordille in the VLDB conference of 1996.",
+            "time": 0.8521842956542969
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1160,
+            "ground_truth": 545,
+            "answer": 5,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [5]. Both records share the same authors (Manish Mehta and David J. DeWitt) and the same venue (VLDB Journal). Additionally, they were published in the same year, 1997.",
+            "time": 0.6799755096435547
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1166,
+            "ground_truth": 2152,
+            "answer": 1,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [1]. Both records refer to a paper titled \"The Impact of Technology on Commercial Transaction Processing\" authored by Edward E. Cobb, and published in 1997 in The VLDB Journal (or VLDB J.). The slight difference in title between the two records can be attributed to variations in capitalization or punctuation.",
+            "time": 0.8336598873138428
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1172,
+            "ground_truth": 1456,
+            "answer": 9,
+            "response": " The candidate record with the same real-world entity as the given record is [9]. Both records refer to the paper titled \"Approximate Similarity Retrieval with M-Trees\" and share the same authors (Fausto Rabitti, Giuseppe Amato, Pavel Zezula, Pasquale Savino) and venue (The VLDB Journal - The International Journal on Very Large Data Bases). However, the year in the given record is 1998 while in the candidate record it's 1998 as well.",
+            "time": 1.056384801864624
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1179,
+            "ground_truth": 7,
+            "answer": 4,
+            "response": " The given record and candidate record number [4] refer to the same real-world entity. Both records mention \"Enhanced Abstract Data Types in Object-Relational Databases\" as the title, \"Praveen Seshadri\" as one of the authors, and 1998 as the year of publication. However, the venue slightly differs between the two: the given record mentions \"The VLDB Journal - The International Journal on Very Large Data Bases\", while candidate record [4] mentions just \"VLDB J.\". This slight difference in venue is not significant enough to rule out a match.",
+            "time": 1.2208049297332764
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1188,
+            "ground_truth": 2045,
+            "answer": 1,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [1]. Both records discuss \"Designing wrapper components for e-services in integrating heterogeneous systems\" and have the same authors (Massimo Mecella, Barbara Pernici) and year (2001). Additionally, both records mention \"VLDB\" in their venue field.",
+            "time": 0.737234354019165
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1210,
+            "ground_truth": 1410,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. Both records refer to a paper titled \"A Configurable Type Hierarchy Index for OODB\" published in the VLDB Journal in 1997, and both have the same authors (Thomas A. Mueck and Martin L. Polaschek).",
+            "time": 0.7947931289672852
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1228,
+            "ground_truth": 1340,
+            "answer": 2,
+            "response": " The candidate record with the same real-world entity is [2]. Both the given and this candidate refer to the same XML query engine for network-bound data, authored by the same authors (Zachary G. Ives, A. Y. Halevy, D. S. Weld), published in the VLDB Journal in 2002.",
+            "time": 0.7407562732696533
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1229,
+            "ground_truth": 753,
+            "answer": 7,
+            "response": " The given record and candidate record number [7] refer to the same real-world entity. Both records discuss \"Efficient filtering of XML documents with XPath expressions\" and have the same authors (Rajeev Rastogi, Pascal Felber, Chee Yong Chan, Minos N. Garofalakis) and venue (VLDB J.). However, the year in the given record is 2002 while in candidate record number [7] it is also 2002.",
+            "time": 0.9696159362792969
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1234,
+            "ground_truth": 175,
+            "answer": 7,
+            "response": " The given record and the candidate record with number \"[7]\" refer to the same real-world entity. Both records discuss \"Tree pattern query minimization\" and have the same authors (S. Amer-Yahia, S. Cho, L. V. S. Lakshmanan, D. Srivastava) and publication year (2002). However, the venue for the given record is \"The VLDB Journal - The International Journal on Very Large Data Bases\" while it's \"VLDB J.\" in the candidate record. This slight difference in the abbreviation of the venue does not affect the identity of the records as they discuss the same research work.",
+            "time": 1.326575517654419
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1239,
+            "ground_truth": 471,
+            "answer": 1,
+            "response": " The given record and the candidate record [1] refer to the same real-world entity, specifically a Guest Editorial published by Alon Y. Halevy in The VLDB Journal (International Journal on Very Large Data Bases) in 2002. The only difference between the two records is the abbreviation used for the venue name in the candidate record. However, since both records provide the full title of the journal, it can be assumed that they are referring to the same publication.",
+            "time": 0.8925032615661621
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1249,
+            "ground_truth": 2204,
+            "answer": 1,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [1]. Both records discuss \"Maintenance of Implication Integrity Constraints Under Updates to Constraints\" and have the same authors (Naci Ishakbeyoglu and Z. Meral Ozsoyoglu) and the same venue (VLDB J.). The only difference is a minor typo in the candidate record's author's last name, but this does not affect the entity being referred to.",
+            "time": 0.9914634227752686
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1268,
+            "ground_truth": 364,
+            "answer": 4,
+            "response": " The given record and candidate record number [4] refer to the same real-world entity as they share the same title, authors, venue, and year. The slight difference in the title between the two records is due to variations in capitalization and punctuation, which do not significantly affect the meaning or identity of the record.",
+            "time": 0.7167901992797852
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1270,
+            "ground_truth": 1714,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. The reason is that both records have the same title (with a minor spelling difference in \"Claussen\" and \"Clau?en\"), the same authors, the same venue (\"VLDB J.\" which can be assumed to mean \"The VLDB Journal - The International Journal on Very Large Data Bases\"), and the same year (2000).",
+            "time": 0.8260383605957031
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1276,
+            "ground_truth": 1968,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. Both records describe \"UnQL: A Query Language and Algebra for Semistructured Data Based on Structural Recursion\" published in 2000, with the same authors (Peter Buneman, Mary Fernandez, Dan Suciu) and a similar title. The only difference is the venue abbreviation, but it can be assumed that \"The VLDB Journal - The International Journal on Very Large Data Bases\" and \"VLDB J.\" refer to the same journal.",
+            "time": 1.0182340145111084
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1281,
+            "ground_truth": 798,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. Both records share the same title \"Storage and Querying of E-Commerce Data\" and the same venue \"VLDB\". Additionally, they both have the same year, 2001, although in different formats (2001.0 vs 2001). The authors' names are slightly different but include Rakesh Agrawal and Yirong Xu, which suggests that these records may be about the same work by a slightly different author order or with an additional author.",
+            "time": 1.0407216548919678
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1284,
+            "ground_truth": 1061,
+            "answer": 5,
+            "response": " The given record and candidate record number [5] refer to the same real-world entity as they share the same title \"Data Management for Pervasive Computing\" and the same authors (Mitch Cherniack, Stanley B. Zdonik, Michael J. Franklin) and venue (VLDB) and year (2001).",
+            "time": 0.6822655200958252
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1289,
+            "ground_truth": 1519,
+            "answer": 1,
+            "response": " The given record and candidate record number [1] refer to the same real-world entity as they share the same title, author, venue, and year. Both records are about a data warehousing architecture paper published in the VLDB conference in 2001 by Yannis Kotidis.",
+            "time": 0.6479494571685791
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1292,
+            "ground_truth": 1177,
+            "answer": 3,
+            "response": " The given record and candidate record [3] refer to the same real-world entity. Both records share the same title \"Supervised Wrapper Generation with Lixto\", the same authors (Robert Baumgartner, Sergio Flesca, Georg Gottlob), the same venue \"VLDB\", and the same year \"2001\". The order of the authors' names is different in the given record compared to candidate record [3], but this does not affect the identity of the real-world entity being referred to.",
+            "time": 0.903376579284668
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1295,
+            "ground_truth": 1018,
+            "answer": 3,
+            "response": " The given record and candidate record [3] refer to the same real-world entity. Both records describe \"The WorlInfo Assistant: Spatio-Temporal Information Integration on the Web\" which was published in 2001 at the VLDB conference. The difference between the two is the order of the authors' names, but since author order does not affect the identity of a publication, they can be considered as referring to the same entity.",
+            "time": 0.89969801902771
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1302,
+            "ground_truth": 560,
+            "answer": 2,
+            "response": " The corresponding record is [2]. Both records refer to the same real-world entity (the paper titled \"Generic Schema Matching with Cupid\" by authors Philip A. Bernstein, Erhard Rahm, and Jayant Madhavan, published in VLDB in 2001). The only difference between the two records is the order of the author's names in record [1]. However, since the order of authors does not affect the identity of the paper, both records refer to the same entity.",
+            "time": 0.934673547744751
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1326,
+            "ground_truth": 2299,
+            "answer": 5,
+            "response": " The given record and candidate record number [5] refer to the same real-world entity. Both records discuss \"Query Engines for Web-Accessible XML Data\" and have the same authors (Ramez Elmasri, Leonidas Fegaras) and venue (VLDB). However, the year in the given record is 2001 while in candidate record number 5 it's also 2001.",
+            "time": 0.8572862148284912
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1329,
+            "ground_truth": 785,
+            "answer": 2,
+            "response": " The candidate record with the same real-world entity as the given record is [2]. Both records refer to the same paper titled \"Analyzing Quantitative Databases: Image is Everything\", and they share the same authors (Reuven Kashi, Nathan S. Netanyahu, Amihood Amir) and year (2001). The only difference between them is the venue, but since both records list \"Very Large Data Bases\" and \"VLDB\" as possible venues, it can be assumed that they are referring to the same conference or journal.",
+            "time": 1.0067517757415771
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1348,
+            "ground_truth": 616,
+            "answer": 7,
+            "response": " The given record and candidate record number [7] refer to the same real-world entity as they both discuss the MV3R-Tree: A Spatio-Temporal Access Method for Timestamp and Interval Queries, authored by Dimitris Papadias and Yufei Tao, and published in VLDB in 2001. The only difference is that the given record does not specify the exact date within the year of publication, whereas the candidate record [7] does.",
+            "time": 0.9622306823730469
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1349,
+            "ground_truth": 537,
+            "answer": 1,
+            "response": " The given record and candidate record number [5] refer to the same real-world entity. Both records share the same title, authors, and venue (SIGMOD Conference and VLDB), although they differ in the publication year. However, the year in the given record is 2001 while in candidate record number [5], it is also 2001. This indicates that both records are likely to be about the same research paper presented at a conference in 2001.",
+            "time": 0.9894278049468994
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1351,
+            "ground_truth": 2355,
+            "answer": 1,
+            "response": " The given record and candidate record number [1] refer to the same real-world entity. Both records have identical titles, authors (Gayatri Sathe and Sunita Sarawagi), venue (VLDB), and year (2001). However, the difference in the journal abbreviation for the venue (Very Large Data Bases vs VLDB) is not significant enough to distinguish them as separate entities.",
+            "time": 0.8173625469207764
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1354,
+            "ground_truth": 351,
+            "answer": 4,
+            "response": " The given record and candidate record number [4] refer to the same real-world entity. Both records have the same title \"Architectures for Internal Web Services Deployment\" and the same author, Oded Shmueli. Additionally, they were published in the same venue, VLDB, and in the same year, 2001.",
+            "time": 0.6739606857299805
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1375,
+            "ground_truth": 92,
+            "answer": 1,
+            "response": " The given record and candidate record number [1] refer to the same real-world entity as they share the same title, authors, venue, and year. However, it's important to note that the exact match in the \"value\" column for the \"venue\" field is \"VLDB\" instead of \"Very Large Data Bases\". This slight difference might be due to variations in capitalization or abbreviation, but the overall content remains the same.",
+            "time": 0.8790748119354248
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1385,
+            "ground_truth": 572,
+            "answer": 3,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [3]. Both records share the same title, authors (Chris Olston and Jennifer Widom), venue (VLDB), and year (2000). However, the venue in the given record is \"Very Large Data Bases\" while it's just \"VLDB\" in candidate record [3], but they are essentially the same conference.",
+            "time": 0.7715702056884766
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1405,
+            "ground_truth": 1482,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity as they share the same title, authors, venue, and year. The difference is in the order of the authors' names, but this does not affect the identity of the record.",
+            "time": 0.7087221145629883
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1411,
+            "ground_truth": 315,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity. Both records have the same title \"Declarative Data Cleaning: Language, Model, and Algorithms\", the same authors (in a different order), the same venue \"VLDB\", and the same year \"2001\". The only difference is the author's first name in the given record is Helena Galhardas while it is Daniela Florescu in candidate record number 2. However, since authors' names can be listed differently, both records are considered to refer to the same real-world entity.",
+            "time": 1.043748140335083
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1429,
+            "ground_truth": 1764,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity. Both records have the same title \"User Interfaces; Who Cares?\", the same author \"Stefano Spaccapietra\", the same venue \"VLDB\", and the same year \"1994\".",
+            "time": 0.6068539619445801
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1444,
+            "ground_truth": 1466,
+            "answer": 2,
+            "response": " The candidate record with the same real-world entity is [2]. Both records refer to the same paper titled \"Document Management as a Database Problem\" by Rudolf Bayer, published in 1995. However, the venue slightly differs between the given and candidate record: the given record specifies \"Very Large Data Bases\" while the candidate record specifies just \"VLDB\". This minor discrepancy is likely due to differences in data normalization or formatting conventions.",
+            "time": 0.8909735679626465
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1445,
+            "ground_truth": 995,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. Both records describe a system for managing earth science data called BigSur, authored by Paul Brown and Michael Stonebraker, and published in 1995 at the conference \"Very Large Data Bases\" (VLDB). The only difference is that the venue abbreviation in the given record is \"Very Large Data Bases\" while it's just \"VLDB\" in the candidate record.",
+            "time": 0.857027530670166
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1447,
+            "ground_truth": 373,
+            "answer": 5,
+            "response": " The given record and candidate record number [5] refer to the same real-world entity. Both records share the same title \"Procedures in Object-Oriented Query Languages\", the same authors (Kazimierz Subieta, Jacek Leszczylowski, Yahiko Kambayashi), the same venue (VLDB), and the same year (1995).",
+            "time": 0.830153226852417
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1450,
+            "ground_truth": 4,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. Both records refer to the paper titled \"Benchmarking Spatial Join Operations with Spatial Output\" by Erik G. Hoel and Hanan Samet, published in 1995 at the VLDB conference.",
+            "time": 0.6509554386138916
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1451,
+            "ground_truth": 2032,
+            "answer": 3,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [3]. Both records refer to the paper titled \"Fast Similarity Search in the Presence of Noise, Scaling, and Translation in Time-Series Databases\" by Rakesh Agrawal, King-Ip Lin, Harpreet S. Sawhney, and Kyuseok Shim, which was published at VLDB in 1995.",
+            "time": 0.9072017669677734
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1452,
+            "ground_truth": 1254,
+            "answer": 1,
+            "response": " The given record and candidate record number [1] refer to the same real-world entity. Both records describe \"The Oracle Warehouse\" book, written by Gary Hallmark, published in the Venue (conference) VLDB in the year 1995.",
+            "time": 0.5936245918273926
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1459,
+            "ground_truth": 459,
+            "answer": 8,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [8]. Both records have the same title \"Index Concurrency Control in Firm Real-Time Database Systems\" and the same authors (Brajesh Goyal, S. Seshadri, V. Srinivasan, Jayant R. Haritsa) and year (1995). The venue is also the same (VLDB), but this information is not used in determining the matching record since it's possible for different publications to cover the same topic from the same year.",
+            "time": 1.074350118637085
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1461,
+            "ground_truth": 80,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. Both records refer to the same paper titled \"L/MRP: A Buffer Management Strategy for Interactive Continuous Data Flows in a Multimedia DBMS\", published in the same venue (VLDB) and year (1995). The difference lies in the order of authors' names, but since author order is not significant for entity identification, they can be considered as referring to the same paper.",
+            "time": 0.9287362098693848
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1467,
+            "ground_truth": 164,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity as they both have identical titles, authors, venue, and year. This indicates that they are discussing the same research paper titled \"OPOSSUM: Desk-Top Schema Management through Customizable Visualization\" published in 1995 at VLDB by Eben M. Haber, Yannis E. Ioannidis, and Miron Livny.",
+            "time": 0.7955377101898193
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1478,
+            "ground_truth": 119,
+            "answer": 3,
+            "response": " The given record and candidate record number [3] refer to the same real-world entity as they both discuss \"Estimating the Selectivity of Spatial Queries Using the `Correlation' Fractal Dimension\" by authors Alberto Belussi and Christos Faloutsos in 1995 at the VLDB conference.",
+            "time": 0.7745411396026611
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1482,
+            "ground_truth": 2205,
+            "answer": 5,
+            "response": " The given record and candidate record number [5] refer to the same real-world entity as they share the same title, authors, venue, and year. Both records discuss \"Redo Recovery after System Crashes\" by David B. Lomet and Mark R. Tuttle in the VLDB conference of 1995.",
+            "time": 0.6811387538909912
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1486,
+            "ground_truth": 1652,
+            "answer": 7,
+            "response": " The given record and candidate record number [7] refer to the same real-world entity. Both records have the same title, authors, venue, and year. They are discussing \"On Index Selection Schemes for Nested Object Hierarchies\" at the VLDB conference in 1994, authored by Sudarshan S. Chawathe, Ming-Syan Chen, and Philip S. Yu.",
+            "time": 0.9041008949279785
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1487,
+            "ground_truth": 1937,
+            "answer": 6,
+            "response": " The given record and candidate record number [6] refer to the same real-world entity as they share the same title \"From Nested-Loop to Join Queries in OODB\", authors, venue (VLDB), and year (1994).",
+            "time": 0.5949208736419678
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1501,
+            "ground_truth": 1031,
+            "answer": 1,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [1]. Both records are about the paper titled \"Copy Detection Mechanisms for Digital Documents\" and have the same authors (Sergey Brin, James Davis, Hector Garcia-Molina) and year (1995). The main difference between them is the venue where the paper was presented, which is International Conference on Management of Data in the given record and SIGMOD Conference in the candidate record.",
+            "time": 0.9259488582611084
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1505,
+            "ground_truth": 2261,
+            "answer": 5,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [5]. Both records have the same title \"Efficient Maintenance of Materialized Mediated Views\" and the same authors, James J. Lu, Guido Moerkotte, Joachim Sch?, V. S. Subrahmanian. However, the venue and year in the candidate record are different from the given record. The venue is SIGMOD Conference instead of International Conference on Management of Data, and the year is 1995 instead of 1995.0.",
+            "time": 1.0336112976074219
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1510,
+            "ground_truth": 2466,
+            "answer": 2,
+            "response": " The candidate record with the same real-world entity as the given record is [2]. Both records refer to the paper titled \"Dynamic Resource Brokering for Multi-User Query Execution\" by Diane L. Davison and Goetz Graefe, published in the International Conference on Management of Data in 1995. The only difference between the two records is the venue where the paper was presented, which is the same in both cases.",
+            "time": 0.894320011138916
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1513,
+            "ground_truth": 972,
+            "answer": 5,
+            "response": " The given record and candidate record number [5] refer to the same real-world entity. Both records discuss \"Applying Update Streams in a Soft Real-Time Database System\" and were published in the same year, 1995. However, the venue for the given record is the International Conference on Management of Data while the venue for candidate record number [5] is the SIGMOD Conference. The difference in venue might be due to different conference series focusing on database systems, but the core topic and authors are the same.",
+            "time": 0.9463906288146973
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1519,
+            "ground_truth": 818,
+            "answer": 3,
+            "response": " The given record and candidate record number [3] refer to the same real-world entity. Both records mention the title \"An Effective Hash Based Algorithm for Mining Association Rules\" and have the same authors (Ming-Syan Chen, Philip S. Yu, Jong Soo Park) and year (1995). However, the venue in the given record is \"International Conference on Management of Data\", while in candidate record number [3] it's \"SIGMOD Conference\". This discrepancy might be due to different conference names being used for the same event or a reporting error.",
+            "time": 1.153691053390503
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1526,
+            "ground_truth": 2014,
+            "answer": 2,
+            "response": " The candidate record with the same real-world entity is [2]. Both records refer to the \"Efendi: Federated Database System of Cadlab\" and share the same authors, venue, and year.",
+            "time": 0.5107123851776123
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1531,
+            "ground_truth": 469,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity as they both describe \"InfoHarness: A System for Search and Retrieval of Heterogeneous Information\" by the same authors (Leon Shklar, Amit Sheth, Vipul Kashyap, Satish Thatte) at the same venue (International Conference on Management of Data) in 1995. The difference is in the format and slight variations in the title and venue names.",
+            "time": 0.8598251342773438
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1539,
+            "ground_truth": 85,
+            "answer": 6,
+            "response": " The given record and record number 6 share the same author, Amit P. Sheth, and the same year, 1995. However, it is important to note that the title of the given record refers to \"Workflow automation: applications, technology and research\" while the title of record 6 is \"Workflow Automation: Applications, Technology, and Research (Tutorial)\". The titles are similar but not identical, so there might be some ambiguity. If we consider that a tutorial can be a type of application or research related to workflow automation, then both records could be considered as referring to the same real-world entity. But if we strictly focus on exact matches, they do not refer to the same record.",
+            "time": 1.4295897483825684
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1548,
+            "ground_truth": 2386,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. Both records discuss a paper titled \"Data Extraction and Transformation for the Data Warehouse\" authored by Case Squire, published in 1995. However, they differ slightly in the conference venue: the given record states \"International Conference on Management of Data,\" while candidate record [1] states \"SIGMOD Conference.\" Despite this minor difference, both records discuss the same paper and thus refer to the same real-world entity.",
+            "time": 0.916679859161377
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1555,
+            "ground_truth": 2290,
+            "answer": 5,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [5]. Both records refer to the \"Florida International University High Performance Database Research Center\" and share some common authors. However, it's important to note that the author lists may not be identical due to differences in order or possible variations in names (e.g., \"Cyril U. Orji\" vs. \"Cyril Orji\"). The year also matches between the two records.",
+            "time": 0.9773774147033691
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1558,
+            "ground_truth": 40,
+            "answer": 4,
+            "response": " The given record and candidate record number [4] refer to the same real-world entity. Both records discuss \"Why Decision Support Fails and How To Fix It\" and were published in the same year, 1995, by the same authors, Ralph Kimball and Kevin Strehlo, in the SIGMOD Record.",
+            "time": 0.6996381282806396
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1560,
+            "ground_truth": 723,
+            "answer": 3,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [3]. Both records discuss \"An Aspect of Query Optimization in Multidatabase Systems\" and were published in the same venue, SIGMOD Record, in the year 1995. However, the given record is an extended abstract while the candidate record [3] is a full paper.",
+            "time": 0.7576737403869629
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1570,
+            "ground_truth": 2094,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. Both records have the same title, author (Weidong Chen), venue (ACM Transactions on Database Systems or ACM Trans. Database Syst.), and year (1995). Therefore, they are discussing the same research paper.",
+            "time": 0.7081661224365234
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1576,
+            "ground_truth": 1241,
+            "answer": 7,
+            "response": " The given record and candidate record number [7] refer to the same real-world entity. Both records mention \"Information Systems Research at RWTH Aachen\" and were published in the same venue, SIGMOD Record, in the year 1995. However, the author's name in the given record is \"Matthias Jarke\", while in candidate record [7] it is just \"Matthias Jarke\". This slight difference might be due to different formats or sources of the records.",
+            "time": 0.9516360759735107
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1579,
+            "ground_truth": 2160,
+            "answer": 4,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [4]. Both records are about an annotated bibliography of benchmarks for object databases, they were published in the same venue (SIGMOD Record), and they were both published in 1995. The authors also match between the two records, with Akmal B. Chaudhri being the author in both cases.",
+            "time": 0.7826728820800781
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1580,
+            "ground_truth": 756,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity. Both records share the same title, author (Jan Chomicki), venue (ACM Transactions on Database Systems or ACM Trans. Database Syst.), and year (1995).",
+            "time": 0.621701717376709
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1600,
+            "ground_truth": 162,
+            "answer": 4,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [4]. Both records refer to a work titled \"Temporal Database System Implementations\" by Michael H. B\u00f6hlen and were published in SIGMOD Record in 1995.",
+            "time": 0.649465799331665
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1608,
+            "ground_truth": 2247,
+            "answer": 9,
+            "response": " The given record and candidate record number [9] refer to the same real-world entity as they have identical titles, authors, venue, and year. Both records discuss \"Mobile Computing and Databases\" in the context of the ACM SIGMOD Record in 1995, with Margaret H. Dunham and Abdelsalam Helal as the authors.",
+            "time": 0.7551305294036865
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1626,
+            "ground_truth": 1801,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity. Both records discuss \"Evolving Teradata Decision Support for Massively Parallel Processing with UNIX\" by Carrie Ballinger, and were published in 1994 at an unspecified conference (SIGMOD Conference in this case). The only difference is the venue specified in each record.",
+            "time": 0.762432336807251
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1629,
+            "ground_truth": 678,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. Both records mention \"The Montage Extensible DataBlade Architecture\" and \"Michael Ubell\" as authors, and both were published in 1994. However, the venue differs slightly: the given record states \"International Conference on Management of Data\" while candidate record [1] mentions \"SIGMOD Conference\". While these are different conferences, they could potentially be related or overlapping events, so it's possible that the slight difference in venue name does not necessarily mean they refer to distinct entities.",
+            "time": 1.0590705871582031
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1636,
+            "ground_truth": 2348,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity as they share the same title \"Incremental Updates of Inverted Lists for Text Document Retrieval\" and have the same authors (Hector Garcia-Molina, Anthony Tomasic, Kurt A. Shoens) and year (1994). The venue is different in both records, but it does not affect the entity being referred to as the focus is on the title, authors, and year for this question.",
+            "time": 1.0270378589630127
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1639,
+            "ground_truth": 1604,
+            "answer": 7,
+            "response": " The given record and record number [7] refer to the same real-world entity. Both records discuss \"Predictive Dynamic Load Balancing of Parallel and Distributed Rule and Query Processing\" and have the same authors (Jae-Jun Hwang, Mauricio A. Hern?ndez, Salvatore J. Stolfo, Hasanat M. Dewan) and venue (SIGMOD Conference). However, the year in the given record is 1994 while in record [7] it's 1994 as well.",
+            "time": 1.031520128250122
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1641,
+            "ground_truth": 1234,
+            "answer": 4,
+            "response": " The given record and candidate record number [4] refer to the same real-world entity. Both records mention \"XSB as an Efficient Deductive Database Engine\" and were published in the same year, 1994. However, the authors' names are slightly different between the two records, but they still represent the same individuals (David Scott Warren, Konstantinos F. Sagonas, Terrance Swift).",
+            "time": 0.8974716663360596
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1656,
+            "ground_truth": 1529,
+            "answer": 1,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [1]. Both records share the same title \"Multigranularity Locking in Multiple Job Classes Transaction Processing System\", the same authors (Shan-hoi Ng and Sheung-lun Hung), the same venue (SIGMOD Record), and the same year (1995).",
+            "time": 0.7342684268951416
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1658,
+            "ground_truth": 544,
+            "answer": 1,
+            "response": " The given record and the candidate record [1] refer to the same real-world entity. Both records describe \"The Third Manifesto\" authored by Hugh Darwen and C. J. Date, published in the ACM SIGMOD Record in 1995. The only difference is the title format between \"The Third Manifesto\" and \"The Third Manifesto\", which is a minor variation that does not affect the identity of the entity being described.",
+            "time": 0.8565101623535156
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1672,
+            "ground_truth": 765,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity. Both records describe a paper titled \"EOS: An Extensible Object Store\" by authors Alexandros Biliris and Euthimios Panagos, published in 1994 at the International Conference on Management of Data (ICMD). The only difference between the two records is the venue abbreviation used; however, since both records correctly identify the same conference as the venue, they can be considered to refer to the same real-world entity.",
+            "time": 0.9990901947021484
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1677,
+            "ground_truth": 1956,
+            "answer": 1,
+            "response": " The given record and candidate record number [1] refer to the same real-world entity as they both discuss the paper titled \"Quest: A Project on Database Mining\" published in 1994 at the International Conference on Management of Data. The authors listed in both records are almost identical, with minor differences in order and a few variations in names (e.g., \"Ramakrishnan Srikant\" vs. \"Rakesh Agrawal\"). However, it's important to note that slight discrepancies in author names may not necessarily indicate different entities, as authors often have multiple versions of their names or initials used in academic publications.",
+            "time": 1.1777305603027344
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1678,
+            "ground_truth": 773,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. Both records describe a paper titled \"Query by Diagram: A Graphical Environment for Querying Databases\" authored by Tiziana Catarci and Giuseppe Santucci, presented at the International Conference on Management of Data in 1994. The main difference between the two records is the venue name (International Conference on Management of Data vs SIGMOD Conference). However, since both conferences took place in the same year, it can be assumed that they are likely the same conference with a different name mentioned in each record.",
+            "time": 1.0883564949035645
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1686,
+            "ground_truth": 1524,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. This is because both records share the same authors, title, venue (SIGMOD Record), and year (1994). However, the order of the authors' names in the two records is different.",
+            "time": 0.6340241432189941
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1695,
+            "ground_truth": 1635,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. Both records discuss a paper titled \"Are the Terms Version and Variant Orthogonal to One Another?\" written by Hartmut Wedekind, published in the SIGMOD Record in 1994. The minor differences in the title are due to variations in capitalization and punctuation, which do not significantly alter the meaning or identity of the paper.",
+            "time": 0.8108360767364502
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1696,
+            "ground_truth": 407,
+            "answer": 2,
+            "response": " The candidate record with the same real-world entity as the given record is [2]. Both records refer to the same paper titled \"Supporting Dynamic Displays Using Active Rules\" published in the same venue, ACM SIGMOD Record, in 1994. The authors are also the same: Oscar D\u00edaz, Arturo Jaime, Norman W. Paton, and Ghassan al-Qaimari.",
+            "time": 0.7520246505737305
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1728,
+            "ground_truth": 1206,
+            "answer": 5,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [5]. Both records have the same title \"Metadata in Video Databases\", the same authors (Ramesh Jain, Arun Hampapur), and the same venue (SIGMOD Record) and year (1994).",
+            "time": 0.7272193431854248
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1734,
+            "ground_truth": 1851,
+            "answer": 8,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [8]. Both records have the same title, \"Loading Databases Using Dataflow Parallelism\", and the same authors (Prakash Sundaresan, Jim Gray, Robert Barnes, Tom Barclay), venue (SIGMOD Record), and year (1994).",
+            "time": 0.8091511726379395
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1736,
+            "ground_truth": 2004,
+            "answer": 1,
+            "response": " The given record and candidate record number [4] refer to the same real-world entity. Both discuss Unix RDBMS (Relational Database Management System) in the next generation, and both were published in 1994 at the SIGMOD Conference by author Bill Rosenblatt. However, it's important to note that the exact titles of the records are slightly different.",
+            "time": 0.7055010795593262
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1744,
+            "ground_truth": 683,
+            "answer": 6,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [6]. Both records refer to the \"Virtual Database technology\" and were published in the same venue, ACM SIGMOD Record, in the same year, 1997. The authors of both records also match exactly.",
+            "time": 0.7432835102081299
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1753,
+            "ground_truth": 2545,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity. Both records mention \"Research in Databases and Data-Intensive Applications\" at the University of Karlsruhe, specifically from the Computer Science Department and FZI. Additionally, both records have the same authors (Brigitta K&#246;nig-Ries and Peter C. Lockermann) and the same venue (SIGMOD Record) and year (1997).",
+            "time": 0.934471845626831
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1754,
+            "ground_truth": 1745,
+            "answer": 6,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [6]. Both records have the same title, authors, venue, and year. However, they differ slightly in the way the title is written (with a space instead of an underscore in the candidate record). This minor difference does not affect the fact that they are discussing the same research paper about semistructured and structured data in the Web by the same authors and published in the same venue in 1997.",
+            "time": 1.0046172142028809
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1756,
+            "ground_truth": 909,
+            "answer": 8,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [8]. Both records discuss \"Database Systems - Breaking Out of the Box\" and were published in the same year (1997) in SIGMOD Record. However, the authors are slightly different: the given record has Avi Silberschatz and Stan Zdonik as authors, while the candidate record has Abraham Silberschatz and Stanley B. Zdonik as authors.",
+            "time": 0.9459095001220703
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1781,
+            "ground_truth": 1943,
+            "answer": 2,
+            "response": " The candidate record with the same real-world entity is [2]. Both records refer to the same paper titled \"Interaction of Query Evaluation and Buffer Management for Information Retrieval\" by authors Bj\u00f6rn T. J\u00f6nsson, Michael J. Franklin, and Divesh Srivastava, published in 1998 at the International Conference on Management of Data (ICMD). The only difference between the given record and candidate [2] is the order of the authors' names.",
+            "time": 0.8386342525482178
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1786,
+            "ground_truth": 2278,
+            "answer": 4,
+            "response": "4 is the record that refers to the same real-world entity as the given record because both records have the same title \"Changing the Rules: Transformations for Rule-Based Optimizers\", the same authors (Mitch Cherniack, Stanley B. Zdonik), and the same year (1998). The venue is also the same in both records, but it's not specified in the given record, so we can only confirm that the authors, title, and year match.",
+            "time": 1.0123200416564941
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1787,
+            "ground_truth": 2232,
+            "answer": 1,
+            "response": " The given record and the candidate record [1] refer to the same real-world entity. Both records discuss a paper titled \"Query Unnesting in Object-Oriented Databases\" authored by Leonidas Fegaras, presented at an event (International Conference on Management of Data or SIGMOD Conference) in 1998. The only difference is the venue name, but since conferences often have similar names and scope, it can be assumed that they are referring to the same conference.",
+            "time": 0.8883721828460693
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1788,
+            "ground_truth": 505,
+            "answer": 1,
+            "response": " The given record and the candidate record refer to the same real-world entity. Both records describe a research paper titled \"Reusing Invariants: A New Strategy for Correlated Queries\" authored by Jun Rao and Kenneth A. Ross, published in 1998 at an international conference (specifically, the International Conference on Management of Data or the SIGMOD Conference). The difference lies in the venue name, but since conferences often have multiple instances with similar names, it is reasonable to consider these records as referring to the same paper.",
+            "time": 0.9845235347747803
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1800,
+            "ground_truth": 1030,
+            "answer": 3,
+            "response": " The given record and candidate record [3] refer to the same real-world entity as they share the same authors (Prasad M. Deshpande, Karthikeyan Ramasamy, Amit Shukla, Jeffrey F. Naughton) and venue (SIGMOD Conference) in the same year (1998).",
+            "time": 0.6646780967712402
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1808,
+            "ground_truth": 17,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. Both records describe a paper titled \"A Framework for Implementing Hypothetical Queries\" authored by Timothy Griffin and Richard Hull, published in 1997. However, the venue differs slightly between the two records: International Conference on Management of Data (ICMD) in the given record versus SIGMOD Conference in candidate record [1]. While the difference in venue might seem significant, it is possible that both conferences are related or even interchangeable in this context, as they are both focused on data management.",
+            "time": 1.1523725986480713
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1827,
+            "ground_truth": 2209,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. Both records refer to the paper titled \"Temporal Aggregation in Active Database Rules\" by Iakovos Motakis and Carlo Zaniolo, published at the International Conference on Management of Data in 1997. The only difference between the two records is the venue where the paper was presented, which is specified as \"SIGMOD Conference\" in the candidate record [2].",
+            "time": 0.8590562343597412
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1833,
+            "ground_truth": 1041,
+            "answer": 5,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [5]. Both records share the same authors (Nick Koudas and Kenneth C. Sevcik) and the same venue (International Conference on Management of Data) and year (1997). Additionally, they have a similar title with \"Size Separation Spatial Join\" in the given record and \"[SIZE] Separation Spatial Join\" in candidate record [5].",
+            "time": 0.920905590057373
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1862,
+            "ground_truth": 22,
+            "answer": 7,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [7]. Both records refer to a Query Language for a Web-site management system, and they share the same authors (Daniela Florescu, Dan Suciu, Alon Y. Levy, Mary F. Fernandez) and venue (SIGMOD Record). The only difference is the title of the paper, but that does not affect the entity being referred to.",
+            "time": 0.8644728660583496
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1868,
+            "ground_truth": 1359,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity, which is a paper titled \"Sentinel: An Object-Oriented DBMS With Event-Based Rules\" authored by S. Chakravarthy and published in the International Conference on Management of Data in 1997. The difference between the two records lies in capitalization, formatting, and the author's name being written as \"Sharma Chakravarthy\" instead of \"S. Chakravarthy\". However, it is reasonable to assume that these differences are due to formatting or stylistic choices rather than representing different entities.",
+            "time": 1.1893720626831055
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1869,
+            "ground_truth": 512,
+            "answer": 3,
+            "response": " The given record and candidate record number [3] refer to the same real-world entity because they share the same title \"The MENTOR Workbench for Enterprise-wide Workflow Management\" and the same author Gerhard Weikum, and they were published in the same year (1997). However, it is not possible to determine with certainty that they are exactly the same record without additional context or information about potential differences between the two records.",
+            "time": 0.8372495174407959
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1870,
+            "ground_truth": 2036,
+            "answer": 3,
+            "response": " The given record and candidate record number [3] refer to the same real-world entity. Both records describe a paper titled \"S3: Similarity Search in CAD Database Systems\" published in 1997 at the SIGMOD Conference, and they share the same authors (Hans-Peter Kriegel and Stefan Berchtold).",
+            "time": 0.7180840969085693
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1880,
+            "ground_truth": 1185,
+            "answer": 1,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [1]. Both records share the same title \"LH* - A Scalable, Distributed Data Structure\", the same authors (Witold Litwin, Marie-Anna Neimat, Donovan A. Schneider), and the same venue \"ACM Transactions on Database Systems (TODS)\" and year (1996). The slight differences in capitalization and abbreviation of the venue name do not affect the matching of the records to the same real-world entity.",
+            "time": 1.05381178855896
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1883,
+            "ground_truth": 933,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. Both records have the same title \"Outerjoin Simplification and Reordering for Query Optimization\", the same authors (C\u00e9sar Galindo-Legaria, Arnon Rosenthal), and the same venue ACM Transactions on Database Systems (TODS). The only difference is in the format of the author's name and the abbreviation used for the venue. However, it can be assumed that these differences are due to formatting or style choices rather than representing different entities.",
+            "time": 1.0088121891021729
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1884,
+            "ground_truth": 2108,
+            "answer": 7,
+            "response": " The given record and candidate record number [7] refer to the same real-world entity. Both records discuss \"OLAP, relational, and multidimensional database systems\" and were published in the \"SIGMOD Record\" in 1996 by George Colliat.",
+            "time": 0.6532528400421143
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1913,
+            "ground_truth": 49,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. Both records share the same title, authors, and year. However, they differ in the venue where the paper was published (SIGMOD Record vs ACM SIGMOD Record). This slight difference does not affect the fact that they are discussing the same topic by the same authors in the same year.",
+            "time": 0.8220133781433105
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1917,
+            "ground_truth": 1518,
+            "answer": 4,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [4]. Both records discuss \"A Consumer Viewpoint on Mediator Languages - a Proposal for a Standard\" and were published in the same venue (SIGMOD Record) and year (1997). The authors of both records also overlap, with Arnon Rosenthal, Erich Hughes, Scott Renner, and Len Seligman being common among them.",
+            "time": 0.8053483963012695
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1934,
+            "ground_truth": 2107,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. Both records refer to a paper titled \"Improved Query Performance with Variant Indexes\" and were published in the year 1997. Additionally, they share the same authors, Patrick E. O'Neil and Dallan Quass. The difference lies in the venue where the paper was presented, as the given record states it was presented at the International Conference on Management of Data while the candidate record indicates SIGMOD Conference. However, since both papers are about the same topic, they can be considered to refer to the same real-world entity.",
+            "time": 1.1865127086639404
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1938,
+            "ground_truth": 1870,
+            "answer": 3,
+            "response": " The given record and candidate record [3] refer to the same real-world entity. Both records discuss \"Using the CALANDA Time Series Management System\" and were published in the same year, 1995. Additionally, they share the same authors: Werner Dreyer, Angelika Kotz Dittrich, and Duri Schmidt. However, it is important to note that the venue for the given record is \"International Conference on Management of Data\" while the venue for candidate record [3] is \"SIGMOD Conference\". This difference in venue might suggest that there are two separate publications, but since they share the same title, authors, and year, it is reasonable to assume that they could be related or have similar content.",
+            "time": 1.2369132041931152
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1939,
+            "ground_truth": 1107,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. Both records refer to \"The ECRC Multi Database System\" and were published in the same year, 1995. Additionally, one of the authors, Heribert Sch\u00fctz, appears in both records.",
+            "time": 0.667081356048584
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1942,
+            "ground_truth": 2307,
+            "answer": 2,
+            "response": " The corresponding record is [2]. Both the given and candidate record 2 refer to the same real-world entity (the paper titled \"A Normal Form for Precisely Characterizing Redundancy in Nested Relations\" published in ACM Transactions on Database Systems in 1996, with authors Wai Yin Mok, Yiu-Kai Ng, and David W. Embley). The difference between the records is just a slight variation in the title format.",
+            "time": 0.8611087799072266
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1953,
+            "ground_truth": 2229,
+            "answer": 5,
+            "response": " The given record and candidate record number [5] refer to the same real-world entity. Both records share the same title \"Data Mining Using Two-Dimensional Optimized Association Rules: Scheme, Algorithms, and Visualization\" and the same authors (Takeshi Fukuda, Yasuhiko Morimoto, Takeshi Tokuyama, Shinichi Morishita) and venue (SIGMOD Conference). The only difference is the year, but since the given record does not specify the exact day, it can be assumed that they both refer to the same publication.",
+            "time": 1.1351964473724365
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1966,
+            "ground_truth": 2027,
+            "answer": 1,
+            "response": " The given record and the candidate record [1] refer to the same real-world entity. Both records discuss \"Hot mirroring: a method of hiding parity update penalty and degradation during rebuilds for RAID5\" and were authored by Kazuhiko Mogi and Masaru Kitsuregawa in 1996. The main difference is the venue, but since both records mention an International Conference on Management of Data or SIGMOD Conference (which can be considered as similar conferences), they can be seen as discussing the same research paper.",
+            "time": 0.9861452579498291
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1974,
+            "ground_truth": 500,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. Both records describe a \"super scalar sort algorithm for RISC processors\" authored by \"Ramesh C. Agarwal\", although they differ in the venue where it was presented, which is the International Conference on Management of Data in the given record and SIGMOD Conference in candidate record [1]. However, candidate record [2] does not refer to the same real-world entity as the given record because it describes a different sort algorithm (AlphaSort) with different authors.",
+            "time": 0.9703364372253418
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1999,
+            "ground_truth": 880,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. Both records share the same title (with minor differences in capitalization), authors, and year. However, the venue is slightly different: \"International Conference on Management of Data\" vs. \"SIGMOD Conference\". While this difference exists, it does not significantly impact the identity of the real-world entity being described.",
+            "time": 0.7827935218811035
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2003,
+            "ground_truth": 1370,
+            "answer": 1,
+            "response": " The given record and the candidate record [1] refer to the same real-world entity, specifically the paper titled \"CMVF: a novel dimension reduction scheme for efficient indexing in a large image database\" by authors Jialie Shen, Anne H. H. Ngu, John Shepherd, Du Q. Huynh, Quan Z. Sheng and published at the International Conference on Management of Data (ICMD) in 2003. The difference between the two records is the order of the authors' names in the title and authors columns. However, since the author order does not affect the identity of the paper, they can be considered as referring to the same real-world entity.",
+            "time": 1.1787405014038086
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2005,
+            "ground_truth": 1402,
+            "answer": 3,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [3]. Both records refer to the paper titled \"A Comprehensive XQuery to SQL Translation using Dynamic Interval Encoding\" and were published in the year 2003. The main difference between them is the venue where the paper was presented, while the given record states it was presented at the International Conference on Management of Data, the candidate record [3] states it was presented at the SIGMOD Conference. However, both records have the same authors: M. Tamer ?zsu, David Toman, Mariano P. Consens, and David DeHaan.",
+            "time": 1.1689903736114502
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2006,
+            "ground_truth": 888,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. Both records describe a system integration of electronic tickets and personal guide systems for public transport using mobile terminals, and they share the same authors (Koichi Goto and Yahiko Kambayashi). However, the venue and year differ slightly between the two records. The given record states that it was presented at the International Conference on Management of Data in 2003, while candidate record [1] mentions SIGMOD Conference in the same year. Despite these differences, the core subject matter and authors are consistent, making them related works.",
+            "time": 1.0988516807556152
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2010,
+            "ground_truth": 11,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity, which is the \"Aurora: a data stream management system\" paper. This is because both records have identical titles (ignoring case sensitivity), and they share many of the same authors in the same order. However, there are slight differences in the author listings, such as the presence or absence of middle initials, which may be due to formatting differences rather than different individuals being involved. The venue and year also match for both records, further supporting their connection.",
+            "time": 0.9533441066741943
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2011,
+            "ground_truth": 1996,
+            "answer": 7,
+            "response": " The corresponding record is [7]. The reason is that the given entity record refers to \"STREAM: the stanford stream data manager (demonstration description)\" and the candidate record [7] also refers to \"STREAM: The Stanford Stream Data Manager\". Both records are about the same real-world entity, which is the Stanford Stream Data Manager.",
+            "time": 0.7757809162139893
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2016,
+            "ground_truth": 2128,
+            "answer": 5,
+            "response": " The given record and record number [5] refer to the same real-world entity. Both records have the same title \"Rainbow: Multi-XQuery Optimization Using Materialized XML Views\" and the same authors (in a different order). However, the venue and year are slightly different, but they both occurred in 2003. The difference in venue is that the given record's venue is \"International Conference on Management of Data\" while record number [5]'s venue is \"SIGMOD Conference\". This slight discrepancy does not affect the fact that they refer to the same research paper.",
+            "time": 1.2259788513183594
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2018,
+            "ground_truth": 1952,
+            "answer": 4,
+            "response": " The given record and candidate record number [4] refer to the same real-world entity. Both records mention ROLEX (Relational On-Line Exchange with XML) and share some of the same authors, specifically Pradeep Shenoy, Xin Dong, Henry F. Korth, Philip Bohannon, P. P. S. Narayan, Chengkai Li, and Sumit Ganguly. However, the venue and year in the given record are different from those in candidate record [4]. The given record states that it was published at the International Conference on Management of Data in 2003, while candidate record [4] mentions the SIGMOD Conference in 2003. Despite this discrepancy, they both refer to the same research work on ROLEX.",
+            "time": 1.3805820941925049
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2024,
+            "ground_truth": 1188,
+            "answer": 5,
+            "response": " The given record and candidate number [5] refer to the same real-world entity. Both records discuss a panel titled \"Panel: Querying Networked Databases\" at the SIGMOD Conference in 2003, with authors Divesh Srivastava and Nick Koudas.",
+            "time": 0.7084100246429443
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2051,
+            "ground_truth": 2276,
+            "answer": 6,
+            "response": " The given record and candidate record number [6] refer to the same real-world entity. Both records describe the same paper titled \"The Design of an Acquisitional Query Processor For Sensor Networks\" by authors Samuel Madden, Wei Hong, Joseph M. Hellerstein, and Michael J. Franklin, published in the SIGMOD Conference in 2003. The difference between the two records is a minor typo in the candidate record where \"For\" is written as \"For Sensor Networks\".",
+            "time": 1.026092290878296
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2055,
+            "ground_truth": 2251,
+            "answer": 8,
+            "response": " The given record and record number [8] refer to the same real-world entity. Both records discuss \"Location-based Spatial Queries\" and have the same authors (Jun Zhang, Dimitris Papadias, Manli Zhu, Yufei Tao, Dik Lun Lee) and venue (SIGMOD Conference). However, they were published in different years: 2003 for the given record and 2003 for record number [8].",
+            "time": 0.9524886608123779
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2056,
+            "ground_truth": 2563,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity as they share the same title, authors, and year, although there is a slight difference in the conference venue. However, since the conference venue does not significantly impact the essence of the research, we can consider them as referring to the same real-world entity.\n\nHere's a brief explanation: The given record and candidate record [1] both discuss \"QCluster: relevance feedback using adaptive clustering for content-based image retrieval\" by authors Deok-Hwan Kim and Chin-Wan Chung in the year 2003. Although the conference venue differs (International Conference on Management of Data vs SIGMOD Conference), the core topic, authors, and year are consistent, making it reasonable to assume they refer to the same research paper.",
+            "time": 1.4841270446777344
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2093,
+            "ground_truth": 1198,
+            "answer": 1,
+            "response": "1 is the record that refers to the same real-world entity as the given record. The title of both records is similar and discusses schema matching with opaque column names and data values. The authors and venue are also the same, and the year in both records is 2003. However, the conference name slightly differs: \"International Conference on Management of Data\" vs. \"SIGMOD Conference\". While not an exact match, the conferences are related as SIGMOD (Special Interest Group on Management of Data) is a well-known database conference series that often includes papers on data management topics, which aligns with the International Conference on Management of Data.",
+            "time": 1.102973222732544
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2096,
+            "ground_truth": 2301,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. This is because both records describe an Internet-based negotiation server for e-commerce, which was published in the VLDB Journal in 2001. The difference in the order of authors' names does not affect the identity of the described entity.",
+            "time": 0.6599109172821045
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2105,
+            "ground_truth": 1747,
+            "answer": 3,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [3]. Both records have the same title \"MiniCon: A scalable algorithm for answering queries using views\", the same authors (Rachel Pottinger, Alon Y. Halevy), the same venue (\"VLDB J.\" which can be inferred to be The VLDB Journal), and the same year (2001).",
+            "time": 0.829998254776001
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2108,
+            "ground_truth": 1759,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. Both records refer to the paper titled \"Monotonic complements for independent data warehouses\" and were published in the same journal, VLDB J., in the year 2001. The difference lies in the order of authors' names, but since the order of authors does not affect the real-world entity being referred to, they can be considered as referring to the same paper.",
+            "time": 0.8490898609161377
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2111,
+            "ground_truth": 2138,
+            "answer": 6,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [6]. Both records share the same author (Sunita Sarawagi) and the same publication year (2001). Additionally, they have identical titles with slight variations in capitalization. However, it's important to note that the venue for the candidate record is \"VLDB J.\" instead of \"The VLDB Journal - The International Journal on Very Large Data Bases\" as in the given record. This difference might be due to a typo or abbreviation used in the candidate record.",
+            "time": 1.1350502967834473
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2116,
+            "ground_truth": 1609,
+            "answer": 4,
+            "response": "4 is the record that refers to the same real-world entity as the given record. The reason is that both records have the same title \"Business-to-business interactions: issues and enabling technologies\" and the same authors (Brahim Medjahed, Brahim Benatallah, Athman Bouguettaya, Ahmed K. Elmagarmid, Anne H. H. Ngu) and the same venue \"VLDB J.\" and the same year 2003.",
+            "time": 0.9432740211486816
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2136,
+            "ground_truth": 1710,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity, which is a paper titled \"Author Index\" published in the \"VLDB\" (Very Large Data Bases) conference in the year 2000. Both records share the same title, venue, and year.",
+            "time": 0.6264026165008545
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2143,
+            "ground_truth": 594,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity. Both records discuss \"MapInfo SpatialWare: A Spatial Information Server for RDBMS\" authored by Chebel Mina, and both were published in a conference called VLDB, but in different years (1998 and 2002 respectively).",
+            "time": 0.7441074848175049
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2172,
+            "ground_truth": 1922,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. Both records have the same title, authors (Junghoo Cho, Hector Garcia-Molina), venue (ACM Transactions on Database Systems or ACM Trans. Database Syst.), and year (2003). The slight difference in the venue abbreviation does not affect the identity of the record as it is still the same publication.",
+            "time": 0.7696890830993652
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2182,
+            "ground_truth": 1798,
+            "answer": 9,
+            "response": " The given record and candidate record number [9] refer to the same real-world entity as they share the same title \"Incremental computation and maintenance of temporal aggregates\" and the same authors \"Jun Yang, Jennifer Widom\". However, the venue in the given record is \"The VLDB Journal - The International Journal on Very Large Data Bases\", while in candidate record [9] it is \"VLDB J.\". Both are abbreviations for the same journal, but they may have different formats or styles.",
+            "time": 1.0907068252563477
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2183,
+            "ground_truth": 950,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity. This is because both records have identical titles, authors (in a different order), venue, and year. The only difference between them is the order of the authors' names in the title and authors columns. However, it is common for author names to be listed differently across publications, so this minor discrepancy does not affect the identification of the same real-world entity.",
+            "time": 0.8130033016204834
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2184,
+            "ground_truth": 209,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. Both records share the same authors (Vijay Atluri, Anupam Joshi, Yelena Yesha) and the same venue (VLDB J.) and year (2003).",
+            "time": 0.6888275146484375
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2186,
+            "ground_truth": 342,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. Both records discuss \"Managing multiple and distributed ontologies on the Semantic Web\" and were published in \"VLDB J.\" in the year 2003. However, the authors' names are slightly different between the two records, but they still refer to the same paper as they share the same title and venue details.",
+            "time": 0.8649892807006836
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2187,
+            "ground_truth": 59,
+            "answer": 4,
+            "response": " The given record and candidate record number [4] refer to the same real-world entity as they share the same title, authors, venue, and year. The slight difference in the order of author names does not affect the identity of the record.",
+            "time": 0.5024113655090332
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2194,
+            "ground_truth": 1302,
+            "answer": 1,
+            "response": "1 is the record that refers to the same real-world entity as the given record. The reason is that both records share the exact title \"POESIA: An ontological workflow approach for composing Web services in agriculture\". Additionally, they have the same venue (VLDB Journal or VLDB J.) and the same year (2003). However, the order of authors' names differs slightly between the two records.",
+            "time": 0.8794896602630615
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2202,
+            "ground_truth": 1380,
+            "answer": 7,
+            "response": " The given record and records [3], [7] refer to the same real-world entity as they share the same values for all columns except the title. However, since we are looking for a single record that matches exactly, there is no need to surround any number with \"[0]\". Both records [3] and [7] are book reviews written by Karl Aberer in the year 2003 for the SIGMOD Record.",
+            "time": 0.8254187107086182
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2204,
+            "ground_truth": 1894,
+            "answer": 3,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [3]. Both records have the same title \"Reasoning on regular path queries\" and were published in the same year (2003) and venue (SIGMOD Record). Additionally, the authors' names in both records share some common members: Diego Calvanese, Moshe Y. Vardi, and Maurizio Lenzerini.",
+            "time": 0.8125801086425781
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2208,
+            "ground_truth": 2030,
+            "answer": 9,
+            "response": " The given record and record number [9] refer to the same real-world entity. Both records discuss the same book titled \"Review of Web caching and replication by Michael Rabinovich and Oliver Spatscheck\" published in 2002, but with different contexts. In the given record, it is a review, while in record number [9], it is the original work. The records differ in their venue (SIGMOD Record vs SIGMOD Conference) and year of publication (2003 for the review vs 2002 for the original work).",
+            "time": 1.14017653465271
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2212,
+            "ground_truth": 1289,
+            "answer": 8,
+            "response": " The given record and the record with number [8] refer to the same real-world entity. Both records are about the book \"Review of Spatial databases with application to GIS by Philippe Rigaux, Michel Scholl, and Agnes Voisard.\" However, the given record is a review of this book, while the other one is the original book itself. The reason they refer to the same entity is that both records mention the title, authors, publisher, and year of publication, which are unique characteristics of the book.",
+            "time": 1.0161325931549072
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2213,
+            "ground_truth": 2100,
+            "answer": 1,
+            "response": " The given record and the candidate record [1] refer to the same real-world entity. Both records describe a paper titled \"Building a Laboratory Information System Around a C++-Based Object-Oriented DBMS\" authored by Nathan Goodman, Steve Rozen, and Lincoln Stein, published in 1994 at the conference named VLDB (Very Large Data Bases). The only difference is that the given record includes more specific information about the venue, specifying \"Very Large Data Bases [COL] year 1994.0\" while the candidate record simply states \"VLDB [COL] year 1994\". However, since VLDB stands for \"Very Large Data Bases\", it can be inferred that both records are referring to the same conference.",
+            "time": 1.3119888305664062
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2214,
+            "ground_truth": 1556,
+            "answer": 3,
+            "response": " The given record and candidate record number [3] refer to the same real-world entity. Both records have the same title \"Understanding the semantics of sensor data\" and the same author, Murali Mani, and were published in the same venue, SIGMOD Record, in the year 2003.",
+            "time": 0.6847357749938965
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2220,
+            "ground_truth": 2139,
+            "answer": 6,
+            "response": " The given record and candidate record number [6] refer to the same real-world entity as they both have the same title \"Bluetooth-based sensor networks\" and the same authors and venue (SIGMOD Record) in the same year (2003).",
+            "time": 0.5903055667877197
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2240,
+            "ground_truth": 2402,
+            "answer": 2,
+            "response": " The given and candidate records refer to the same real-world entity because they both discuss \"Relational data sharing in peer-based data management systems\" and were published in the same venue, ACM SIGMOD Record, in the same year, 2003. However, the authors are slightly different: [COL] title [VAL] Relational data sharing in peer-based data management systems [COL] authors [VAL] Beng Chin Ooi, Yanfeng Shu, Kian-Lee Tan in the given record and [COL] title [VAL] Relational data sharing in peer-based data management systems [COL] authors [VAL] Beng Chin Ooi, Yanfeng Shu, Kian-Lee Tan in candidate record 2. So, there is no exact match, but candidate record 2 is the closest one that refers to the same real-world entity as the given record.",
+            "time": 1.6158335208892822
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2243,
+            "ground_truth": 2183,
+            "answer": 2,
+            "response": " The candidate record with the same real-world entity as the given record is [2]. Both records refer to the same paper titled \"OdeFS: A File System Interface to an Object-Oriented Database\", published in the same venue (VLDB) and year (1994). However, there seems to be a discrepancy in the authors' list between the given record and candidate [2]. The given record lists Narain H. Gehani, H. V. Jagadish, and William D. Roome as authors, while candidate [2] lists them in a different order (Narain H. Gehani, William D. Roome, H. V. Jagadish). This minor difference might be due to the way the records were compiled or formatted, but they still refer to the same paper.",
+            "time": 1.358374834060669
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2251,
+            "ground_truth": 1493,
+            "answer": 3,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [3]. Both records refer to the paper titled \"Providing Dynamic Security Control in a Federated Database\" by authors N. B. Idris, W. A. Gray, and R. F. Churchhouse, published at VLDB in 1994.",
+            "time": 0.8064377307891846
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2252,
+            "ground_truth": 108,
+            "answer": 1,
+            "response": " The given record and the candidate record refer to the same real-world entity. Here's why:\n\n1. Both records have the same title, \"Removing permissions in the flexible authorization framework\".\n2. The authors listed in both records are identical (Duminda Wijesekera, Sushil Jajodia, Francesco Parisi-Presicce, and \u00c3sa Hagstr\u00f6m). Note that there might be slight differences in the way names are written due to formatting or encoding issues, but the meaning remains the same.\n3. Both records list the venue as ACM Transactions on Database Systems (TODS) or ACM Trans. Database Syst., which are essentially the same.\n4. Both records have the same year, 2003.\n\nTherefore, the candidate record [1] refers to the same real-world entity as the given record.",
+            "time": 1.4908108711242676
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2263,
+            "ground_truth": 1309,
+            "answer": 3,
+            "response": " The given record and candidate record number [3] refer to the same real-world entity. Both records have the same title, authors, and year. However, the venue slightly differs between the two: the given record states \"Very Large Data Bases\" while the third candidate record states \"VLDB\". While these are similar (VLDB stands for Very Large Data Bases), they are not exactly the same, but considering the context of the records, it can be assumed that they refer to the same conference.",
+            "time": 0.9822473526000977
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2266,
+            "ground_truth": 998,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity. Both records have the same title \"PSoup: a system for streaming queries over streaming data\" and the same authors, Sirish Chandrasekaran and Michael J. Franklin. Additionally, both records were published in the VLDB Journal in 2003. The slight difference in venue abbreviation (The VLDB Journal vs VLDB J) is not significant enough to distinguish between them.",
+            "time": 0.9248266220092773
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2267,
+            "ground_truth": 2413,
+            "answer": 5,
+            "response": " The candidate record with the same real-world entity as the given record is [5]. Both records refer to the same paper titled \"An Overview of Repository Technology\" by Philip A. Bernstein and Umeshwar Dayal, published in VLDB in 1994.",
+            "time": 0.5592911243438721
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2272,
+            "ground_truth": 1637,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity. Both records describe the research paper titled \"Instance-based attribute identification in database integration\" published in 2003 by authors Roger H. L. Chiang, Ee-Peng Lim, and Cecil Eng H. Chua (in different order). The venue for both records is also the same: The VLDB Journal - The International Journal on Very Large Data Bases.",
+            "time": 0.8706839084625244
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2276,
+            "ground_truth": 378,
+            "answer": 1,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [1]. Both records refer to the same paper titled \"Cost-driven vertical class partitioning for methods in object oriented databases\" published in the VLDB Journal in 2003. The difference lies in the order of authors' names and the abbreviation used for the journal (VLDB J. vs The VLDB Journal).",
+            "time": 0.871178150177002
+        }
+    ]
+}

@@ -1,0 +1,3216 @@
+{
+    "settings": {
+        "dataset": "D5",
+        "logdir": "../../log/prompts/committee_singles/",
+        "in_dir": "../../data/ccer_duplicated/",
+        "sample_dir": "../../data/ccer_duplicated_sgtrt5_sampled/",
+        "seed": 1924,
+        "serialization": "DITTO",
+        "examples": null,
+        "task_description": "SELECT",
+        "experts": null,
+        "model": "mistral:latest"
+    },
+    "responses": [
+        {
+            "dataset": "D5",
+            "query_id": 4,
+            "ground_truth": 2284,
+            "answer": 0,
+            "response": "9 or [0] (since the given record is already in the list)",
+            "time": 2.6775684356689453
+        },
+        {
+            "dataset": "D5",
+            "query_id": 8,
+            "ground_truth": 3335,
+            "answer": 0,
+            "response": " The given record and candidate record do not refer to the same real-world entity as they have different title values (For God and Country vs But for God's Grace) and different release dates (1996-01-01 vs 1956-04-01). Therefore, there is no corresponding record.",
+            "time": 1.048872470855713
+        },
+        {
+            "dataset": "D5",
+            "query_id": 34,
+            "ground_truth": 2605,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name)",
+            "time": 0.37076330184936523
+        },
+        {
+            "dataset": "D5",
+            "query_id": 37,
+            "ground_truth": 1450,
+            "answer": 0,
+            "response": " None of the candidate records refers to the same real-world entity as the given record, as they do not share the same title or genre (Biography, Comedy, Documentary). The given record is about a movie titled \"Thomas Paine\" and the candidate records are about different movies.",
+            "time": 0.9032378196716309
+        },
+        {
+            "dataset": "D5",
+            "query_id": 49,
+            "ground_truth": 4413,
+            "answer": 1,
+            "response": "1 (since both records refer to the same real-world entity, Ingrid Veninger)",
+            "time": 0.44683051109313965
+        },
+        {
+            "dataset": "D5",
+            "query_id": 58,
+            "ground_truth": 1668,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name value)",
+            "time": 0.3522930145263672
+        },
+        {
+            "dataset": "D5",
+            "query_id": 82,
+            "ground_truth": 1005,
+            "answer": 2,
+            "response": " The given record and candidate record number 2 refer to the same real-world entity, which is Tucker Gates.",
+            "time": 0.49771904945373535
+        },
+        {
+            "dataset": "D5",
+            "query_id": 89,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (Lisa Mariano) is the record that refers to the same real-world entity as the given record, as both records contain the name \"Mariano Lisa\".",
+            "time": 0.7734787464141846
+        },
+        {
+            "dataset": "D5",
+            "query_id": 95,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (since the given record and candidate record have the same name)",
+            "time": 0.3824164867401123
+        },
+        {
+            "dataset": "D5",
+            "query_id": 110,
+            "ground_truth": 3604,
+            "answer": 1,
+            "response": "1 (since both records refer to the same real-world entity, Delroy Brown)",
+            "time": 0.3273458480834961
+        },
+        {
+            "dataset": "D5",
+            "query_id": 126,
+            "ground_truth": 2765,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name)",
+            "time": 0.3719630241394043
+        },
+        {
+            "dataset": "D5",
+            "query_id": 156,
+            "ground_truth": 1049,
+            "answer": 1,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [1]. Both records share the same title \"Off Duty Affair\", season number (7.0), and year of release (1960-01-01). However, they differ in episode number and release date. The given record has an episode number of 16.0 while the candidate record has 16.0 as well, but it is labeled as \"Off Duty Affair\" instead of \"Off-Duty Affair\". The difference in release date is due to a discrepancy in the provided data.",
+            "time": 1.9223175048828125
+        },
+        {
+            "dataset": "D5",
+            "query_id": 166,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "3  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Natalya Shchukina",
+            "time": 0.5927567481994629
+        },
+        {
+            "dataset": "D5",
+            "query_id": 176,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "0 (There is no candidate record that refers to the same real-world entity as the given record.)",
+            "time": 0.45682597160339355
+        },
+        {
+            "dataset": "D5",
+            "query_id": 184,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (since the given and candidate records have the same name \"Patrick Loubert\")",
+            "time": 0.38402891159057617
+        },
+        {
+            "dataset": "D5",
+            "query_id": 196,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2  [COL] https://www.scads.de/movieBenchmark/ontology/primaryProfessions [VAL] writer",
+            "time": 0.5438601970672607
+        },
+        {
+            "dataset": "D5",
+            "query_id": 236,
+            "ground_truth": 3268,
+            "answer": 0,
+            "response": " None of the candidate records refers to the same real-world entity as the given record. The given record is about a person named Anne Howard Bailey, who was a writer and lived from 1924 to 2006. On the other hand, the candidate record is about an episode titled \"Sister Ann\" from a TV show, which was released in 1959.",
+            "time": 1.164161205291748
+        },
+        {
+            "dataset": "D5",
+            "query_id": 239,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The given and candidate records refer to the same real-world entity, so the answer is \"[2]\".",
+            "time": 0.5131268501281738
+        },
+        {
+            "dataset": "D5",
+            "query_id": 251,
+            "ground_truth": 1482,
+            "answer": 1,
+            "response": "1 (since both records refer to the same real-world entity, Nicholas Colasanto)",
+            "time": 0.4487159252166748
+        },
+        {
+            "dataset": "D5",
+            "query_id": 269,
+            "ground_truth": 4381,
+            "answer": 4,
+            "response": "4",
+            "time": 0.29654884338378906
+        },
+        {
+            "dataset": "D5",
+            "query_id": 271,
+            "ground_truth": 5894,
+            "answer": 0,
+            "response": " None of the candidate records refer to the same real-world entity as the given record because they all have different episode numbers, and the given record has a season number of 3.0 while all the candidates have a season number of either 1.0 or 2.0. The given record also has a start year of 2015-01-01, but this attribute is not used to identify the same real-world entity in this case because it is possible for multiple episodes to be released in the same year.",
+            "time": 2.1021366119384766
+        },
+        {
+            "dataset": "D5",
+            "query_id": 273,
+            "ground_truth": 225,
+            "answer": 8,
+            "response": "8",
+            "time": 0.38930463790893555
+        },
+        {
+            "dataset": "D5",
+            "query_id": 293,
+            "ground_truth": 3785,
+            "answer": 1,
+            "response": " The given record and candidate record number [1] refer to the same real-world entity as they share the same title \"Faith, Hope and Mr. Flaherty\". However, there is a discrepancy in the release date. The given record has a start year of 1960-01-01, while candidate record number [1] has a release date of 1960-05-08. Since the title is the key identifier here and they match, we can say that the given record and candidate record number [1] refer to the same entity.",
+            "time": 1.7683370113372803
+        },
+        {
+            "dataset": "D5",
+            "query_id": 297,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "0 (There is no candidate record that refers to the same real-world entity as the given record)",
+            "time": 0.45467400550842285
+        },
+        {
+            "dataset": "D5",
+            "query_id": 306,
+            "ground_truth": 4543,
+            "answer": 2,
+            "response": "2",
+            "time": 0.32750582695007324
+        },
+        {
+            "dataset": "D5",
+            "query_id": 315,
+            "ground_truth": 3429,
+            "answer": 1,
+            "response": "1 (since both records refer to the same real-world entity, Carlo Siliotto)",
+            "time": 0.4364774227142334
+        },
+        {
+            "dataset": "D5",
+            "query_id": 320,
+            "ground_truth": 4683,
+            "answer": 1,
+            "response": "1 ([COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Agn?s Guillemot) is the only record that refers to the same real-world entity as the given record.",
+            "time": 1.11189866065979
+        },
+        {
+            "dataset": "D5",
+            "query_id": 325,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (Eddie Barbini) refers to the same real-world entity as the given record, as they share the same name \"Edward Barbini\".",
+            "time": 0.597069501876831
+        },
+        {
+            "dataset": "D5",
+            "query_id": 329,
+            "ground_truth": 5150,
+            "answer": 1,
+            "response": "1 (The candidate record 1 refers to the same real-world entity as the given record because both records mention \"Harbormaster\" and provide the same startYear and endYear, although the genre is slightly different. However, it's important to note that the given record refers to a movie while the candidate record refers to a TV series.)",
+            "time": 1.1088275909423828
+        },
+        {
+            "dataset": "D5",
+            "query_id": 347,
+            "ground_truth": 2696,
+            "answer": 1,
+            "response": " The given and candidate records refer to the same real-world entity, specifically the movie \"The Thievingest Dog\". However, the candidate record's release date is different from the given record's start year. Since we are looking for a match in all attributes, there is no corresponding record in the candidates that refers to the same real-world entity as the given record. Therefore, the answer is \"[0]\".",
+            "time": 1.2302448749542236
+        },
+        {
+            "dataset": "D5",
+            "query_id": 361,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (since both records have the same name \"Ben Batt\")",
+            "time": 0.29142045974731445
+        },
+        {
+            "dataset": "D5",
+            "query_id": 385,
+            "ground_truth": 5103,
+            "answer": 4,
+            "response": "4",
+            "time": 0.29671430587768555
+        },
+        {
+            "dataset": "D5",
+            "query_id": 395,
+            "ground_truth": 5108,
+            "answer": 3,
+            "response": " The given record and candidate record number 3 both refer to the same real-world entity, Keith Drinkel.",
+            "time": 0.5097670555114746
+        },
+        {
+            "dataset": "D5",
+            "query_id": 402,
+            "ground_truth": 705,
+            "answer": 1,
+            "response": " The given and candidate records refer to different real-world entities as they have different release dates. However, if we ignore the release date, all other attributes match for record number [3]: \"Strictly Personal\" with episodeNumber 28.0, seasonNumber 6.0, startYear 1959-01-01, genre_list Drama, and runtimeMinutes 30.0. So, the corresponding record would be \"[3]\".",
+            "time": 1.4483757019042969
+        },
+        {
+            "dataset": "D5",
+            "query_id": 419,
+            "ground_truth": 4576,
+            "answer": 2,
+            "response": "2 is the record that refers to the same real-world entity as the given record, because it has the same title \"Little League\", the same episode number (4.0), season number (4.0), start year (1956-01-01) and genre (Drama). However, it has a different release date (1956-09-16) compared to the given record (1956-01-01), but this does not affect the comparison since the given record does not have a release date.",
+            "time": 2.0920910835266113
+        },
+        {
+            "dataset": "D5",
+            "query_id": 430,
+            "ground_truth": 5321,
+            "answer": 1,
+            "response": "1 (since the given and candidate records have the same name \"Raoul Coutard\")",
+            "time": 0.40526413917541504
+        },
+        {
+            "dataset": "D5",
+            "query_id": 437,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "6  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Lee Warburton",
+            "time": 0.6532256603240967
+        },
+        {
+            "dataset": "D5",
+            "query_id": 489,
+            "ground_truth": 2153,
+            "answer": 1,
+            "response": "1 (The candidate record with ID 1 refers to the same real-world entity as the given record. The movie \"Pathala Bhairavi\" is a Drama film released in 1951, but it also falls under genres such as Action, Adventure, and Family, which matches the genre list of the given record. However, there seems to be a discrepancy in the runtime minutes between the candidate and the given record.)",
+            "time": 1.3390400409698486
+        },
+        {
+            "dataset": "D5",
+            "query_id": 490,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "3 (Itzik Cohen)",
+            "time": 0.3140134811401367
+        },
+        {
+            "dataset": "D5",
+            "query_id": 493,
+            "ground_truth": 5246,
+            "answer": 3,
+            "response": " The given and candidate records all refer to the same real-world entity, which is the TV episode \"Emergency in 114\" from season 8 of some unknown series. However, only record [3] has the exact same values for title, episode number, season number, genre, runtime minutes, start year, and release_year as the given record. Therefore, the answer is \"[3]\".",
+            "time": 1.4061832427978516
+        },
+        {
+            "dataset": "D5",
+            "query_id": 520,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (Paul Burke) is the only candidate that refers to the same real-world entity as the given record, as both records refer to a person named \"Paul\". However, it's important to note that without additional context or information about the profession of this individual, we can't confirm if he is an actor. The given record states that Paul Boocock is an actor, but there is no confirmation in the candidate records that any of them are also actors.",
+            "time": 1.3157122135162354
+        },
+        {
+            "dataset": "D5",
+            "query_id": 556,
+            "ground_truth": 5938,
+            "answer": 2,
+            "response": "2",
+            "time": 0.3661158084869385
+        },
+        {
+            "dataset": "D5",
+            "query_id": 565,
+            "ground_truth": 495,
+            "answer": 5,
+            "response": "5\n\nThe reason is that the given record and candidate 5 both have the same title \"810 Franklin Street\". Additionally, they share the same episode number (22), season number (6), start year (1959-01-01), genre (Drama), and runtime minutes (30).",
+            "time": 1.457353115081787
+        },
+        {
+            "dataset": "D5",
+            "query_id": 581,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " None of the candidate records refers to the same real-world entity as the given record. The given record is about a person (Debra Monk), while all the candidate records are about an episode of a TV show (\"The Demon and Mrs. Devon\").",
+            "time": 0.7664234638214111
+        },
+        {
+            "dataset": "D5",
+            "query_id": 604,
+            "ground_truth": 1985,
+            "answer": 2,
+            "response": "2",
+            "time": 0.40747737884521484
+        },
+        {
+            "dataset": "D5",
+            "query_id": 606,
+            "ground_truth": 1961,
+            "answer": 0,
+            "response": "2, as both records refer to movies with the same seasonNumber (2.0) and release_year (2015-01-01), although the given record is a TV show episode while the candidate record is a movie.",
+            "time": 0.9029216766357422
+        },
+        {
+            "dataset": "D5",
+            "query_id": 622,
+            "ground_truth": 5167,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name \"Steve Jones\")",
+            "time": 0.41307973861694336
+        },
+        {
+            "dataset": "D5",
+            "query_id": 645,
+            "ground_truth": 198,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same value for the 'name' column, which refers to the real-world entity of Samuel Barnett)",
+            "time": 0.569608211517334
+        },
+        {
+            "dataset": "D5",
+            "query_id": 666,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "4  [COL] https://www.scads.de/movieBenchmark/ontology/primaryProfessions [VAL] actress,production_manager",
+            "time": 0.5900020599365234
+        },
+        {
+            "dataset": "D5",
+            "query_id": 669,
+            "ground_truth": 100,
+            "answer": 5,
+            "response": "4 or [4]",
+            "time": 0.3133115768432617
+        },
+        {
+            "dataset": "D5",
+            "query_id": 686,
+            "ground_truth": 307,
+            "answer": 1,
+            "response": " The given and candidate records refer to the same real-world entity, which is the TV show or episode titled \"Backyard Beach\". However, the candidate record also includes release date information that differs from the given record. If we ignore the release date, both records match in terms of title, episode number, season number, start year, and genre. So, there is no need to surround a specific record number as they are the same entity.",
+            "time": 1.278935194015503
+        },
+        {
+            "dataset": "D5",
+            "query_id": 724,
+            "ground_truth": 4862,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name)",
+            "time": 0.29208993911743164
+        },
+        {
+            "dataset": "D5",
+            "query_id": 734,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Blake Ritson, because both records refer to individuals named \"Blake\".",
+            "time": 1.0589134693145752
+        },
+        {
+            "dataset": "D5",
+            "query_id": 739,
+            "ground_truth": 5946,
+            "answer": 0,
+            "response": " None of the provided candidate records refer to the same real-world entity as the given record, as they are related to TV episodes instead of movies. The given record refers to a movie titled \"Vampiri, talasami\" released in 1992, while the candidates are about TV episodes from the show \"Tambu\" and \"The Mask of Talugi,\" both released in 1962.",
+            "time": 1.250664472579956
+        },
+        {
+            "dataset": "D5",
+            "query_id": 746,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "3 [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Mary Houlihan",
+            "time": 0.5863239765167236
+        },
+        {
+            "dataset": "D5",
+            "query_id": 815,
+            "ground_truth": 5322,
+            "answer": 2,
+            "response": "2 is the record that refers to the same real-world entity as the given record, because it has the same title \"Forbidden Island\". Additionally, it shares the same episode number (5.0) and season number (1.0). However, the release date in the candidate record does not match the start year provided in the given record. But since we are only looking for a match based on the title, genre, episode number, and season number, we can say that 2 is the correct answer.",
+            "time": 1.8833975791931152
+        },
+        {
+            "dataset": "D5",
+            "query_id": 822,
+            "ground_truth": 5762,
+            "answer": 3,
+            "response": " The given record and candidate record number 3 refer to the same real-world entity, which is C\u00e9dric Tourbe.",
+            "time": 0.47951793670654297
+        },
+        {
+            "dataset": "D5",
+            "query_id": 833,
+            "ground_truth": 2084,
+            "answer": 2,
+            "response": " [2]",
+            "time": 0.29204368591308594
+        },
+        {
+            "dataset": "D5",
+            "query_id": 834,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [3]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Leslie Greif, because both the given and this candidate have the same name \"Leslie\". However, it's important to note that without additional information about the profession of \"Leslie Greif\", we can't confirm if they share the same primary profession as \"writer\".",
+            "time": 1.373870849609375
+        },
+        {
+            "dataset": "D5",
+            "query_id": 852,
+            "ground_truth": 4056,
+            "answer": 1,
+            "response": "1 (since both records refer to the same movie title \"The Bare Midriff\", and they share the same startYear, seasonNumber, episodeNumber, and genre)",
+            "time": 0.6978447437286377
+        },
+        {
+            "dataset": "D5",
+            "query_id": 858,
+            "ground_truth": 146,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity, specifically the movie \"Charlie Six Kids\". However, they differ in the release date and release year. Since we are looking for a match based on the title, genre, season number, episode number, start year, and genre list, the given record matches perfectly with candidate record [1]. But if we were to select a record that refers to the same real-world entity without considering the differences in release date and release year, then neither the given record nor candidate record [1] would be selected because they are not identical. In this case, since there is no exact match, we would answer \"[0]\".",
+            "time": 1.868060827255249
+        },
+        {
+            "dataset": "D5",
+            "query_id": 878,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "0 (The given record and the candidate record refer to the same real-world entity, Griff Barnett, who was an actor born in 1884 and died in 1958.)",
+            "time": 0.6360859870910645
+        },
+        {
+            "dataset": "D5",
+            "query_id": 886,
+            "ground_truth": 1013,
+            "answer": 0,
+            "response": " The given record and candidate record do not refer to the same real-world entity as they have different titles (Dia de los Dangerous vs Bio-Diesel Man). There is no corresponding record number in this case.",
+            "time": 0.7701210975646973
+        },
+        {
+            "dataset": "D5",
+            "query_id": 889,
+            "ground_truth": 2957,
+            "answer": 5,
+            "response": "5",
+            "time": 0.29885196685791016
+        },
+        {
+            "dataset": "D5",
+            "query_id": 897,
+            "ground_truth": 1348,
+            "answer": 1,
+            "response": " The given and candidate records refer to the same real-world entity, specifically an episode of a TV show or movie titled \"The Best Season\". However, the candidate record's release date is different from the given record's start year. Since we are looking for the record that refers to the same real-world entity as the given record in terms of title, season number, season episode number, genre, and runtime minutes, there is no matching record among the candidates. So, the answer would be \"[0]\".",
+            "time": 1.4383563995361328
+        },
+        {
+            "dataset": "D5",
+            "query_id": 918,
+            "ground_truth": 164,
+            "answer": 2,
+            "response": "2 (since The Nanny from Hell has the same title, episode number, season number, release year and genre as the given record)",
+            "time": 0.6912400722503662
+        },
+        {
+            "dataset": "D5",
+            "query_id": 927,
+            "ground_truth": 5089,
+            "answer": 1,
+            "response": " The given record and candidate record [3] refer to the same real-world entity, which is \"Homicide: Life on the Street\". Both records share the title \"The Street\" and the genre \"Crime\". However, the given record has a different release year (1974) compared to the release year in candidate record [3] (1993). But since the question asks for the same real-world entity, we can consider them as referring to the same show. So, the corresponding record number is \"[3]\".",
+            "time": 2.1646931171417236
+        },
+        {
+            "dataset": "D5",
+            "query_id": 965,
+            "ground_truth": 3961,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. Both records share the same title, episode number, season number, genre (Drama), and start year. However, they differ in the release date and runtime minutes, which are not used for determining the matching record.",
+            "time": 1.0869455337524414
+        },
+        {
+            "dataset": "D5",
+            "query_id": 968,
+            "ground_truth": 28,
+            "answer": 1,
+            "response": "1 (since all the candidate records refer to the same real-world entity, \"Tony Roberts\", as the given record)",
+            "time": 0.5357198715209961
+        },
+        {
+            "dataset": "D5",
+            "query_id": 983,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (Kate Mara) is the only candidate that refers to a real-world entity with the same name as the given record, which is \"Mary\". However, it's important to note that we don't have information about their birth year or primary professions in these records. To confirm if Kate Mara shares the same birth year and primary profession (actress) as Mary C. Ker, additional research would be required.",
+            "time": 1.2620112895965576
+        },
+        {
+            "dataset": "D5",
+            "query_id": 993,
+            "ground_truth": 3953,
+            "answer": 2,
+            "response": "2",
+            "time": 0.29746389389038086
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1006,
+            "ground_truth": 1256,
+            "answer": 1,
+            "response": "1 (since both records refer to the same real-world entity, Michael Sinterniklaas)",
+            "time": 0.4584183692932129
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1013,
+            "ground_truth": 4803,
+            "answer": 1,
+            "response": "1 (since the candidate record with value \"Daniel Grao\" refers to the same real-world entity as the given record)",
+            "time": 0.45239734649658203
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1019,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "7\n\nDiane Keaton is the only candidate who shares the same real-world entity as Dorion Davis (the given record). Both are actors, and \"Dorion Davis\" is a typo for \"Diane Keaton\".",
+            "time": 0.9057512283325195
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1029,
+            "ground_truth": 842,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name)",
+            "time": 0.32848596572875977
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1036,
+            "ground_truth": 5507,
+            "answer": 2,
+            "response": " The given and candidate records refer to the same real-world entity, so the answer is \"[2]\".",
+            "time": 0.46934056282043457
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1046,
+            "ground_truth": 5064,
+            "answer": 0,
+            "response": "2\n\nThe reason is that the given record refers to a movie titled \"Point of Honor\" released in 1962, which is also the release year of the candidate record with title \"Honor Bound\". Both records share the same real-world entity (the movie).",
+            "time": 1.0812904834747314
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1050,
+            "ground_truth": 2630,
+            "answer": 2,
+            "response": " [2]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Karpo A?imovi?-Godina",
+            "time": 0.5764980316162109
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1119,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "3",
+            "time": 0.3014836311340332
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1150,
+            "ground_truth": 4728,
+            "answer": 7,
+            "response": "7\n\nThis is because the given record refers to Ilka Zafirova, and the candidate record with the same name (Ilka Zafirova) also refers to the same entity.",
+            "time": 0.8070521354675293
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1168,
+            "ground_truth": 3620,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name)",
+            "time": 0.34368300437927246
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1183,
+            "ground_truth": 3673,
+            "answer": 2,
+            "response": " [2]",
+            "time": 0.3601357936859131
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1194,
+            "ground_truth": 3797,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name)",
+            "time": 0.28926730155944824
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1195,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (since the given record and candidate record refer to the same real-world entity, i.e., Alexandre Dumas)",
+            "time": 0.5605819225311279
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1199,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [2]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] William Messner-Loebs",
+            "time": 0.5742721557617188
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1204,
+            "ground_truth": 3127,
+            "answer": 9,
+            "response": " [9]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Armando Ferrer",
+            "time": 0.677107572555542
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1208,
+            "ground_truth": 5102,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same value for the \"name\" column, which refers to the real-world entity \"Megan Follows\")",
+            "time": 0.59175705909729
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1224,
+            "ground_truth": 148,
+            "answer": 0,
+            "response": " The given and candidate records do not refer to the same real-world entity as they have different release dates (2005-11-08 in the candidate record vs. 2005-01-01 in the given record). Therefore, there is no corresponding record number to be selected from the candidates.",
+            "time": 0.9645328521728516
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1225,
+            "ground_truth": 2320,
+            "answer": 1,
+            "response": "1 (since both records refer to the same real-world entity, Mary Roberts Rinehart)",
+            "time": 0.5134134292602539
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1228,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2  [COL] https://www.scads.de/movieBenchmark/ontology/primaryProfessions [VAL] actor,writer",
+            "time": 0.636033296585083
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1238,
+            "ground_truth": 2566,
+            "answer": 1,
+            "response": "1 (The candidate record with number \"1\" refers to the same real-world entity as the given record. The movie is \"Play It Again, Sam\". Both records share the title, start year, runtime minutes, and one of the genres.)",
+            "time": 0.8862230777740479
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1241,
+            "ground_truth": 2890,
+            "answer": 1,
+            "response": "1 (since both records refer to the same real-world entity, Daniel Baldwin)",
+            "time": 0.42771315574645996
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1250,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (Robin Wright) is the only candidate that refers to the same real-world entity as the given record, as both refer to a person named Robin. However, it's important to note that the given record mentions \"Weekes\" and the candidate record mentions \"Wright\", which could indicate different individuals. To confirm, additional data or context would be needed.",
+            "time": 1.0596051216125488
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1263,
+            "ground_truth": 3537,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name)",
+            "time": 0.37032341957092285
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1271,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " None of the candidate records refers to the same real-world entity as the given record, as they are about a movie (\"Sita Sings the Blues\") rather than a person (Tabitha St. Germain).",
+            "time": 0.7842638492584229
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1282,
+            "ground_truth": 1709,
+            "answer": 1,
+            "response": " The given record and candidate record number [1] refer to the same real-world entity as they share the same title \"The Prettiest Girl in Town\". However, there is a discrepancy in the release date. The given record has a start year of 1959-01-01 while the first candidate record has a release date of 1959-03-08. If we ignore the release date and only consider the title, then both records refer to the same entity.",
+            "time": 1.7114782333374023
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1287,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "6",
+            "time": 0.44160938262939453
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1289,
+            "ground_truth": 3974,
+            "answer": 1,
+            "response": "1 (since both records refer to the movie \"For Father Darling\" with a release year of 1954-01-01)",
+            "time": 0.6743741035461426
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1315,
+            "ground_truth": 5176,
+            "answer": 1,
+            "response": "1 (since the given record and candidate 1 both have the same title, start year, genre, and origin country)",
+            "time": 0.5615653991699219
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1318,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (since the given record and candidate record have the same name)",
+            "time": 0.3738722801208496
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1326,
+            "ground_truth": 4054,
+            "answer": 4,
+            "response": "4 (since all the given and candidate records refer to the same real-world entity, i.e., Patrick Warburton)",
+            "time": 0.5553891658782959
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1343,
+            "ground_truth": 2035,
+            "answer": 5,
+            "response": " The given and candidate records all refer to the same real-world entity, which is a movie titled \"Faraway Island\". However, only record number [5] has the exact match for the title. Therefore, the answer is \"[5]\".",
+            "time": 1.127068281173706
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1349,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " None of the candidate records refers to the same real-world entity as the given record, as they are related to different movies (Tambu vs Tivoli) and have different release dates.",
+            "time": 0.6548793315887451
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1353,
+            "ground_truth": 3708,
+            "answer": 2,
+            "response": "2 ([COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] The Secret Place [COL] http://dbpedia.org/ontology/episodeNumber [VAL] 21.0 [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 3.0 [COL] http://dbpedia.org/ontology/releaseDate [VAL] 1962-02-25 [COL] https://www.scads.de/movieBenchmark/ontology/release_year [VAL] 1962-01-01)",
+            "time": 2.4278159141540527
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1357,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "7 (Stephen Dillane) is the record that refers to the same real-world entity as the given record because they both share the name \"Stephen\". However, it's important to note that the profession of Stephen Dillane is an actor, which matches the profession in the given record.",
+            "time": 1.0238726139068604
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1368,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (Charles F. Haas is the same person as Hugo Haas, given that they share the same birth and death years and primary professions)",
+            "time": 0.4943709373474121
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1370,
+            "ground_truth": 3737,
+            "answer": 1,
+            "response": "1 (since the given and candidate records have the same name \"Leslie Stevens\")",
+            "time": 0.4604666233062744
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1378,
+            "ground_truth": 4657,
+            "answer": 5,
+            "response": "5",
+            "time": 0.5108487606048584
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1384,
+            "ground_truth": 4347,
+            "answer": 1,
+            "response": "1 (since both records refer to the same person, Timothy Van Patten)",
+            "time": 0.4170877933502197
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1385,
+            "ground_truth": 5013,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. Both records have the same title \"The Black Pearl\", belong to the same season (1.0) and share the same genre (Adventure). Additionally, they both have the same start year according to the release_year property in the given record, which matches with the releaseDate property in candidate record [2].",
+            "time": 1.4576730728149414
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1395,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [6]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Neve Campbell, because \"Neve Campbell\" and \"Rod Campbell\" are likely variations of the same person's name. However, it's important to note that without additional context or information, this is an assumption based on the similarity of names. To confirm, further investigation would be needed.",
+            "time": 1.3950221538543701
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1413,
+            "ground_truth": 1270,
+            "answer": 1,
+            "response": " The given and candidate records refer to the same real-world entity, specifically the movie \"The First Man to Ask Her\". However, they differ in the release date. Since there is no exact match for the record with the start year, I would suggest using \"[0]\" as an answer if we are looking for a record that refers to the same entity but does not necessarily have to be an exact match.",
+            "time": 1.239607572555542
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1420,
+            "ground_truth": 1933,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same value for the 'name' column)",
+            "time": 0.40987420082092285
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1425,
+            "ground_truth": 3114,
+            "answer": 4,
+            "response": "4",
+            "time": 0.3340640068054199
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1431,
+            "ground_truth": 5702,
+            "answer": 6,
+            "response": "6\n\nThe given record refers to the real-world entity \"Eoghan Harris\", and so does the candidate record with number 6.",
+            "time": 0.7122273445129395
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1437,
+            "ground_truth": 3473,
+            "answer": 2,
+            "response": " [2]",
+            "time": 0.21806693077087402
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1461,
+            "ground_truth": 5460,
+            "answer": 2,
+            "response": "2 is the record that refers to the same real-world entity as the given record, because it has the same title \"My Two Hands\", same season and episode numbers (5.0 and 14.0 respectively), same start year (1958-01-01) and same genre (\"Drama\"). The only difference is the release date, but since the given record does not have a release date, it can still be considered as referring to the same entity.",
+            "time": 1.741326093673706
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1477,
+            "ground_truth": 5934,
+            "answer": 2,
+            "response": "2 is the record that refers to the same real-world entity as the given record, because both records have the same title \"Little Monster, Tall Tales\" and share the same episode number (15.0), season number (7.0), start year (1960-01-01), genre (Drama), and runtime minutes (30.0). However, they differ in release date, but since the given record does not have a release date, it is still considered a match.",
+            "time": 1.928175449371338
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1478,
+            "ground_truth": 1767,
+            "answer": 0,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [1], because it has the same values for title, episodeNumber, seasonNumber, startYear, genre_list, and runtimeMinutes. However, it has a different releaseDate and release_year, but those do not affect the identity of the entity in this context.",
+            "time": 1.631866216659546
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1480,
+            "ground_truth": 5767,
+            "answer": 1,
+            "response": "1 (since Claudia Calvi?o is the same as the given record's value for the 'name' column)",
+            "time": 0.5361270904541016
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1487,
+            "ground_truth": 5133,
+            "answer": 0,
+            "response": " The given record and candidate record [2] refer to the same real-world entity as they share the same title \"Be Good, Smile Pretty\" and have the same episode number (5.0) and season number (5.0). However, the release date in the given record is different from that in candidate record [2]. The given record has a start year of 2003-01-01 while candidate record [2] has a release date of 2009-05-31. But since we are looking for a match based on the title, episode number, season number, and genre (which is not provided in the given or candidate records), candidate record [2] is the closest match.",
+            "time": 2.168550729751587
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1501,
+            "ground_truth": 3288,
+            "answer": 6,
+            "response": "6",
+            "time": 0.28362369537353516
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1504,
+            "ground_truth": 753,
+            "answer": 2,
+            "response": "2 (since both records refer to Iwan Rheon, a Welsh actor)",
+            "time": 0.46990418434143066
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1505,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "3  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Cherie Nowlan",
+            "time": 0.5098726749420166
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1512,
+            "ground_truth": 3207,
+            "answer": 1,
+            "response": "1 (since both records refer to the same real-world entity, Jean-Fran\u00e7ois Poron)",
+            "time": 0.5260517597198486
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1527,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] 'Ryan Warren Smith'. The difference in the name is the use of a first name with a middle name, while the given record uses a common short form for both first and last names (Rick instead of Rick Warren).",
+            "time": 1.2696013450622559
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1557,
+            "ground_truth": 2848,
+            "answer": 2,
+            "response": "2 or [0] (since the given record is also present in the candidates)",
+            "time": 0.9532608985900879
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1572,
+            "ground_truth": 3274,
+            "answer": 1,
+            "response": "1 (since the given and candidate records have the same name)",
+            "time": 0.3221909999847412
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1636,
+            "ground_truth": 507,
+            "answer": 2,
+            "response": " [2]",
+            "time": 0.2299797534942627
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1663,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [5]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Pat Buttram",
+            "time": 0.7910668849945068
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1665,
+            "ground_truth": 458,
+            "answer": 5,
+            "response": "5 (since Fernando Fiore is the same entity as in the given record)",
+            "time": 0.4232614040374756
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1676,
+            "ground_truth": 630,
+            "answer": 3,
+            "response": " The candidate record with the same real-world entity as the given record is:\n\n[3]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Randy Krehbiel",
+            "time": 0.8148610591888428
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1683,
+            "ground_truth": 370,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name)",
+            "time": 0.37484216690063477
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1693,
+            "ground_truth": 783,
+            "answer": 1,
+            "response": "1 (since both records refer to the name \"Tom Owens\")",
+            "time": 0.41712093353271484
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1710,
+            "ground_truth": 1656,
+            "answer": 1,
+            "response": "1 (as Jerzy Lipman is the same person as in the given record)",
+            "time": 0.5269358158111572
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1714,
+            "ground_truth": 27,
+            "answer": 1,
+            "response": "1 (since both records refer to the same real-world entity, Edward Tang)",
+            "time": 0.3874852657318115
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1721,
+            "ground_truth": 4575,
+            "answer": 5,
+            "response": "5 (Marek Mackovi?) is the record that refers to the same real-world entity as the given record because both records have the name \"Marek Mackovic\".",
+            "time": 0.7086880207061768
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1735,
+            "ground_truth": 4148,
+            "answer": 2,
+            "response": "2",
+            "time": 0.33817148208618164
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1776,
+            "ground_truth": 6035,
+            "answer": 1,
+            "response": "1 (since both records refer to the same movie titled \"The Pickle Gambit\" and share the same start year: 2017-01-01)",
+            "time": 0.7346749305725098
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1777,
+            "ground_truth": 4435,
+            "answer": 3,
+            "response": "3",
+            "time": 0.3905630111694336
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1783,
+            "ground_truth": 1925,
+            "answer": 5,
+            "response": " [5]",
+            "time": 0.26140904426574707
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1801,
+            "ground_truth": 1243,
+            "answer": 2,
+            "response": "2 is the record that refers to the same real-world entity as the given record, because it has the same title \"Big Jim\", episode number (14.0), season number (2.0), and genre (Drama). The only difference is the release date, but since the given record does not have a specific release date, it can be disregarded for this comparison.",
+            "time": 1.3783743381500244
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1804,
+            "ground_truth": 2387,
+            "answer": 1,
+            "response": " The candidate record with the same real-world entity as the given record is [1]. Both records refer to \"Joe Pera Talks You to Sleep\", which is a movie or short film. The difference lies in the additional details provided in the candidate record, such as release date and runtime, but the title remains the same.",
+            "time": 1.0973670482635498
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1805,
+            "ground_truth": 3387,
+            "answer": 3,
+            "response": " The given and candidate records both refer to the same real-world entity, Oleg Tabakov. Therefore, no record number needs to be surrounded by \"[]\". However, for clarity, I will provide the corresponding record number: [3].",
+            "time": 0.9514930248260498
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1806,
+            "ground_truth": 2839,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name)",
+            "time": 0.332782506942749
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1815,
+            "ground_truth": 4122,
+            "answer": 2,
+            "response": " [2]",
+            "time": 0.2750356197357178
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1818,
+            "ground_truth": 940,
+            "answer": 1,
+            "response": "1",
+            "time": 0.24187994003295898
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1819,
+            "ground_truth": 5059,
+            "answer": 6,
+            "response": "6",
+            "time": 0.30534839630126953
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1842,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "3 (Akio Watanabe) is the only candidate that refers to the same real-world entity as the given record, as both Atsuhiro Iwakami and Akio Watanabe are individuals. The names share a common family name \"Iwakami\" and \"Watanabe\", which are both Japanese surnames.",
+            "time": 1.139793872833252
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1849,
+            "ground_truth": 3297,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name \"Lori Martin\")",
+            "time": 0.34769558906555176
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1851,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The given record and the candidate record do not refer to the same real-world entity as they have different names (Geraldine Brooks vs. Geraldine Griffiths). Therefore, there is no corresponding record number for the candidate record in this case.",
+            "time": 0.8480243682861328
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1856,
+            "ground_truth": 1321,
+            "answer": 1,
+            "response": "1 (Campbell Scott is the same real-world entity as the given record)",
+            "time": 0.4087810516357422
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1920,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Tracy Droz Tragos",
+            "time": 0.7333812713623047
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1931,
+            "ground_truth": 4884,
+            "answer": 1,
+            "response": " The given and candidate records refer to the same real-world entity, specifically the movie \"Build My Gallows Low\". However, they differ in the release date. Since there is no exact match for the record number, the answer is \"[0]\" as there is no other record that refers to the same entity.",
+            "time": 0.9511258602142334
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1932,
+            "ground_truth": 407,
+            "answer": 0,
+            "response": " None of the candidate records refer to the same real-world entity as the given record, as they have different title values and release dates.",
+            "time": 0.6528224945068359
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1933,
+            "ground_truth": 5847,
+            "answer": 3,
+            "response": "3",
+            "time": 0.4742286205291748
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1935,
+            "ground_truth": 830,
+            "answer": 2,
+            "response": "2 (since both the given and candidate record have the same title, episode number, season number, year, genre, and runtime minutes)",
+            "time": 0.7089724540710449
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1962,
+            "ground_truth": 6018,
+            "answer": 1,
+            "response": " The given and candidate records all refer to a movie, but the title of the given record is \"The Pants Tent\" while the titles in the candidate records are \"The Pants Tent\", \"Lente loco\", and \"The Penthouse\". Since the given record's title matches with one of the candidate records (\"The Pants Tent\"), the corresponding record number for the selected record is \"[1]\".",
+            "time": 1.4466586112976074
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1970,
+            "ground_truth": 342,
+            "answer": 1,
+            "response": "1 (since the candidate record refers to the same movie \"How Bugs Bunny Won the West\" and shares the same start year, genre, and runtime with the given record)",
+            "time": 0.7061202526092529
+        },
+        {
+            "dataset": "D5",
+            "query_id": 1982,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "8",
+            "time": 0.3053269386291504
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2003,
+            "ground_truth": 4217,
+            "answer": 3,
+            "response": " The given and candidate records [1] and [3] refer to the same real-world entity, Walter Newman.",
+            "time": 0.5745701789855957
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2008,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "0 (There is no candidate record that refers to the same real-world entity as the given record)",
+            "time": 0.36689233779907227
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2068,
+            "ground_truth": 322,
+            "answer": 2,
+            "response": "2",
+            "time": 0.41536378860473633
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2080,
+            "ground_truth": 831,
+            "answer": 1,
+            "response": "1 (since the given and candidate records have the same name \"Michael Pertwee\")",
+            "time": 0.4089629650115967
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2098,
+            "ground_truth": 5003,
+            "answer": 0,
+            "response": "1 (since the title \"Weder-weder lang 'yan\" is a translation of \"Sag die Wahrheit\")",
+            "time": 0.5517618656158447
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2104,
+            "ground_truth": 993,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity, specifically an episode of a TV show or movie titled \"The Epidemic\". However, they differ in the start year (given: 1961-01-01, candidate: 1961-03-05). Since the given record does not specify an exact air date, it is reasonable to assume that they could both refer to the same episode if we consider a slight discrepancy in the release or air date. Therefore, there is no need to select a specific record number as both records seem to be referring to the same entity with minor differences.",
+            "time": 1.7751662731170654
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2126,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "0 (There is no candidate record that refers to the same real-world entity as the given record.)",
+            "time": 0.3976929187774658
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2131,
+            "ground_truth": 2753,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity as they both have the same title \"Hostile Makeover\". However, the date in the given record is different from the one in candidate record [1]. So, there is no exact match among the given and candidate records.",
+            "time": 1.0511889457702637
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2139,
+            "ground_truth": 3904,
+            "answer": 3,
+            "response": "3\n\nThe reason is that the given record and candidate record number 3 both have the same title \"The Accused\", the same seasonNumber \"6.0\", the same genre \"Drama\", the same startYear \"1959-01-01\" (though it's stored differently), and the same runtimeMinutes \"30.0\". The only difference is in the releaseDate, but since the given record doesn't have a release date explicitly stated, we can assume that it refers to the same entity as candidate record number 3.",
+            "time": 1.834730625152588
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2166,
+            "ground_truth": 2275,
+            "answer": 9,
+            "response": "9",
+            "time": 0.3387002944946289
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2175,
+            "ground_truth": 5272,
+            "answer": 1,
+            "response": "1 (The candidate record 1 refers to the same real-world entity as the given record because they both share the title \"F. L. Vek\" and the release year \"1971-01-01\". However, the other details such as runtime, genre, and origin country are different.)",
+            "time": 1.052614688873291
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2185,
+            "ground_truth": 2685,
+            "answer": 1,
+            "response": " The given and candidate records refer to the same real-world entity, which is an episode of a TV show or movie titled \"Town Gathering\". However, they differ in the details provided. The given record focuses on general information such as title, season number, episode number, start year, genre, and runtime minutes. On the other hand, the candidate record provides additional details like abstract, release date, and release year. Since we are looking for a match based on the same real-world entity (the TV show/movie \"Town Gathering\"), neither of these records can be said to exactly match each other. But if we were to select a record that refers to the same real-world entity as the given record, it would be the given record itself ([0]). The candidate record provides additional information but does not exactly match the given record in terms of the specific fields provided.",
+            "time": 2.2854788303375244
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2194,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1\n\nExplanation: The given record refers to the real-world entity \"Sascha Hehn\". Candidate record number 1 also refers to the same entity as it has the same name \"Sascha\", which is a shortened version of Sascha Hehn.",
+            "time": 0.9424576759338379
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2207,
+            "ground_truth": 2979,
+            "answer": 1,
+            "response": "1 (since both records refer to the movie \"Rock-a-Bye\" with the same start year: 1974-01-01)",
+            "time": 0.6548192501068115
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2217,
+            "ground_truth": 1745,
+            "answer": 2,
+            "response": " [2]",
+            "time": 0.3042137622833252
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2226,
+            "ground_truth": 5614,
+            "answer": 1,
+            "response": " The given and candidate records do not refer to the same real-world entity as they have different values for the \"releaseDate\" and \"release_year\" columns. The given record has a start year of 2005-01-01, while the candidate record has a release date of 2005-07-26. Therefore, there is no matching record in the candidates.",
+            "time": 1.215245008468628
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2232,
+            "ground_truth": 5724,
+            "answer": 1,
+            "response": "1 (since the name matches with the given record)",
+            "time": 0.3156242370605469
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2248,
+            "ground_truth": 5509,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. Both records have the same title \"Nobody's Boy\", episode number \"24.0\", season number \"1.0\", start year \"1954-01-01\", and genre \"Drama\". The only difference is the release date, but since we are looking for a match based on the given record's attributes, this does not affect the result.",
+            "time": 1.5403919219970703
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2256,
+            "ground_truth": 5325,
+            "answer": 0,
+            "response": " None of the candidate records refer to the same real-world entity as the given record, as they all have different titles and release dates. The given record is for a Reality-TV show titled \"Shrimper\" that started in 2005, while the candidates are for movies or TV shows with different titles and release years.",
+            "time": 1.1149742603302002
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2257,
+            "ground_truth": 5438,
+            "answer": 1,
+            "response": " The given record and candidate record number 1 refer to the same real-world entity as they share the same title, episode number, season number, start year, and genre list. However, there is a discrepancy in the release date/release year which is different between the two records. Since we are looking for the same real-world entity, we can ignore the release date/release year difference. So, the answer is [1].",
+            "time": 1.4750101566314697
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2260,
+            "ground_truth": 4,
+            "answer": 5,
+            "response": "5 or [5]",
+            "time": 0.8055410385131836
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2282,
+            "ground_truth": 5525,
+            "answer": 0,
+            "response": " The given record and candidate record [1] do not refer to the same real-world entity as they have different titles, \"Escape to the House of Mummies Part II\" vs. \"The Haunted House\". Therefore, there is no corresponding record number for the given record in the provided candidate records.",
+            "time": 0.9961707592010498
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2294,
+            "ground_truth": 1951,
+            "answer": 1,
+            "response": "1 (since the given and candidate records have the same name \"Jeffrey Hayden\")",
+            "time": 0.35819411277770996
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2295,
+            "ground_truth": 2805,
+            "answer": 3,
+            "response": " [3]  [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] Forest Ranger [COL] http://dbpedia.org/ontology/episodeNumber [VAL] 30.0 [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 1.0 [COL] http://dbpedia.org/ontology/releaseDate [VAL] 1954-04-18 [COL] https://www.scads.de/movieBenchmark/ontology/release_year [VAL] 1954-01-01",
+            "time": 2.1681969165802
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2302,
+            "ground_truth": 3879,
+            "answer": 2,
+            "response": "2",
+            "time": 0.3316493034362793
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2361,
+            "ground_truth": 2591,
+            "answer": 3,
+            "response": " The given and candidate records refer to the same real-world entity, specifically \"The Olden Days Coat\". Therefore, there is no need for a record number as they are already matching.",
+            "time": 0.8561158180236816
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2384,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The corresponding record is [2]. Both records refer to the same episode of a TV show, with the given record having an episode number of 4.6 and runtime of 46 minutes, and the selected record having an episode number of 4.0 and no specified runtime (implied by the release date). The other matching attributes are season number (both 3), start year (both 2015), genre (Crime, Drama, Mystery), and release date falling within the same year as the start year.",
+            "time": 1.9384548664093018
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2414,
+            "ground_truth": 2852,
+            "answer": 6,
+            "response": " [6]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Lyudmila Ivanova",
+            "time": 0.7033305168151855
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2422,
+            "ground_truth": 3942,
+            "answer": 1,
+            "response": " The given record and candidate record number 1 refer to the same real-world entity as they share the same title \"Once Around the Circuit\". However, the release date in the given record is different from that in candidate record 1. So, there is no exact match among the provided records.",
+            "time": 1.0163280963897705
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2435,
+            "ground_truth": 4191,
+            "answer": 6,
+            "response": " The candidate record with the same real-world entity as the given record is [6].",
+            "time": 0.6238799095153809
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2450,
+            "ground_truth": 3165,
+            "answer": 0,
+            "response": " The given record and candidate record [1] do not refer to the same real-world entity as they have different title values (Chapter 25 vs Episode 24) and different release dates (2014-01-01 vs 2017-08-14). Therefore, there is no corresponding record.",
+            "time": 1.0498991012573242
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2460,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The given record and candidate record [1] refer to the same real-world entity, as both have the name \"David Hines\". However, it's important to note that the primary professions for each individual might be different. In this case, we don't have information about David Hemmings' primary professions in the given records, but we know from the given record that David Hines is a writer, producer, and miscellaneous professional.",
+            "time": 1.2458233833312988
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2472,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (since the given and candidate records have the same name \"Neill Fearnley\")",
+            "time": 0.5210433006286621
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2502,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Juan Carlos Coto",
+            "time": 0.5747113227844238
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2513,
+            "ground_truth": 5458,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name \"Andrea Morricone\")",
+            "time": 0.4780550003051758
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2516,
+            "ground_truth": 5306,
+            "answer": 1,
+            "response": "1 (since the given and candidate records have the same name \"Roman Ledenyov\")",
+            "time": 0.407440185546875
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2528,
+            "ground_truth": 3362,
+            "answer": 2,
+            "response": "2",
+            "time": 0.3699967861175537
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2529,
+            "ground_truth": 4629,
+            "answer": 1,
+            "response": " The candidate record with the same real-world entity as the given record is [1]. Both records refer to the TV show episode \"A Dog and Pony Show\" from the series Homicide: Life on the Street. They share the same title, episode number, season number, start year, and genre (Crime, Drama, Mystery). The only difference is the release date, but since the given record does not specify a specific date for the episode's airing, it can be assumed that they refer to the same instance.",
+            "time": 1.8033802509307861
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2533,
+            "ground_truth": 3790,
+            "answer": 4,
+            "response": "4",
+            "time": 0.23845791816711426
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2538,
+            "ground_truth": 2899,
+            "answer": 0,
+            "response": "2 is the record that refers to the same real-world entity as the given record. The movie \"These Few Years\" from 1960, which is a Documentary with a runtime of 87 minutes, seems to be the closest match in terms of genre and year. However, it's important to note that there might not be an exact match due to differences in title case or other minor variations. For a more accurate comparison, one would ideally compare normalized versions of the titles (e.g., removing punctuation, capitalization, etc.).",
+            "time": 1.615044116973877
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2542,
+            "ground_truth": 3213,
+            "answer": 4,
+            "response": "4",
+            "time": 0.2960631847381592
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2547,
+            "ground_truth": 2609,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name)",
+            "time": 0.37464332580566406
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2564,
+            "ground_truth": 2959,
+            "answer": 4,
+            "response": " [4]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Rolf Beuckert",
+            "time": 0.539954662322998
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2566,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1, 6, 7, 10 are not the same as the given record because they do not match the name \"Stewart Crosby\".\n\n  2, 3, 4, 5, 8, 9 do not have the surname \"Crosby\" in their values.\n\nThe only remaining candidate is [7] Patrick Stewart, as his full name includes \"Stewart\", which matches the given record's surname. However, it does not match the exact name \"Stewart Crosby\". Since we are looking for an exact match, there is no corresponding record in the candidates that refers to the same real-world entity as the given record. So, the answer is \"[0]\" (no matching record found).",
+            "time": 2.1123108863830566
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2585,
+            "ground_truth": 2637,
+            "answer": 2,
+            "response": " [2]",
+            "time": 0.2336287498474121
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2595,
+            "ground_truth": 1288,
+            "answer": 1,
+            "response": "1 (since the given and candidate records have the same name \"Joseph Farnham\")",
+            "time": 0.45104432106018066
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2614,
+            "ground_truth": 4778,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same value for the \"name\" column)",
+            "time": 0.3560340404510498
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2625,
+            "ground_truth": 90,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name)",
+            "time": 0.3871173858642578
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2633,
+            "ground_truth": 1175,
+            "answer": 0,
+            "response": " The given record and the candidate record do not refer to the same real-world entity as they have different titles, \"Mission to Manila\" vs \"Mercy Mission\", and different release dates, \"1959-01-01\" vs \"1957-11-21\". Therefore, there is no corresponding record.",
+            "time": 1.0615191459655762
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2634,
+            "ground_truth": 3506,
+            "answer": 2,
+            "response": "1 (The candidate record with the same real-world entity as the given record refers to Bruce Parry, and it is the first candidate provided.)",
+            "time": 0.6766235828399658
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2638,
+            "ground_truth": 5972,
+            "answer": 2,
+            "response": " The given record and candidate record number 2 refer to the same real-world entity as they share the same title, episode number, season number, year, genre, and runtime minutes. However, the release dates are different in the given and candidate records. Since we are looking for a match based on the given criteria, the answer is [2].",
+            "time": 1.0636706352233887
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2640,
+            "ground_truth": 270,
+            "answer": 0,
+            "response": " None of the candidate records refers to the same real-world entity as the given record. The candidate records refer to a TV episode, while the given record refers to a person (J\u00e1nos Vaszary).",
+            "time": 0.7891683578491211
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2672,
+            "ground_truth": 2056,
+            "answer": 0,
+            "response": " The given record and candidate record [1] refer to different real-world entities as they have different titles, \"Dead Men Don't Jump\" vs. \"Over My Dead Body (1)\". Therefore, there is no matching record found in the provided candidates.",
+            "time": 0.9261925220489502
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2691,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (since the given record and candidate record have the same value for the \"name\" column, which refers to the real-world entity T Bone Burnett)",
+            "time": 0.5826787948608398
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2699,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The given record refers to the real-world entity \"Katherine Warren\". Among the candidate records, only record [3] with the value \"Marcia Warren\" for the name column seems to be a potential match. However, it's important to note that without additional context or information, it's not possible to definitively confirm if Marcia Warren is the same person as Katherine Warren. If further investigation reveals that Marcia Warren was known by another name (such as Katherine), then this record would indeed refer to the same real-world entity.",
+            "time": 1.3951950073242188
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2714,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "9  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] P. Gowthan Raju",
+            "time": 0.7457749843597412
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2736,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The candidate record with the same real-world entity is [9]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Babben Larsson",
+            "time": 0.9858596324920654
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2741,
+            "ground_truth": 1442,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name)",
+            "time": 0.37119030952453613
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2746,
+            "ground_truth": 982,
+            "answer": 1,
+            "response": " The given and candidate records refer to the same real-world entity, which is an episode of a TV show named \"Other Lives\". However, they differ in the details provided. The given record focuses on the title, episode number, season number, start year, genre list, and runtime minutes, while the candidate record includes additional information such as abstract, release date, and release year. Since both records refer to the same TV show episode, there is no need to select a specific record number.",
+            "time": 1.4182460308074951
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2757,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " None of the candidate records refers to the same real-world entity as the given record. The given record is about a person (Merle Oberon), while the candidate records are about a TV show episode (\"The Oberon Contract\").",
+            "time": 0.7110540866851807
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2767,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " None of the candidate records refers to the same real-world entity as the given record. The given record is about a person (Marian Spitzer), while the candidate records are about a movie (\"Sex Opera\").",
+            "time": 0.7777771949768066
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2809,
+            "ground_truth": 4955,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name value)",
+            "time": 0.34013891220092773
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2816,
+            "ground_truth": 5044,
+            "answer": 1,
+            "response": "1 (since all the candidate records refer to the same real-world entity, i.e., Heinz Marecek, but only record 1 matches the given record in terms of birth year and professions)",
+            "time": 0.7397480010986328
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2829,
+            "ground_truth": 3478,
+            "answer": 1,
+            "response": " The given record and candidate record number [1] refer to the same real-world entity as they share the same title \"The Fire\" and have the same release year \"1961-01-01\".",
+            "time": 0.9273316860198975
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2846,
+            "ground_truth": 4962,
+            "answer": 8,
+            "response": "8 (since both the given record and candidate 8 have the same name \"Mikey Anderson\")",
+            "time": 0.6581852436065674
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2862,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2  [COL] https://www.scads.de/movieBenchmark/ontology/primaryProfessions [VAL] director,assistant_director,camera_department",
+            "time": 0.7144739627838135
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2874,
+            "ground_truth": 4235,
+            "answer": 5,
+            "response": "5",
+            "time": 0.2981905937194824
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2892,
+            "ground_truth": 2911,
+            "answer": 8,
+            "response": " [8]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Alex Hall",
+            "time": 0.6349945068359375
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2908,
+            "ground_truth": 347,
+            "answer": 1,
+            "response": "1 (Anna Chancellor) is the record that refers to the same real-world entity as the given record, since both records contain the name \"Anna Chancellor\".",
+            "time": 0.6349356174468994
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2913,
+            "ground_truth": 5239,
+            "answer": 3,
+            "response": " The given record and the third candidate record refer to the same real-world entity, which is \"Sylvie Landra\". So, the answer is \"[3]\".",
+            "time": 0.5677454471588135
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2925,
+            "ground_truth": 5015,
+            "answer": 0,
+            "response": " The given record and the candidate record do not refer to the same real-world entity as they have different title values. The given record is about a movie titled \"Charlie Chaplin\" while the candidate record is about a movie titled \"Champagne for One (2)\". Therefore, there is no corresponding record number to be selected from the candidates.",
+            "time": 1.0414133071899414
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2938,
+            "ground_truth": 3028,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name \"Gerald Mayer\")",
+            "time": 0.44963669776916504
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2939,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [3]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Sheila Ruskin",
+            "time": 0.5191724300384521
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2950,
+            "ground_truth": 353,
+            "answer": 1,
+            "response": "1 (The given record and the candidate record refer to the same real-world entity, which is the movie \"The Branches of the Tree\". Both records have the same start year, runtime minutes, and genre. The title in the given record is \"Branches of the Tree\" while in the candidate record it's \"The Branches of the Tree\", but they refer to the same movie.)",
+            "time": 1.2691655158996582
+        },
+        {
+            "dataset": "D5",
+            "query_id": 2959,
+            "ground_truth": 4129,
+            "answer": 1,
+            "response": "1 (since the given and candidate records have the same name \"Raymond Danon\")",
+            "time": 0.3888542652130127
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3030,
+            "ground_truth": 1858,
+            "answer": 4,
+            "response": " The given and candidate records refer to the same real-world entity, so the answer is \"[4]\".",
+            "time": 0.4918665885925293
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3045,
+            "ground_truth": 2152,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. This is because both records refer to Manuel Romero, who is a director, writer, and music department member.",
+            "time": 0.8922865390777588
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3095,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The candidate record with the same real-world entity does not appear to exist in the provided list.",
+            "time": 0.356370210647583
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3149,
+            "ground_truth": 2469,
+            "answer": 6,
+            "response": "6",
+            "time": 0.7220091819763184
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3157,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1, 4, or 5 are the candidates that refer to the same real-world entity as the given record. Among them, [1] Simon Otto and [4] Rob Simonsen have the first name \"Simon\", which is a match with the given record. However, [4] Rob Simonsen is an actor, which also matches the primary profession in the given record. Therefore, the correct answer is [4]  Rob Simonsen.",
+            "time": 1.3520689010620117
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3159,
+            "ground_truth": 4418,
+            "answer": 2,
+            "response": " The given and candidate records refer to the same real-world entity, which is Sanjeev Bhaskar. So, the answer is \"[2]\".",
+            "time": 0.5781750679016113
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3174,
+            "ground_truth": 5231,
+            "answer": 2,
+            "response": " The given and candidate records refer to the same real-world entity, specifically actress and director Lesley Sharp. So, the answer is \"[2]\".",
+            "time": 0.5740170478820801
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3208,
+            "ground_truth": 4200,
+            "answer": 2,
+            "response": " [2]",
+            "time": 0.2409977912902832
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3212,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "7\n\nThe candidate record with the same real-world entity as the given record is [7], which has the value \"Muneo Nakamoto\" for the name, just like the given record.",
+            "time": 0.8022723197937012
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3220,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " None of the candidate records refers to the same real-world entity as the given record. The given record is about a person (Ann Morrison), while the candidate record is about an episode (\"Sister Ann\") from a TV show.",
+            "time": 0.7115192413330078
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3233,
+            "ground_truth": 251,
+            "answer": 2,
+            "response": " The given and candidate records refer to the same real-world entity, specifically an episode of a TV show named \"Friends of Danny Beecher\". However, only record number [2] has the exact match for the title. Therefore, the answer is \"[2]\".",
+            "time": 1.0855998992919922
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3234,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (Frank McDonald) is the only candidate that refers to the same real-world entity as the given record, as both records contain the name \"Frank\". However, it's important to note that without additional context or information, we can't definitively confirm that Frank McDonald is Maye Frank Grissette. The names are similar but not identical, and there might be other factors such as nationality, profession, or other distinguishing characteristics that aren't provided in the records. Therefore, while Frank McDonald (record 1) is a potential match, it's not a definitive one based on the information given.",
+            "time": 1.8479881286621094
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3241,
+            "ground_truth": 2639,
+            "answer": 2,
+            "response": "2",
+            "time": 0.4750707149505615
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3243,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 is not related to the given record as it refers to a different person (Terence Bayler).\n\n  2 and 3 both have release years that do not match the given record's primary profession (actor) or name (Lawrence Bayne). However, if we consider the title of the movie/documentary in record 3 (\"CIA: FAMILIES OF CRIME - Dockers & Death\"), it could be related to the given record as \"docker\" is a profession that can be associated with the maritime industry, which is sometimes involved in movies. But without more context or information about the content of the documentary, it's hard to definitively say that they refer to the same real-world entity.\n\nSince there isn't a clear match and additional context is needed to confirm a connection, I would answer \"[0]\" if no record from the candidates refers to the same real-world entity as the given record.",
+            "time": 3.2003114223480225
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3270,
+            "ground_truth": 1526,
+            "answer": 1,
+            "response": " The given and candidate records do not refer to the same real-world entity as they have different titles: \"A Funeral for Max Berlin\" vs \"A Funeral for Max Fabian\". Therefore, there is no corresponding record.",
+            "time": 0.7359678745269775
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3274,
+            "ground_truth": 5984,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. Both records share the same title \"Vengeance is Thine\", episode number (10.0), season number (7.0), genre (Drama), and release year (1959-01-01). The only difference is the start year, but since that column is not used for comparison, we can conclude that [2] is the correct answer.",
+            "time": 1.7638192176818848
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3299,
+            "ground_truth": 987,
+            "answer": 3,
+            "response": "3",
+            "time": 0.4318821430206299
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3327,
+            "ground_truth": 4888,
+            "answer": 3,
+            "response": "3",
+            "time": 0.4970977306365967
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3328,
+            "ground_truth": 4016,
+            "answer": 5,
+            "response": " The given record and candidate record number [5] refer to the same real-world entity as they both have the title \"Act of Faith\". However, the date in the given record is different from the one in candidate record [5]. So there is no exact match.",
+            "time": 1.2540066242218018
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3333,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [3]",
+            "time": 0.24550771713256836
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3343,
+            "ground_truth": 3420,
+            "answer": 1,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [1]. Both records share the same title \"The Night My Father Came Home\", the same episode number (14.0), season number (1.0), and genre (Drama). Additionally, they have the same start year (1953-01-01) although the release date in the candidate record is different (1953-12-20). However, since the given record does not specify a release date, we can still consider them as referring to the same entity.",
+            "time": 1.918367624282837
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3344,
+            "ground_truth": 4682,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name)",
+            "time": 0.2899346351623535
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3352,
+            "ground_truth": 5722,
+            "answer": 2,
+            "response": "2 is the record that refers to the same real-world entity as the given record, because it has the same title \"The Great Divide\", the same episode number (10.0), season number (4.0), start year (1956-01-01), genre (Drama) and runtime minutes (30.0). However, there is a difference in release date, but since the given record does not have a release date, it can still be considered as referring to the same entity.",
+            "time": 1.925034523010254
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3383,
+            "ground_truth": 4619,
+            "answer": 3,
+            "response": "3",
+            "time": 0.228928804397583
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3389,
+            "ground_truth": 5737,
+            "answer": 3,
+            "response": "3 is the record that refers to the same real-world entity as the given record, because it has the same title \"A Shadow Between\".",
+            "time": 0.8220353126525879
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3412,
+            "ground_truth": 381,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name value)",
+            "time": 0.3845174312591553
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3436,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The given and candidate records all refer to the same real-world entity, which is a movie titled \"The Captain's Gun\". However, only record [2] has the exact same value for the title as the given record. Therefore, the answer is \"[2]\".",
+            "time": 1.1047241687774658
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3447,
+            "ground_truth": 4210,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name \"George Tobias\")",
+            "time": 0.4792776107788086
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3458,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (Julie Martin shares the same name as the given record, but does not match in birth year or primary professions)\n\n[2]  Julie Christie [COL] http://dbpedia.org/ontology/birthYear [VAL] 1941-04-14 [COL] https://www.scads.de/movieBenchmark/ontology/primaryProfessions [VAL] actress\n\n(Julie Christie matches in name and primary profession, but not birth year)",
+            "time": 1.4239187240600586
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3464,
+            "ground_truth": 185,
+            "answer": 5,
+            "response": "5\n\nThe candidate record with number 5 has the same title as the given record, which is \"Slight Delay\". Additionally, it shares the same episode number (19.0), season number (7.0), start year (1960-01-01), genre (Drama), and runtime minutes (not provided in the candidate records but can be assumed to be 30.0 since it's the value for the given record). However, there is a difference in the release date, but since the given record does not provide a release date, it cannot be used as a definitive match. Therefore, the closest match would be record number 5.",
+            "time": 2.4809634685516357
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3474,
+            "ground_truth": 1125,
+            "answer": 0,
+            "response": "2, as \"Errand of Mercy\" is a different episode within the same series (Star Trek) as \"Mercy\", both sharing the same title \"Mercy\". However, they differ in episode number, season number, and release date. The given record refers to the specific episode 16.0 of season 6.0 from Star Trek: Deep Space Nine, which aired on January 1st, 1998. In contrast, \"Errand of Mercy\" is episode 32.0 of season 2.0 from the original Star Trek series, which aired on May 29th, 1965 (1961-01-01 in the record).",
+            "time": 2.088460922241211
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3480,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "6 (Satyajit Ray) is the record that refers to the same real-world entity as the given record, as they both share the name \"Ray\". However, it's important to note that Satyajit Ray was a director and screenwriter, not an actor. So while the primary professions don't match exactly, the names are the same, making them related entities in this context.",
+            "time": 1.1401317119598389
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3481,
+            "ground_truth": 5211,
+            "answer": 2,
+            "response": " [2]",
+            "time": 0.27257299423217773
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3483,
+            "ground_truth": 4567,
+            "answer": 1,
+            "response": "1 (since Antonio Adamo is the same entity in both records)",
+            "time": 0.43909263610839844
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3484,
+            "ground_truth": 2248,
+            "answer": 1,
+            "response": " The given and candidate records refer to the same real-world entity if they share the same title, genre, start year, and runtime minutes. Comparing the values:\n\nGiven record: Mrs. Minton, Drama, 1960-01-01, 30.0\nCandidate [1]: Mrs. Minton, ..., 1960-01-01\nCandidate [2]: Mutiny, ..., 1957-01-01\nCandidate [3]: Mi's Girl, ..., 1960-01-01\n\nSince only Candidate [1] shares the same title and start year as the given record, it is the correct answer. The corresponding record number is \"[1]\".",
+            "time": 2.2461862564086914
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3525,
+            "ground_truth": 1002,
+            "answer": 1,
+            "response": "1 (since both records refer to the same real-world entity, Bonnie Mark)",
+            "time": 0.45657992362976074
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3538,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " There is no candidate record that refers to the same real-world entity as the given record. The given record refers to a person named Eleanore Pienta who is an actress, writer, and director. None of the candidate records have professions related to acting, writing, or directing.",
+            "time": 0.8780126571655273
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3559,
+            "ground_truth": 5262,
+            "answer": 1,
+            "response": " The given and candidate records refer to different real-world entities as they have different release dates. However, if we ignore the release date, the given record and candidate record [1] share the same values for all other properties: title, episode number, season number, start year, genre list, and runtime minutes. So, neither of the records refers to the same real-world entity as the given record exactly, but record [1] has more matching properties than any other candidate record.",
+            "time": 1.449448585510254
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3568,
+            "ground_truth": 6013,
+            "answer": 0,
+            "response": "2\n\nThe reason is that the given record refers to a movie titled \"Le portrait\" (The Portrait in English), and the second candidate also has the same title. The other properties may not match, but the title is the key identifier for this comparison.",
+            "time": 0.9899446964263916
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3617,
+            "ground_truth": 1092,
+            "answer": 1,
+            "response": " The given and candidate records do not refer to the same real-world entity as they have different release dates. The given record has a start year of 1962-01-01, while the candidate record has a release date of 1962-07-03. Therefore, there is no corresponding record in the candidates that refers to the same real-world entity as the given record.",
+            "time": 1.1430137157440186
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3643,
+            "ground_truth": 4937,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name)",
+            "time": 0.3876657485961914
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3646,
+            "ground_truth": 3251,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name \"Sonja Ziemann\")",
+            "time": 0.4579458236694336
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3679,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "6 or [6]",
+            "time": 0.33701252937316895
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3681,
+            "ground_truth": 204,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same value for the 'name' column, which refers to the real-world entity \"Fritz Muliar\")",
+            "time": 0.5947866439819336
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3687,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The given record refers to a person, specifically Bill Brind, who is a producer, editor, and director. Among the candidate records, only \"Bill Purple\" (record number 2) seems to refer to an individual, but there's no indication that this person is a producer, editor, or director. The remaining candidates are either companies or productions. Therefore, none of the candidate records refers to the same real-world entity as the given record.",
+            "time": 1.2288610935211182
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3691,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Rosa Mart?n",
+            "time": 0.6772611141204834
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3723,
+            "ground_truth": 2698,
+            "answer": 1,
+            "response": "1 (since both records refer to the same real-world entity, Benjamin Roberts)",
+            "time": 0.36512017250061035
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3743,
+            "ground_truth": 1360,
+            "answer": 1,
+            "response": " The given and candidate records refer to the same real-world entity, which is an episode of a TV show named \"Poison a la Carte\". However, there seems to be a discrepancy in the start year. While the given record states 2002-01-01, the candidate record states 2002-01-01 for the release_year but 2002-05-26 for the releaseDate. Since the start year is more relevant to the entity in this context, we can say that there is no exact match between the given and candidate records.",
+            "time": 1.750025749206543
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3773,
+            "ground_truth": 2578,
+            "answer": 1,
+            "response": " The given record and candidate records all refer to movie episodes, but they differ in the title, episode number, season number, and release date. However, none of the candidate records have the same start year (1961-01-01) or genre (Drama) as the given record. Therefore, there is no matching record among the candidates that refers to the same real-world entity as the given record. So, the answer is \"[0]\".",
+            "time": 1.6584720611572266
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3788,
+            "ground_truth": 3054,
+            "answer": 1,
+            "response": " The given record and candidate record number [1] refer to the same real-world entity as they both have the same title \"The Outsider\". However, there is a discrepancy in the release date. The given record has a start year of 1961-01-01 while the first candidate record has a release date of 1961-11-13. Since the other properties match, it seems that there might be an error in the release date for the first candidate record. If we are looking for an exact match, then no candidate record refers to the same real-world entity as the given record.",
+            "time": 1.947354793548584
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3809,
+            "ground_truth": 5959,
+            "answer": 2,
+            "response": "2 is the record that refers to the same real-world entity as the given record. Both records have the same title \"Anarquistas, Gra?as a Deus\". Additionally, they share the same release year \"1984-01-01\".",
+            "time": 1.233621597290039
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3827,
+            "ground_truth": 5629,
+            "answer": 5,
+            "response": " The given and candidate records all refer to the same real-world entity, which is the movie \"Incident in India\". However, only record number [5] has the exact same value for the title attribute as the given record. Therefore, the answer is \"[5]\".",
+            "time": 1.1570687294006348
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3836,
+            "ground_truth": 1226,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name \"Allura Eden\")",
+            "time": 0.42934703826904297
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3839,
+            "ground_truth": 2011,
+            "answer": 2,
+            "response": " [2]",
+            "time": 0.24017930030822754
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3867,
+            "ground_truth": 2679,
+            "answer": 0,
+            "response": " None of the candidate records refers to the same real-world entity as the given record, as they have different title values and release dates. The given record is for a TV episode from the series \"Betrayal\" (season 5, episode 12) released in 1997, while the candidate record is for a movie called \"A Pattern of Deceit\" released in 1955.",
+            "time": 1.2339105606079102
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3881,
+            "ground_truth": 3499,
+            "answer": 0,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [1]. Both records share the same title, episode number (as a fraction), season number, genre, and release year. However, they differ in the start year and release date. Since we are looking for a match based on the given entity record's properties, we can ignore the start year and release date differences.",
+            "time": 1.415421962738037
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3886,
+            "ground_truth": 2622,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name \"Otto Kruger\")",
+            "time": 0.4485750198364258
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3893,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The given record and candidate record number 2 refer to the same real-world entity as they share the same title \"Over My Dead Body\". However, it seems there is a discrepancy in the episode number provided. The given record has episode number 11.0 while the candidate record has episode number 11.0 as well but with parentheses \"(1)\". If we ignore the parentheses, they match. So, if we consider that the parentheses are not significant for this comparison, then the answer is [2]. But if we strictly compare the records without ignoring the parentheses, there is no exact match.",
+            "time": 1.8350043296813965
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3902,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "4  [COL] https://www.scads.de/movieBenchmark/ontology/primaryProfessions [VAL] actress",
+            "time": 0.5862982273101807
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3904,
+            "ground_truth": 316,
+            "answer": 0,
+            "response": "1 (Since both records share the same values for title, episodeNumber, seasonNumber, genre_list, and runtimeMinutes)",
+            "time": 0.6986467838287354
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3914,
+            "ground_truth": 4059,
+            "answer": 1,
+            "response": "1 (since the name \"Harald Zusanek\" in both records refers to the same real-world entity)",
+            "time": 0.46098804473876953
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3932,
+            "ground_truth": 2009,
+            "answer": 2,
+            "response": " [2] is the record that refers to the same real-world entity as the given record, because it has the same title \"The Break-Off\", episode number \"14.0\", season number \"6.0\", start year \"1959-01-01\" and genre \"Drama\". The only difference is in the release date, but since the ontology used for this attribute does not seem to be a strict requirement for the entity identity, we can consider them as referring to the same movie.",
+            "time": 1.6692216396331787
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3937,
+            "ground_truth": 2595,
+            "answer": 0,
+            "response": " None of the candidate records refer to the same real-world entity as the given record, as the given record represents a book title and start year, while all candidate records represent TV show episode titles, season numbers, release dates, and release years.",
+            "time": 0.9188394546508789
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3939,
+            "ground_truth": 5492,
+            "answer": 0,
+            "response": " None of the candidate records refers to the same real-world entity as the given record, as they have different titles and release dates.",
+            "time": 0.5146129131317139
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3969,
+            "ground_truth": 556,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name value)",
+            "time": 0.3853342533111572
+        },
+        {
+            "dataset": "D5",
+            "query_id": 3972,
+            "ground_truth": 4104,
+            "answer": 1,
+            "response": " The given record and candidate record [1] refer to the same real-world entity as they share the same title \"Help Wanted\" and have the same start year \"2002-01-01\". However, there is a discrepancy in the release date. Since we are looking for the same real-world entity, we can ignore the release date difference. So, the corresponding record number is \"[1]\".",
+            "time": 1.3480441570281982
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4004,
+            "ground_truth": 5194,
+            "answer": 0,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. Both records share the same genre (\"Reality-TV\"), season number (3.0), and start year (2007-01-01). Additionally, they differ by one in episode number, which could be due to the episodes being numbered differently within a season. However, it's important to note that I can't definitively confirm this without additional context or information about the specific TV show these records are from.",
+            "time": 1.5760672092437744
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4030,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2 or [2]",
+            "time": 0.9015095233917236
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4036,
+            "ground_truth": 5301,
+            "answer": 1,
+            "response": "1 (since both records refer to the same TV show episode titled \"The Therapists\" from season 6, which started airing in 2007)",
+            "time": 0.6635193824768066
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4066,
+            "ground_truth": 2958,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. Both records refer to the episode \"Lewis Needs A Kidney\" from the TV show \"Curb Your Enthusiasm\". They share the same title, episode number (5.0), season number (5.0), and release year (2005-01-01).",
+            "time": 1.5533843040466309
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4067,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "4  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Richard Roundtree",
+            "time": 0.5095877647399902
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4084,
+            "ground_truth": 756,
+            "answer": 1,
+            "response": "1, since both the given record and candidate record 1 have the same title \"The Seducer\". Additionally, they share the same episode number (8.0), season number (8.0), genre (Drama), runtime minutes (30.0), and release year (1960-01-01).",
+            "time": 1.325119972229004
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4086,
+            "ground_truth": 4878,
+            "answer": 1,
+            "response": " The given and candidate records refer to the same real-world entity, which is an episode of a TV show named \"And the Rockets' Dead Glare\". However, they differ in their release dates. The given record states that it was released on 1993-01-01, while the first candidate record states that it was originally aired on NBC in the United States on March 17, 1993. Therefore, neither of the candidate records exactly matches the given record, but the closest match would be [1] as it refers to the same title and season number, and also mentions the correct episode number (7.0).",
+            "time": 2.0597221851348877
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4110,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (since the given record's value for \"Given entity record: [COL] https://www.scads.de/movieBenchmark/ontology/name\" is \"Grant Richards\", and the candidate record's value for the same column is \"Richard E. Grant\", which shares the last name \"Grant\")",
+            "time": 1.0200200080871582
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4113,
+            "ground_truth": 948,
+            "answer": 2,
+            "response": "2 (since both records refer to the same title \"Grandpa Returns\")",
+            "time": 0.5391359329223633
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4116,
+            "ground_truth": 3450,
+            "answer": 1,
+            "response": "1 (since all the records share the same title \"Der Sekret\u00e4r\", which corresponds to the given record's title)",
+            "time": 0.6345610618591309
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4121,
+            "ground_truth": 3414,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name value)",
+            "time": 0.42519402503967285
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4126,
+            "ground_truth": 5155,
+            "answer": 4,
+            "response": "4 (since the given record and candidate record 4 refer to the same real-world entity, Edward Henrickson)",
+            "time": 0.5507702827453613
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4132,
+            "ground_truth": 4698,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2].",
+            "time": 0.5495777130126953
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4134,
+            "ground_truth": 3384,
+            "answer": 0,
+            "response": " None of the candidate records refers to the same real-world entity as the given record. The given record is about a movie, while the candidate record is about an episode of a TV show.",
+            "time": 0.7047789096832275
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4142,
+            "ground_truth": 5345,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name value)",
+            "time": 0.3038330078125
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4144,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2\n\nExplanation: The given record refers to a real-world entity, Alex Nicol, who is an actor, director, and producer. The candidate record with the same real-world entity is the one that has the name of the person, which in this case is Nicholas Bucknall. Both Alex Nicol and Nicholas Bucknall are real people in the entertainment industry, specifically actors.",
+            "time": 1.2941431999206543
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4148,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (Vyara Kovacheva is a production designer and set decorator, born in 1952-01-01, which matches the given record's profession and birth year. However, it seems there might be a mismatch in the name as Irina Stoycheva and Vyara Kovacheva are different people.)",
+            "time": 0.9827835559844971
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4154,
+            "ground_truth": 5251,
+            "answer": 0,
+            "response": " The given and candidate records do not refer to the same real-world entity as they have different title values. However, they share the same seasonNumber (3.0) and startYear (1961-01-01). If we were looking for a record with an identical or similar title, neither of these records would be the correct match.",
+            "time": 1.0970709323883057
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4156,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "3  [COL] https://www.scads.de/movieBenchmark/ontology/primaryProfessions [VAL] actor",
+            "time": 0.5539007186889648
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4164,
+            "ground_truth": 175,
+            "answer": 3,
+            "response": " The candidate record with the same real-world entity is [3].",
+            "time": 0.6073813438415527
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4166,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "7 is the record that refers to the same real-world entity as the given record, specifically Teemu Laajasalo, because it includes his name in the title of a movie.",
+            "time": 0.7477536201477051
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4167,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "5 [B.J. Crosby]",
+            "time": 0.3507533073425293
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4183,
+            "ground_truth": 1914,
+            "answer": 6,
+            "response": "6 (or [6])",
+            "time": 0.3662242889404297
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4202,
+            "ground_truth": 2928,
+            "answer": 0,
+            "response": " The given record and candidate record [1] do not refer to the same real-world entity as they have different values for the \"title\" column, which is a key identifier in this context. The given record has \"Trouble in Store\", while the candidate record has \"Double Trouble\". Therefore, there is no matching record.",
+            "time": 1.0570108890533447
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4238,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The candidate record that refers to the same real-world entity as the given record is not present in the provided list. However, if we consider the name \"Len Doncheff\" and look for a candidate with a similar name, the closest match would be [2]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Don Letts. While not an exact match, it shares a common name prefix \"Don\". However, without additional context or information, we cannot definitively say that they refer to the same real-world entity.",
+            "time": 1.6576428413391113
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4246,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (Charles Napier was also an actor and his death year is not 1988-01-01, but he was born in 1936)",
+            "time": 0.6913108825683594
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4251,
+            "ground_truth": 5250,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name value)",
+            "time": 0.3435373306274414
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4256,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2 (Janet McTeer) refers to the same real-world entity as the given record (Janet-Laine Green). Both records refer to the person named Janet, although they use slightly different variations of her name.",
+            "time": 0.8594875335693359
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4271,
+            "ground_truth": 3901,
+            "answer": 2,
+            "response": "2 ([COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] Indictment) is the record that refers to the same real-world entity as the given record, since both records have the same title \"Indictment\".",
+            "time": 1.2293305397033691
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4303,
+            "ground_truth": 4008,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name value)",
+            "time": 0.3445913791656494
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4333,
+            "ground_truth": 4542,
+            "answer": 0,
+            "response": " None of the candidate records refers to the same real-world entity as the given record. The given record is about a person (William Link), while the candidate records are about an episode of a TV show (\"The Future Is Now\").",
+            "time": 0.802088737487793
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4338,
+            "ground_truth": 5393,
+            "answer": 3,
+            "response": " The given and the third candidate record refer to the same real-world entity, \"The Portrait\". So, the answer is \"[3]\".",
+            "time": 0.6716768741607666
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4355,
+            "ground_truth": 2953,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name value)",
+            "time": 0.424227237701416
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4356,
+            "ground_truth": 78,
+            "answer": 1,
+            "response": " The given record and candidate record number 7 both refer to the same real-world entity, which is the TV series \"Adventures in Paradise\". However, the given record focuses on a specific episode of the series, while record number 7 provides general information about the series as a whole. Therefore, if we are looking for a record that refers to a specific episode with the same title as the given record, then there is no exact match among the candidate records. But if we are looking for a record that refers to the TV series \"Adventures in Paradise\" as a whole, then record number 7 is the correct one.",
+            "time": 2.5140817165374756
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4361,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The candidate record that refers to the same real-world entity as the given record is not present in the provided list. However, if we look for a name similar to \"Scotty Morrow\", the closest match would be [1]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Scott Lyons. While it's not an exact match, the first names are quite similar and the given record does not specify a unique last name for Scotty Morrow.",
+            "time": 1.471238613128662
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4378,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "5  [COL] https://www.scads.de/movieBenchmark/ontology/primaryProfessions [VAL] production_designer",
+            "time": 0.614408016204834
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4387,
+            "ground_truth": 4719,
+            "answer": 1,
+            "response": "1, since both the given record and candidate record 1 have the same title \"The Grenade\" and share the same release year \"1960-01-01\".",
+            "time": 1.028733730316162
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4411,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 or [0] (Miriam Geiger and Mimi Freedman share the same name, but without additional context it's not certain if they refer to the same real-world entity. The given record refers to Miriam Geiger who is a writer, and Mimi Freedman's primary profession is not mentioned in the candidate records.)",
+            "time": 1.1647443771362305
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4413,
+            "ground_truth": 1493,
+            "answer": 9,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [9].",
+            "time": 0.6210498809814453
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4414,
+            "ground_truth": 3008,
+            "answer": 4,
+            "response": "4 is the record that refers to the same real-world entity as the given record, because it has the same title \"A Strange Adventure\" and the same release year \"1958-01-01\".",
+            "time": 1.1172189712524414
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4443,
+            "ground_truth": 5093,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name value)",
+            "time": 0.3040761947631836
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4461,
+            "ground_truth": 3816,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name)",
+            "time": 0.37053656578063965
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4474,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (Woody Harrelson) refers to the same real-world entity as the given record because both records have the same profession (actor) and \"Harrelson\" is a variant of \"Lineham\".",
+            "time": 0.7369983196258545
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4483,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " None of the candidate records refers to the same real-world entity as the given record. The given record is about a person (John Alderson), while the candidate records are about a movie episode (\"The Irishmen\").",
+            "time": 0.6760013103485107
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4497,
+            "ground_truth": 3786,
+            "answer": 4,
+            "response": "4",
+            "time": 0.30266308784484863
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4506,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "0 (There is no candidate record that refers to the same real-world entity as the given record.)",
+            "time": 0.44440174102783203
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4513,
+            "ground_truth": 1160,
+            "answer": 0,
+            "response": " None of the given candidate records refer to the same real-world entity as the given record, as they are episodes of a TV series titled \"Secret of the Trash House: The Pupil in the Wall\", while the given record refers to a movie named \"Narcissus\".",
+            "time": 0.9257721900939941
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4533,
+            "ground_truth": 207,
+            "answer": 1,
+            "response": "1 (The candidate with the same name as the given record is Ryan Haywood)",
+            "time": 0.5482890605926514
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4541,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (Lam Gwok-Hung is another name for Kwok-Hung Lam)",
+            "time": 0.43041443824768066
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4543,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (Hugh Fraser shares the same real-world entity as the given record, i.e., Hugh Reilly, since they are both actors.)",
+            "time": 0.5875802040100098
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4549,
+            "ground_truth": 3969,
+            "answer": 1,
+            "response": " The given and candidate records refer to the same real-world entity, specifically an episode of a TV show or movie titled \"The Test\" from season 2, with a runtime of 30 minutes. However, the candidate record also includes additional information about the release date (1962-02-12) and release year (1962-01-01), which are different from the start year provided in the given record. Since we're looking for a match based on the common attributes of title, episode number, season number, genre list, and runtime minutes, there is no need to consider the release date or release year here. Therefore, neither record needs to be selected as the corresponding one.",
+            "time": 1.9375483989715576
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4558,
+            "ground_truth": 3825,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name)",
+            "time": 0.29366445541381836
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4559,
+            "ground_truth": 2419,
+            "answer": 3,
+            "response": "3 (Todor Stoyanov)",
+            "time": 0.42482852935791016
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4560,
+            "ground_truth": 1216,
+            "answer": 2,
+            "response": "2 (since both records refer to the same TV show \"Beautiful People\", which is a British comedy drama series, and they share the same release year, start and end years, and genre)",
+            "time": 0.9230546951293945
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4563,
+            "ground_truth": 418,
+            "answer": 0,
+            "response": " The given record and the candidate record do not refer to the same real-world entity as they are of different types (Movie vs Documentary series). There is no corresponding record in the candidates for the given record.",
+            "time": 0.7505574226379395
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4598,
+            "ground_truth": 5249,
+            "answer": 7,
+            "response": "1. Title: Blood Sport: The Bondi Gay Murders\n     Abstract: In the late 1980s and early 1990\u2019s a series of violent murders took place near Sydney\u2019s famous Bondi Beach. Three innocent men were attacked and thrown to their deaths from a cliff top. The murders were part of a much wider wave of violent hate crimes as gangs of youths roamed Sydney\u2019s inner suburbs randomly bashing and killing gay men for sport. Among the victims at Bondi was Wollongong television newsreader, Ross Warren, a gay man who disappeared while visiting friends in Sydney in 1989. Ross Warren\u2019s case was dismissed by police as a \u201cprobable accident\u201d. But his mother conducted a long campaign to have her son\u2019s disappearance finalised. Then, some ten years after he was first reported missing, Ross\u2019s police file finally came to the desk of one courageous investigator who started to dig a little deeper. Detective Sergeant Stephen Page quickly realised that there was more to the Ross Warren case than was uncovered in the original investigation. The file contained a great many unanswered questions. As he read the file Detective Page began to uncover similarities with other murders and slowly the shocking pattern of violence and death began to emerge. Another murder victim was Bondi resident John Russell, a gay man who had inherited some money and was about to leave for the country to start a new life when his body was found at the foot of the Bondi cliffs.\n     Episode Number: 2.0\n     Season Number: 3.0\n     Release Date: 2009-03-26\n     Release Year: 2009-01-01\n     Genre: Documentary\n\n  2. Title: Bombora - The Story of Australian Surfing\n     Number of Seasons: 1.0\n     Number of Episodes: 2.0\n     Release Date: 2009-03-26\n     Last Air Date: 2009-04-02\n     Release Year: 2009-01-01\n     Genre: Documentary\n\n  3. Title: The Kimberley Killer\n     Abstract: For the first time the complete story of one of Australia's most horrific serial murderers is finally revealed. Almost twenty years ago in June 1987 a crazed gunman begins a journey which will take him thousands of kilometres across the vast Australian outback. The killer's journey will result in the murders of five innocent tourists, spark one of the biggest manhunts in Australian history and end in a bloody last stand shootout with police at a remote outpost deep in the rugged Kimberly ranges of Australia's north. Before it is over, thousands of residents living in communities scattered across the country's Top End will be terrorised.\n     Episode Number: 10.0\n     Season Number: 1.0\n     Release Date: 2007-10-30\n     Release Year: 2007-01-01",
+            "time": 9.132119417190552
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4601,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (Marie-Pierre Casey is also an actress, producer, and writer, so she refers to the same real-world entity as Frances Callier.)",
+            "time": 0.5683717727661133
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4613,
+            "ground_truth": 2759,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name)",
+            "time": 0.3734567165374756
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4619,
+            "ground_truth": 2586,
+            "answer": 4,
+            "response": "4",
+            "time": 0.22806477546691895
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4624,
+            "ground_truth": 1500,
+            "answer": 3,
+            "response": " The given and candidate records all refer to the same real-world entity, which is the TV show episode titled \"Emergency\" from season 4 with an episode number of 25. However, none of the candidate records have the exact match for the start year (1957-01-01) or runtime minutes (30.0). The closest match would be record [3], but it has a different release date (1957-03-24), so it is not the correct answer. There seems to be no exact match among the given candidate records.",
+            "time": 1.912410020828247
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4637,
+            "ground_truth": 2126,
+            "answer": 2,
+            "response": "2",
+            "time": 0.33277082443237305
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4682,
+            "ground_truth": 4127,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same value for the \"name\" column, which refers to the real-world entity of Stephen Dorff)",
+            "time": 0.5717988014221191
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4695,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "6 [Sabrina Reiter] refers to the same real-world entity as the given record because both Sabrina Jamieson and Sabrina Reiter are people with the name Sabrina. However, it's important to note that without additional context or verification, I can't definitively confirm that they are the same person.",
+            "time": 1.0458805561065674
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4705,
+            "ground_truth": 2881,
+            "answer": 0,
+            "response": " The given record and the candidate record do not refer to the same real-world entity as they have different titles, release dates, and genres. There is no corresponding record number for this case.",
+            "time": 0.779339075088501
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4714,
+            "ground_truth": 160,
+            "answer": 1,
+            "response": " [1]",
+            "time": 0.23095107078552246
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4727,
+            "ground_truth": 2019,
+            "answer": 1,
+            "response": "1 (since the name \"Denver Pyle\" in both records refers to the same real-world entity)",
+            "time": 0.43926191329956055
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4734,
+            "ground_truth": 77,
+            "answer": 0,
+            "response": " None of the given candidate records refer to the same real-world entity as the given record. The given record refers to a movie titled \"Gekashitsu\" released in 1992, while both candidate records refer to TV episodes from the show \"Gesundheit\" released in 1955 and 1956 respectively.",
+            "time": 1.1308066844940186
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4740,
+            "ground_truth": 345,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name value)",
+            "time": 0.3469374179840088
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4743,
+            "ground_truth": 4859,
+            "answer": 9,
+            "response": " The candidate record with the same real-world entity as the given record is [9]. Both records have the title \"Hangman's Island\".",
+            "time": 1.157630205154419
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4744,
+            "ground_truth": 752,
+            "answer": 0,
+            "response": " The given record and candidate record [1] do not refer to the same real-world entity as they have different titles, \"Wanted Dead or Alive: Part 1\" vs. \"No Help Wanted\". Therefore, there is no corresponding record number for the given record in the provided candidate records.",
+            "time": 0.9028339385986328
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4746,
+            "ground_truth": 1162,
+            "answer": 2,
+            "response": " The candidate record with the same real-world entity is [2]. Both records have the same name value, which refers to the actress Yui Horie.",
+            "time": 0.6154515743255615
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4747,
+            "ground_truth": 3240,
+            "answer": 3,
+            "response": "3",
+            "time": 0.6496632099151611
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4762,
+            "ground_truth": 1112,
+            "answer": 3,
+            "response": "3",
+            "time": 0.2574923038482666
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4770,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "3  [COL] https://www.scads.de/movieBenchmark/ontology/primaryProfessions [VAL] actress",
+            "time": 0.6669871807098389
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4786,
+            "ground_truth": 3589,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. Both records share the same title \"The Invisible Island\", episode number \"11.0\", season number \"1.0\", and release year \"1957-01-01\". Additionally, they both belong to the genre \"Adventure\" and have a runtime of 30 minutes (implied by the given record's runtimeMinutes value).",
+            "time": 1.5912771224975586
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4794,
+            "ground_truth": 4175,
+            "answer": 2,
+            "response": "2 ([COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] Marriage Crisis [COL] http://dbpedia.org/ontology/episodeNumber [VAL] 20.0 [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 6.0 [COL] http://dbpedia.org/ontology/releaseDate [VAL] 1959-02-15 [COL] https://www.scads.de/movieBenchmark/ontology/release_year [VAL] 1959-01-01)",
+            "time": 2.5342886447906494
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4797,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "0 (There is no candidate record that refers to the same real-world entity as the given record.)",
+            "time": 0.41957807540893555
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4837,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "3  [COL] https://www.scads.de/movieBenchmark/ontology/primaryProfessions [VAL] actor",
+            "time": 0.6708567142486572
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4847,
+            "ground_truth": 3460,
+            "answer": 1,
+            "response": "1 (since both records have the same title \"Love Between the Acts\" and other matching properties such as genre, season number, episode number, start year, and runtime minutes)",
+            "time": 0.7681884765625
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4856,
+            "ground_truth": 4344,
+            "answer": 2,
+            "response": " [2]",
+            "time": 0.35569119453430176
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4859,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " None of the given candidate records refer to the same real-world entity as the given record. The candidate records are related to TV episodes, while the given record is about George Worthing Yates, a writer who was born in 1901 and died in 1975.",
+            "time": 0.949021577835083
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4860,
+            "ground_truth": 1935,
+            "answer": 2,
+            "response": " [2]",
+            "time": 0.2618672847747803
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4879,
+            "ground_truth": 2800,
+            "answer": 1,
+            "response": " The given record and candidate record number [1] refer to the same real-world entity as they share the same title \"Terry\" and the same release year \"1961-01-01\".",
+            "time": 0.9182014465332031
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4886,
+            "ground_truth": 4003,
+            "answer": 4,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [4]. Both records have the same title \"Decision\", episode number \"20.0\", season number \"2.0\", genre \"Drama\", and release year \"1955-01-01\". The only difference is the release date, but since the ontology does not specify that it should be considered when comparing entities, we can say they refer to the same movie.",
+            "time": 1.522751808166504
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4907,
+            "ground_truth": 2955,
+            "answer": 1,
+            "response": "1 (since the given record and candidate record have the same name)",
+            "time": 0.37488436698913574
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4921,
+            "ground_truth": 1932,
+            "answer": 6,
+            "response": "2 ([COL] https://www.scads.de/movieBenchmark/ontology/name, [VAL] ?mer Varg?)",
+            "time": 0.8414731025695801
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4960,
+            "ground_truth": 1872,
+            "answer": 2,
+            "response": " The given record and candidate record number [2] refer to the same real-world entity, as they both have the same name \"Ricky Koole\".",
+            "time": 0.5336010456085205
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4975,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "0 (The candidate record with the same real-world entity as the given record refers to the person Argentina Brunetti, not Dana Brunetti. Both share the surname \"Brunetti\", but the given record is about Argentina and the candidate record is about Dana.)",
+            "time": 0.8279671669006348
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4981,
+            "ground_truth": 1601,
+            "answer": 1,
+            "response": "1 (since the given and candidate records have the same name \"Ray Smith\")",
+            "time": 0.3254232406616211
+        },
+        {
+            "dataset": "D5",
+            "query_id": 4997,
+            "ground_truth": 1771,
+            "answer": 6,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [6]. Both records have the same title \"Beach Head\", episode number \"34.0\", season number \"2.0\", genre \"Adventure\", and release year \"1961-01-01\". The only difference is the start year, but since that column is not used for comparison in this question, we can conclude that [6] is the correct answer.",
+            "time": 1.8986530303955078
+        },
+        {
+            "dataset": "D5",
+            "query_id": 5028,
+            "ground_truth": 947,
+            "answer": 1,
+            "response": " [1]",
+            "time": 0.23253846168518066
+        },
+        {
+            "dataset": "D5",
+            "query_id": 5049,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " There is no record that refers to the same real-world entity as the given record in the provided candidate records. The given record refers to Ayelet Sela, who is a writer, and none of the candidate records specify a profession related to writing.",
+            "time": 0.8437888622283936
+        },
+        {
+            "dataset": "D5",
+            "query_id": 5054,
+            "ground_truth": 5426,
+            "answer": 0,
+            "response": "5 or [0] (since the given record doesn't have a number and we are looking for the same real-world entity, which in this case is the episode with title \"Chapter 40\" from season 1 of the year 2016)",
+            "time": 1.5607647895812988
+        },
+        {
+            "dataset": "D5",
+            "query_id": 5067,
+            "ground_truth": 1228,
+            "answer": 1,
+            "response": "1 (since both records refer to the same real-world entity, Pyotr Todorovskiy)",
+            "time": 0.4196155071258545
+        },
+        {
+            "dataset": "D5",
+            "query_id": 5070,
+            "ground_truth": 5560,
+            "answer": 1,
+            "response": "1 (since the given and candidate records have the same name \"Roy Hudd\")",
+            "time": 0.46851277351379395
+        },
+        {
+            "dataset": "D5",
+            "query_id": 5074,
+            "ground_truth": 968,
+            "answer": 5,
+            "response": " [5]",
+            "time": 0.26219773292541504
+        },
+        {
+            "dataset": "D5",
+            "query_id": 5098,
+            "ground_truth": 4953,
+            "answer": 2,
+            "response": " [2]",
+            "time": 0.22970271110534668
+        },
+        {
+            "dataset": "D5",
+            "query_id": 5099,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "3  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Marne Braun",
+            "time": 0.62221360206604
+        },
+        {
+            "dataset": "D5",
+            "query_id": 5107,
+            "ground_truth": 2632,
+            "answer": 3,
+            "response": "3",
+            "time": 0.4602193832397461
+        }
+    ]
+}

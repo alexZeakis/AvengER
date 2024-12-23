@@ -1,0 +1,2418 @@
+{
+    "settings": {
+        "dataset": "D2",
+        "logdir": "../../../log/prompts/voting/v3/1830/",
+        "in_dir": "../../../data/ccer_duplicated/",
+        "sample_dir": "../../../data/ccer_duplicated_sgtrt5_intersection_results_sampled/",
+        "seed": 1830,
+        "serialization": "DITTO",
+        "examples": null,
+        "task_description": "EXPLAIN",
+        "experts": null,
+        "len_q99": 3055.9099999999953,
+        "len_q50": 1516.5,
+        "model": "llama3.1:latest"
+    },
+    "responses": [
+        {
+            "dataset": "D2",
+            "query_id": 0,
+            "ground_truth": 53,
+            "answer": 2,
+            "response": "[2]\n\nThe record at position [2] refers to the same real-world entity as the given record, which is a Sony turntable model PSLX350H. The name and description in record [2] match exactly with the given entity record.",
+            "time": 2.7966086864471436
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1,
+            "ground_truth": 151,
+            "answer": 2,
+            "response": "[2]\n\nThe record [2] refers to the same real-world entity as the given record, specifically the Bose Acoustimass 5 Series III Speaker System. The names and descriptions in both records match exactly, indicating that they refer to the same product.",
+            "time": 0.6236822605133057
+        },
+        {
+            "dataset": "D2",
+            "query_id": 5,
+            "ground_truth": 188,
+            "answer": 3,
+            "response": "[3]\n\nThe reason is that record [3] refers to the same real-world entity as the given record, with a slight variation in the product name (TU-1500RD vs. TU1500RD). The descriptions also match closely, mentioning a stereo radio tuner with 40 stations and an RDS feature.",
+            "time": 0.7178115844726562
+        },
+        {
+            "dataset": "D2",
+            "query_id": 8,
+            "ground_truth": 37,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to Sony Vertical-In-The-Ear Stereo Headphones, and candidate record [3] also refers to Sony headphones with the same model number (MDRJ10) and a similar description (\"Stereo Earphones\").",
+            "time": 0.6263210773468018
+        },
+        {
+            "dataset": "D2",
+            "query_id": 9,
+            "ground_truth": 176,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to a \"Panasonic 2-Line Integrated Telephone - KXTSC14W\", and candidate record [3] has the same name, model number, and description, indicating that it refers to the same real-world entity.",
+            "time": 0.6328494548797607
+        },
+        {
+            "dataset": "D2",
+            "query_id": 15,
+            "ground_truth": 56,
+            "answer": 7,
+            "response": "[7]\n\nThe given entity record refers to a \"Panasonic Hands Free Headset\", and candidate record [7] also refers to a \"Panasonic KX-TCA92 Headset\", which is the same model as the given entity.",
+            "time": 0.6199886798858643
+        },
+        {
+            "dataset": "D2",
+            "query_id": 16,
+            "ground_truth": 220,
+            "answer": 1,
+            "response": "[1]\n\nThe given entity record refers to a \"Cuisinart Convection-Oven-Toaster-Broiler With Exact Heat Sensor\", and the candidate record [1] has a similar name, \"White .5 cu. ft 1500 Watt Convection/Broiler/Toaster Oven\". Although the names are not identical, they both refer to a convection oven toaster broiler from Cuisinart, making them likely referring to the same real-world entity.",
+            "time": 0.9609982967376709
+        },
+        {
+            "dataset": "D2",
+            "query_id": 20,
+            "ground_truth": 40,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, specifically an OmniMount product that is a stainless steel speaker mount supporting up to 20 lbs. The name and description in both records match exactly.",
+            "time": 0.5708816051483154
+        },
+        {
+            "dataset": "D2",
+            "query_id": 23,
+            "ground_truth": 479,
+            "answer": 5,
+            "response": "[4]\n\nThe candidate record [4] refers to the same real-world entity as the given record, specifically the \"Escort Passport\" radar detector model with a similar name and description (9500ix vs 8500). The other records either refer to different models or brands.",
+            "time": 0.664168119430542
+        },
+        {
+            "dataset": "D2",
+            "query_id": 25,
+            "ground_truth": 21,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record, a Panasonic Laser Toner Cartridge - KXFA83, as indicated by the name \"Panasonic Black Toner Cartridge - KX-FA83\". The descriptions also match, mentioning the cartridge's compatibility with various Panasonic fax machines.",
+            "time": 0.7540881633758545
+        },
+        {
+            "dataset": "D2",
+            "query_id": 26,
+            "ground_truth": 198,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record, specifically a Sony Compact Disc Player/Recorder with similar features such as CD-R, CD-RW, and MP3 playback capabilities. The main difference is in the price, but it's still referring to the same type of device.",
+            "time": 0.8049557209014893
+        },
+        {
+            "dataset": "D2",
+            "query_id": 33,
+            "ground_truth": 195,
+            "answer": 4,
+            "response": "[4]\n\nThe candidate record [4] refers to the same real-world entity as the given record, specifically mentioning \"Cordless Solo S2 Radar/Laser Detector\" which matches the description of the Escort Cordless Solo Radar Detector in the given record.",
+            "time": 0.5807862281799316
+        },
+        {
+            "dataset": "D2",
+            "query_id": 40,
+            "ground_truth": 54,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record refers to a Sony Stereo Audio Receiver, and record [5] also refers to the same real-world entity, specifically mentioning \"Sony STR-DE197 - AV Receiver\". The other candidate records refer to different entities or models from Sony (e.g., A/V Receivers with different model numbers).",
+            "time": 0.8211169242858887
+        },
+        {
+            "dataset": "D2",
+            "query_id": 43,
+            "ground_truth": 175,
+            "answer": 8,
+            "response": "[6]\n\nThe given entity record refers to a \"Panasonic Genius Prestige Inverter Microwave Convection Oven\", and candidate record [6] has the same description, including the model name \"Genius Prestige Inverter\".",
+            "time": 0.5598287582397461
+        },
+        {
+            "dataset": "D2",
+            "query_id": 46,
+            "ground_truth": 209,
+            "answer": 5,
+            "response": "[5]\n\nThis record refers to the same real-world entity as the given record, specifically a \"Twin Tub\" washer with a capacity of 10lb and model number DTT420WH. The names are slightly different, but the product details match.",
+            "time": 0.6660785675048828
+        },
+        {
+            "dataset": "D2",
+            "query_id": 63,
+            "ground_truth": 23,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record, specifically a type of video tape produced by Sony. The names and descriptions in both records match closely, with the main difference being that the given record has more detailed information about the product (e.g., \"63 Minutes Recording Time\", \"High Definition Video Recording\").",
+            "time": 0.7147269248962402
+        },
+        {
+            "dataset": "D2",
+            "query_id": 67,
+            "ground_truth": 221,
+            "answer": 5,
+            "response": "[5]\n\nThe reason is that the given entity record refers to oil filters, and candidate record [5] also mentions replacement filters, specifically for a Delonghi deep fryer, which implies they are related to oil filtration.",
+            "time": 0.6077096462249756
+        },
+        {
+            "dataset": "D2",
+            "query_id": 91,
+            "ground_truth": 86,
+            "answer": 0,
+            "response": "[0]\n\nThe given entity record refers to a \"Canon Cyan Ink Tank\", while the candidate records refer to different colors of ink tanks (green, red, and photo cyan) for the PIXMA Pro 9000 printer. There is no match in terms of color or printer model.",
+            "time": 0.6505117416381836
+        },
+        {
+            "dataset": "D2",
+            "query_id": 94,
+            "ground_truth": 97,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record refers to a \"Canon Magenta Photo Ink Cartridge\", and candidate record [5] has the same name, indicating that it is the same real-world entity.",
+            "time": 0.5871737003326416
+        },
+        {
+            "dataset": "D2",
+            "query_id": 99,
+            "ground_truth": 18,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has the exact same product name and model number (\"VGPAMC2\"), indicating that they are referring to the same Sony VAIO Neoprene Notebook With AC Adapter Case.",
+            "time": 0.6020536422729492
+        },
+        {
+            "dataset": "D2",
+            "query_id": 101,
+            "ground_truth": 133,
+            "answer": 3,
+            "response": "[3]\n\nThe candidate record [3] has the same real-world entity as the given record, with the exact model number \"GE Millennium TV Antenna - 24734\" matching the description in the given record.",
+            "time": 0.6287131309509277
+        },
+        {
+            "dataset": "D2",
+            "query_id": 104,
+            "ground_truth": 112,
+            "answer": 4,
+            "response": "[4]\n\nThis record refers to the same real-world entity as the given record because it has the exact same name (\"Sony Memory Stick Duo Replacement Adapter\") and a very similar description (\"Memory Stick Adapter - Memory Stick Duo\"), indicating that they are referring to the same product, just with slightly different wording.",
+            "time": 0.740178108215332
+        },
+        {
+            "dataset": "D2",
+            "query_id": 107,
+            "ground_truth": 313,
+            "answer": 2,
+            "response": "[2]\n\nThis record refers to the same real-world entity as the given record because it has the exact same model number \"FEQ332WH\" and a similar description that matches the given record's description of being an electric dryer with a super capacity drum.",
+            "time": 0.6840689182281494
+        },
+        {
+            "dataset": "D2",
+            "query_id": 109,
+            "ground_truth": 98,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record refers to a \"Canon High Capacity Color Ink Cartridge - Color Ink - CL51\" and candidate record [5] also refers to the same real-world entity, specifically mentioning the \"CL-51 High Capacity Color Ink Cartridge\". The other candidates either refer to different products or components (e.g. color ink cartridges for specific printers, but not the high capacity one), so they do not match the given entity record.",
+            "time": 0.9418580532073975
+        },
+        {
+            "dataset": "D2",
+            "query_id": 115,
+            "ground_truth": 52,
+            "answer": 1,
+            "response": "[5]\n\nThe given entity record refers to a \"Sanus 32' - 50' Flat Panel TV Black Wall Mount\" and the candidate records are all related to Sanus wall mounts. Record [5] is the best match because it has a similar name (\"Sanus VisionMount Flat Panel TV Wall Mount\") and weight capacity (130 lbs) as the given entity record, although the size range is slightly different.",
+            "time": 1.0240566730499268
+        },
+        {
+            "dataset": "D2",
+            "query_id": 117,
+            "ground_truth": 142,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record refers to the same real-world entity as the given record because it has the exact model number \"Q 300\" and mentions that it is a gas grill, which matches the fuel type mentioned in the given record.",
+            "time": 0.5838024616241455
+        },
+        {
+            "dataset": "D2",
+            "query_id": 119,
+            "ground_truth": 119,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record, specifically a Sanus wall mount product with the name \"VMAVB\". The exact model number is not specified in the candidate record, but it matches the suffix \"-VMAVB\" in the given record.",
+            "time": 0.6608953475952148
+        },
+        {
+            "dataset": "D2",
+            "query_id": 122,
+            "ground_truth": 135,
+            "answer": 1,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it mentions \"Uniden\" and \"Accessory Handset & Charger\", which matches the description of the given record, a Uniden 5.8GHz Accessory Handset And Charger.",
+            "time": 0.6541056632995605
+        },
+        {
+            "dataset": "D2",
+            "query_id": 125,
+            "ground_truth": 127,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, with the same model number \"TCD649080\" and a similar description that matches the given record's details.",
+            "time": 0.5919091701507568
+        },
+        {
+            "dataset": "D2",
+            "query_id": 129,
+            "ground_truth": 853,
+            "answer": 4,
+            "response": "[4]\n\nThis record refers to the same real-world entity as the given record because it has the same model number (WFW8300SW) and a similar description, indicating that they are referring to the same product.",
+            "time": 0.5284404754638672
+        },
+        {
+            "dataset": "D2",
+            "query_id": 132,
+            "ground_truth": 148,
+            "answer": 5,
+            "response": "[5]\n\nThe reason is that the given entity record and candidate record [5] refer to the same real-world entity, which is a specific model of marine speaker from Pioneer Electronics. The names, descriptions, and even part numbers (TSMR1640) match exactly between the two records.",
+            "time": 0.7486021518707275
+        },
+        {
+            "dataset": "D2",
+            "query_id": 135,
+            "ground_truth": 143,
+            "answer": 2,
+            "response": "[2]\n\nThis record refers to the same real-world entity as the given record, as both records have the name \"Sony Learning Remote Control - RMVL600\" and similar descriptions. The main difference is that the given record has a more detailed description of the product's features, while record [2] provides a longer list of compatible devices.",
+            "time": 0.7565188407897949
+        },
+        {
+            "dataset": "D2",
+            "query_id": 140,
+            "ground_truth": 349,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record refers to the Whirlpool Duet Sport 27' White Electric Dryer, and candidate record [5] has the same name and model number (WED8300SWH), indicating that it refers to the same real-world entity.",
+            "time": 0.7095663547515869
+        },
+        {
+            "dataset": "D2",
+            "query_id": 141,
+            "ground_truth": 933,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has the same brand name \"Panasonic\" and a similar product name \"Lithium Ion Digital Camera Battery\", with a slight variation in the model number \"CGR-S006A/1B\" which is close to the given record's model number \"CGRS006A1B\".",
+            "time": 0.884007453918457
+        },
+        {
+            "dataset": "D2",
+            "query_id": 147,
+            "ground_truth": 139,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it mentions \"PANKXTG6700B\" which is the model number of the phone system mentioned in the given record, and also mentions \"KX-TGA670B\" which is the exact model name of the add-on handset.",
+            "time": 0.7369582653045654
+        },
+        {
+            "dataset": "D2",
+            "query_id": 148,
+            "ground_truth": 243,
+            "answer": 6,
+            "response": "[5]\n\nThe records refer to the same real-world entity because they have the same name, model number (Nikon 55-200mm), and type of lens (telephoto zoom). The slight differences in description are likely due to variations in product listings or manufacturer's specifications.",
+            "time": 0.7761459350585938
+        },
+        {
+            "dataset": "D2",
+            "query_id": 155,
+            "ground_truth": 134,
+            "answer": 2,
+            "response": "[2]\n\nThis record refers to the same real-world entity as the given record, LEGO Star Wars II: The Original Trilogy Video Game For The Sony PSP. The names and descriptions in both records match exactly, indicating that they refer to the same game.",
+            "time": 0.6037142276763916
+        },
+        {
+            "dataset": "D2",
+            "query_id": 159,
+            "ground_truth": 236,
+            "answer": 6,
+            "response": "[6]\n\nThe record with number [6] refers to the same real-world entity as the given record, which is a Denon DVD player model DVD2930CI. The descriptions of both records mention the same features and specifications for this particular DVD player model.",
+            "time": 0.666384220123291
+        },
+        {
+            "dataset": "D2",
+            "query_id": 160,
+            "ground_truth": 4,
+            "answer": 9,
+            "response": "[9]\n\nThe given entity record refers to a \"Netgear Prosafe 16 Port 10/100 Rackmount Switch - Black Finish - JFS516NA\", and the candidate record [9] has the same name, description, and model number (JFS516NA), making it the most likely match.",
+            "time": 0.7707202434539795
+        },
+        {
+            "dataset": "D2",
+            "query_id": 163,
+            "ground_truth": 232,
+            "answer": 4,
+            "response": "[4]\n\nThis record refers to the same real-world entity as the given record, specifically a camera case with model number \"202066\", which is mentioned in the given record's description.",
+            "time": 0.5239286422729492
+        },
+        {
+            "dataset": "D2",
+            "query_id": 167,
+            "ground_truth": 156,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to a \"Sanus ML22B1\" product, and candidate record [4] has the same model number (\"ML22-B1\") in its name, indicating that they refer to the same real-world entity.",
+            "time": 0.6482915878295898
+        },
+        {
+            "dataset": "D2",
+            "query_id": 168,
+            "ground_truth": 255,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, specifically the Olympus LI-42B Lithium Ion Rechargeable Battery. The names and descriptions in both records match exactly, indicating that they refer to the same product.",
+            "time": 0.609910249710083
+        },
+        {
+            "dataset": "D2",
+            "query_id": 173,
+            "ground_truth": 330,
+            "answer": 5,
+            "response": "[2]\n\nThe given entity record refers to a \"Garmin GPS Carrying Case\", and candidate record [2] also refers to a \"Garmin Leather GPS Case\", which is the same real-world entity, just with different materials (leather instead of black finish).",
+            "time": 0.732844352722168
+        },
+        {
+            "dataset": "D2",
+            "query_id": 177,
+            "ground_truth": 445,
+            "answer": 3,
+            "response": "[3]\n\nThe candidate record with the same real-world entity as the given record is [3], which has the exact same product code \"010-10815-00\" and a similar name, indicating that it refers to the same replacement vehicle suction cup mount for Garmin Nuvi 360.",
+            "time": 0.7057456970214844
+        },
+        {
+            "dataset": "D2",
+            "query_id": 180,
+            "ground_truth": 130,
+            "answer": 4,
+            "response": "[4]\n\nThis record refers to the same real-world entity as the given record, as both are Lowepro Rezo 15 Digital Camera Cases in black. The slight difference in wording between \"Digital Camera Case\" and \"Camera Case\" does not change the fact that they refer to the same product.",
+            "time": 0.7451295852661133
+        },
+        {
+            "dataset": "D2",
+            "query_id": 182,
+            "ground_truth": 160,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has the exact same product name and model number (\"Garmin GA 25MCX Remote GPS Antenna - 010-10702-00\"). The other candidate records either have different product names or models, or are unrelated products.",
+            "time": 0.7402675151824951
+        },
+        {
+            "dataset": "D2",
+            "query_id": 188,
+            "ground_truth": 854,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record and candidate record [4] refer to the same real-world entity, a Whirlpool WTW6400SW Cabrio washer, as indicated by the identical model number and description.",
+            "time": 0.6037800312042236
+        },
+        {
+            "dataset": "D2",
+            "query_id": 192,
+            "ground_truth": 261,
+            "answer": 2,
+            "response": "[5]\n\nThis record refers to the same real-world entity as the given record, specifically a charging dock for PS3 wireless controllers made by Nyko, with the same product number (83053).",
+            "time": 0.4813058376312256
+        },
+        {
+            "dataset": "D2",
+            "query_id": 194,
+            "ground_truth": 81,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record, with a slight difference in model number (WRV54G vs WRV54). However, it is likely that these are variants of the same product.",
+            "time": 0.6996278762817383
+        },
+        {
+            "dataset": "D2",
+            "query_id": 203,
+            "ground_truth": 164,
+            "answer": 1,
+            "response": "[1]\n\nThe given entity record refers to a \"Garmin 010-10723-03 Nuvi Suction Cup Mount\", and candidate record [1] has the same model number, making it likely that they refer to the same real-world entity.",
+            "time": 0.6319985389709473
+        },
+        {
+            "dataset": "D2",
+            "query_id": 205,
+            "ground_truth": 263,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record, which is a Monster GameLink HDMI cable for PS3. The names and descriptions in both records match, indicating that they are referring to the same product.",
+            "time": 0.669940710067749
+        },
+        {
+            "dataset": "D2",
+            "query_id": 206,
+            "ground_truth": 216,
+            "answer": 2,
+            "response": "[2]\n\nThis record refers to the same real-world entity as the given record, specifically a \"SteamWasher\" from LG with a navy blue finish.",
+            "time": 0.46306490898132324
+        },
+        {
+            "dataset": "D2",
+            "query_id": 213,
+            "ground_truth": 323,
+            "answer": 1,
+            "response": "[1]\n\nThe given entity record refers to a \"Weber Stainless Steel Genesis S-320 Natural Gas Grill\", which matches the description of candidate record [1], which also mentions a \"Weber Genesis S-320\" grill with similar features. The only difference is that [1] specifies a 60' freestanding gas grill, but this could be considered part of the same entity as the given record.",
+            "time": 0.9263260364532471
+        },
+        {
+            "dataset": "D2",
+            "query_id": 214,
+            "ground_truth": 3,
+            "answer": 8,
+            "response": "[8]\n\nThis record refers to the same real-world entity as the given record because it has the same product name and model number (F3H982-10), indicating that they are the same product. The only difference is in the description, but the core product information matches.",
+            "time": 0.7227122783660889
+        },
+        {
+            "dataset": "D2",
+            "query_id": 216,
+            "ground_truth": 366,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to a Kenwood product, specifically an iPod-Video Direct Adapter. Record [4] is the best match as it also refers to a Kenwood product with a similar name and description.",
+            "time": 0.5678505897521973
+        },
+        {
+            "dataset": "D2",
+            "query_id": 223,
+            "ground_truth": 357,
+            "answer": 5,
+            "response": "[5]\n\nThis record refers to the same real-world entity as the given record, specifically the \"Electro H12 Hepa Filter\" which is mentioned in the description of the given record. The product numbers EL012A also match between the two records.",
+            "time": 0.6979658603668213
+        },
+        {
+            "dataset": "D2",
+            "query_id": 225,
+            "ground_truth": 433,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to a \"Sony LCS-CSJ Black Soft Carrying Case\", and candidate record [6] has the same product name, model number (LCSCSJ), and material (\"Polyamide - Black\") as the given entity.",
+            "time": 0.6502244472503662
+        },
+        {
+            "dataset": "D2",
+            "query_id": 226,
+            "ground_truth": 434,
+            "answer": 7,
+            "response": "[7]\n\nThe given entity record refers to a \"Sony LCS-CSQ/B Black Soft Carrying Case\" for a Sony camera, and candidate record [7] also refers to a \"Sony LCS-CSQ Soft Cyber-shot Camera Case\", which is the same model with a slight difference in description.",
+            "time": 0.7470176219940186
+        },
+        {
+            "dataset": "D2",
+            "query_id": 227,
+            "ground_truth": 123,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record, specifically a docking station for Sony VAIO SZ Series notebooks, which matches the description in the given record. The slight difference in name is likely due to minor variations in product naming conventions between different sources or regions.",
+            "time": 0.6615478992462158
+        },
+        {
+            "dataset": "D2",
+            "query_id": 240,
+            "ground_truth": 333,
+            "answer": 8,
+            "response": "[8]\n\nThis record refers to the same real-world entity as the given record, as both records mention \"Sony\" and \"Noise Cancelling Headphones\" with the model number \"MDRNC22/BLK\". The description in record [8] also matches the given record's description.",
+            "time": 0.7573840618133545
+        },
+        {
+            "dataset": "D2",
+            "query_id": 249,
+            "ground_truth": 862,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to the Weber Blue Genesis EP-320 LP Gas Grill, and candidate record [3] also refers to this same real-world entity, specifically mentioning the \"Weber Genesis EP-320 Blue LP Gas Grill\".",
+            "time": 0.6357407569885254
+        },
+        {
+            "dataset": "D2",
+            "query_id": 254,
+            "ground_truth": 258,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, with the same product name \"Fellowes MicroShred MS-450Cs Shredder\" and similar description, indicating that it is a micro-cut shredder with 7 sheet capacity.",
+            "time": 0.6519942283630371
+        },
+        {
+            "dataset": "D2",
+            "query_id": 255,
+            "ground_truth": 856,
+            "answer": 0,
+            "response": "[3]\n\nThe reason is that record [3] refers to a Whirlpool washer with the same model number (WFW8300SW) as the \"Washer\" part of the given entity record's description, and also shares the same brand name (\"Whirlpool\").",
+            "time": 0.7162187099456787
+        },
+        {
+            "dataset": "D2",
+            "query_id": 261,
+            "ground_truth": 332,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to the Olympus PS-BLS1 Lithium Ion Rechargeable Battery, and candidate record [6] also refers to this exact same battery model.",
+            "time": 0.505443811416626
+        },
+        {
+            "dataset": "D2",
+            "query_id": 265,
+            "ground_truth": 360,
+            "answer": 4,
+            "response": "[4]\n\nThis record refers to the same real-world entity as the given record, with a slight difference in the product name (\"iM600\" instead of \"IM600USB\"). The description also matches closely.",
+            "time": 0.6274309158325195
+        },
+        {
+            "dataset": "D2",
+            "query_id": 266,
+            "ground_truth": 336,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record, with a slight difference in formatting and detail (e.g., \"0.8 cu.ft.\" vs \"0.8 Cu. Ft.\", \"800 WATT\" vs \"800 Watts Cooking Power\").",
+            "time": 0.7280373573303223
+        },
+        {
+            "dataset": "D2",
+            "query_id": 271,
+            "ground_truth": 369,
+            "answer": 7,
+            "response": "[7]\n\nThis record refers to the same real-world entity as the given record because it has the exact same model number (DLG2526W) and description, indicating that they are referring to the same product.",
+            "time": 0.5270566940307617
+        },
+        {
+            "dataset": "D2",
+            "query_id": 278,
+            "ground_truth": 371,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, which is a speaker system from Sony. The product names and descriptions in both records match, indicating that they are referring to the same item.",
+            "time": 0.6328837871551514
+        },
+        {
+            "dataset": "D2",
+            "query_id": 280,
+            "ground_truth": 298,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record, with a slight variation in naming convention (KXTGA101S vs KX-TGA101S), but it's likely referring to the same product. The prices are also very close, indicating that they're for the same item.",
+            "time": 0.6774158477783203
+        },
+        {
+            "dataset": "D2",
+            "query_id": 282,
+            "ground_truth": 113,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record, with a slight difference in product name (\"MicroSaver\" vs \"ComboSaver\"). However, both records mention the same model number (64068F), which suggests they are referring to the same product.",
+            "time": 0.7416203022003174
+        },
+        {
+            "dataset": "D2",
+            "query_id": 284,
+            "ground_truth": 120,
+            "answer": 5,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it is a Sony Memory Stick Duo adapter, which matches the \"Memory Stick\" part of the given record's name and description.",
+            "time": 0.5858924388885498
+        },
+        {
+            "dataset": "D2",
+            "query_id": 288,
+            "ground_truth": 337,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to the \"Netgear ProSafe 24-Port Smart Switch - GS724TP\", and candidate record [6] also refers to this exact same product, with a slight variation in the model number (\"GS724TP\" vs. \"GS724TP-100NAS\").",
+            "time": 0.7142024040222168
+        },
+        {
+            "dataset": "D2",
+            "query_id": 290,
+            "ground_truth": 385,
+            "answer": 4,
+            "response": "[4]\n\nThe record refers to a Sharp microwave oven with the same wattage (1100 Watts) and \"Over The Counter\" description as the given entity record, making it the most likely match.",
+            "time": 0.5779049396514893
+        },
+        {
+            "dataset": "D2",
+            "query_id": 291,
+            "ground_truth": 379,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, specifically the \"Monster iFreePlay Cordless Headphones For iPod Shuffle\". The names and descriptions in both records match.",
+            "time": 0.558600664138794
+        },
+        {
+            "dataset": "D2",
+            "query_id": 292,
+            "ground_truth": 99,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to a \"Canon Black Ink Cartridge - PG50\", and the candidate record [4] has the same product name, indicating that it is likely referring to the same real-world entity. The other candidate records either have different product names or descriptions that do not match the given entity record.",
+            "time": 0.7804450988769531
+        },
+        {
+            "dataset": "D2",
+            "query_id": 298,
+            "ground_truth": 412,
+            "answer": 0,
+            "response": "[5]\n\nThe given entity record and candidate record [5] refer to the same real-world entity, an LG electric dryer with 9 drying programs. The other records either have different capacities (1, 2, 3, 4, 6), are gas dryers (4), or do not mention drying programs at all (7).",
+            "time": 0.7441036701202393
+        },
+        {
+            "dataset": "D2",
+            "query_id": 300,
+            "ground_truth": 367,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record, specifically a refrigerator model from LG, with similar features such as capacity, digital display, and ice maker. The slight differences in description are likely due to variations in product information across different sources.",
+            "time": 0.6528987884521484
+        },
+        {
+            "dataset": "D2",
+            "query_id": 305,
+            "ground_truth": 389,
+            "answer": 1,
+            "response": "[1]\n\nThe reason is that the given entity record and candidate record [1] refer to the same real-world entity, a TiVo HD Digital Video Recorder with model number TCD652160. The names and descriptions in both records match exactly, indicating they are referring to the same product.",
+            "time": 0.7158071994781494
+        },
+        {
+            "dataset": "D2",
+            "query_id": 308,
+            "ground_truth": 342,
+            "answer": 10,
+            "response": "[9]\n\nThe record [9] refers to the same real-world entity as the given record, with the same capacity (1.6 cu. ft.) and material (Stainless Steel). The only difference is in the model number (NNSD797S vs NNSD767S), but it's likely a typo or variation in the product name.",
+            "time": 0.8292574882507324
+        },
+        {
+            "dataset": "D2",
+            "query_id": 315,
+            "ground_truth": 406,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record with the number [1] refers to the same real-world entity as the given record, which is a Denon A/V receiver model AVR-3808CI (also known as AVR3808CI). The names and descriptions in both records match exactly, indicating that they refer to the same product.",
+            "time": 0.8229465484619141
+        },
+        {
+            "dataset": "D2",
+            "query_id": 316,
+            "ground_truth": 781,
+            "answer": 3,
+            "response": "[3]\n\nThe candidate record [3] refers to the same real-world entity as the given record, specifically mentioning \"Denon DHT-FS3\", which matches the model number mentioned in the given record's name and description (\"Denon X-Space Surround Bar Home Theatre System In Black - DHTFS3\").",
+            "time": 0.6924967765808105
+        },
+        {
+            "dataset": "D2",
+            "query_id": 322,
+            "ground_truth": 153,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record with the name \"Apple DVI to mini-DVI Video Cable Adapter - M9321GB\" refers to the same real-world entity as the given record, which is an Apple Mini-DVI To DVI Adapter. The difference in names (adapter vs cable) and descriptions (male to male vs male to digital) does not change the fact that they refer to the same product.",
+            "time": 0.985553503036499
+        },
+        {
+            "dataset": "D2",
+            "query_id": 323,
+            "ground_truth": 335,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, specifically the Olympus DS40 Digital Voice Recorder, with a slight variation in model number (DS-40 vs DS40). The product description also mentions \"Portable\" which is consistent with the given record's description.",
+            "time": 0.7105832099914551
+        },
+        {
+            "dataset": "D2",
+            "query_id": 328,
+            "ground_truth": 295,
+            "answer": 0,
+            "response": "[5]\n\nThe given entity record refers to a \"Panasonic Expandable Digital Cordless DECT 6.0 Phone System\", and candidate record [5] also refers to a \"Panasonic KX-TG9332S DECT 6.0 Expandable Digital Cordless Phone\" which is likely the same system, just with fewer handsets (1 instead of up to 17).",
+            "time": 0.8503189086914062
+        },
+        {
+            "dataset": "D2",
+            "query_id": 344,
+            "ground_truth": 109,
+            "answer": 10,
+            "response": "[9]\n\nThe reason is that the given entity record refers to a \"Linksys Wireless-G Broadband Router - WRT54GL\", and candidate record [9] has the same name, model number, and type of device.",
+            "time": 0.65877366065979
+        },
+        {
+            "dataset": "D2",
+            "query_id": 345,
+            "ground_truth": 409,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to a Canon EOS 40D Digital SLR Camera with an EF 28-135mm f/3.5-5.6 IS USM Lens, which is the same real-world entity as candidate record [2].",
+            "time": 0.7525546550750732
+        },
+        {
+            "dataset": "D2",
+            "query_id": 346,
+            "ground_truth": 424,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to a \"Universal RF Base Station - MRF260\", and candidate record [2] has the same name, indicating that it is likely referring to the same real-world entity.",
+            "time": 0.5325887203216553
+        },
+        {
+            "dataset": "D2",
+            "query_id": 350,
+            "ground_truth": 432,
+            "answer": 1,
+            "response": "[4]\n\nThe candidate record [4] refers to the same real-world entity as the given record, specifically a Sony LCS-TWA/R Cyber-shot Camera Case. The difference in color (Red vs White) does not change the underlying product identity.",
+            "time": 0.6140291690826416
+        },
+        {
+            "dataset": "D2",
+            "query_id": 354,
+            "ground_truth": 273,
+            "answer": 4,
+            "response": "[4]\n\nThis record refers to the same real-world entity as the given record, as both have the name \"SCH1\" and describe a SiriusConnect Home Tuner. The prices are slightly different, but the product is the same.",
+            "time": 0.5498406887054443
+        },
+        {
+            "dataset": "D2",
+            "query_id": 357,
+            "ground_truth": 420,
+            "answer": 2,
+            "response": "[2]\n\nThis record refers to the same real-world entity as the given record because it has a similar product name (\"ToughSkin for iPod classic\") and model number (\"IC-BLK-TS\"), which matches the \"Speck Black ToughSkin iPod Classic Case\" mentioned in the given record.",
+            "time": 0.6512584686279297
+        },
+        {
+            "dataset": "D2",
+            "query_id": 359,
+            "ground_truth": 304,
+            "answer": 0,
+            "response": "[3]\n\nThe given entity record refers to a \"Sanus\" wall mount for flat panel TVs, and the candidate records all refer to products from the same brand (\"Sanus\"). Record [3] is the best match because it specifically mentions a \"Full Motion Wall TV Mount\", which implies that it's designed for flat panel TVs.",
+            "time": 0.7628536224365234
+        },
+        {
+            "dataset": "D2",
+            "query_id": 362,
+            "ground_truth": 608,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, with the exact model number \"KCA-SR50\" matching the given record's product name.",
+            "time": 0.5249190330505371
+        },
+        {
+            "dataset": "D2",
+            "query_id": 366,
+            "ground_truth": 476,
+            "answer": 7,
+            "response": "[7]\n\nThis record refers to the same real-world entity as the given record, specifically a Delonghi coffee maker with the model number DCF212T and a capacity of 12 cups. The name and description in this candidate record match exactly with the given record.",
+            "time": 0.6591653823852539
+        },
+        {
+            "dataset": "D2",
+            "query_id": 367,
+            "ground_truth": 454,
+            "answer": 2,
+            "response": "[2]\n\nThis record refers to the same real-world entity as the given record because it has the exact same model number (SL2PK1) and product name (SIRIUS Stiletto 2 Portable Radio), which matches the description in the given record.",
+            "time": 0.6417083740234375
+        },
+        {
+            "dataset": "D2",
+            "query_id": 368,
+            "ground_truth": 455,
+            "answer": 10,
+            "response": "[10]\n\nThis record refers to the same real-world entity as the given record, as it has the same product name \"Sirius STILETTO 2 Home Docking Kit - SLH2\".",
+            "time": 0.6081974506378174
+        },
+        {
+            "dataset": "D2",
+            "query_id": 369,
+            "ground_truth": 452,
+            "answer": 9,
+            "response": "[9]\n\nThe given entity record refers to the \"Sirius Sportster 5 Dock And Play Radio With Car Kit - SP5TK1\", and candidate record [9] has a name that matches this description, indicating they refer to the same real-world entity.",
+            "time": 0.6572232246398926
+        },
+        {
+            "dataset": "D2",
+            "query_id": 372,
+            "ground_truth": 171,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, specifically mentioning the \"BB-HCM331A\" model and its features, which matches the description in the given record.",
+            "time": 0.5574855804443359
+        },
+        {
+            "dataset": "D2",
+            "query_id": 377,
+            "ground_truth": 7,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, as it has the same product number (64327) and a similar name (\"Kensington Orbit Optical Trackball\"). The descriptions in both records also mention optical technology and USB connectivity.",
+            "time": 0.6200029850006104
+        },
+        {
+            "dataset": "D2",
+            "query_id": 382,
+            "ground_truth": 559,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record, specifically a Denon S32 product, although it's described as a \"Table-Top Stereo System\" instead of an \"iPod Dock\". The name and model number match, indicating that this is the correct record.",
+            "time": 0.7842001914978027
+        },
+        {
+            "dataset": "D2",
+            "query_id": 386,
+            "ground_truth": 443,
+            "answer": 5,
+            "response": "[5]\n\nThe reason is that both records refer to the same real-world entity, \"LG Electric SteamDryer\", with record [5] being a duplicate of the given entity record.",
+            "time": 0.5032758712768555
+        },
+        {
+            "dataset": "D2",
+            "query_id": 390,
+            "ground_truth": 384,
+            "answer": 2,
+            "response": "[2]\n\nThis record refers to the same real-world entity as the given record, as it has the exact same product name (\"Uniden DCX200 DECT 6.0 Accessory Handset & Charger\") and is likely a different version or variation of the same product.",
+            "time": 0.7126796245574951
+        },
+        {
+            "dataset": "D2",
+            "query_id": 404,
+            "ground_truth": 616,
+            "answer": 1,
+            "response": "[1]\n\nThe record [1] refers to the same real-world entity as the given record, as it has a very similar name and model number (\"COM-2\" vs \"COM2WHITE\"). The slight difference in naming convention is likely due to formatting differences between the two records.",
+            "time": 0.709829568862915
+        },
+        {
+            "dataset": "D2",
+            "query_id": 405,
+            "ground_truth": 540,
+            "answer": 2,
+            "response": "[2]\n\nThis record refers to the same real-world entity as the given record, as it has the same product name and color (Black) mentioned in the given record.",
+            "time": 0.44707274436950684
+        },
+        {
+            "dataset": "D2",
+            "query_id": 409,
+            "ground_truth": 95,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, specifically the \"Logitech diNovo Media Desktop Laser Keyboard And Mouse Combo\" with model number 967562. The description in record [2] mentions a keyboard and mouse combo, which matches the given record's description of a keyboard and mouse combo.",
+            "time": 0.859339714050293
+        },
+        {
+            "dataset": "D2",
+            "query_id": 418,
+            "ground_truth": 320,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record, specifically a \"Garmin Nuvi Portable Friction Mount\" with part number \"0101090800\". The descriptions in both records match exactly, and the names are very similar, indicating that they refer to the same product.",
+            "time": 0.787672758102417
+        },
+        {
+            "dataset": "D2",
+            "query_id": 421,
+            "ground_truth": 348,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to a \"Pioneer Remote Control With DVD/Audio Controls\" and the candidate record [6] also refers to a \"Pioneer CD-R55 Wireless Remote for Avic-D3/4900DVD\", which is likely referring to the same remote control as mentioned in the given entity record.",
+            "time": 0.7912793159484863
+        },
+        {
+            "dataset": "D2",
+            "query_id": 424,
+            "ground_truth": 238,
+            "answer": 7,
+            "response": "[4]\n\nThe candidate record [4] refers to the same real-world entity as the given record, as both mention \"SiriusConnect? Universal Vehicle Kit\" and \"SUPV1\". The name difference is likely due to different product lines or branding.",
+            "time": 0.6457974910736084
+        },
+        {
+            "dataset": "D2",
+            "query_id": 425,
+            "ground_truth": 283,
+            "answer": 3,
+            "response": "[4]\n\nThe given entity record refers to a \"Peerless Flat Panel Display Mount\" with specific features, while the candidate records refer to various Peerless products. Record [4] is the only one that matches the description of being a Peerless product with a similar name and description (Articulating Wall Arm for 32' to 50' LCD and Plasma Screens), making it the most likely match.",
+            "time": 0.9432177543640137
+        },
+        {
+            "dataset": "D2",
+            "query_id": 431,
+            "ground_truth": 269,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to a \"Canon Green Photo Ink Cartridge\" and the candidate records refer to various Canon ink cartridges with different colors (cyan, magenta, black, etc.). However, record [6] specifically mentions \"Green\" which matches the color of the given entity record.",
+            "time": 0.681755542755127
+        },
+        {
+            "dataset": "D2",
+            "query_id": 438,
+            "ground_truth": 567,
+            "answer": 7,
+            "response": "[7]\n\nThe given entity record refers to a Sony Handycam camcorder, and candidate record [7] also refers to the same real-world entity, specifically the \"Sony Handycam HDR-SR10 High Definition Digital Camcorder\".",
+            "time": 0.7621943950653076
+        },
+        {
+            "dataset": "D2",
+            "query_id": 439,
+            "ground_truth": 542,
+            "answer": 7,
+            "response": "[7]\n\nThe given entity record refers to a \"Sony 60GB High Definition Hard Disk Drive Handycam Camcorder\" and the candidate records are all digital camcorders from Sony or Panasonic, but only one of them has the exact model number \"HDRSR11\", which matches the given entity record.",
+            "time": 0.7910463809967041
+        },
+        {
+            "dataset": "D2",
+            "query_id": 441,
+            "ground_truth": 568,
+            "answer": 8,
+            "response": "[8]\n\nThe given entity record refers to a Sony Handycam camcorder model HDR-SR12, which is also mentioned in candidate record [8]. The other records refer to different models or brands, so they do not match the given entity record.",
+            "time": 0.7009789943695068
+        },
+        {
+            "dataset": "D2",
+            "query_id": 442,
+            "ground_truth": 569,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record refers to a Sony High Definition HDV Handycam Camcorder - HDRHC9, which is the same as the one in candidate record [5]. The model numbers are identical, and both records mention features such as a 2.7' Color LCD, making it likely that they refer to the same real-world entity.",
+            "time": 0.8699057102203369
+        },
+        {
+            "dataset": "D2",
+            "query_id": 445,
+            "ground_truth": 892,
+            "answer": 5,
+            "response": "[5]\n\nThe candidate record with the same real-world entity as the given record is [5], which has the exact same model number \"DPFD70\" and a similar product name, indicating that it refers to the same Sony 7' Digital Photo Frame In Black - DPFD70.",
+            "time": 0.6388866901397705
+        },
+        {
+            "dataset": "D2",
+            "query_id": 447,
+            "ground_truth": 893,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, specifically a \"Sony DPFV900 Digital Photo Frame\". The names and descriptions in both records match exactly.",
+            "time": 0.6368861198425293
+        },
+        {
+            "dataset": "D2",
+            "query_id": 452,
+            "ground_truth": 493,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to the \"Canon Vixia High Definition Camcorder - HV30\", and candidate record [4] also refers to this exact model, making it the correct match.",
+            "time": 0.5659253597259521
+        },
+        {
+            "dataset": "D2",
+            "query_id": 455,
+            "ground_truth": 498,
+            "answer": 7,
+            "response": "[7]\n\nThe reason is that the given entity record and candidate record [7] refer to the same real-world entity, which is a Canon camcorder model (FS11). The names, descriptions, and prices in both records match exactly, indicating that they are referring to the same product.",
+            "time": 0.7543222904205322
+        },
+        {
+            "dataset": "D2",
+            "query_id": 456,
+            "ground_truth": 497,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to a Canon FS10 camcorder, and candidate record [3] also refers to the same model of Canon camcorder, with the same name and description.",
+            "time": 0.5571258068084717
+        },
+        {
+            "dataset": "D2",
+            "query_id": 458,
+            "ground_truth": 470,
+            "answer": 4,
+            "response": "[4]\n\nThe candidate record [4] refers to the same real-world entity as the given record, which is a SiriusConnect Universal Vehicle Kit. The names and descriptions in both records match, indicating that they are referring to the same product.",
+            "time": 0.5799784660339355
+        },
+        {
+            "dataset": "D2",
+            "query_id": 459,
+            "ground_truth": 563,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to the Sharp AQUOS LC-52SE94U, and candidate record [6] also refers to this exact same model of TV.",
+            "time": 0.542097806930542
+        },
+        {
+            "dataset": "D2",
+            "query_id": 460,
+            "ground_truth": 861,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record refers to the Weber Spirit SP-320 Stainless Steel Liquid Propane Gas Outdoor Grill, and candidate record [5] also refers to a Weber Summit model with \"SP\" in its name, which is likely an abbreviation for \"Spirit\", matching the entity's product line.",
+            "time": 0.7487051486968994
+        },
+        {
+            "dataset": "D2",
+            "query_id": 461,
+            "ground_truth": 11,
+            "answer": 3,
+            "response": "[3]\n\nThe reason is that record [3] has the same product name \"WET54G\" as the given entity record, indicating that they refer to the same real-world entity.",
+            "time": 0.5118014812469482
+        },
+        {
+            "dataset": "D2",
+            "query_id": 462,
+            "ground_truth": 698,
+            "answer": 7,
+            "response": "[7]\n\nThe given entity record refers to the \"Yamaha RX-V363BL\" home theater receiver, and candidate record [7] also refers to this exact same model.",
+            "time": 0.4963407516479492
+        },
+        {
+            "dataset": "D2",
+            "query_id": 467,
+            "ground_truth": 592,
+            "answer": 5,
+            "response": "[5]\n\nThe record [5] refers to the same real-world entity as the given record, with a slight difference in the model number (NS-AW190 vs NS-AW190BL). The description and other details are also very similar, indicating that they refer to the same product.",
+            "time": 0.6468970775604248
+        },
+        {
+            "dataset": "D2",
+            "query_id": 474,
+            "ground_truth": 1030,
+            "answer": 5,
+            "response": "[5]\n\nThis record refers to the same real-world entity as the given record, a KitchenAid food processor with model number KPFP850OB. The names and descriptions are identical, indicating that they refer to the same product.",
+            "time": 0.5850348472595215
+        },
+        {
+            "dataset": "D2",
+            "query_id": 475,
+            "ground_truth": 619,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to the Sony Silver Cyber-Shot Digital Camera - DSCS750, and candidate record [2] also refers to a Sony camera with the model number DSC-750, which is likely the same real-world entity as the given record.",
+            "time": 0.6889400482177734
+        },
+        {
+            "dataset": "D2",
+            "query_id": 477,
+            "ground_truth": 425,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has the exact same name and model number (\"TS2GCF133\"), indicating that they are the same product.",
+            "time": 0.55460524559021
+        },
+        {
+            "dataset": "D2",
+            "query_id": 483,
+            "ground_truth": 597,
+            "answer": 2,
+            "response": "[2]\n\nThis record refers to the same real-world entity as the given record because it has the exact same product number (25438) and a very similar name, indicating that they are describing the same camera model.",
+            "time": 0.5881228446960449
+        },
+        {
+            "dataset": "D2",
+            "query_id": 488,
+            "ground_truth": 529,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to the Canon PowerShot A590IS digital camera, and candidate record [4] also refers to this same real-world entity with the exact model name and specifications matching.",
+            "time": 0.5920891761779785
+        },
+        {
+            "dataset": "D2",
+            "query_id": 491,
+            "ground_truth": 292,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it mentions \"TomTom\" and has a similar product name (\"GPS Receiver Accessory Kit\") that matches the description of the given record (\"TomTom GPS Mount And USB Car Charger\"). The price difference is not significant enough to rule out this record.",
+            "time": 0.7475171089172363
+        },
+        {
+            "dataset": "D2",
+            "query_id": 496,
+            "ground_truth": 866,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record and candidate record [4] refer to the same real-world entity, a Denon Blu-ray Disc DVD/CD Player, as indicated by their identical names (\"Denon DVD-3800BDCI Blu-ray Disc Player - DVD3800BDCI\") and descriptions.",
+            "time": 0.7582809925079346
+        },
+        {
+            "dataset": "D2",
+            "query_id": 497,
+            "ground_truth": 544,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to a Panasonic VIERA 50' Plasma Flat Panel HDTV In Black, and candidate record [4] also refers to a Panasonic Viera TH-50PX80U 50' Plasma TV, which is the same model as mentioned in the entity record.",
+            "time": 0.7214796543121338
+        },
+        {
+            "dataset": "D2",
+            "query_id": 499,
+            "ground_truth": 550,
+            "answer": 1,
+            "response": "[7]\n\nThe given entity record refers to a Panasonic VIERA 46' Plasma Flat Panel 1080p HDTV In Black, and the candidate records are all referring to different models of Panasonic TVs. However, record [7] is the closest match in terms of model number (TH-46PZ85U) and description, which also mentions a 46' plasma TV with 1920 x 1080 resolution and surround sound.",
+            "time": 1.0456020832061768
+        },
+        {
+            "dataset": "D2",
+            "query_id": 502,
+            "ground_truth": 545,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record refers to a Panasonic VIERA 42' Plasma Flat Panel 1080p HDTV In Black, and candidate record [5] also refers to a Panasonic Viera TH-42PZ85U 42' Plasma TV with the same specifications.",
+            "time": 0.7420964241027832
+        },
+        {
+            "dataset": "D2",
+            "query_id": 503,
+            "ground_truth": 547,
+            "answer": 1,
+            "response": "[6]\n\nThe given entity record refers to a Panasonic VIERA 46' Plasma Flat Panel 1080p HDTV In Black, and the candidate records all refer to different sizes of Panasonic Viera plasma TVs with similar features. Record [6] is the closest match in terms of size (46') and features (1080p, Surround Sound, etc.), although it has a slightly different model number (TH-46PZ80U vs TH46PZ85U).",
+            "time": 1.1070692539215088
+        },
+        {
+            "dataset": "D2",
+            "query_id": 511,
+            "ground_truth": 538,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record, with both records mentioning the \"Toshiba SD-6100\" DVD player and its upconversion capabilities. The names and descriptions are similar enough to suggest that they refer to the same product.",
+            "time": 0.7186946868896484
+        },
+        {
+            "dataset": "D2",
+            "query_id": 512,
+            "ground_truth": 536,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, as both have the model number \"D-R560\" and describe a DVD recorder with built-in digital tuner.",
+            "time": 0.5499176979064941
+        },
+        {
+            "dataset": "D2",
+            "query_id": 515,
+            "ground_truth": 579,
+            "answer": 7,
+            "response": "[7]\n\nThis record refers to the same real-world entity as the given record because it has the exact same model number (19LV506) and description, with the only difference being the color option.",
+            "time": 0.6193313598632812
+        },
+        {
+            "dataset": "D2",
+            "query_id": 517,
+            "ground_truth": 395,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has the same name (\"Bracketron iPod Docking Kit\") and a similar product code (\"IPM-202-BL\"), indicating that they are likely different versions or models of the same product.",
+            "time": 0.6179351806640625
+        },
+        {
+            "dataset": "D2",
+            "query_id": 518,
+            "ground_truth": 526,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to the Nikon CoolPix S550, which is also mentioned in candidate record [4] as \"Nikon Coolpix S550 Digital Camera - Cool Blue - 26109\". The other records either refer to different camera models or have different colors.",
+            "time": 0.8249914646148682
+        },
+        {
+            "dataset": "D2",
+            "query_id": 519,
+            "ground_truth": 524,
+            "answer": 8,
+            "response": "[8]\n\nThe given entity record refers to the Nikon CoolPix S550, which is also referred to in record [8]. The descriptions of both records match, including the camera's specifications and color options.",
+            "time": 0.610175609588623
+        },
+        {
+            "dataset": "D2",
+            "query_id": 523,
+            "ground_truth": 500,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to the Sharp Aquos 37' LCD HDTV In Black, and candidate record [2] also refers to this exact same model with the same specifications.",
+            "time": 0.6057703495025635
+        },
+        {
+            "dataset": "D2",
+            "query_id": 524,
+            "ground_truth": 534,
+            "answer": 4,
+            "response": "[4]\n\nThe record [4] refers to the same real-world entity as the given record, as both have the model number \"D-R410\" and describe a DVD player/recorder with 1080p upconversion.",
+            "time": 0.5758249759674072
+        },
+        {
+            "dataset": "D2",
+            "query_id": 537,
+            "ground_truth": 471,
+            "answer": 7,
+            "response": "[7]\n\nThe given entity record refers to the Motorola MotoRokr Portable Bluetooth Car Kit Speaker Phone - T505, and candidate record [7] also refers to a Motorola product with the same model number (T505), indicating that they refer to the same real-world entity.",
+            "time": 0.6316530704498291
+        },
+        {
+            "dataset": "D2",
+            "query_id": 543,
+            "ground_truth": 703,
+            "answer": 1,
+            "response": "[3]\n\nThe given entity record refers to the Panasonic SCPT660, which is a specific model of home theater system. Record [3] also refers to this exact same model, as indicated by its name \"Panasonic SC-PT760\" (note that it's likely a typo and should be SCPT660).",
+            "time": 0.7473850250244141
+        },
+        {
+            "dataset": "D2",
+            "query_id": 545,
+            "ground_truth": 745,
+            "answer": 4,
+            "response": "[4]\n\nThe record [4] refers to the same real-world entity as the given record, as both have the exact model number \"SC-PT960\" and similar descriptions that match the details provided in the given record.",
+            "time": 0.590017557144165
+        },
+        {
+            "dataset": "D2",
+            "query_id": 547,
+            "ground_truth": 583,
+            "answer": 7,
+            "response": "[7]\n\nThe given entity record refers to a Panasonic Black 8.5' Portable DVD Player, and the selected record (7) also refers to a Panasonic product with the same screen size and features a similar model number (DVD-LS86 vs DVD-LS83).",
+            "time": 0.7301373481750488
+        },
+        {
+            "dataset": "D2",
+            "query_id": 548,
+            "ground_truth": 860,
+            "answer": 5,
+            "response": "[5]\n\nThe reason is that the given entity record and candidate record [5] refer to the same real-world entity, which is a Weber Summit E-620 Copper Liquid Propane Gas Outdoor Grill. The names and descriptions in both records match exactly, indicating they are referring to the same product.",
+            "time": 0.6455588340759277
+        },
+        {
+            "dataset": "D2",
+            "query_id": 553,
+            "ground_truth": 490,
+            "answer": 2,
+            "response": "[2]\n\nThis record refers to the same real-world entity as the given record because it has the exact same name and model number (915-000035), indicating that they are describing the same product. The description in this candidate record is also consistent with the given record, mentioning a \"Logitech Harmony One Advanced Universal Remote Control\".",
+            "time": 0.7932729721069336
+        },
+        {
+            "dataset": "D2",
+            "query_id": 555,
+            "ground_truth": 585,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to a Panasonic Black 1080p Up-Conversion DVD Recorder, and candidate record [4] also refers to a Panasonic product with similar features (DVD+RW, DVD-RW, DVD-RAM, etc.) and is likely the same real-world entity.",
+            "time": 0.7383575439453125
+        },
+        {
+            "dataset": "D2",
+            "query_id": 558,
+            "ground_truth": 863,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to the \"Panasonic VIERA 50' 1080p Plasma HDTV In Black - TH50PZ850U\", which matches the name and model number of candidate record [4]. The other records either refer to different models, sizes, or types of TVs.",
+            "time": 0.8458397388458252
+        },
+        {
+            "dataset": "D2",
+            "query_id": 560,
+            "ground_truth": 746,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to the \"Sony BRAVIA Home Theater System - DAVHDX275\", and candidate record [3] has the same name, indicating that they refer to the same real-world entity.",
+            "time": 0.6028151512145996
+        },
+        {
+            "dataset": "D2",
+            "query_id": 569,
+            "ground_truth": 637,
+            "answer": 0,
+            "response": "[6]\n\nThe given entity record refers to a \"Samsung 52' Series 6 LCD Black Flat Panel HDTV\", and the candidate record [6] also refers to a Samsung product with the same series number (\"Series 6\") and model number suffix (\"A650\"), indicating that they refer to the same real-world entity.",
+            "time": 0.7788147926330566
+        },
+        {
+            "dataset": "D2",
+            "query_id": 574,
+            "ground_truth": 573,
+            "answer": 3,
+            "response": "[3]\n\nThe candidate record [3] refers to the same real-world entity as the given record, specifically a Sony camcorder case with model number LCSX20. The descriptions in both records mention \"Nylon Polyamide\" and \"Black\", which are consistent with each other.",
+            "time": 0.724048376083374
+        },
+        {
+            "dataset": "D2",
+            "query_id": 596,
+            "ground_truth": 818,
+            "answer": 10,
+            "response": "[10]\n\nThe given entity record refers to a \"Transcend 4GB Micro Secure Digital Memory Card\", and candidate record [10] also refers to the same real-world entity, specifically mentioning a \"Transcend 4GB microSDHC Card\" which is equivalent to a Micro Secure Digital Memory Card.",
+            "time": 0.7684061527252197
+        },
+        {
+            "dataset": "D2",
+            "query_id": 597,
+            "ground_truth": 516,
+            "answer": 5,
+            "response": "[5]\n\nThis record refers to the same real-world entity as the given record because it has a similar name (\"Panasonic Palmcorder SDR-H40 Digital Camcorder\") and description that matches many of the features listed in the given record, such as 42x Optical Zoom, Optical Image Stabilization, One-Touch DVD Copy, and Anti-Shock Shield.",
+            "time": 0.8907678127288818
+        },
+        {
+            "dataset": "D2",
+            "query_id": 601,
+            "ground_truth": 1005,
+            "answer": 7,
+            "response": "[7]\n\nThe given entity record refers to an LG 42' Black Plasma Flat Panel HDTV, and the candidate record [7] also refers to an LG 42' Widescreen 720p Plasma HDTV. The model numbers (PG20 vs PG20) are likely different variations of the same product.",
+            "time": 0.8150649070739746
+        },
+        {
+            "dataset": "D2",
+            "query_id": 602,
+            "ground_truth": 1068,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has the same model number \"MDB7851AWB\", which is mentioned in the description of the given record. The only difference is that this record refers to a full console dishwasher, whereas the given record refers to an undercounter dishwasher with the same model number.",
+            "time": 0.7597970962524414
+        },
+        {
+            "dataset": "D2",
+            "query_id": 604,
+            "ground_truth": 511,
+            "answer": 6,
+            "response": "[6]\n\nThis record refers to the same real-world entity as the given record because it mentions \"Weber Cast Iron Griddle\" and specifies that it fits \"Genesis Silver As and Spirit 500s & Spirit 200 Series\", which matches the description in the given record.",
+            "time": 0.7109410762786865
+        },
+        {
+            "dataset": "D2",
+            "query_id": 611,
+            "ground_truth": 604,
+            "answer": 8,
+            "response": "[8]\n\nThis record refers to the same real-world entity as the given record because it has the exact same product name (\"Sony LCSX30\") and a similar product type (camcorder case). The description is also consistent with the given record, mentioning \"Nylon Polyester\" which could be a typo or variation of the \"Stain Resistant Nylon Case\" mentioned in the given record.",
+            "time": 0.8722805976867676
+        },
+        {
+            "dataset": "D2",
+            "query_id": 613,
+            "ground_truth": 625,
+            "answer": 0,
+            "response": "[4]\n\nThe given entity record and candidate record [4] refer to the same real-world entity, as both mention \"Panasonic KX-TG9343T\" which is a specific model of Panasonic cordless phone. The descriptions also match in mentioning an expandable digital cordless answering system with 3 handsets.",
+            "time": 0.7717194557189941
+        },
+        {
+            "dataset": "D2",
+            "query_id": 614,
+            "ground_truth": 624,
+            "answer": 0,
+            "response": "[3]\n\nThe candidate record [3] refers to the same real-world entity as the given record, as it has a similar model number (KX-TG9333T vs KXTG9342T), is also a DECT 6.0 Expandable Cordless Phone with Digital Answering System, and shares some of the same features mentioned in the description of the given record.",
+            "time": 0.9233253002166748
+        },
+        {
+            "dataset": "D2",
+            "query_id": 617,
+            "ground_truth": 706,
+            "answer": 7,
+            "response": "[7]\n\nThe given entity record refers to a Samsung 32\" Series 6 LCD TV, and the candidate records are all about different Samsung TVs. Record [7] is the only one that matches the size (32\") and series (Series 6) of the given entity record.",
+            "time": 0.7099952697753906
+        },
+        {
+            "dataset": "D2",
+            "query_id": 621,
+            "ground_truth": 515,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record, specifically a product from Speck. The names and descriptions in both records match closely, with the main difference being that the given record includes more details about the product's features and compatibility.",
+            "time": 0.7134921550750732
+        },
+        {
+            "dataset": "D2",
+            "query_id": 624,
+            "ground_truth": 747,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record and the selected candidate record both refer to a Sony Black Bravia Home Theater System, specifically the DAV-HDX279W model, as indicated by the \"Black\" finish in the entity record and the \"Black\" description in the candidate record.",
+            "time": 0.686248779296875
+        },
+        {
+            "dataset": "D2",
+            "query_id": 626,
+            "ground_truth": 460,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has the same model name (\"Polk Audio CSI A4\") and finish (\"Cherry\"), just with a different manufacturer name (\"Polkaudio\" instead of \"Polk Audio\").",
+            "time": 0.6970043182373047
+        },
+        {
+            "dataset": "D2",
+            "query_id": 627,
+            "ground_truth": 461,
+            "answer": 7,
+            "response": "[7]\n\nThe reason is that record [7] refers to the same real-world entity as the given record, specifically a Polk Audio CSI A6 Black Center Channel Loudspeaker with the exact same model number (AM6615-A) and price ($449.95).",
+            "time": 0.6750149726867676
+        },
+        {
+            "dataset": "D2",
+            "query_id": 628,
+            "ground_truth": 858,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record and candidate record [3] refer to the same real-world entity, a Whirlpool Cabrio Diamond Dust Top Loading Washer with model number WTW6700TU. The names and descriptions in both records match exactly.",
+            "time": 0.6228151321411133
+        },
+        {
+            "dataset": "D2",
+            "query_id": 636,
+            "ground_truth": 692,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to the \"Sony MDREX55WHI White Earbud Style Headphones\", and candidate record [2] also refers to a product with the same model number (\"MDR EX55/WHI\") and is likely referring to the same real-world entity.",
+            "time": 0.7258932590484619
+        },
+        {
+            "dataset": "D2",
+            "query_id": 638,
+            "ground_truth": 373,
+            "answer": 4,
+            "response": "[4]\n\nThe candidate record [4] refers to the same real-world entity as the given record, with a slight difference in formatting (e.g., \"Wireless\" instead of \"Stereo Bluetooth\"). The product model numbers and names are identical.",
+            "time": 0.5664079189300537
+        },
+        {
+            "dataset": "D2",
+            "query_id": 640,
+            "ground_truth": 693,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, as it has the same product name (\"Ex Series Earbuds\") and model number (\"MDR EX55/PNK\"), which matches the \"Sony MDREX55PNK\" in the given record.",
+            "time": 0.7400097846984863
+        },
+        {
+            "dataset": "D2",
+            "query_id": 642,
+            "ground_truth": 622,
+            "answer": 1,
+            "response": "[4]\n\nThe record [4] refers to the same real-world entity as the given record, as both have the model number \"KX-TG9344T\" and describe a Panasonic DECT 6.0 expandable digital cordless phone system with answering capabilities.",
+            "time": 0.6477048397064209
+        },
+        {
+            "dataset": "D2",
+            "query_id": 646,
+            "ground_truth": 1019,
+            "answer": 8,
+            "response": "[6]\n\nThis record refers to the same real-world entity as the given record because it has the same product model number \"ICFC1IPMK2\" and a similar name, indicating that they are the same product with different colors (black in this case).",
+            "time": 0.732210636138916
+        },
+        {
+            "dataset": "D2",
+            "query_id": 649,
+            "ground_truth": 715,
+            "answer": 0,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record, specifically a Samsung TV model (LN46A750), although it's a different size and has some different features. The key similarity is the \"Samsung\" brand and the \"Series 7\" designation, which suggests that they are part of the same product line.",
+            "time": 0.7931771278381348
+        },
+        {
+            "dataset": "D2",
+            "query_id": 652,
+            "ground_truth": 827,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to a \"Mitsubishi 736 Series 65' 1080p DLP Rear Projection Black HDTV\", and record [4] has the same model number (\"WD-65736\") and is also a 65\" Mitsubishi TV, making it the most likely match.",
+            "time": 0.7826716899871826
+        },
+        {
+            "dataset": "D2",
+            "query_id": 659,
+            "ground_truth": 659,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to a \"Sony 4GB Memory Stick PRO Duo Mark 2 Media Card\", and candidate record [6] has the same name, which is a strong indication of referring to the same real-world entity. The descriptions also match closely, mentioning the same capacity (4 GB) and product line (Memory Stick PRO Duo).",
+            "time": 0.8260884284973145
+        },
+        {
+            "dataset": "D2",
+            "query_id": 664,
+            "ground_truth": 628,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, with the same model number \"KXTG9332T\" and a similar product name. The descriptions also match closely, mentioning a black metallic finish and expandable digital cordless phone capabilities.",
+            "time": 0.7378568649291992
+        },
+        {
+            "dataset": "D2",
+            "query_id": 665,
+            "ground_truth": 718,
+            "answer": 0,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record because both records mention Samsung, Series 7, and a specific model number (A750), indicating that they are referring to the same product line and model. The slight differences in screen size and other specifications do not change the fact that they belong to the same series.",
+            "time": 0.7346193790435791
+        },
+        {
+            "dataset": "D2",
+            "query_id": 667,
+            "ground_truth": 576,
+            "answer": 7,
+            "response": "[7]\n\nThis record refers to the same real-world entity as the given record, which is a Sony DSLR-A350 Digital Camera And 18-70mm Zoom Lens. The names and descriptions in both records match exactly, indicating that they refer to the same product.",
+            "time": 0.8016571998596191
+        },
+        {
+            "dataset": "D2",
+            "query_id": 669,
+            "ground_truth": 664,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record because both records mention \"Speck\" and a \"SeeThru Pink Hard Shell Case For MacBook Air\", indicating that they are referring to the same product. The slight difference in naming conventions (e.g., \"Products\" vs. no products, \"MBAPNKSEE\" vs. \"MBA-PNK-SEE\") is likely due to variations in how different sellers or platforms list their products.",
+            "time": 0.9532122611999512
+        },
+        {
+            "dataset": "D2",
+            "query_id": 672,
+            "ground_truth": 968,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to a Sony 19' BRAVIA M-Series Silver LCD Flat Panel HDTV, and the candidate record [6] also refers to a Sony BRAVIA M Series KDL-19M4000 19' LCD TV with similar specifications.",
+            "time": 0.8017146587371826
+        },
+        {
+            "dataset": "D2",
+            "query_id": 675,
+            "ground_truth": 824,
+            "answer": 1,
+            "response": "[1]\n\nThe given entity record refers to a Sony BRAVIA S-Series Black LCD Flat Panel HDTV, and the selected candidate record also refers to a Sony BRAVIA S Series KDL-46S4100 46' LCD TV, which is likely the same product. The names and descriptions match closely, indicating that they refer to the same real-world entity.",
+            "time": 0.9722740650177002
+        },
+        {
+            "dataset": "D2",
+            "query_id": 678,
+            "ground_truth": 825,
+            "answer": 7,
+            "response": "[4]\n\nThe given entity record refers to a Sony 32' BRAVIA L-Series Black LCD Flat Panel HDTV, and candidate record [4] also refers to a Sony 32' BRAVIA M Series LCD TV with the same screen size (32') and resolution (1366 x 768).",
+            "time": 0.8128387928009033
+        },
+        {
+            "dataset": "D2",
+            "query_id": 679,
+            "ground_truth": 915,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, with a similar model number (XL 330 S) and features (Text to Speech, 4.3' Touchscreen). The only difference is in the preloaded maps version, but it's likely that this is just an updated version of the original system.",
+            "time": 0.8125994205474854
+        },
+        {
+            "dataset": "D2",
+            "query_id": 680,
+            "ground_truth": 877,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to a Sony 46' BRAVIA W-Series Black LCD Flat Panel HDTV, and candidate record [6] also refers to the same model (KDL-46W4100) with similar specifications, making it the most likely match.",
+            "time": 0.7222938537597656
+        },
+        {
+            "dataset": "D2",
+            "query_id": 684,
+            "ground_truth": 822,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to the Onkyo TXSR606B A/V receiver, and candidate record [3] also refers to an Onkyo model with a similar name (TXSR606), which is likely the same or very similar product.",
+            "time": 0.7409372329711914
+        },
+        {
+            "dataset": "D2",
+            "query_id": 687,
+            "ground_truth": 771,
+            "answer": 9,
+            "response": "[3]\n\nThe reason is that record [3] has the same real-world entity as the given record, with the only difference being a minor typo in the capacity (5.6 Cu. Ft. vs 5.6 cu.ft.). The other candidate records either refer to different capacities or types of appliances.",
+            "time": 0.6809520721435547
+        },
+        {
+            "dataset": "D2",
+            "query_id": 695,
+            "ground_truth": 753,
+            "answer": 0,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record, specifically a refrigerator model from LG with similar features and specifications (French door bottom mount design). The main difference is the size (24.7 cu. ft. vs 25.0 Cu. Ft.) and finish (stainless steel vs smooth black), but it's likely that these are different models or variations of the same product.",
+            "time": 0.9698154926300049
+        },
+        {
+            "dataset": "D2",
+            "query_id": 698,
+            "ground_truth": 543,
+            "answer": 8,
+            "response": "[5]\n\nThe reason is that both records refer to the same real-world entity, Plantronics Voyager 510 Bluetooth Earset.",
+            "time": 0.43822598457336426
+        },
+        {
+            "dataset": "D2",
+            "query_id": 700,
+            "ground_truth": 759,
+            "answer": 7,
+            "response": "[4]\n\nThis record refers to the same real-world entity as the given record because it has a similar model number (LFX25971SW is mentioned in the description of the given record, and LFX is also present in the name of this candidate record) and describes a French Door Bottom Mount Refrigerator with a capacity of 24.7 cu. ft., which matches the given entity's specifications.",
+            "time": 0.8820343017578125
+        },
+        {
+            "dataset": "D2",
+            "query_id": 701,
+            "ground_truth": 757,
+            "answer": 0,
+            "response": "[4]\n\nThe given entity record refers to an LG French Door Bottom Freezer Refrigerator with a capacity of 24.7 Cu. Ft., and the candidate record [4] also refers to an LG French Door Bottom Mount Refrigerator with the same capacity, making them refer to the same real-world entity.",
+            "time": 0.7078142166137695
+        },
+        {
+            "dataset": "D2",
+            "query_id": 703,
+            "ground_truth": 720,
+            "answer": 2,
+            "response": "[2]\n\nThe record [2] refers to the same real-world entity as the given record, with a slight difference in model number (SCDC382 vs SC-D382), but it's likely a typo or variation of the same product. The descriptions also match closely, mentioning \"Mini DV Camcorder\".",
+            "time": 0.7142271995544434
+        },
+        {
+            "dataset": "D2",
+            "query_id": 707,
+            "ground_truth": 876,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to a Sony 32' BRAVIA M-Series Gloss Black LCD Flat Panel HDTV, and candidate record [3] also refers to a Sony 32' BRAVIA M Series KDL-32M4000 32' LCD TV, which is the same model as the given entity.",
+            "time": 0.7759003639221191
+        },
+        {
+            "dataset": "D2",
+            "query_id": 708,
+            "ground_truth": 732,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record refers to a Samsung 50\" Widescreen Plasma HDTV with specific features such as \"Touch Of Color/ Ultra FilterBright Anti Glare Technology\". Record [5] has the same model number (PN50A650) and similar features, making it the most likely match.",
+            "time": 0.7120249271392822
+        },
+        {
+            "dataset": "D2",
+            "query_id": 717,
+            "ground_truth": 785,
+            "answer": 2,
+            "response": "[4]\n\nThe candidate records [2], [4], and [6] all refer to the same real-world entity as the given record, but [4] is the most similar match in terms of exact model number (LMVM2085WH) and features.",
+            "time": 0.5958929061889648
+        },
+        {
+            "dataset": "D2",
+            "query_id": 724,
+            "ground_truth": 147,
+            "answer": 1,
+            "response": "[1]\n\nThe record [1] refers to the same real-world entity as the given record, specifically a speaker model \"TSP462\" or \"TS-P462\", which matches the description in the given record.",
+            "time": 0.5579791069030762
+        },
+        {
+            "dataset": "D2",
+            "query_id": 728,
+            "ground_truth": 765,
+            "answer": 9,
+            "response": "[8]\n\nThis record refers to the same real-world entity as the given record, specifically a fully integrated dishwasher from LG. The mention of \"Fully Integrated\" and similar features such as SenseClean System, Delay Start, Food Disposer, and Self-Clean Filter in both records confirm their connection.",
+            "time": 0.7420387268066406
+        },
+        {
+            "dataset": "D2",
+            "query_id": 730,
+            "ground_truth": 763,
+            "answer": 1,
+            "response": "[6]\n\nThis record refers to the same real-world entity as the given record because it has the exact model number (LDF6920) and is also a dishwasher from LG. The only difference is that this record is for a stainless steel version, whereas the given record is for a white version.",
+            "time": 0.7210419178009033
+        },
+        {
+            "dataset": "D2",
+            "query_id": 732,
+            "ground_truth": 762,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has the exact model number (LDF6920ST) and a detailed description that matches the given record.",
+            "time": 0.5749835968017578
+        },
+        {
+            "dataset": "D2",
+            "query_id": 739,
+            "ground_truth": 1006,
+            "answer": 10,
+            "response": "[10]\n\nThe given entity record refers to a Sony 42' BRAVIA V Series Black LCD Flat Panel HDTV, and the candidate record [10] also refers to the same real-world entity with the exact model number \"KDL42V4100\".",
+            "time": 0.6829588413238525
+        },
+        {
+            "dataset": "D2",
+            "query_id": 742,
+            "ground_truth": 884,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has the exact same model number (52LG70) and description, indicating that they are referring to the same product.",
+            "time": 0.6283495426177979
+        },
+        {
+            "dataset": "D2",
+            "query_id": 751,
+            "ground_truth": 883,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to the Mitsubishi 835 Diamond Series 73' 1080p DLP Rear Projection HDTV, and candidate record [3] has the same model number (WD-73835) and description, indicating that it refers to the same real-world entity.",
+            "time": 0.6862285137176514
+        },
+        {
+            "dataset": "D2",
+            "query_id": 755,
+            "ground_truth": 599,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to a Panasonic VIERA 32' Class Widescreen LCD HDTV, and the candidate record [6] also refers to a Panasonic VIERA TC-32LZ800 32' LCD TV, which is the same model.",
+            "time": 0.7535324096679688
+        },
+        {
+            "dataset": "D2",
+            "query_id": 756,
+            "ground_truth": 90,
+            "answer": 7,
+            "response": "[7]\n\nThe given entity record refers to a \"Peerless Universal Flat Panel TV Black Wall Mount - SF640P\", which is the same as the candidate record [7] that mentions a \"Peerless Flat Wall Mount for 23'- 46' LCD Screens - Black\". The model numbers and descriptions match.",
+            "time": 0.777928352355957
+        },
+        {
+            "dataset": "D2",
+            "query_id": 760,
+            "ground_truth": 69,
+            "answer": 5,
+            "response": "[5]\n\nThe record with number [5] refers to the same real-world entity as the given record, which is the Sennheiser RS130 Wireless Headphone. The name and model number in both records are identical, indicating that they refer to the same product.",
+            "time": 0.6293079853057861
+        },
+        {
+            "dataset": "D2",
+            "query_id": 765,
+            "ground_truth": 790,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to a \"Samsung 72' Series 6 Black Widescreen DLP HDTV\", and the candidate record [3] also refers to a \"Samsung HL72A650 - 72' Widescreen 1080p DLP HDTV\".",
+            "time": 0.8357915878295898
+        },
+        {
+            "dataset": "D2",
+            "query_id": 767,
+            "ground_truth": 610,
+            "answer": 1,
+            "response": "[1]\n\nThe given entity record and candidate record [1] refer to the same real-world entity, a GPS navigation system from Garmin, with similar names (Garmin Nuvi 205 vs Garmin nvi 205 Automobile Navigator) and descriptions that match closely (3.5' Antiglare Display vs 3.5' Active Matrix TFT Color LCD).",
+            "time": 0.8259351253509521
+        },
+        {
+            "dataset": "D2",
+            "query_id": 771,
+            "ground_truth": 793,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record, with the model number \"YP-S2ZW\" and color \"Green\" being identical. The slight difference in the model suffix (XAA) is likely a minor variation or revision of the product, but it still points to the same overall entity: the Samsung YP-S2ZG 1GB Flash MP3 Player.",
+            "time": 0.916064977645874
+        },
+        {
+            "dataset": "D2",
+            "query_id": 772,
+            "ground_truth": 792,
+            "answer": 4,
+            "response": "[4]\n\nThe record [4] refers to the same real-world entity as the given record, with the exact model name \"Samsung YP-S2ZW\" and a white finish matching the description in the given entity record.",
+            "time": 0.5817282199859619
+        },
+        {
+            "dataset": "D2",
+            "query_id": 779,
+            "ground_truth": 734,
+            "answer": 6,
+            "response": "[5]\n\nThe given entity record refers to a \"Pioneer USB iPod Interface Cable\", and candidate record [5] also refers to a \"Pioneer iBus Interface Cable for iPod\" which is the same real-world entity, just with different model numbers (CD-I200 vs CDIU230V).",
+            "time": 0.773862361907959
+        },
+        {
+            "dataset": "D2",
+            "query_id": 783,
+            "ground_truth": 423,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to a \"Sony 2GB Memory Stick Micro (M2) - MSA2GU2\", and candidate record [2] also refers to the same real-world entity, albeit with a slightly different model number (\"MSA2GD\" instead of \"MSA2GU2\").",
+            "time": 0.749298095703125
+        },
+        {
+            "dataset": "D2",
+            "query_id": 784,
+            "ground_truth": 307,
+            "answer": 2,
+            "response": "[2]\n\nThis record refers to the same real-world entity as the given record because it has the exact same product name, \"BlueAnt Supertooth Light\", and is described as a Bluetooth speakerphone, which matches the description of the given record.",
+            "time": 0.6535935401916504
+        },
+        {
+            "dataset": "D2",
+            "query_id": 786,
+            "ground_truth": 615,
+            "answer": 3,
+            "response": "[3]\n\nThe candidate record [3] refers to the same real-world entity as the given record, with the same model name \"L200\" and similar description. The only difference is that the given record specifies a black finish, which is also mentioned in record [3].",
+            "time": 0.666295051574707
+        },
+        {
+            "dataset": "D2",
+            "query_id": 789,
+            "ground_truth": 288,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, specifically the Polk Audio TC60I in-ceiling loudspeaker. The name and description of the product match exactly between the two records.",
+            "time": 0.5778000354766846
+        },
+        {
+            "dataset": "D2",
+            "query_id": 793,
+            "ground_truth": 806,
+            "answer": 7,
+            "response": "[4]\n\nThe given entity record refers to a \"Speck Green 13' MacBook See Thru Hard Shell Case\", and candidate record [4] also refers to a product from Speck, specifically for the Apple 15' MacBook Pro (which is close enough in terms of model), with a green finish.",
+            "time": 0.7739017009735107
+        },
+        {
+            "dataset": "D2",
+            "query_id": 795,
+            "ground_truth": 256,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to a \"Canon Battery Charger\" with the model number \"1133B001\". Record [6] has the same name, which is likely referring to the same product. The description in record [6] also mentions the model number \"1133B001\", further confirming that it's the correct match.",
+            "time": 0.7309434413909912
+        },
+        {
+            "dataset": "D2",
+            "query_id": 800,
+            "ground_truth": 910,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to a Toshiba Black DVD/VCR Combinaton Player, and the candidate record [2] also refers to a Toshiba SD-V296 DVD/VCR Combo, which is the same real-world entity as the given record.",
+            "time": 0.7725229263305664
+        },
+        {
+            "dataset": "D2",
+            "query_id": 801,
+            "ground_truth": 681,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record refers to a \"Samsung 19' Black Flat Panel Series 6 LCD HDTV\", and candidate record [5] also refers to a \"Samsung 6 Series LN19A650 19' LCD TV\" which is the same model as the given entity.",
+            "time": 0.6970016956329346
+        },
+        {
+            "dataset": "D2",
+            "query_id": 804,
+            "ground_truth": 411,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to a Canon Deluxe Burgundy Leather Case, and candidate record [6] also refers to the same real-world entity, with the same product code (2350B001) and description (Leather - Burgundy).",
+            "time": 0.6886022090911865
+        },
+        {
+            "dataset": "D2",
+            "query_id": 805,
+            "ground_truth": 430,
+            "answer": 0,
+            "response": "[3]\n\nThe given entity record refers to a \"Canon Deluxe Black Digital Camera Case\", and record [3] is the one that matches this description, as it also mentions a \"Canon\" camera case in black leather.",
+            "time": 0.6368546485900879
+        },
+        {
+            "dataset": "D2",
+            "query_id": 806,
+            "ground_truth": 60,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to a Canon Black Rechargeable Battery, and record [3] is the same battery with the exact model number \"9612A001\".",
+            "time": 0.5013730525970459
+        },
+        {
+            "dataset": "D2",
+            "query_id": 810,
+            "ground_truth": 888,
+            "answer": 10,
+            "response": "[10]\n\nThe reason is that the given entity record and candidate record [10] refer to the same real-world entity, which is the Denon Black AVR-1609 Home Theater Surround Sound Receiver - AVR1609. The names, descriptions, and prices in both records match exactly.",
+            "time": 0.7891383171081543
+        },
+        {
+            "dataset": "D2",
+            "query_id": 811,
+            "ground_truth": 1055,
+            "answer": 4,
+            "response": "[4]\n\nThe record with number 4 refers to the same real-world entity as the given record, which is a Samsung Stereo Bluetooth Headset (SBH500). The name and model number of the product are identical in both records.",
+            "time": 0.6446926593780518
+        },
+        {
+            "dataset": "D2",
+            "query_id": 813,
+            "ground_truth": 691,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to Sony Bud Style Headphones In Red, and candidate record [4] also refers to Sony Bud Style Headphones in Red (MDRED12LP/RED).",
+            "time": 0.5113348960876465
+        },
+        {
+            "dataset": "D2",
+            "query_id": 815,
+            "ground_truth": 694,
+            "answer": 6,
+            "response": "[6]\n\nThe candidate record with number 6 refers to the same real-world entity as the given record, because both have the same model name \"MDR EX32LP\" and color code \"WHI\", indicating that they are the same product, just in a different price variant.",
+            "time": 0.7116873264312744
+        },
+        {
+            "dataset": "D2",
+            "query_id": 817,
+            "ground_truth": 788,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has the same product name and model number (F360B), indicating that they are the same camcorder, just with a different description.",
+            "time": 0.6268441677093506
+        },
+        {
+            "dataset": "D2",
+            "query_id": 818,
+            "ground_truth": 70,
+            "answer": 3,
+            "response": "[3]\n\nThe record with number [3] refers to the same real-world entity as the given record, as it has a similar product name (\"Sony Fontopia Earbuds\") and model number (\"MDREX81LPB\"), which is close to the model number in the given record (\"MDREX85LPBLK\").",
+            "time": 0.7959961891174316
+        },
+        {
+            "dataset": "D2",
+            "query_id": 824,
+            "ground_truth": 19,
+            "answer": 2,
+            "response": "[2]\n\nThis record refers to the same real-world entity as the given record because it has the same product model number \"DCM-202\" and a similar description, indicating that they are referring to the same cable modem.",
+            "time": 0.5671310424804688
+        },
+        {
+            "dataset": "D2",
+            "query_id": 825,
+            "ground_truth": 5,
+            "answer": 1,
+            "response": "[1]\n\nThe given entity record refers to a \"LaCie USB 2.0 Floppy Disk Drive\", and the candidate record [1] also mentions \"LaCie Pocket Floppy Disk Drive\" which is likely referring to the same product, despite the slight difference in name. The description of [1] as \"LaCie Pocket USB Floppy 1.44 MB\" further supports this match, as it implies a floppy disk drive with a capacity of 1.44 MB, consistent with the given entity record's mention of a transfer rate of 250-500 kbps.",
+            "time": 1.2963411808013916
+        },
+        {
+            "dataset": "D2",
+            "query_id": 830,
+            "ground_truth": 836,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record, specifically mentioning \"Griffin Wave iPhone 3G - Black\", which matches the product name in the given record.",
+            "time": 0.5267894268035889
+        },
+        {
+            "dataset": "D2",
+            "query_id": 831,
+            "ground_truth": 169,
+            "answer": 2,
+            "response": "[2]\n\nThis record refers to the same real-world entity as the given record because it mentions the WRVS4400N, which is the exact model number of the router mentioned in the given record.",
+            "time": 0.5559241771697998
+        },
+        {
+            "dataset": "D2",
+            "query_id": 832,
+            "ground_truth": 936,
+            "answer": 7,
+            "response": "[7]\n\nThe given entity record refers to an \"iHome iPod & iPhone Bluetooth Alarm Clock Radio System\", and the candidate record [7] also refers to an \"iHome\" product, specifically a \"Bluetooth Clock Radio & Speakerphone for iPhone & iPod\". This suggests that they refer to the same real-world entity.",
+            "time": 0.7483217716217041
+        },
+        {
+            "dataset": "D2",
+            "query_id": 836,
+            "ground_truth": 809,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record, specifically the product \"Speck SeeThru Aqua Hard Shell Case For 13' MacBook\" from Speck Products. The name and description in both records match, indicating that they refer to the same product.",
+            "time": 0.7157473564147949
+        },
+        {
+            "dataset": "D2",
+            "query_id": 837,
+            "ground_truth": 805,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to a Speck SeeThru Pink Hard Shell Case For 13' MacBook, and candidate record [6] has the same name and description, indicating that it refers to the same real-world entity.",
+            "time": 0.6419756412506104
+        },
+        {
+            "dataset": "D2",
+            "query_id": 838,
+            "ground_truth": 859,
+            "answer": 1,
+            "response": "[1]\n\nThe reason is that the name and description of record [1] match the given entity record, specifically mentioning \"Canon EOS Rebel XS\" and a \"10 Megapixel CMOS Sensor\", which are identical to the given entity's name and description. The price in record [1] does not affect this match.",
+            "time": 0.7186322212219238
+        },
+        {
+            "dataset": "D2",
+            "query_id": 845,
+            "ground_truth": 810,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record with the same real-world entity as the given record is [2], which has the same name and description, but for a different color (Green instead of Green Hard Shell Case For 15' MacBook). The only difference is in the color, not in the product itself.",
+            "time": 0.7274401187896729
+        },
+        {
+            "dataset": "D2",
+            "query_id": 848,
+            "ground_truth": 801,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, specifically a Speck SeeThru Pink Hard Shell Case For 15' MacBook, with the only difference being the model name (Pro vs non-Pro).",
+            "time": 0.6247944831848145
+        },
+        {
+            "dataset": "D2",
+            "query_id": 849,
+            "ground_truth": 812,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to a \"Speck SeeThru Purple Hard Shell Case For 15' MacBook\", and candidate record [6] has the same name, product line (Speck Products), and model type (SeeThru Case for Apple 15' MacBook Pro) with a matching color (Purple).",
+            "time": 0.7346303462982178
+        },
+        {
+            "dataset": "D2",
+            "query_id": 852,
+            "ground_truth": 974,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to the \"Onkyo THX Select2 Plus Certified 7.1 Channel Home Theater Black Receiver - TXSR706B\", which matches the name of candidate record [3].",
+            "time": 0.6515891551971436
+        },
+        {
+            "dataset": "D2",
+            "query_id": 855,
+            "ground_truth": 1011,
+            "answer": 0,
+            "response": "[3]\n\nThe given entity record refers to a \"Panasonic VIERA 58' 1080p Plasma HDTV In Black - TH58PZ850U\". The candidate records refer to various Panasonic Viera/TH- plasma TVs, but [3] is the one that matches this description most closely, with the model number being very similar and the specifications (size, resolution, etc.) matching.",
+            "time": 0.9840764999389648
+        },
+        {
+            "dataset": "D2",
+            "query_id": 856,
+            "ground_truth": 1010,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record and the selected candidate record refer to the same real-world entity, a Denon AV receiver model AVR2809CI, as indicated by the identical names in both records.",
+            "time": 0.5768005847930908
+        },
+        {
+            "dataset": "D2",
+            "query_id": 857,
+            "ground_truth": 842,
+            "answer": 7,
+            "response": "[7]\n\nThe given entity record refers to a Sony Black VAIO Z Series 13.1' Notebook Computer - VGNZ550NB, and the selected candidate record [7] also refers to a Sony VAIO Z550N/B Intel Centrino 2 Core 2 Duo P8600 2.40GHz Notebook with the same model number (VGNZ550N/B) and similar specifications, indicating that they refer to the same real-world entity.",
+            "time": 1.1736278533935547
+        },
+        {
+            "dataset": "D2",
+            "query_id": 860,
+            "ground_truth": 491,
+            "answer": 4,
+            "response": "[4]\n\nThis record refers to the same real-world entity as the given record because it has the exact same product name and model number (\"LaCie Little Disk Hard Drive - 301829\"), indicating that they are likely the same product.",
+            "time": 0.6451671123504639
+        },
+        {
+            "dataset": "D2",
+            "query_id": 862,
+            "ground_truth": 922,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to a Nikon COOLPIX camera with 13.5 Megapixels, 4x Zoom-NIKKOR Lens, and Black Finish. Record [2] has the same specifications as the given entity record, making it the correct match.",
+            "time": 0.7802705764770508
+        },
+        {
+            "dataset": "D2",
+            "query_id": 871,
+            "ground_truth": 920,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to a Nikon COOLPIX S60 camera, which is the same as the candidate record [2]. The names and descriptions in both records match exactly.",
+            "time": 0.5472888946533203
+        },
+        {
+            "dataset": "D2",
+            "query_id": 873,
+            "ground_truth": 916,
+            "answer": 2,
+            "response": "[2]\n\nThis record refers to the same real-world entity as the given record because it has a similar product name (\"SB-900 AF SPEEDLIGHT\") and model number (\"4807\"), which matches the \"Nikon SB-900\" in the given record. The prices are also close, with the given record being $499.0 and this candidate record being $438.88.",
+            "time": 0.8755130767822266
+        },
+        {
+            "dataset": "D2",
+            "query_id": 874,
+            "ground_truth": 973,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record, specifically a Samsung Series 9 LCD TV with model number LN46A950 and a screen size of 46 inches. The descriptions in both records match closely, including features like Full 1080p High Definition Resolution, Auto Motion Plus 120Hz, and SRS TruSurround XT.",
+            "time": 0.8544900417327881
+        },
+        {
+            "dataset": "D2",
+            "query_id": 877,
+            "ground_truth": 835,
+            "answer": 4,
+            "response": "[4]\n\nThe candidate record [4] refers to the same real-world entity as the given record, specifically the Griffin Elan Form for iPhone 3G, which is mentioned in both records. The names and descriptions of the products are identical, indicating that they refer to the same product.",
+            "time": 0.7345499992370605
+        },
+        {
+            "dataset": "D2",
+            "query_id": 880,
+            "ground_truth": 896,
+            "answer": 7,
+            "response": "[7]\n\nThis record refers to the same real-world entity as the given record because it has a very similar name and description, including the model number (FE370S), features like Dual Image Stabilization, 5x Optical Zoom, Face Detection, and 2.7\" LCD.",
+            "time": 0.7442665100097656
+        },
+        {
+            "dataset": "D2",
+            "query_id": 886,
+            "ground_truth": 963,
+            "answer": 7,
+            "response": "[7]\n\nThe given entity record refers to the \"Canon VIXIA 60GB High Definition Hard Disc Drive Black Camcorder - HG20\", and candidate record [7] has the same name, making it a match.",
+            "time": 0.6228275299072266
+        },
+        {
+            "dataset": "D2",
+            "query_id": 900,
+            "ground_truth": 917,
+            "answer": 4,
+            "response": "[4]\n\nThe reason is that the given entity record and candidate record [4] refer to the same real-world entity, which is the Olympus Stylus 1050 SW Black Digital Camera. The names, descriptions, and features mentioned in both records match exactly.",
+            "time": 0.643580436706543
+        },
+        {
+            "dataset": "D2",
+            "query_id": 902,
+            "ground_truth": 952,
+            "answer": 4,
+            "response": "[4]\n\nThis record refers to the same real-world entity as the given record, specifically a Nikon D90 Black Digital SLR Camera body only, with the same specifications and model number (D90BODY). The other records either refer to different camera models or include lenses that are not mentioned in the given record.",
+            "time": 0.7344610691070557
+        },
+        {
+            "dataset": "D2",
+            "query_id": 917,
+            "ground_truth": 988,
+            "answer": 7,
+            "response": "[7]\n\nThe given entity record refers to the \"Apple 120GB Silver 7th Generation iPod Classic - MB562LLA\", and candidate record [7] has the same name, model number, and description. The only difference is in the price field, but it's not relevant for matching the real-world entity.",
+            "time": 0.7369186878204346
+        },
+        {
+            "dataset": "D2",
+            "query_id": 918,
+            "ground_truth": 994,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to the Apple iPod Classic, and candidate record [4] also refers to the same real-world entity, with a slight difference in color (Black vs Black/MB565LLA). The descriptions of both records are very similar, indicating that they refer to the same product.",
+            "time": 0.768996000289917
+        },
+        {
+            "dataset": "D2",
+            "query_id": 922,
+            "ground_truth": 953,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record refers to the Canon PIXMA Black Photo Printer - IP4600, and candidate record [5] also refers to a Canon PIXMA printer model with the same name (iP4600), indicating that they refer to the same real-world entity.",
+            "time": 0.6729223728179932
+        },
+        {
+            "dataset": "D2",
+            "query_id": 925,
+            "ground_truth": 962,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record, specifically a Sony VAIO AW Series notebook computer with similar specifications (2.26GHz Intel Core 2 Duo Processor P8400, 4GB RAM, 320GB Hard Drive, etc.).",
+            "time": 0.741997241973877
+        },
+        {
+            "dataset": "D2",
+            "query_id": 928,
+            "ground_truth": 1015,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to a Sony VAIO CS Series Black Notebook Computer, and record [2] also refers to the same real-world entity, specifically mentioning \"Sony VAIO CS Series VGN-CS180J/Q 14.1-Inch Notebook\" with similar specifications.",
+            "time": 0.8144268989562988
+        },
+        {
+            "dataset": "D2",
+            "query_id": 931,
+            "ground_truth": 975,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record refers to a Sony VAIO NS Series Silver Notebook Computer, and the candidate record [5] also refers to a Sony VAIO NS Series notebook with similar specifications (same processor, RAM, hard drive size, etc.) and color (silver).",
+            "time": 0.7846686840057373
+        },
+        {
+            "dataset": "D2",
+            "query_id": 933,
+            "ground_truth": 914,
+            "answer": 4,
+            "response": "[4]\n\nThis record refers to the same real-world entity as the given record because it has a very similar name (\"Panasonic HD 3MOS 60GB Hard Disk Drive/SD Hybrid Camcorder...\") and description (\"with Advanced Optical Image Stabilizer Leica Lens 12x Optical Zoom...\"), which matches the details in the given record.",
+            "time": 0.8419017791748047
+        },
+        {
+            "dataset": "D2",
+            "query_id": 935,
+            "ground_truth": 1002,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to the Canon Black EOS 50D Digital SLR Camera Body, and candidate record [2] also refers to the same camera body, as indicated by the model number \"2807B006\" in both records.",
+            "time": 0.6223719120025635
+        },
+        {
+            "dataset": "D2",
+            "query_id": 941,
+            "ground_truth": 976,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to the \"Canon PowerShot Black 10 Megapixel Digital Camera - SX10IS\", and candidate record [3] also refers to a Canon PowerShot SX10 IS Digital Camera, which is the same model.",
+            "time": 0.7387430667877197
+        },
+        {
+            "dataset": "D2",
+            "query_id": 943,
+            "ground_truth": 978,
+            "answer": 8,
+            "response": "[8]\n\nThe given entity record refers to the Canon PowerShot Black 14.7 Megapixel Digital Camera - SD990ISB, and record [8] also refers to a Canon PowerShot SD990 IS 14 Megapixel Digital Camera with the same specifications (14 megapixels, 3.7x optical zoom, face detection, etc.) but in black instead of silver.",
+            "time": 0.9160480499267578
+        },
+        {
+            "dataset": "D2",
+            "query_id": 944,
+            "ground_truth": 985,
+            "answer": 10,
+            "response": "[10]\n\nThe reason is that both the given entity record and candidate record [10] refer to the same real-world entity, specifically the Canon PowerShot SD990 IS digital camera, with identical specifications (14 Megapixel, 3.7x Optical Zoom, UA Lens, Face Detection, 2.5 LCD, ISO 1600).",
+            "time": 0.8070435523986816
+        },
+        {
+            "dataset": "D2",
+            "query_id": 945,
+            "ground_truth": 488,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, with the same model and color combination (Cobalt Blue and Black).",
+            "time": 0.4966773986816406
+        },
+        {
+            "dataset": "D2",
+            "query_id": 950,
+            "ground_truth": 898,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to a Sony Blu-Ray Disc Player, and candidate record [4] also refers to the same real-world entity, specifically mentioning \"Sony BDP-S550 - Blu-ray DVD Player\". The model numbers (BDPS550 in the given entity record and BDP-S550 in candidate record [4]) are likely different designations for the same product.",
+            "time": 0.8171036243438721
+        },
+        {
+            "dataset": "D2",
+            "query_id": 952,
+            "ground_truth": 943,
+            "answer": 5,
+            "response": "[5]\n\nThe reason is that the given entity record and candidate record [5] both refer to a BlueAnt Bluetooth headset, specifically mentioning \"Dual Microphones\" which matches the description of the given entity record.",
+            "time": 0.6467530727386475
+        },
+        {
+            "dataset": "D2",
+            "query_id": 955,
+            "ground_truth": 948,
+            "answer": 7,
+            "response": "[7]\n\nThis record refers to the same real-world entity as the given record, which is a Canon Printer Black Ink Cartridge. The names and descriptions in both records match exactly, indicating that they refer to the same product.",
+            "time": 0.6136336326599121
+        },
+        {
+            "dataset": "D2",
+            "query_id": 963,
+            "ground_truth": 355,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, as both have the exact product model number \"K64516US\" and similar names (\"ComboSaver Ultra\" vs. \"Combosaver Ultra Combination\").",
+            "time": 0.6531484127044678
+        },
+        {
+            "dataset": "D2",
+            "query_id": 964,
+            "ground_truth": 1029,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record, specifically the \"Escort Passport 9500IX Radar Detector\". The names and prices in both records match closely, indicating that they are referring to the same product.",
+            "time": 0.6731138229370117
+        },
+        {
+            "dataset": "D2",
+            "query_id": 975,
+            "ground_truth": 1022,
+            "answer": 3,
+            "response": "[3]\n\nThe reason is that the given entity record and candidate record [3] refer to the same real-world entity, which is a MacBook notebook computer with similar specifications (Intel Core 2 Duo 2.4GHz processor, 13.3' WXGA display, 2GB DDR3 SDRAM, etc.).",
+            "time": 0.7821915149688721
+        },
+        {
+            "dataset": "D2",
+            "query_id": 976,
+            "ground_truth": 1052,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to the Apple MacBook Pro 2.4GHz, and candidate record [4] also refers to this same real-world entity with the exact same model number (MB470LL/A) and specifications.",
+            "time": 0.6718595027923584
+        },
+        {
+            "dataset": "D2",
+            "query_id": 977,
+            "ground_truth": 1037,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to the Apple MacBook Pro with a 2.53GHz Intel Core 2 Duo processor, and candidate record [3] also refers to an Apple MacBook Pro with the same processor speed, making them refer to the same real-world entity.",
+            "time": 0.6982886791229248
+        },
+        {
+            "dataset": "D2",
+            "query_id": 979,
+            "ground_truth": 1024,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to a Sharp AQUOS Blu Ray Disc Player, and candidate record [4] also refers to the same real-world entity, specifically a Sharp AQUOS BD-HP21U Blu-ray Disc Player.",
+            "time": 0.6178147792816162
+        },
+        {
+            "dataset": "D2",
+            "query_id": 982,
+            "ground_truth": 977,
+            "answer": 9,
+            "response": "[9]\n\nThe given entity record refers to the Canon Silver PowerShot Digital Camera - SD880IS, and candidate record [9] also refers to a Canon PowerShot SD880 IS Digital Camera with similar specifications (10 Megapixel, UA Lens, 4x Optical Zoom, etc.). The only difference is that [9] mentions a \"28mm Wide Lens\" which is not present in the given entity record. However, this minor discrepancy does not seem significant enough to rule out [9] as the correct match.",
+            "time": 1.1541781425476074
+        },
+        {
+            "dataset": "D2",
+            "query_id": 984,
+            "ground_truth": 1056,
+            "answer": 3,
+            "response": "[3]\n\nThe record with number [3] refers to the same real-world entity as the given record, because it has the same name (\"Sony DPFD100 Digital Photo Frame\") and a description that matches the product's features (Photo Viewer - 10' LCD). The price is slightly different, but the names are identical.",
+            "time": 0.7073302268981934
+        },
+        {
+            "dataset": "D2",
+            "query_id": 989,
+            "ground_truth": 918,
+            "answer": 2,
+            "response": "[2]\n\nThe reason is that the given entity record refers to an Olympus camera model (SP565UZ), and candidate record [2] also refers to the same Olympus camera model, with a very similar name and description.",
+            "time": 0.6474170684814453
+        },
+        {
+            "dataset": "D2",
+            "query_id": 991,
+            "ground_truth": 1025,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to a Sharp AQUOS Blu-ray Disc Player, and candidate record [3] also refers to the same real-world entity, specifically the BD-HP50U model of the player.",
+            "time": 0.5951814651489258
+        },
+        {
+            "dataset": "D2",
+            "query_id": 997,
+            "ground_truth": 246,
+            "answer": 7,
+            "response": "[7]\n\nThis record refers to the same real-world entity as the given record, with identical name and product code (6473A003). The only difference is in the price, which is lower in this candidate record.",
+            "time": 0.6203653812408447
+        },
+        {
+            "dataset": "D2",
+            "query_id": 998,
+            "ground_truth": 93,
+            "answer": 1,
+            "response": "[1]\n\nThe reason is that the given entity record and candidate record [1] refer to the same real-world entity, specifically a Netgear ProSafe switch model JGS524F, which matches the name in both records. The descriptions also mention similar features such as 24 ports, gigabit Ethernet, and hot-swappable GBIC slots.",
+            "time": 0.8276615142822266
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1004,
+            "ground_truth": 571,
+            "answer": 1,
+            "response": "[1]\n\nThe given entity record refers to a \"Canon Black BP-808 Camcorder Battery Pack\", which is the same as the record [1], except for the slight difference in wording (\"BP-808\" vs \"Black BP-808\"). The other candidate records refer to different entities, such as Panasonic camcorders (record 2), Sony camcorders (record 3), or Canon battery chargers (records 4-7).",
+            "time": 0.9589145183563232
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1006,
+            "ground_truth": 711,
+            "answer": 0,
+            "response": "[3]\n\nThe given entity record refers to a \"Panasonic DECT 6.0 Pearl Silver Expandable Digital Cordless Phone System\", and candidate record [3] also mentions \"Panasonic KX-TG9332S DECT 6.0 Expandable Digital Cordless Phone\" which has the same technology (DECT 6.0) and finish (Silver), making it a likely match for the given entity record.",
+            "time": 0.8979029655456543
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1013,
+            "ground_truth": 473,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record, as both have the exact same product model number \"WGA600N\" and description.",
+            "time": 0.5728943347930908
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1029,
+            "ground_truth": 451,
+            "answer": 8,
+            "response": "[8]\n\nThe reason is that both the given entity record and candidate record [8] refer to the same real-world product, the \"Linksys Black Media Center Extender - DMA2100\". The names and descriptions in both records match exactly.",
+            "time": 0.6132593154907227
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1030,
+            "ground_truth": 1063,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record, with the exact model number (DPF701) and description matching.",
+            "time": 0.4467329978942871
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1034,
+            "ground_truth": 924,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to the \"Canon Printer Color Ink Cartridge - CL211\", and candidate record [4] also refers to this same ink cartridge, with a similar name (\"Canon CL-211 Color Ink Cartridge For PIXMA MP240 and MP480 Printers\") and description (\"Cyan Magenta Yellow\").",
+            "time": 0.8102736473083496
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1039,
+            "ground_truth": 900,
+            "answer": 0,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record because both records mention Samsung, a specific model (LN46A850 in the given record and LN46A950 in the candidate record, but likely referring to the same series), and similar features such as 1920 x 1080p resolution, touch of color design, and auto motion plus.",
+            "time": 0.8278758525848389
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1040,
+            "ground_truth": 514,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record, with a very similar product name and model number (920-000383). The only difference is that the given record includes \"Revolution Keyboard And Mouse Combination\" in its description, which is also implied by the name of the candidate record.",
+            "time": 0.7921693325042725
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1047,
+            "ground_truth": 1059,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has the exact same product name and model number (\"Sony XDR-S10HDiP Clock Radio with iPod Dock - XDRS10HDIP\"). The slight difference in formatting (e.g., \"Clock Radio\" vs. \"Radio With Dock\") is likely due to minor variations in data entry or formatting, but it does not change the fact that they refer to the same product.",
+            "time": 0.9895687103271484
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1053,
+            "ground_truth": 982,
+            "answer": 9,
+            "response": "[9]\n\nThe reason is that the given entity record and candidate record [9] refer to the same real-world entity, which is a Belkin Folio for iPod touch (specifically the F8Z373 model), as indicated by their matching names and descriptions.",
+            "time": 0.6602013111114502
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1054,
+            "ground_truth": 435,
+            "answer": 7,
+            "response": "[7]\n\nThis record refers to the same real-world entity as the given record because it has the same product name (\"Peerless SS550P Flat Panel TV Stand\") and a similar description, indicating that they are likely the same product.",
+            "time": 0.5947475433349609
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1055,
+            "ground_truth": 649,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to the Canon EOS Rebel XSi Digital SLR Camera, and record [4] is a match because it has the same name, description, and model number (2757B003) as the given entity record. The only difference is that record [4] specifies a silver finish, whereas the given entity record does not mention color.",
+            "time": 0.887235164642334
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1057,
+            "ground_truth": 971,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, which is a Speck ToughSkin case for the 4th Generation iPod Nano, indicated by \"NN4\" in both records.",
+            "time": 0.5482766628265381
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1058,
+            "ground_truth": 832,
+            "answer": 3,
+            "response": "[3]\n\nThe candidate record [3] refers to the same real-world entity as the given record, with the exact model number \"TOB-155\" matching the given record's product name \"Cuisinart Exact Heat Matte Black Toaster Oven Broiler - TOB155\".",
+            "time": 0.717360258102417
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1060,
+            "ground_truth": 981,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record, specifically a Nokia N96 phone model. The details in both records match, including the camera specifications, built-in GPS, Wi-Fi capabilities, and storage capacity.",
+            "time": 0.6459226608276367
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1062,
+            "ground_truth": 1073,
+            "answer": 4,
+            "response": "[4]\n\nThe candidate record [4] refers to the same real-world entity as the given record, which is Apple iWork 09 Software Individual Pack For Mac. The product codes (MB942ZA) and descriptions in both records match.",
+            "time": 0.5520632266998291
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1064,
+            "ground_truth": 506,
+            "answer": 1,
+            "response": "[4]\n\nThe candidate record [4] refers to the same real-world entity as the given record, with the same product model (Transcend JetFlash V10) and capacity (16GB), but a different storage type (USB Flash Drive instead of microSDHC Card).",
+            "time": 0.7063171863555908
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1070,
+            "ground_truth": 557,
+            "answer": 8,
+            "response": "[8]\n\nThe given entity record refers to an \"Ultra Low Profile Series\" TV mount, and the candidate record [8] also refers to an \"Ultra Low Profile\" TV mount, specifically the ULPT-L model. The other candidate records do not match this description.",
+            "time": 0.6668045520782471
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1073,
+            "ground_truth": 374,
+            "answer": 6,
+            "response": "[6]\n\nThis record refers to the same real-world entity as the given record, with a slight difference in product name (\"Digital Precision PC Gaming Headset\" vs \"Digital Precision PC Headset\"). The price and product ID also match.",
+            "time": 0.5999562740325928
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1074,
+            "ground_truth": 22,
+            "answer": 6,
+            "response": "[6]\n\nThis record refers to the same real-world entity as the given record because it has the exact same product name, \"Logitech Z-2300 Multimedia Speaker System\", and a similar description (\"2.1-channel\"). The slight difference in product code (970118-0403 vs no code mentioned) is not significant enough to consider them different entities.",
+            "time": 0.8251700401306152
+        },
+        {
+            "dataset": "D2",
+            "query_id": 1075,
+            "ground_truth": 17,
+            "answer": 4,
+            "response": "[4]\n\nThis record refers to the same real-world entity as the given record because it has the exact same name (\"Linksys Wireless-G Range Expander Wireless Bridge - WRE54G\") and is described as a \"Wireless Bridge\" which matches the description of the given record.",
+            "time": 0.7110254764556885
+        }
+    ]
+}

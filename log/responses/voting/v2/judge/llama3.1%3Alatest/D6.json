@@ -1,0 +1,3216 @@
+{
+    "settings": {
+        "dataset": "D6",
+        "logdir": "../../log/prompts/committee_experts_explanation/",
+        "in_dir": "../../data/ccer_duplicated/",
+        "sample_dir": "../../data/ccer_duplicated_sgtrt5_sampled/",
+        "seed": 1924,
+        "serialization": "DITTO",
+        "examples": null,
+        "task_description": "SELECT",
+        "experts": "../../log/responses/committee_singles_explanation/",
+        "model": "llama3.1:latest"
+    },
+    "responses": [
+        {
+            "dataset": "D6",
+            "query_id": 5,
+            "ground_truth": 6725,
+            "answer": 1,
+            "response": "[1] \n\nThis answer is based on Expert 1's reasoning that the given entity record and candidate record [1] both refer to a person named George Lopez, which suggests they are referring to the same real-world entity. The job attribute in candidate record [1] does not affect this conclusion as it only specifies one of George Lopez's professions.",
+            "time": 0.8021948337554932
+        },
+        {
+            "dataset": "D6",
+            "query_id": 18,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0] \n\nThe reason is that none of the candidate records match the name \"Ryo Ishibashi\" and profession \"actor\".",
+            "time": 0.4865865707397461
+        },
+        {
+            "dataset": "D6",
+            "query_id": 22,
+            "ground_truth": 798,
+            "answer": 4,
+            "response": "[2]",
+            "time": 0.27695441246032715
+        },
+        {
+            "dataset": "D6",
+            "query_id": 36,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]",
+            "time": 0.22994184494018555
+        },
+        {
+            "dataset": "D6",
+            "query_id": 66,
+            "ground_truth": 2248,
+            "answer": 10,
+            "response": "[10]",
+            "time": 0.3732302188873291
+        },
+        {
+            "dataset": "D6",
+            "query_id": 79,
+            "ground_truth": 1921,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.3010721206665039
+        },
+        {
+            "dataset": "D6",
+            "query_id": 80,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.30667901039123535
+        },
+        {
+            "dataset": "D6",
+            "query_id": 83,
+            "ground_truth": 5044,
+            "answer": 0,
+            "response": "[2]",
+            "time": 0.2941250801086426
+        },
+        {
+            "dataset": "D6",
+            "query_id": 88,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.3069005012512207
+        },
+        {
+            "dataset": "D6",
+            "query_id": 100,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.29523468017578125
+        },
+        {
+            "dataset": "D6",
+            "query_id": 117,
+            "ground_truth": 6718,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.33879733085632324
+        },
+        {
+            "dataset": "D6",
+            "query_id": 118,
+            "ground_truth": 910,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2915489673614502
+        },
+        {
+            "dataset": "D6",
+            "query_id": 127,
+            "ground_truth": 3985,
+            "answer": 9,
+            "response": "[4]",
+            "time": 0.31842947006225586
+        },
+        {
+            "dataset": "D6",
+            "query_id": 168,
+            "ground_truth": 7387,
+            "answer": 5,
+            "response": "Based on the analysis of the experts' answers, I would conclude that:\n\nThe correct answer is: [5]\n\nThis record refers to the same real-world entity as the given record because it mentions Richard Lewis and lists his primary professions as actor, writer, and producer, which matches the information in the given entity record.",
+            "time": 0.7971000671386719
+        },
+        {
+            "dataset": "D6",
+            "query_id": 196,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.30686426162719727
+        },
+        {
+            "dataset": "D6",
+            "query_id": 201,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]",
+            "time": 0.2564265727996826
+        },
+        {
+            "dataset": "D6",
+            "query_id": 210,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThere is no matching record among the candidates.",
+            "time": 0.4178190231323242
+        },
+        {
+            "dataset": "D6",
+            "query_id": 221,
+            "ground_truth": 6856,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.286651611328125
+        },
+        {
+            "dataset": "D6",
+            "query_id": 224,
+            "ground_truth": 2275,
+            "answer": 5,
+            "response": "[5]",
+            "time": 0.29604220390319824
+        },
+        {
+            "dataset": "D6",
+            "query_id": 227,
+            "ground_truth": 5641,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.3141334056854248
+        },
+        {
+            "dataset": "D6",
+            "query_id": 228,
+            "ground_truth": 5831,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.24846959114074707
+        },
+        {
+            "dataset": "D6",
+            "query_id": 247,
+            "ground_truth": 364,
+            "answer": 2,
+            "response": "Based on the analysis by Expert 1, Expert 2, and Expert 3, it appears that there is a discrepancy in the interpretation of the given entity record.\n\nExpert 1 suggests that Record [2] is a match because it has the same title, episode number (43.0), season number (1.0), and release date (2017-05-03) as the given entity record.\n\nHowever, Expert 2 points out that while Record [2] matches on some attributes, there are differences in others, such as the start year being 2017-01-01 instead of 2017-05-03. Expert 2 concludes that only one candidate record (Candidate 1) matches all the attributes.\n\nExpert 3 also suggests that Record [2] is a match because it refers to the same TV show episode titled \"Fix it, Mum and Dad\" from season 1, but notes that there are differences in the abstract descriptions and release dates.\n\nGiven these conflicting opinions, I will attempt to provide an answer based on the information provided. However, please note that this may not be a definitive or correct answer.\n\nBased on Expert 2's analysis, which provides a detailed comparison of the attributes between the given entity record and each candidate record, it appears that Candidate 1 is the closest match. Therefore, I will provide an answer based on this analysis:\n\nThe final answer is: Candidate 1",
+            "time": 2.8513588905334473
+        },
+        {
+            "dataset": "D6",
+            "query_id": 265,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThe reason is that none of the candidate records match the given entity record, which refers to Miklos Perlus, an actor, producer, etc., born in 1977. The candidate records [1] and [2] do not have any attributes that match the given record, such as name, birth year, or profession.",
+            "time": 0.8162381649017334
+        },
+        {
+            "dataset": "D6",
+            "query_id": 280,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0] \n\nThe reasoning provided by Expert 2 matches the given entity record and candidate records. The given entity record refers to Henry S. Quan, an actor who starred in a movie. None of the candidate records refer to the same real-world entity as the given record because they are names of other actors who also starred in different movies.",
+            "time": 0.8768765926361084
+        },
+        {
+            "dataset": "D6",
+            "query_id": 288,
+            "ground_truth": 2833,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.22991466522216797
+        },
+        {
+            "dataset": "D6",
+            "query_id": 290,
+            "ground_truth": 929,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.30127978324890137
+        },
+        {
+            "dataset": "D6",
+            "query_id": 302,
+            "ground_truth": 6412,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.30580615997314453
+        },
+        {
+            "dataset": "D6",
+            "query_id": 313,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.28513240814208984
+        },
+        {
+            "dataset": "D6",
+            "query_id": 322,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.3038368225097656
+        },
+        {
+            "dataset": "D6",
+            "query_id": 339,
+            "ground_truth": 242,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.25539445877075195
+        },
+        {
+            "dataset": "D6",
+            "query_id": 345,
+            "ground_truth": 5618,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.41463804244995117
+        },
+        {
+            "dataset": "D6",
+            "query_id": 357,
+            "ground_truth": 4601,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.24300932884216309
+        },
+        {
+            "dataset": "D6",
+            "query_id": 428,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0] \n\nThere is no record in the candidate list that refers to the same real-world entity as the given record, which is about Anna Karina, an actress, soundtrack composer, and writer. The candidate records are all about different people or TV episodes, and none of them match the attributes (name, deathYear, birthYear, primaryProfessions) of Anna Karina.",
+            "time": 0.9510493278503418
+        },
+        {
+            "dataset": "D6",
+            "query_id": 453,
+            "ground_truth": 3271,
+            "answer": 0,
+            "response": "Based on the provided information, I would select:\n\n[2]\n\nThis is because both records refer to a TV show titled \"Dirtiest Animals\" (or \"Really Dirty Animals\"), which falls under the genre of Reality-TV. Although they seem to be different episodes from different seasons, they share the same real-world entity as the given record.",
+            "time": 0.8560285568237305
+        },
+        {
+            "dataset": "D6",
+            "query_id": 481,
+            "ground_truth": 1328,
+            "answer": 0,
+            "response": "[0] \n\nThe reason is that none of the candidate records refer to the same real-world entity as the given record, as explained by Expert 2. They all have different attributes than Running with the Bulls.",
+            "time": 0.5709288120269775
+        },
+        {
+            "dataset": "D6",
+            "query_id": 500,
+            "ground_truth": 7436,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.3221588134765625
+        },
+        {
+            "dataset": "D6",
+            "query_id": 520,
+            "ground_truth": 1720,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.24333953857421875
+        },
+        {
+            "dataset": "D6",
+            "query_id": 522,
+            "ground_truth": 2292,
+            "answer": 7,
+            "response": "[5]",
+            "time": 0.33955979347229004
+        },
+        {
+            "dataset": "D6",
+            "query_id": 602,
+            "ground_truth": 6500,
+            "answer": 0,
+            "response": "[0]\n\nThis answer reflects the reasoning of Expert 2, who compared the metadata fields and found that none of the candidate records match the given entity record in all relevant fields (season number, episode number, start year, genre).",
+            "time": 0.6079175472259521
+        },
+        {
+            "dataset": "D6",
+            "query_id": 604,
+            "ground_truth": 4645,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.3219296932220459
+        },
+        {
+            "dataset": "D6",
+            "query_id": 606,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[None] \n\nThe reason for selecting this answer is that none of the candidate records match the given entity record in terms of any attribute. The titles are different, the genres are not explicitly stated in the second record but can be inferred from the abstract, and the years do not match exactly. While Expert 3 provides a plausible explanation based on inference, it's still an approximation and does not provide a definitive match between the given entity record and any of the candidate records.",
+            "time": 1.1131107807159424
+        },
+        {
+            "dataset": "D6",
+            "query_id": 627,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.2456519603729248
+        },
+        {
+            "dataset": "D6",
+            "query_id": 638,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]",
+            "time": 0.324432373046875
+        },
+        {
+            "dataset": "D6",
+            "query_id": 645,
+            "ground_truth": 5963,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.28975987434387207
+        },
+        {
+            "dataset": "D6",
+            "query_id": 667,
+            "ground_truth": 6888,
+            "answer": 1,
+            "response": "[0]\n\nExpert 2's reasoning is the most accurate. The given entity record and none of the candidate records refer to the same real-world entity as the given record.",
+            "time": 0.4710371494293213
+        },
+        {
+            "dataset": "D6",
+            "query_id": 677,
+            "ground_truth": 1274,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.3420264720916748
+        },
+        {
+            "dataset": "D6",
+            "query_id": 683,
+            "ground_truth": 688,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.2849433422088623
+        },
+        {
+            "dataset": "D6",
+            "query_id": 686,
+            "ground_truth": 3319,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.37724876403808594
+        },
+        {
+            "dataset": "D6",
+            "query_id": 690,
+            "ground_truth": 5547,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2105693817138672
+        },
+        {
+            "dataset": "D6",
+            "query_id": 734,
+            "ground_truth": 7508,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.33231282234191895
+        },
+        {
+            "dataset": "D6",
+            "query_id": 764,
+            "ground_truth": 2470,
+            "answer": 5,
+            "response": "[3]",
+            "time": 0.284930944442749
+        },
+        {
+            "dataset": "D6",
+            "query_id": 779,
+            "ground_truth": 2853,
+            "answer": 1,
+            "response": "[4]",
+            "time": 0.30794191360473633
+        },
+        {
+            "dataset": "D6",
+            "query_id": 791,
+            "ground_truth": 5097,
+            "answer": 1,
+            "response": "[1] \n\nThe reason is that both records refer to the same real-world entity, \"Rapacity In Blue\", which is an episode of a TV show. The title and abstract in the given entity record match the title and abstract in candidate record [1].",
+            "time": 0.6802630424499512
+        },
+        {
+            "dataset": "D6",
+            "query_id": 798,
+            "ground_truth": 930,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.401853084564209
+        },
+        {
+            "dataset": "D6",
+            "query_id": 813,
+            "ground_truth": 3836,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.2595393657684326
+        },
+        {
+            "dataset": "D6",
+            "query_id": 819,
+            "ground_truth": 6186,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.3363678455352783
+        },
+        {
+            "dataset": "D6",
+            "query_id": 827,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThe reason is that none of the candidate records refer to the same real-world entity as the given record. The given record refers to \"Omar Avila\", an actor and producer, while the candidate records all refer to individuals with different names (Joaquin Obradors, Oscar Zia, Shalaby Omar) who are also actors, but not the specific person mentioned in the given record.",
+            "time": 0.9909093379974365
+        },
+        {
+            "dataset": "D6",
+            "query_id": 829,
+            "ground_truth": 6174,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21808314323425293
+        },
+        {
+            "dataset": "D6",
+            "query_id": 831,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.32982921600341797
+        },
+        {
+            "dataset": "D6",
+            "query_id": 833,
+            "ground_truth": 6852,
+            "answer": 4,
+            "response": "[3]",
+            "time": 0.2910640239715576
+        },
+        {
+            "dataset": "D6",
+            "query_id": 841,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]",
+            "time": 0.29996728897094727
+        },
+        {
+            "dataset": "D6",
+            "query_id": 843,
+            "ground_truth": 2697,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.3060305118560791
+        },
+        {
+            "dataset": "D6",
+            "query_id": 852,
+            "ground_truth": 6576,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.23751568794250488
+        },
+        {
+            "dataset": "D6",
+            "query_id": 854,
+            "ground_truth": 208,
+            "answer": 2,
+            "response": "[8]",
+            "time": 0.46295881271362305
+        },
+        {
+            "dataset": "D6",
+            "query_id": 862,
+            "ground_truth": 7006,
+            "answer": 6,
+            "response": "[6]",
+            "time": 0.3881549835205078
+        },
+        {
+            "dataset": "D6",
+            "query_id": 876,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.3345375061035156
+        },
+        {
+            "dataset": "D6",
+            "query_id": 896,
+            "ground_truth": 115,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.28079867362976074
+        },
+        {
+            "dataset": "D6",
+            "query_id": 924,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]",
+            "time": 0.3615078926086426
+        },
+        {
+            "dataset": "D6",
+            "query_id": 934,
+            "ground_truth": 2872,
+            "answer": 0,
+            "response": "[3]",
+            "time": 0.31755709648132324
+        },
+        {
+            "dataset": "D6",
+            "query_id": 948,
+            "ground_truth": 5652,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.2653627395629883
+        },
+        {
+            "dataset": "D6",
+            "query_id": 974,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.2715871334075928
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1038,
+            "ground_truth": 7627,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.24602675437927246
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1045,
+            "ground_truth": 5305,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.46164512634277344
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1067,
+            "ground_truth": 1769,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.25658178329467773
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1093,
+            "ground_truth": 6138,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2967233657836914
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1114,
+            "ground_truth": 61,
+            "answer": 1,
+            "response": "[2]",
+            "time": 0.28312063217163086
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1115,
+            "ground_truth": 7782,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.3570706844329834
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1129,
+            "ground_truth": 3434,
+            "answer": 1,
+            "response": "[0] \n\nExpert 2's reasoning is the most accurate. The name attribute is the same, but the profession attributes are different (actor vs guestStars), and the candidate record does not have birthYear or deathYear attributes to compare with the given record. Therefore, there is no corresponding record number for the given and candidate records.",
+            "time": 0.8188786506652832
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1131,
+            "ground_truth": 7320,
+            "answer": 0,
+            "response": "[6]",
+            "time": 0.26513671875
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1145,
+            "ground_truth": 5182,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.3469393253326416
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1162,
+            "ground_truth": 4941,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.24046063423156738
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1223,
+            "ground_truth": 3725,
+            "answer": 4,
+            "response": "[4]",
+            "time": 0.32144856452941895
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1228,
+            "ground_truth": 671,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.2945277690887451
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1242,
+            "ground_truth": 7580,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.3657965660095215
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1246,
+            "ground_truth": 6249,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.23544740676879883
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1264,
+            "ground_truth": 5742,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.3063223361968994
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1267,
+            "ground_truth": 1610,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21897339820861816
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1277,
+            "ground_truth": 479,
+            "answer": 7,
+            "response": "[7]",
+            "time": 0.343609094619751
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1297,
+            "ground_truth": 6512,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.2865872383117676
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1326,
+            "ground_truth": 3056,
+            "answer": 6,
+            "response": "[6] \n\nThis record refers to the same real-world entity as the given record because it has the same name (\"Patrick Warburton\") and a different job (\"actor\"), which is consistent with the given record's profession of \"actor\".",
+            "time": 0.7187073230743408
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1329,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2] \n\nThe reasoning is based on Expert 2's answer. The candidate record [2] refers to a person named Edward Asner who shares the same job as Edward Ashley (actor), and has a distinctive first and last name that are not common, making it a likely match for the given entity record.",
+            "time": 0.7931838035583496
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1334,
+            "ground_truth": 51,
+            "answer": 0,
+            "response": "[None] \n\nThe reason is that none of the candidate records exactly match the given entity in terms of startYear, genre_list, and seasonNumber, which suggests they refer to different real-world entities.",
+            "time": 0.5878140926361084
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1351,
+            "ground_truth": 5899,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2738213539123535
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1353,
+            "ground_truth": 3020,
+            "answer": 1,
+            "response": "[1] \n\nThe reason is that the given entity record and candidate record [1] have matching values for \"title\", which suggests they refer to the same real-world entity. Although the release dates differ by a few days, it's possible that this discrepancy could be due to various factors such as different sources or date formats.",
+            "time": 0.7770404815673828
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1368,
+            "ground_truth": 6618,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.27696847915649414
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1384,
+            "ground_truth": 2359,
+            "answer": 5,
+            "response": "[5]",
+            "time": 0.2832944393157959
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1392,
+            "ground_truth": 1600,
+            "answer": 2,
+            "response": "[4]",
+            "time": 0.30192089080810547
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1397,
+            "ground_truth": 7378,
+            "answer": 7,
+            "response": "[7]",
+            "time": 0.42328882217407227
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1403,
+            "ground_truth": 6944,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.2386636734008789
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1409,
+            "ground_truth": 3087,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.32783055305480957
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1475,
+            "ground_truth": 2581,
+            "answer": 0,
+            "response": "[2]",
+            "time": 0.23997831344604492
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1478,
+            "ground_truth": 6219,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.3091576099395752
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1489,
+            "ground_truth": 42,
+            "answer": 1,
+            "response": "[1] \n\nThis answer follows Expert 1's reasoning: \"The candidate record refers to the same real-world entity as the given record, specifically the person 'Viveca Lindfors', and also mentions a job (guest star) which is related to her profession as an actress.\"",
+            "time": 0.752028226852417
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1511,
+            "ground_truth": 1839,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.28392910957336426
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1529,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.2650880813598633
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1535,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "It seems like you're looking for information about an episode of Homicide: Life on the Street.\n\nBased on your description, I'm going to take a guess that the episode you're thinking of is \"Justice\" (2), which is episode 4.0 from Season 6.0, released on November 7, 1997.\n\nIn this episode, Jake Rodzinski has trouble dealing with the verdict of the trial and takes justice into his own hands. Kellerman investigates the murder of Kenny Damon, but their chief suspect is Lewis, with whom he has a past relationship. Bayliss is at odds with Pembleton over the disposition of a grilled cheese sandwich.\n\nIs this the episode you were thinking of?",
+            "time": 1.6661810874938965
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1537,
+            "ground_truth": 4568,
+            "answer": 6,
+            "response": "[1]",
+            "time": 0.23977231979370117
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1557,
+            "ground_truth": 7574,
+            "answer": 3,
+            "response": "[4]",
+            "time": 0.3923521041870117
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1560,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[None]\n\nThe reason is that none of the candidate records match the given entity record. The given record refers to a TV episode titled \"Three and Two, Please\" with a season number of 4.0 and an episode number of 16.0, while the candidate records refer to different TV episodes or movies with no matching titles.",
+            "time": 0.8496837615966797
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1571,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[5]\n\nThis answer refers to the record with the name \"Reed Diamond\" and job \"actor\", which matches the given entity record's profession as an actor. The names are different, but both refer to actors in the movie industry, making them the same real-world entity.",
+            "time": 0.7398855686187744
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1580,
+            "ground_truth": 3036,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.26708984375
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1593,
+            "ground_truth": 6555,
+            "answer": 4,
+            "response": "[4]",
+            "time": 0.31505537033081055
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1608,
+            "ground_truth": 3214,
+            "answer": 1,
+            "response": "[1] \n\nThe reason is that both records share the same name value for \"Steve Liebmann\" and the candidate record explicitly states his profession as \"actor\", which aligns with the given record's implication.",
+            "time": 0.5703253746032715
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1619,
+            "ground_truth": 1077,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.28040432929992676
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1640,
+            "ground_truth": 307,
+            "answer": 0,
+            "response": "[2]",
+            "time": 0.29803991317749023
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1647,
+            "ground_truth": 5709,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2979927062988281
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1648,
+            "ground_truth": 5156,
+            "answer": 1,
+            "response": "Based on the experts' answers, I would select:\n\n[1]\n\nThis is because Expert 1 and Expert 3 agree that the candidate record [1] refers to the same real-world entity as the given record, Patricia Clarkson. While there are some minor variations in profession (e.g., \"actress\" vs. \"actor\"), they consider these differences to be minor or not significant enough to rule out a match.",
+            "time": 0.969233512878418
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1677,
+            "ground_truth": 5719,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2266247272491455
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1684,
+            "ground_truth": 7730,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2872180938720703
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1700,
+            "ground_truth": 2329,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2852058410644531
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1750,
+            "ground_truth": 4631,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.24772953987121582
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1770,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThis answer matches Expert 2's reasoning that none of the attributes have a match between the given entity record and any candidate record, except for the name attribute which is not a perfect match (Marc Alaimo vs Marc Donato).",
+            "time": 0.6490306854248047
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1771,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.247025728225708
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1776,
+            "ground_truth": 5988,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2810211181640625
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1780,
+            "ground_truth": 4235,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.22307729721069336
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1781,
+            "ground_truth": 3829,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.31285834312438965
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1783,
+            "ground_truth": 1242,
+            "answer": 5,
+            "response": "[9]",
+            "time": 0.3353252410888672
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1800,
+            "ground_truth": 5467,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.24463105201721191
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1833,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0] There is no record that refers to the same real-world entity as the given record. None of the candidate records have the same name or the same job as Keith Silverstein.",
+            "time": 0.5631270408630371
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1835,
+            "ground_truth": 4684,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.34469103813171387
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1836,
+            "ground_truth": 3220,
+            "answer": 5,
+            "response": "[3]",
+            "time": 0.3195991516113281
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1847,
+            "ground_truth": 7033,
+            "answer": 0,
+            "response": "[None of the above]",
+            "time": 0.3728294372558594
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1856,
+            "ground_truth": 6705,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.23553919792175293
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1865,
+            "ground_truth": 5775,
+            "answer": 1,
+            "response": "[4]",
+            "time": 0.3457174301147461
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1883,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.24547719955444336
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1887,
+            "ground_truth": 7553,
+            "answer": 5,
+            "response": "[5]",
+            "time": 0.3471717834472656
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1891,
+            "ground_truth": 907,
+            "answer": 2,
+            "response": "[1]",
+            "time": 0.23230814933776855
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1908,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.3184325695037842
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1919,
+            "ground_truth": 3870,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.2581369876861572
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1937,
+            "ground_truth": 3540,
+            "answer": 10,
+            "response": "[1]",
+            "time": 0.4654419422149658
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1968,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1] \n\nThe reasoning is similar to Expert 1's: although the names are not identical (\"Struemph\" vs \"Strozier\"), they are close enough to be considered as referring to the same real-world entity. The job value in [1] also supports this interpretation, implying that Henry Strozier and Henry Struemph were both guest stars in some movie or TV show.",
+            "time": 0.8884434700012207
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1973,
+            "ground_truth": 7076,
+            "answer": 4,
+            "response": "[4]",
+            "time": 0.32019853591918945
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1997,
+            "ground_truth": 4581,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.20941495895385742
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2039,
+            "ground_truth": 6768,
+            "answer": 0,
+            "response": "[2]",
+            "time": 0.35343122482299805
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2044,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[5]",
+            "time": 0.2872190475463867
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2046,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]",
+            "time": 0.3118896484375
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2053,
+            "ground_truth": 2710,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.2479708194732666
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2057,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.2771894931793213
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2063,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.21907782554626465
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2087,
+            "ground_truth": 7550,
+            "answer": 10,
+            "response": "[8]",
+            "time": 0.35162901878356934
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2117,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.22481465339660645
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2129,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThis answer is based on Expert 2's reasoning, which correctly identifies a match between the genre attribute of both records and concludes that they refer to the same movie.",
+            "time": 0.6102666854858398
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2131,
+            "ground_truth": 6383,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.30215907096862793
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2133,
+            "ground_truth": 7292,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.26573729515075684
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2136,
+            "ground_truth": 2957,
+            "answer": 8,
+            "response": "[8]",
+            "time": 0.34561705589294434
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2157,
+            "ground_truth": 4792,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.36046409606933594
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2167,
+            "ground_truth": 1508,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.41136932373046875
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2174,
+            "ground_truth": 6644,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.2821214199066162
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2214,
+            "ground_truth": 7700,
+            "answer": 0,
+            "response": "[3]",
+            "time": 0.4348733425140381
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2219,
+            "ground_truth": 7658,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.2976081371307373
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2220,
+            "ground_truth": 5946,
+            "answer": 5,
+            "response": "[5]",
+            "time": 0.36316871643066406
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2236,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[6]",
+            "time": 0.30489087104797363
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2245,
+            "ground_truth": 3769,
+            "answer": 1,
+            "response": "[0]",
+            "time": 0.21830487251281738
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2249,
+            "ground_truth": 4114,
+            "answer": 9,
+            "response": "[9]",
+            "time": 0.3658125400543213
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2274,
+            "ground_truth": 4615,
+            "answer": 1,
+            "response": "Based on Expert 3's explanation, I would select:\n\n[1]\n\nThe reason for selecting this record is that it shares the same title \"Bio-Diesel Man\" and other properties (episode number, season number) with the given entity record, indicating that they refer to the same real-world entity.",
+            "time": 0.7800037860870361
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2280,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[None] \n\nThe given entity record refers to Karel Kohout, a Czech actor and editor who died in 2010 and was born in 1931. None of the candidate records refer to Karel Kohout or any other person with similar attributes.",
+            "time": 0.6557464599609375
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2320,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThe reason is that none of the candidate records refer to the same real-world entity as the given record, which is Gregory Irvin. The names, birth years, and professions mentioned in the candidate records do not match those of Gregory Irvin.",
+            "time": 0.6439864635467529
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2333,
+            "ground_truth": 31,
+            "answer": 7,
+            "response": "[7]",
+            "time": 0.3229379653930664
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2335,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThe given entity record refers to Tatyana Rogozina, an actress born in 1946. None of the candidate records refer to this specific person or profession. The names and professions mentioned in the candidate records (LaTanya Richardson as a guest star and Teresa Payne-Rohan as a guest star) do not match the given entity record.",
+            "time": 0.843191385269165
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2353,
+            "ground_truth": 167,
+            "answer": 7,
+            "response": "[2]",
+            "time": 0.3118247985839844
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2359,
+            "ground_truth": 7220,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2274765968322754
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2361,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThis answer is based on Expert 2's reasoning that the given entity record and the candidate record [1] share some similar attributes like title, season number, and episode number. While there are differences between the two records, such as release date and runtime minutes, they are not conclusive evidence that they refer to different real-world entities.",
+            "time": 0.9235537052154541
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2364,
+            "ground_truth": 4364,
+            "answer": 1,
+            "response": "The final answer is: [1]",
+            "time": 0.3084251880645752
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2379,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.2772040367126465
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2410,
+            "ground_truth": 2105,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2804269790649414
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2428,
+            "ground_truth": 1940,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.24475622177124023
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2430,
+            "ground_truth": 7160,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.3452925682067871
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2431,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[5] \n\nThe reason is that the given entity record refers to a movie episode, and record [5] has the same title \"Hand Walk\" which suggests it might be related to an earlier season or episode of the same series. The release date also matches, indicating it's likely from the same production year as the given entity record (1957).",
+            "time": 0.9022536277770996
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2459,
+            "ground_truth": 36,
+            "answer": 1,
+            "response": "[0]\n\nThis answer follows Expert 2's reasoning that none of the candidate records refer to the same real-world entity as the given record, since they have different attributes and contexts.",
+            "time": 0.5667555332183838
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2465,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.19569110870361328
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2468,
+            "ground_truth": 3303,
+            "answer": 2,
+            "response": "[1] \n\nThis answer is based on Expert 3's reasoning, which takes into account the possibility that David M. Barsky may have had additional roles or professions beyond those listed in the given entity record.",
+            "time": 0.6853282451629639
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2470,
+            "ground_truth": 2471,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2475283145904541
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2477,
+            "ground_truth": 4610,
+            "answer": 0,
+            "response": "[7]",
+            "time": 0.4468104839324951
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2479,
+            "ground_truth": 2081,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.3315744400024414
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2485,
+            "ground_truth": 3895,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.26493144035339355
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2506,
+            "ground_truth": 7760,
+            "answer": 2,
+            "response": "[1]",
+            "time": 0.24097800254821777
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2520,
+            "ground_truth": 2094,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2819194793701172
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2524,
+            "ground_truth": 4782,
+            "answer": 8,
+            "response": "The correct answer is [3] Super Dirty.\n\nHere's why:\n\n* Both the given entity record and candidate record [3] have the same title value: \"Super Dirty\".\n* The episode numbers are different (13.0 vs 5.0), but this can be ignored since we're looking for a match on all attributes.\n* The season numbers are also different (0.0 vs 0.0), which is not relevant in this case.\n* The start years are different (2007-10-23 vs 2006-01-03), but again, this can be ignored since we're looking for a match on all attributes.\n* The genres are the same: \"Reality-TV\".\n\nTherefore, based on the comparison table, candidate record [3] Super Dirty is the correct answer.",
+            "time": 1.737903356552124
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2534,
+            "ground_truth": 4489,
+            "answer": 5,
+            "response": "[5]",
+            "time": 0.3282194137573242
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2542,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]",
+            "time": 0.3339228630065918
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2547,
+            "ground_truth": 6540,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.2859537601470947
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2552,
+            "ground_truth": 1879,
+            "answer": 1,
+            "response": "[1] \n\nThe reason is that both records share the same name value, \"Joanna Barnes\", which refers to the same real-world entity. Although the job values differ between the two records, it can be assumed that Joanna Barnes has also guest-starred in some movies, making the candidate record [1] a valid match for the given record.",
+            "time": 0.8551065921783447
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2564,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1] \n\nThe reason is that the given entity record and candidate record [1] both refer to individuals who are actors, but they also share a common profession (actor) which is explicitly mentioned in the given entity record. The other candidates do not match the given entity record as closely.",
+            "time": 0.7949705123901367
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2585,
+            "ground_truth": 390,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.29691243171691895
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2589,
+            "ground_truth": 6450,
+            "answer": 0,
+            "response": "Based on Expert 3's reasoning, the correct answer is:\n\n[5]\n\nThis is because both the given entity record and candidate record [5] refer to an episode of a TV show with similar title (\"Chapter 51\" vs \"Episode 22\"), season number (4.0), and genre (implied as Drama). The difference in runtimeMinutes value can be disregarded, making [5] the closest match to the given record.",
+            "time": 1.0965790748596191
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2645,
+            "ground_truth": 5901,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.3535492420196533
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2649,
+            "ground_truth": 5005,
+            "answer": 1,
+            "response": "[0]\n\nThis answer is based on Expert 3's reasoning. The given entity record provides detailed information about Dan Duryea, including his name, birth year, death year, and primary professions. However, the candidate record [1] only mentions that Dan Duryea has guest starred in something, without providing any additional information that matches the given record. Therefore, there is no matching record among the candidates.",
+            "time": 0.9644572734832764
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2652,
+            "ground_truth": 1241,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.30846595764160156
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2660,
+            "ground_truth": 4,
+            "answer": 7,
+            "response": "[7]",
+            "time": 0.3059871196746826
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2680,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0] \n\nThe reason is that none of the candidate records refer to the same real-world entity as the given record, because they have different names and jobs. The given record refers to \"Robert Duvall\", an actor, producer, and soundtrack artist, while the candidate records refer to \"Robert Douglas\" with a job as guestStars, which does not match the primary professions mentioned in the given record.",
+            "time": 0.8721306324005127
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2732,
+            "ground_truth": 5415,
+            "answer": 7,
+            "response": "[6]",
+            "time": 0.3209524154663086
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2734,
+            "ground_truth": 3238,
+            "answer": 0,
+            "response": "[None] \n\nExpert 3's explanation is the most accurate. None of the candidate records have the same startYear (2002-01-01), genre (Comedy), or runtimeMinutes (30.0) as the given record, and their titles (\"Christmas Special\" and \"F4 Talk Show Special\") are not similar to \"The Special Section\".",
+            "time": 0.8695700168609619
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2738,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]\n\nThe reason is that both records have similar attributes such as being associated with the same ontology (https://www.scads.de/movieBenchmark/ontology/title), having a runtime, and not having an episode number or season number. The title \"Once There Was a Princess\" can be interpreted as a re-titled or alternate version of the given record's title \"Royal Partners: Part 2\".",
+            "time": 0.9803850650787354
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2760,
+            "ground_truth": 3533,
+            "answer": 0,
+            "response": "[3]",
+            "time": 0.3489995002746582
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2766,
+            "ground_truth": 6855,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.32512640953063965
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2794,
+            "ground_truth": 7388,
+            "answer": 0,
+            "response": "[1] \n\nThe reason is that the given entity record refers to a TV episode, and candidate record [1] also refers to a TV episode with similar title (\"The Secret Place\" vs \"I've Got a Secret\") and shares the same ontology for title, seasonNumber, and startYear (year in this case is startYear for the given record and releaseDate for the candidate record).",
+            "time": 0.9899675846099854
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2797,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1] \n\nThe reason is that both records refer to the same real-world entity, Abraham Sofaer. The given entity record and candidate record 1 share the same name value (\"Abraham Sofaer\"), which suggests they are referring to the same person.",
+            "time": 0.684882402420044
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2798,
+            "ground_truth": 3516,
+            "answer": 1,
+            "response": "[4] \n\nThis answer is based on Expert 1's reasoning that both records have the same name (\"Sam Ross\") and profession (\"writers\").",
+            "time": 0.46710729598999023
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2809,
+            "ground_truth": 5969,
+            "answer": 2,
+            "response": "[4]",
+            "time": 0.31888914108276367
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2814,
+            "ground_truth": 1653,
+            "answer": 6,
+            "response": "[6]",
+            "time": 0.35122132301330566
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2819,
+            "ground_truth": 7534,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.27664780616760254
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2824,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]",
+            "time": 0.26253652572631836
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2834,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.3356742858886719
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2851,
+            "ground_truth": 6651,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.29779863357543945
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2854,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.2610597610473633
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2861,
+            "ground_truth": 141,
+            "answer": 9,
+            "response": "[9]",
+            "time": 0.33506178855895996
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2862,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]",
+            "time": 0.24542617797851562
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2867,
+            "ground_truth": 5495,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.32741498947143555
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2872,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[6]",
+            "time": 0.2952876091003418
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2895,
+            "ground_truth": 2435,
+            "answer": 1,
+            "response": "[0]",
+            "time": 0.31784987449645996
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2907,
+            "ground_truth": 3834,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2998812198638916
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2914,
+            "ground_truth": 154,
+            "answer": 1,
+            "response": "[1]\n\nThis answer is based on Expert 1's reasoning that both records refer to the same real-world entity, Jodie Foster, and the difference in profession listed for her does not change this fact.",
+            "time": 0.5545413494110107
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2916,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[None] \n\nThe reason is that none of the candidate records refer to the same real-world entity as the given record. The names in the candidate records are different from the name in the given record, and there is no other information (such as birth year or profession) that matches between the two sets of records.",
+            "time": 0.7975161075592041
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2920,
+            "ground_truth": 2295,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.3602933883666992
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2922,
+            "ground_truth": 4860,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2245798110961914
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2930,
+            "ground_truth": 4426,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.3232433795928955
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2942,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]",
+            "time": 0.27440452575683594
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2960,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe reason is that the given entity record and candidate record [1] refer to the same real-world entity, which is a person named \"Juan Carlos\" (with different last names in each record). The primary profession listed for this person in both records also matches (\"actor,director,writer\" vs. \"writers\"), although the latter is singular.",
+            "time": 0.8984706401824951
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2964,
+            "ground_truth": 7731,
+            "answer": 6,
+            "response": "[6]",
+            "time": 0.3532731533050537
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2967,
+            "ground_truth": 5560,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.24148058891296387
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2985,
+            "ground_truth": 330,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.36437416076660156
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2994,
+            "ground_truth": 7734,
+            "answer": 0,
+            "response": "[3]",
+            "time": 0.320117712020874
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3002,
+            "ground_truth": 991,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.3739900588989258
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3006,
+            "ground_truth": 2423,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.2658078670501709
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3063,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.3069150447845459
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3073,
+            "ground_truth": 6510,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.24463868141174316
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3082,
+            "ground_truth": 697,
+            "answer": 0,
+            "response": "[10]",
+            "time": 0.4638347625732422
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3114,
+            "ground_truth": 6893,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2844419479370117
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3119,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[None]",
+            "time": 0.28600287437438965
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3133,
+            "ground_truth": 1407,
+            "answer": 2,
+            "response": "[3]",
+            "time": 0.3351912498474121
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3137,
+            "ground_truth": 1618,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.24881291389465332
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3159,
+            "ground_truth": 1593,
+            "answer": 7,
+            "response": "[7]",
+            "time": 0.31298136711120605
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3164,
+            "ground_truth": 2451,
+            "answer": 0,
+            "response": "[None]",
+            "time": 0.2800915241241455
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3171,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[None]",
+            "time": 0.28081464767456055
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3172,
+            "ground_truth": 6653,
+            "answer": 5,
+            "response": "[1]",
+            "time": 0.2801840305328369
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3175,
+            "ground_truth": 4892,
+            "answer": 0,
+            "response": "[2]",
+            "time": 0.28415679931640625
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3181,
+            "ground_truth": 2686,
+            "answer": 0,
+            "response": "[7]",
+            "time": 0.2736501693725586
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3195,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.2829248905181885
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3197,
+            "ground_truth": 589,
+            "answer": 1,
+            "response": "[0]",
+            "time": 0.2683258056640625
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3235,
+            "ground_truth": 3820,
+            "answer": 1,
+            "response": "Based on the provided explanations, I would select:\n\n[1]\n\nThe reason is that both the given entity record and candidate record [1] refer to Linda McGibney, which means they are referring to the same real-world entity. The only difference between them is the profession listed for Linda McGibney in each record (producer, writer, miscellaneous in the given entity record vs writers in candidate record [1]).",
+            "time": 1.0682299137115479
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3254,
+            "ground_truth": 2430,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.24992752075195312
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3286,
+            "ground_truth": 1127,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.31293582916259766
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3287,
+            "ground_truth": 5915,
+            "answer": 7,
+            "response": "[7]",
+            "time": 0.3650202751159668
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3299,
+            "ground_truth": 1305,
+            "answer": 1,
+            "response": "[1] \n\nThis answer is based on Expert 1's reasoning that the candidate record refers to the same real-world entity as the given record because it has the same name (\"Maribel Mart?n\") and a job that is consistent with one of her primary professions (actress).",
+            "time": 0.6893558502197266
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3303,
+            "ground_truth": 2485,
+            "answer": 1,
+            "response": "[0]",
+            "time": 0.3434169292449951
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3335,
+            "ground_truth": 3126,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.26410770416259766
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3348,
+            "ground_truth": 2030,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.299823522567749
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3357,
+            "ground_truth": 1697,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.2971670627593994
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3366,
+            "ground_truth": 5625,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2536301612854004
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3381,
+            "ground_truth": 5756,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.2992556095123291
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3393,
+            "ground_truth": 7268,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.2706789970397949
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3408,
+            "ground_truth": 2782,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.29522037506103516
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3412,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]",
+            "time": 0.3150942325592041
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3422,
+            "ground_truth": 7448,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2275862693786621
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3435,
+            "ground_truth": 2612,
+            "answer": 1,
+            "response": "The correct answer is indeed \"[1]\".\n\nHere's a possible continuation:\n\nExpert 3: \" The candidate record [1] refers to the same real-world entity as the given record because both records refer to Maury Chaykin, and in this case, they are specifying that he is an actor, which aligns with one of his primary professions from the given record.\"\n\nThis answer correctly identifies that the candidate record [1] shares the same name (Maury Chaykin) and profession (actor) as the given entity record. Therefore, the correct answer is indeed \"[1]\".",
+            "time": 1.330352544784546
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3453,
+            "ground_truth": 932,
+            "answer": 2,
+            "response": "[4]",
+            "time": 0.2855193614959717
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3458,
+            "ground_truth": 6289,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.315518856048584
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3509,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThis answer aligns with Expert 1's reasoning that there is no exact match among the candidate records for the given entity record \"Natsuna\" as an actress.",
+            "time": 0.5600121021270752
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3511,
+            "ground_truth": 3449,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.3069796562194824
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3535,
+            "ground_truth": 2321,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2358872890472412
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3543,
+            "ground_truth": 2443,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.3553047180175781
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3546,
+            "ground_truth": 453,
+            "answer": 1,
+            "response": "[5]",
+            "time": 0.23327016830444336
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3563,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[5]",
+            "time": 0.36556053161621094
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3586,
+            "ground_truth": 5412,
+            "answer": 1,
+            "response": "[2]",
+            "time": 0.2676582336425781
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3594,
+            "ground_truth": 2226,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.306290864944458
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3598,
+            "ground_truth": 4761,
+            "answer": 8,
+            "response": "[4]",
+            "time": 0.3370962142944336
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3620,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.23099064826965332
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3627,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]",
+            "time": 0.37799072265625
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3649,
+            "ground_truth": 3341,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.2659800052642822
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3650,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.28687214851379395
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3657,
+            "ground_truth": 5712,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.31003737449645996
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3681,
+            "ground_truth": 4105,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21627473831176758
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3688,
+            "ground_truth": 4955,
+            "answer": 0,
+            "response": "It seems like there is some confusion here. You provided a detailed analysis of multiple candidate records, comparing them to a given record, and concluding that none of them match in terms of all attributes.\n\nHowever, Expert 3 suddenly appears and claims that candidate record number [5] matches the given record, despite the differences in startYear, runtimeMinutes, and releaseDate. This seems inconsistent with the previous analysis.\n\nTo clarify, can you please confirm whether Expert 3's statement is correct or not? If it is, then I'll be happy to help you understand why the other candidate records don't match. If not, we should stick with the original conclusion that none of the candidate records match the given record in terms of all attributes.",
+            "time": 1.665208339691162
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3691,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[7]",
+            "time": 0.3179781436920166
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3701,
+            "ground_truth": 4872,
+            "answer": 0,
+            "response": "[2]",
+            "time": 0.35973119735717773
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3743,
+            "ground_truth": 303,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.3126084804534912
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3754,
+            "ground_truth": 2898,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.22507047653198242
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3778,
+            "ground_truth": 5036,
+            "answer": 3,
+            "response": "Based on the analysis, I would select:\n\n[3]\n\nThis answer matches Expert 1's response. The candidate record [3] refers to the same TV show \"Partners\", with matching title, episode number (11.0), season number (3.0), and release date (1995-01-20) as the given entity record.",
+            "time": 0.9804813861846924
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3786,
+            "ground_truth": 7526,
+            "answer": 4,
+            "response": "[4]",
+            "time": 0.22030377388000488
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3813,
+            "ground_truth": 5300,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.28032445907592773
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3833,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]",
+            "time": 0.29479527473449707
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3841,
+            "ground_truth": 7728,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.221390962600708
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3853,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]",
+            "time": 0.26483869552612305
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3872,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[8]",
+            "time": 0.34612202644348145
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3884,
+            "ground_truth": 7528,
+            "answer": 6,
+            "response": "[1]",
+            "time": 0.25233912467956543
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3891,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.2744894027709961
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3904,
+            "ground_truth": 6093,
+            "answer": 0,
+            "response": "[2]",
+            "time": 0.29996609687805176
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3911,
+            "ground_truth": 7332,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.19959163665771484
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3945,
+            "ground_truth": 249,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.28635478019714355
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3980,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[8]",
+            "time": 0.32881808280944824
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3984,
+            "ground_truth": 2915,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.2781496047973633
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3987,
+            "ground_truth": 2703,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.28798913955688477
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3988,
+            "ground_truth": 1513,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.23601579666137695
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3993,
+            "ground_truth": 1105,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2870349884033203
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3995,
+            "ground_truth": 3075,
+            "answer": 7,
+            "response": "[7]",
+            "time": 0.22916340827941895
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3999,
+            "ground_truth": 1853,
+            "answer": 0,
+            "response": "[2]",
+            "time": 0.3649098873138428
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4013,
+            "ground_truth": 7123,
+            "answer": 3,
+            "response": "[1]",
+            "time": 0.2840275764465332
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4034,
+            "ground_truth": 6679,
+            "answer": 0,
+            "response": "[2]",
+            "time": 0.30994296073913574
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4036,
+            "ground_truth": 4004,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.24764275550842285
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4058,
+            "ground_truth": 2066,
+            "answer": 5,
+            "response": "[0]",
+            "time": 0.34830331802368164
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4067,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0] \n\nThe reason is that none of the candidate records refer to Reece Pockney, but rather other actors with different names. The given entity record refers specifically to Reece Pockney, and none of the candidates match this name.",
+            "time": 0.6627228260040283
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4072,
+            "ground_truth": 1559,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.31330394744873047
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4076,
+            "ground_truth": 7500,
+            "answer": 1,
+            "response": "Based on the provided experts' answers, I would select:\n\n[1]\n\nThis answer is chosen because it shares the same name \"Cal Bolder\" with the given record, which is a strong indication that they refer to the same person. The additional property \"job\" with value \"guestStars\" does not contradict this, but rather provides more information about Cal Bolder's profession.",
+            "time": 0.8386044502258301
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4093,
+            "ground_truth": 3912,
+            "answer": 2,
+            "response": "[3]",
+            "time": 0.3565690517425537
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4095,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThe given entity record refers to a specific TV episode titled \"Guest in the Night\" from Season 2 of some unspecified series that started in 1954 and is a Drama with a runtime of 30 minutes. None of the candidate records match this information exactly.",
+            "time": 0.7178463935852051
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4097,
+            "ground_truth": 7504,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.3019587993621826
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4135,
+            "ground_truth": 3713,
+            "answer": 0,
+            "response": "It seems like you're trying to determine which candidate record matches the given record based on various attributes such as title, season number, episode number, release date, and genre.\n\nLet's analyze each candidate record:\n\n[1] Episode 8 [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] 8.0 [COL] http://dbpedia.org/ontology/episodeNumber [VAL] 8.0 [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 2.0 [COL] http://dbpedia.org/ontology/releaseDate [VAL] 2017-08-15 [COL] http://dbpedia.org/ontology/genre_list [VAL] Drama\n\nThis record matches the given record in terms of title, season number, episode number, and genre.\n\n[2] Episode 9 [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] 9.0 [COL] http://dbpedia.org/ontology/episodeNumber [VAL] 9.0 [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 2.0 [COL] http://dbpedia.org/ontology/releaseDate [VAL] 2017-08-22 [COL] http://dbpedia.org/ontology/genre_list [VAL] Drama\n\nThis record does not match the given record in terms of title, season number, and episode number.\n\n[3] Episode 10 [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] 10.0 [COL] http://dbpedia.org/ontology/episodeNumber [VAL] 10.0 [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 2.0 [COL] http://dbpedia.org/ontology/releaseDate [VAL] 2017-08-29 [COL] http://dbpedia.org/ontology/genre_list [VAL] Drama\n\nThis record does not match the given record in terms of title, season number, and episode number.\n\n[4] Episode 22 [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] 8.0 [COL] http://dbpedia.org/ontology/episodeNumber [VAL] 22.0 [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 2.0 [COL] http://dbpedia.org/ontology/releaseDate [VAL] 2017-09-05 [COL] http://dbpedia.org/ontology/genre_list [VAL] Drama\n\nThis record matches the given record in terms of title, season number, and genre.\n\n[5] Episode 11 [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] 11.0 [COL] http://dbpedia.org/ontology/episodeNumber [VAL] 11.0 [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 2.0 [COL] http://dbpedia.org/ontology/releaseDate [VAL] 2017-09-12 [COL] http://dbpedia.org/ontology/genre_list [VAL] Drama\n\nThis record does not match the given record in terms of title, season number, and episode number.\n\n[6] Episode 18 [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] 18.0 [COL] http://dbpedia.org/ontology/episodeNumber [VAL] 18.0 [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 2.0 [COL] http://dbpedia.org/ontology/releaseDate [VAL] 2017-09-11 [COL] http://dbpedia.org/ontology/genre_list [VAL] Drama\n\nThis record does not match the given record in terms of title, season number, and episode number.\n\n[7] Episode 7 [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] 7.0 [COL] http://dbpedia.org/ontology/episodeNumber [VAL] 7.0 [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 2.0 [COL] http://dbpedia.org/ontology/releaseDate [VAL] 2017-08-22 [COL] http://dbpedia.org/ontology/genre_list [VAL] Drama\n\nThis record does not match the given record in terms of title, season number, and episode number.\n\n[8] Episode 2 [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] 2.0 [COL] http://dbpedia.org/ontology/episodeNumber [VAL] 2.0 [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 2.0 [COL] http://dbpedia.org/ontology/releaseDate [VAL] 2017-08-14 [COL] http://dbpedia.org/ontology/genre_list [VAL] Drama\n\nThis record does not match the given record in terms of title, season number, and episode number.\n\n[9] Episode 12 [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] 12.0 [COL] http://dbpedia.org/ontology/episodeNumber [VAL] 12.0 [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 2.0 [COL] http://dbpedia.org/ontology/releaseDate [VAL] 2017-09-19 [COL] http://dbpedia.org/ontology/genre_list [VAL] Drama\n\nThis record does not match the given record in terms of title, season number, and episode number.\n\n[10] Episode 13 [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] 13.0 [COL] http://dbpedia.org/ontology/episodeNumber [VAL] 13.0 [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 2.0 [COL] http://dbpedia.org/ontology/releaseDate [VAL] 2017-09-26 [COL] http://dbpedia.org/ontology/genre_list [VAL] Drama\n\nThis record does not match the given record in terms of title, season number, and episode number.\n\nBased on this analysis, the only candidate record that matches the given record is:\n\n[1] Episode 8 [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] 8.0 [COL] http://dbpedia.org/ontology/episodeNumber [VAL] 8.0 [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 2.0 [COL] http://dbpedia.org/ontology/releaseDate [VAL] 2017-08-15 [COL] http://dbpedia.org/ontology/genre_list [VAL] Drama\n\nThis record matches the given record in all attributes.\n\nTherefore, the final answer is:\n\n[1]\n\nPlease let me know if you have any further questions or concerns.",
+            "time": 13.216329336166382
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4185,
+            "ground_truth": 1523,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.32982778549194336
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4190,
+            "ground_truth": 3702,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.22852706909179688
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4211,
+            "ground_truth": 6044,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.3003199100494385
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4222,
+            "ground_truth": 6581,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.3038203716278076
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4231,
+            "ground_truth": 2874,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.324709415435791
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4250,
+            "ground_truth": 5667,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.30662083625793457
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4270,
+            "ground_truth": 871,
+            "answer": 5,
+            "response": "[3]",
+            "time": 0.26697516441345215
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4301,
+            "ground_truth": 6979,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2746093273162842
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4303,
+            "ground_truth": 5493,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.23799896240234375
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4304,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0] \n\nThe reason is that none of the candidate records match the given entity record, as explained by Expert 2. The given entity record refers to a movie with specific attributes (title Gesundheit, episode number 25.0, season number 3.0, start year 1956-01-01, genre Drama, and runtime 30.0 minutes), but none of the candidate records match these attributes.",
+            "time": 1.0103600025177002
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4315,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0] \n\nExpert 2's answer is correct. The given entity record and none of the candidate records match in terms of title, season number, release date, genre, and runtime. Therefore, there is no record from the following candidates that refers to the same real-world entity as the given record.",
+            "time": 0.7930691242218018
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4319,
+            "ground_truth": 3768,
+            "answer": 5,
+            "response": "[5]",
+            "time": 0.36826443672180176
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4324,
+            "ground_truth": 1043,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.3136913776397705
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4349,
+            "ground_truth": 2447,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2558119297027588
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4354,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.27684593200683594
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4368,
+            "ground_truth": 494,
+            "answer": 1,
+            "response": "[1]\n\nThis answer is based on Expert 1's reasoning that the candidate record refers to the same real-world entity as the given record and also mentions his profession as an actor (implied by \"guestStars\") which is consistent with the primary professions mentioned in the given record.",
+            "time": 0.7032051086425781
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4371,
+            "ground_truth": 1485,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.3561117649078369
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4386,
+            "ground_truth": 7179,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.28795409202575684
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4389,
+            "ground_truth": 3874,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.28312253952026367
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4392,
+            "ground_truth": 1482,
+            "answer": 5,
+            "response": "[3]",
+            "time": 0.2617170810699463
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4393,
+            "ground_truth": 6650,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.3150646686553955
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4394,
+            "ground_truth": 5299,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.2659945487976074
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4428,
+            "ground_truth": 5945,
+            "answer": 4,
+            "response": "[4]",
+            "time": 0.31798696517944336
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4436,
+            "ground_truth": 720,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.264080286026001
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4443,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]",
+            "time": 0.2748868465423584
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4475,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.21375727653503418
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4483,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.3462069034576416
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4513,
+            "ground_truth": 4558,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.24208736419677734
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4521,
+            "ground_truth": 2288,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.3450815677642822
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4550,
+            "ground_truth": 5229,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.18826031684875488
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4560,
+            "ground_truth": 6154,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.3206479549407959
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4615,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]",
+            "time": 0.294208288192749
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4625,
+            "ground_truth": 2382,
+            "answer": 5,
+            "response": "[3]",
+            "time": 0.2758960723876953
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4630,
+            "ground_truth": 5487,
+            "answer": 1,
+            "response": "[2]",
+            "time": 0.2588465213775635
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4641,
+            "ground_truth": 7270,
+            "answer": 0,
+            "response": "[3]",
+            "time": 0.3201723098754883
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4652,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.2668120861053467
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4658,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]",
+            "time": 0.23102736473083496
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4660,
+            "ground_truth": 408,
+            "answer": 1,
+            "response": "[None] \n\nThe correct answer is \"None\" because the candidate records do not refer to the same real-world entity as the given record. The names are similar but not identical (\"Yvonne DeCarlo\" vs. \"Yvonne De Carlo\"), and the primary professions are different (\"guestStars\" vs. \"actress,soundtrack\").",
+            "time": 0.8839206695556641
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4678,
+            "ground_truth": 4920,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2610750198364258
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4679,
+            "ground_truth": 2789,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.23000383377075195
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4681,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]",
+            "time": 0.24603271484375
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4683,
+            "ground_truth": 2657,
+            "answer": 0,
+            "response": "[0]\n\nThe reasoning is that none of the candidate records match the given entity record, which refers to a movie episode \"The Inheritance\" from season 3, episode 12. The candidate records [1] and [2] have different titles, episode numbers, season numbers, and release dates than the given entity record.",
+            "time": 0.8259694576263428
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4697,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]",
+            "time": 0.26898860931396484
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4743,
+            "ground_truth": 5806,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.4022393226623535
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4778,
+            "ground_truth": 2517,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2584254741668701
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4783,
+            "ground_truth": 4935,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.3644685745239258
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4789,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]",
+            "time": 0.26087331771850586
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4798,
+            "ground_truth": 3907,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.264972448348999
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4809,
+            "ground_truth": 6094,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.4283413887023926
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4823,
+            "ground_truth": 6838,
+            "answer": 2,
+            "response": "[1]",
+            "time": 0.27370524406433105
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4839,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[5]",
+            "time": 0.3029916286468506
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4843,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[None]",
+            "time": 0.24591755867004395
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4852,
+            "ground_truth": 2376,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2759716510772705
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4854,
+            "ground_truth": 2849,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2398815155029297
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4869,
+            "ground_truth": 4362,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2759063243865967
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4892,
+            "ground_truth": 2977,
+            "answer": 7,
+            "response": "[7]",
+            "time": 0.37154579162597656
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4897,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1] \n\nThis answer is based on Expert 1's reasoning, who suggests that despite the difference in titles, it's likely that \"The Intruders\" and \"The Unwanted\" refer to the same real-world entity, possibly an alternate title or a different episode of the same series.",
+            "time": 0.7737188339233398
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4908,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.271928071975708
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4923,
+            "ground_truth": 5083,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.26997828483581543
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4930,
+            "ground_truth": 2516,
+            "answer": 1,
+            "response": "Based on Expert 1's answer, the correct response is:\n\n[1]\n\nThis is because the candidate record [1] refers to the same real-world entity as the given record, specifically a writer named David Milch. The profession \"writers\" in the candidate record matches the primary professions listed in the given record (\"writer,producer,miscellaneous\").",
+            "time": 0.8500833511352539
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4936,
+            "ground_truth": 3247,
+            "answer": 5,
+            "response": "[5]",
+            "time": 0.31908750534057617
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4937,
+            "ground_truth": 3718,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.26772069931030273
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4939,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.3050820827484131
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4944,
+            "ground_truth": 5090,
+            "answer": 2,
+            "response": "[1]",
+            "time": 0.24676728248596191
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4949,
+            "ground_truth": 958,
+            "answer": 4,
+            "response": "[4]",
+            "time": 0.45278048515319824
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4960,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.23443937301635742
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4964,
+            "ground_truth": 6415,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2798597812652588
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4972,
+            "ground_truth": 746,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.26619791984558105
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4979,
+            "ground_truth": 6371,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.2739691734313965
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4985,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.27404332160949707
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4987,
+            "ground_truth": 5450,
+            "answer": 1,
+            "response": "[1]\n\nThe reason is that both the given entity record and candidate record [1] refer to Matt Reeves, which is a strong match. The only difference is that the given record has multiple professions (producer, writer, director) while the candidate record has a single profession \"director\". However, this does not necessarily mean they are referring to different entities or aspects of the same entity, but rather that the candidate record lacks some information present in the given record.",
+            "time": 1.0090978145599365
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4991,
+            "ground_truth": 528,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.25881457328796387
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4992,
+            "ground_truth": 4940,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.24805045127868652
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4995,
+            "ground_truth": 1834,
+            "answer": 0,
+            "response": "[2]",
+            "time": 0.3143327236175537
+        },
+        {
+            "dataset": "D6",
+            "query_id": 5012,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.22469401359558105
+        },
+        {
+            "dataset": "D6",
+            "query_id": 5029,
+            "ground_truth": 1792,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.29784226417541504
+        },
+        {
+            "dataset": "D6",
+            "query_id": 5047,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]",
+            "time": 0.2713134288787842
+        },
+        {
+            "dataset": "D6",
+            "query_id": 5048,
+            "ground_truth": 1818,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.31781673431396484
+        },
+        {
+            "dataset": "D6",
+            "query_id": 5054,
+            "ground_truth": 6477,
+            "answer": 0,
+            "response": "[4]",
+            "time": 0.40148043632507324
+        },
+        {
+            "dataset": "D6",
+            "query_id": 5071,
+            "ground_truth": 7740,
+            "answer": 4,
+            "response": "[1]",
+            "time": 0.27861690521240234
+        },
+        {
+            "dataset": "D6",
+            "query_id": 5077,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.2849278450012207
+        },
+        {
+            "dataset": "D6",
+            "query_id": 5086,
+            "ground_truth": 2602,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2679288387298584
+        },
+        {
+            "dataset": "D6",
+            "query_id": 5105,
+            "ground_truth": 1778,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21394109725952148
+        }
+    ]
+}

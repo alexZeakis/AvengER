@@ -1,0 +1,3216 @@
+{
+    "settings": {
+        "dataset": "D8",
+        "logdir": "../../log/prompts/q5/confidence/",
+        "in_dir": "../../data/ccer_duplicated/",
+        "sample_dir": "../../data/ccer_duplicated_sgtrt5_intersection_results_sampled/",
+        "seed": 1924,
+        "serialization": "DITTO",
+        "examples": null,
+        "task_description": "CONFIDENCE",
+        "experts": null,
+        "model": "mistral:latest"
+    },
+    "responses": [
+        {
+            "dataset": "D8",
+            "query_id": 4,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " Answer: [0] Certain\n\nThe given record and the record with number [0] both refer to the same real-world entity, which is a product from the brand StarTech. The product in question is a power strip with model number RKPW247015. Both records share the same brand name (StarTech) and model number (RKPW247015). Additionally, they have similar dimensions, although not identical due to differences in inches and centimeters.",
+            "time": 2.503556489944458
+        },
+        {
+            "dataset": "D8",
+            "query_id": 6,
+            "ground_truth": 9015,
+            "answer": 7,
+            "response": " [7]  [COL] title [VAL] HP Coated Paper 36 Inches x 150 Feet Roll [COL] modelno [VAL] C6020B [COL] price [VAL] 29.99 [COL] shipweight [VAL] 9.8 [COL] brand [VAL] HP [COL] dimensions [VAL] 38.0 x 4.5 x 4.2 inches\n\nModerately-certain",
+            "time": 1.0058345794677734
+        },
+        {
+            "dataset": "D8",
+            "query_id": 9,
+            "ground_truth": 2456,
+            "answer": 5,
+            "response": " The record that refers to the same real-world entity as the given record is [5]. Both records have the same model number (MW310LE), brand (3M), and price (14.99). However, the dimensions are slightly different. The given record has dimensions of 9.63 x 7.65 x 0.36 inches, while the candidate record [5] has dimensions of 10.7 x 8.5 x 0.4 inches. This discrepancy is not significant enough to rule out the possibility that they refer to the same product, so I would classify this as {Moderately-certain}.",
+            "time": 1.3921217918395996
+        },
+        {
+            "dataset": "D8",
+            "query_id": 26,
+            "ground_truth": 537,
+            "answer": 6,
+            "response": " [6]  [COL] title [VAL] CyberPower CP1000PFCLCD UPS 1000VA 600W PFC Compatible Pure Sine Wave [COL] modelno [VAL] CP1000PFCLCD [COL] price [VAL] 141.39 [COL] shipweight [VAL] 16 [COL] brand [VAL] CyberPower [COL] dimensions [VAL] 10.4 x 9.1 x 3.9 inches\n\n{Moderately-certain}",
+            "time": 1.2435688972473145
+        },
+        {
+            "dataset": "D8",
+            "query_id": 30,
+            "ground_truth": 11088,
+            "answer": 6,
+            "response": " [6]  [COL] title [VAL] Fujifilm INSTAX MINI Twin Pack Instant Film [COL] modelno [VAL] INSTAX MINI Twin Pack [COL] price [VAL] 18.36 [COL] shipweight [VAL] 1 [COL] brand [VAL] Fuji [COL] dimensions [VAL] 1.9 x 1.0 x 0.7 inches\n\n{Moderately-certain}",
+            "time": 1.084596872329712
+        },
+        {
+            "dataset": "D8",
+            "query_id": 39,
+            "ground_truth": 10872,
+            "answer": 2,
+            "response": " [2]  [COL] title [VAL] Iomega 34508 eSATA DVR 1TB Expander Drive [COL] modelno [VAL] 34508 [COL] price [VAL] 89.99 [COL] shipweight [VAL] 3 [COL] brand [VAL] Iomega [COL] dimensions [VAL] 7.8 x 4.8 x 1.2 inches\n\n{Certain}",
+            "time": 1.0810625553131104
+        },
+        {
+            "dataset": "D8",
+            "query_id": 41,
+            "ground_truth": 6816,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [2]. Both records refer to a Kingston memory module with the same brand and share similarities in their model number format (KTD-something/somethingG). However, they differ in capacity, price, shipweight, and dimensions. The given record has 1GB capacity, while the selected record has 2GB. The given record's price is $22.92, while the selected record's price is $27.72. The given record's shipweight is 0.05, while the selected record's shipweight is 1. The dimensions of the given record are 4.77 x 1.71 x 0.45 inches, while the selected record's dimensions are 5.0 x 5.0 x 0.5 inches. Therefore, I would classify this as {Moderately-certain}.",
+            "time": 1.7976715564727783
+        },
+        {
+            "dataset": "D8",
+            "query_id": 49,
+            "ground_truth": 8096,
+            "answer": 8,
+            "response": " [2]  [COL] title [VAL] Targus Impax Sleeve Designed for 14-Inch Laptops - TSS20701US Red and Gray Accents [COL] modelno [VAL] TSS20701US [COL] price [VAL] 32.12 [COL] shipweight [VAL] 1 [COL] brand [VAL] Targus\n\nThis record is moderately-certain to refer to the same real-world entity as the given record because both records share the same brand (Targus) and model number prefix (TSS). However, the given record refers to a sleeve for a 15-inch MacBook Pro, while this candidate record mentions a sleeve designed for 14-inch laptops. It is possible that there might be slight differences in the product dimensions or intended compatibility with specific models within the 14-15 inch range, but these details are not provided in either record.",
+            "time": 1.90720534324646
+        },
+        {
+            "dataset": "D8",
+            "query_id": 53,
+            "ground_truth": 17892,
+            "answer": 10,
+            "response": " The given record and the candidate record with number [10] refer to the same real-world entity, specifically the \"Da-Plex Base Rear Projection Screen - 57 3 4 x 77 Video Format\" product from the brand \"Da-Lite\". This is {Certain}.",
+            "time": 0.7357492446899414
+        },
+        {
+            "dataset": "D8",
+            "query_id": 54,
+            "ground_truth": 6572,
+            "answer": 2,
+            "response": " [2]  [COL] title [VAL] Canon 2454B002 imageFORMULA DR-2010C Compact Color Scanner [COL] modelno [VAL] 2454B002 [COL] price [VAL] 400.0 [COL] shipweight [VAL] 15 [COL] brand [VAL] Canon [COL] dimensions [VAL] 11.8 x 6.3 x 6.3 inches\n\n{Certain}",
+            "time": 1.0936882495880127
+        },
+        {
+            "dataset": "D8",
+            "query_id": 57,
+            "ground_truth": 13302,
+            "answer": 7,
+            "response": " [7]  [COL] title [VAL] Vantec NexStar SE 2.5-Inch SATA Hard Drive Rack MRK-515ST Black [COL] modelno [VAL] MRK-515ST [COL] price [VAL] 10.74 [COL] shipweight [VAL] 1 [COL] brand [VAL] Vantec [COL] dimensions [VAL] 5.7 x 4.0 x 1.0 inches\n\nThis record is a match for the given record because they both refer to the same real-world entity, which is the Vantec NexStar SE 2.5-Inch SATA Hard Drive Rack with model number MRK-515ST and price of $10.74. {Certain}",
+            "time": 1.6560773849487305
+        },
+        {
+            "dataset": "D8",
+            "query_id": 64,
+            "ground_truth": 8391,
+            "answer": 10,
+            "response": " The given and candidate records refer to the same real-world entity, which is a \"Los Angeles Lakers iPhone 3G Duo Case\" produced by the brand \"Tribeca\". However, the price in the given record (24.99) does not match any of the prices in the candidate records (all are 9.99). The closest match in terms of product details is record [10], but it has an incorrect price. Therefore, I would say this is {Uncertain}. There seems to be a discrepancy in the price that needs to be resolved for a definitive match.",
+            "time": 1.1182653903961182
+        },
+        {
+            "dataset": "D8",
+            "query_id": 80,
+            "ground_truth": 6526,
+            "answer": 10,
+            "response": " [10]  [COL] title [VAL] Vaultz VZ01270 - Lock Mobile File Chest Storage Box Letter Legal Black [COL] shipweight [VAL] 33.1 [COL] brand [VAL] Vaultz {Certain}",
+            "time": 0.7051458358764648
+        },
+        {
+            "dataset": "D8",
+            "query_id": 81,
+            "ground_truth": 17194,
+            "answer": 3,
+            "response": " Answer: [3]\n   Confidence measure: {Certain}",
+            "time": 0.3073914051055908
+        },
+        {
+            "dataset": "D8",
+            "query_id": 85,
+            "ground_truth": 9496,
+            "answer": 5,
+            "response": " The record that refers to the same real-world entity as the given record is [2]. Both records refer to a Sony product with the same model number (MSMT2G/TQ) and brand (Sony). However, the price and dimensions slightly differ. This answer is {Moderately-certain} because while the model number and brand match exactly, there might be slight variations in production that could result in minor differences in price and dimensions.",
+            "time": 0.9875822067260742
+        },
+        {
+            "dataset": "D8",
+            "query_id": 90,
+            "ground_truth": 21917,
+            "answer": 4,
+            "response": " The record that refers to the same real-world entity as the given record is [5]. Both records have the same brand, model number (DANE-ELEC), and price. However, they differ in the title, model number within the brand (DA-CF-8192-R vs Dane-Elec 8 GB CompactFlash Memory Card), and dimensions. Since the given record does not specify an exact match for the model number within the brand, I would say this is {Moderately-certain}.",
+            "time": 1.1690080165863037
+        },
+        {
+            "dataset": "D8",
+            "query_id": 92,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [3]  [COL] title [VAL] Natural Walnut Veneer Model B Manual Screen with Matte White Fabric - diagonal Video Format Size 60 x 60 diagonal [COL] shipweight [VAL] 25 [COL] brand [VAL] Da-Lite\n\n{Certain}",
+            "time": 0.6571087837219238
+        },
+        {
+            "dataset": "D8",
+            "query_id": 104,
+            "ground_truth": 11791,
+            "answer": 10,
+            "response": " The corresponding record is [10]. {Certain}",
+            "time": 0.4399728775024414
+        },
+        {
+            "dataset": "D8",
+            "query_id": 114,
+            "ground_truth": 9223,
+            "answer": 1,
+            "response": " [1]  Certain - The given record and candidate record [1] both refer to the same real-world entity, a Xantech XVCD100 Decora Style Impedance Matching Volume Control. Both records have the same model number (XVCD100), brand (Xantech), and price ($56.88 and $46.38 respectively, with a small difference that could be due to rounding). The dimensions are also similar but not identical, which is why I'm using \"Certain\" instead of \"Moderately-certain\". However, the title in the given record does not exactly match the title in candidate record [1], but this minor discrepancy doesn't affect the overall comparison.",
+            "time": 1.4290666580200195
+        },
+        {
+            "dataset": "D8",
+            "query_id": 133,
+            "ground_truth": 18758,
+            "answer": 3,
+            "response": " [3]  [COL] title [VAL] Marooned Jc [COL] modelno [VAL] 24751 [COL] price [VAL] 12.54 [COL] shipweight [VAL] 8 [COL] brand [VAL] Encore\n\n{Certain}",
+            "time": 0.7728660106658936
+        },
+        {
+            "dataset": "D8",
+            "query_id": 134,
+            "ground_truth": 3740,
+            "answer": 2,
+            "response": " [2]  [COL] title [VAL] Panasonic SDR-S70S Camcorder Silver [COL] modelno [VAL] SDR-S70S [COL] price [VAL] 181.95 [COL] shipweight [VAL] 2 [COL] brand [VAL] Panasonic\n\n{Moderately-certain}",
+            "time": 0.9139611721038818
+        },
+        {
+            "dataset": "D8",
+            "query_id": 137,
+            "ground_truth": 21120,
+            "answer": 6,
+            "response": " [3]  [COL] title [VAL] Night Owl Security APOLLO-DVR5 4-Channel H.264 DVR with D1 Recording [COL] modelno [VAL] APOLLO-DVR5 [COL] price [VAL] 199.99 [COL] shipweight [VAL] 6.3 [COL] brand [VAL] Night Owl Optics [COL] dimensions [VAL] 17.0 x 10.8 x 4.2 inches\n\nThis record is moderately-certain to refer to the same real-world entity as the given record because both records have the same model number (APOLLO-DVR5) and brand (Night Owl Optics). However, they differ in title, price, shipweight, and dimensions. The differences could be due to variations in the specific product kit or errors in data entry.",
+            "time": 1.7524750232696533
+        },
+        {
+            "dataset": "D8",
+            "query_id": 138,
+            "ground_truth": 11468,
+            "answer": 8,
+            "response": " [8]  [COL] title [VAL] Sony NSZ-GT1 WiFi-Enabled 1080p Blu-ray Disc Player Featuring Google TV [COL] modelno [VAL] NSZ-GT1 [COL] shipweight [VAL] 4 [COL] brand [VAL] Sony [COL] dimensions [VAL] 13.0 x 9.8 x 2.3 inches\n\n{Certain}",
+            "time": 0.9654786586761475
+        },
+        {
+            "dataset": "D8",
+            "query_id": 144,
+            "ground_truth": 7970,
+            "answer": 1,
+            "response": " [3]  [COL] title [VAL] Case Logic VNA-216 16-Inch Laptop Attache Black [COL] modelno [VAL] VNA-216BLACK [COL] price [VAL] 24.12 [COL] shipweight [VAL] 1 [COL] brand [VAL] Case Logic [COL] dimensions [VAL] 16.2 x 13.0 x 2.8 inches\n   {Certain}",
+            "time": 1.1282620429992676
+        },
+        {
+            "dataset": "D8",
+            "query_id": 145,
+            "ground_truth": 15891,
+            "answer": 1,
+            "response": " [1]  Certain - The given record and candidate record 1 both refer to the same real-world entity, a Case Logic Medium SLR Camera Bag. Both records have the same brand (Case Logic) and share similar dimensions (12.0 x 9.5 x 5.0 inches vs 11.6 x 10.4 x 6.1 inches). The model number in the given record (133827) is not explicitly present in any of the candidate records, but it's reasonable to assume that different retailers or inventory systems might assign unique identifiers for the same product.",
+            "time": 1.251962661743164
+        },
+        {
+            "dataset": "D8",
+            "query_id": 147,
+            "ground_truth": 21192,
+            "answer": 1,
+            "response": " [1]  {Certain}",
+            "time": 0.283780574798584
+        },
+        {
+            "dataset": "D8",
+            "query_id": 150,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [5]  [COL] title [VAL] Edge DiskGO 500 GB 2.5-inch Portable Hard Drive [COL] modelno [VAL] 2.5\" Backup Ultra Portable Hard Drive [COL] price [VAL] 78.07 [COL] shipweight [VAL] 1 [COL] brand [VAL] Edge [COL] dimensions [VAL] 5.2 x 3.3 x 0.6 inches\n\n{Moderately-certain}",
+            "time": 1.1082656383514404
+        },
+        {
+            "dataset": "D8",
+            "query_id": 167,
+            "ground_truth": 15437,
+            "answer": 3,
+            "response": " [3]  [COL] title [VAL] Sony MDR-EX57LP BLK Headphones Black [COL] modelno [VAL] MDR-EX57LP/BLK [COL] price [VAL] 13.99 [COL] shipweight [VAL] 1 [COL] brand [VAL] Sony [COL] dimensions [VAL] 7.2 x 2.7 x 1.6 inches\n   {Certain}",
+            "time": 1.0018806457519531
+        },
+        {
+            "dataset": "D8",
+            "query_id": 177,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [2]. Both records refer to a product from the \"Human Toolz\" brand, have the same dimensions (10.8 x 6.3 inches), and are part of the same 3-in-1 series (as indicated by the model number starting with \"3N1\"). However, it's important to note that the given record mentions a laptop pad designer in tan color, while the corresponding record only specifies the color as galaxy black. Therefore, the confidence level is {Moderately-certain}.",
+            "time": 1.237788200378418
+        },
+        {
+            "dataset": "D8",
+            "query_id": 179,
+            "ground_truth": 8545,
+            "answer": 5,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2] with confidence {Moderately-certain}. Both records refer to noise canceling headphones from Compucessory, but the given record specifies a foldable model (CCS59224) while the candidate record does not explicitly mention the foldability. However, both products are black and share similar pricing and brand information.",
+            "time": 0.8373913764953613
+        },
+        {
+            "dataset": "D8",
+            "query_id": 181,
+            "ground_truth": 12012,
+            "answer": 7,
+            "response": " [7]  [COL] title [VAL] Amzer Neoprene Sleeve 10-Inch Reversible Carry Case Cover - Ebony Black Sea Green AMZ90805 [COL] modelno [VAL] AMZ90805 [COL] price [VAL] 16.88 [COL] shipweight [VAL] 1 [COL] brand [VAL] Amzer [COL] dimensions [VAL] 11.0 x 9.0 x 1.0 inches\n\n{Certain}",
+            "time": 1.2549421787261963
+        },
+        {
+            "dataset": "D8",
+            "query_id": 182,
+            "ground_truth": 7399,
+            "answer": 1,
+            "response": " [1]  {Moderately-certain} - Both records refer to the same brand (Targus) and have the same model number (THZ053US). However, the given record is for a tablet case while this candidate's title suggests it might be a portfolio. The dimensions are also slightly different but still within a reasonable range for the same product.",
+            "time": 0.859647274017334
+        },
+        {
+            "dataset": "D8",
+            "query_id": 199,
+            "ground_truth": 5511,
+            "answer": 3,
+            "response": " [3]  [COL] title [VAL] Simplism Silicone Case Set for iPad Brown [COL] modelno [VAL] TR-SCIPAD-BR/EN [COL] price [VAL] 33.0 [COL] shipweight [VAL] 1 [COL] brand [VAL] Simplism\n\n{Certain}",
+            "time": 0.8661782741546631
+        },
+        {
+            "dataset": "D8",
+            "query_id": 201,
+            "ground_truth": 6828,
+            "answer": 5,
+            "response": " The record that refers to the same real-world entity as the given record is [2] \"Seagate FreeAgent GoFlex 750 GB USB 2.0 Ultra-Portable External Hard Drive STAA750100 Black\". This is {Certain} because both records have the same brand (Seagate), the same dimensions (4.4 x 3.2 x 0.6 inches), and the same shipweight (1). The only difference is the title, model number, capacity, and price, but these differences do not affect the entity being referred to.",
+            "time": 1.2709100246429443
+        },
+        {
+            "dataset": "D8",
+            "query_id": 202,
+            "ground_truth": 2447,
+            "answer": 1,
+            "response": " [1] Moderately-certain, as both records refer to the same brand (BOSS) and have the same model number (655CK), but the given record is a package system while this candidate mentions a CD MP3 receiver plus speakers that may be used to replace existing ones. However, since the dimensions are also the same, it's likely they are referring to the same physical product.",
+            "time": 0.9049663543701172
+        },
+        {
+            "dataset": "D8",
+            "query_id": 205,
+            "ground_truth": 10517,
+            "answer": 4,
+            "response": " [4]  [COL] title [VAL] Cleaning Cards for Canon CR-Series Check Scanners Box of 15 [COL] modelno [VAL] 1904V566 [COL] price [VAL] 21.95 [COL] shipweight [VAL] 1 [COL] brand [VAL] Canon\n\n{Certain}",
+            "time": 0.8570442199707031
+        },
+        {
+            "dataset": "D8",
+            "query_id": 215,
+            "ground_truth": 6601,
+            "answer": 8,
+            "response": " [8]  [COL] title [VAL] Buffalo Technology MiniStation Metro 1 TB USB 2.0 Portable External Hard Drive with Integrated Flex Cable Encryption and TurboPC HD-PXT1TU2 B Black [COL] modelno [VAL] HD-PXT1TU2/B [COL] price [VAL] 99.82 [COL] shipweight [VAL] 1 [COL] brand [VAL] Buffalo Technology [COL] dimensions [VAL] 8.7 x 5.9 x 2.0 inches\n\n{Certain}",
+            "time": 1.2710299491882324
+        },
+        {
+            "dataset": "D8",
+            "query_id": 219,
+            "ground_truth": 8696,
+            "answer": 4,
+            "response": " [4]  [COL] title [VAL] Microsoft Wireless Mobile Mouse 4000 Special Edition - Susan G. Komen [COL] modelno [VAL] D5D-00052 [COL] price [VAL] 18.57 [COL] shipweight [VAL] 1 [COL] brand [VAL] Microsoft [COL] dimensions [VAL] 8.0 x 5.6 x 2.8 inches\n\n{Certain}",
+            "time": 1.0738446712493896
+        },
+        {
+            "dataset": "D8",
+            "query_id": 220,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [3]  [COL] title [VAL] Acer AS5742-7120 15.6-Inch Laptop Mesh Black [COL] modelno [VAL] AS5742-7120 [COL] price [VAL] 547.99 [COL] shipweight [VAL] 8 [COL] brand [VAL] Acer [COL] dimensions [VAL] 15.0 x 9.9 x 1.3 inches\n   {Certain}",
+            "time": 1.1099553108215332
+        },
+        {
+            "dataset": "D8",
+            "query_id": 229,
+            "ground_truth": 13258,
+            "answer": 6,
+            "response": " [6]  [COL] title [VAL] Wacom Intuos4 Medium Pen Tablet [COL] modelno [VAL] PTK640 [COL] shipweight [VAL] 5 [COL] brand [VAL] Wacom [COL] dimensions [VAL] 14.6 x 10.0 x 0.5 inches\n\n{Certain}",
+            "time": 0.9431569576263428
+        },
+        {
+            "dataset": "D8",
+            "query_id": 235,
+            "ground_truth": 21783,
+            "answer": 3,
+            "response": " [3]  [COL] title [VAL] Avery 11907 - WorkSaver Big Tab Plastic Dividers Two Slash Pockets 8-Tab Assorted [COL] price [VAL] 5.88 [COL] shipweight [VAL] 0.517 [COL] brand [VAL] Avery\n\n{Certain}",
+            "time": 0.8101181983947754
+        },
+        {
+            "dataset": "D8",
+            "query_id": 240,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [1]  [COL] title [VAL] Samsung B2430H 24-Inch Widescreen LCD Monitor - Glossy Black [COL] modelno [VAL] B2430H [COL] shipweight [VAL] 15.3 [COL] brand [VAL] Samsung [COL] dimensions [VAL] 22.9 x 17.6 x 7.8 inches\n   {Moderately-certain}",
+            "time": 1.0717618465423584
+        },
+        {
+            "dataset": "D8",
+            "query_id": 245,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [9]  [COL] title [VAL] VIZIO XVT3D474SV 47-Inch Full HD 3D Full Array TruLED with Smart Dimming LCD HDTV 480 Hz SPS with VIZIO Internet Apps [COL] modelno [VAL] XVT3D474SV [COL] price [VAL] 949.98 [COL] shipweight [VAL] 69 [COL] brand [VAL] Vizio [COL] dimensions [VAL] 45.2 x 30.6 x 10.6 inches\n   {Certain}",
+            "time": 1.482692003250122
+        },
+        {
+            "dataset": "D8",
+            "query_id": 258,
+            "ground_truth": 10646,
+            "answer": 5,
+            "response": " The record that refers to the same real-world entity as the given record is [5]  [COL] title [VAL] Motorola 56320 2-Way Radio Earpiece with Boom Microphone [COL] modelno [VAL] 56320 [COL] price [VAL] 12.83 [COL] shipweight [VAL] 1 [COL] brand [VAL] Motorola [COL] dimensions [VAL] 10.5 x 8.0 x 1.0 inches\n   {Certain}",
+            "time": 1.1321098804473877
+        },
+        {
+            "dataset": "D8",
+            "query_id": 266,
+            "ground_truth": 2949,
+            "answer": 5,
+            "response": " [5]  [COL] title [VAL] Iomega eGo 500 GB USB 2.0 Portable External Hard Drive 34945 [COL] modelno [VAL] 34945 [COL] price [VAL] 74.84 [COL] shipweight [VAL] 1 [COL] brand [VAL] Iomega [COL] dimensions [VAL] 7.0 x 5.1 x 2.1 inches\n\n{Certain}",
+            "time": 1.1682474613189697
+        },
+        {
+            "dataset": "D8",
+            "query_id": 272,
+            "ground_truth": 3965,
+            "answer": 8,
+            "response": " [8]  [COL] title [VAL] Avery Write-On Tabs 1.75 Inches 48 Tabs 16143 [COL] modelno [VAL] 16143 [COL] price [VAL] 3.54 [COL] shipweight [VAL] 1 [COL] brand [VAL] Avery [COL] dimensions [VAL] 7.2 x 3.0 x 0.3 inches\n\nCertain",
+            "time": 1.060079574584961
+        },
+        {
+            "dataset": "D8",
+            "query_id": 273,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [3]  [COL] title [VAL] Link Depot SATA II Cable with 90-Degree Locking Connector Blue 1.5 Feet [COL] modelno [VAL] SATA2L-1.5-UVB [COL] price [VAL] 5.99 [COL] shipweight [VAL] 1 [COL] brand [VAL] Link Depot [COL] dimensions [VAL] 7.8 x 4.0 x 1.2 inches\n   {Certain}",
+            "time": 1.1620709896087646
+        },
+        {
+            "dataset": "D8",
+            "query_id": 294,
+            "ground_truth": 19911,
+            "answer": 10,
+            "response": " The given record and candidate number [10] refer to the same real-world entity, which is a USB 2.0 Bay Media Card Reader by SIIG with model number JU-MR0012-S1. {Certain}",
+            "time": 0.7059512138366699
+        },
+        {
+            "dataset": "D8",
+            "query_id": 295,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [7]  [COL] title [VAL] Case Logic PLS-14 14.1-Inch Neoprene Laptop Sleeve Black [COL] modelno [VAL] PLS-14 BLACK [COL] price [VAL] 18.16 [COL] shipweight [VAL] 1 [COL] brand [VAL] Case Logic [COL] dimensions [VAL] 14.5 x 11.2 x 1.8 inches\n\n{Moderately-certain}",
+            "time": 1.1204133033752441
+        },
+        {
+            "dataset": "D8",
+            "query_id": 297,
+            "ground_truth": 15653,
+            "answer": 4,
+            "response": " [4]  [COL] title [VAL] Plantronics GameCom 367 Closed-Ear Gaming Headset [COL] modelno [VAL] Gamecom367 [COL] price [VAL] 24.84 [COL] shipweight [VAL] 2 [COL] brand [VAL] Plantronics [COL] dimensions [VAL] 12.0 x 8.8 x 4.2 inches\n\n{Certain}",
+            "time": 1.0878453254699707
+        },
+        {
+            "dataset": "D8",
+            "query_id": 303,
+            "ground_truth": 19299,
+            "answer": 9,
+            "response": " [9]  [COL] title [VAL] Inland Pro iPhone and iPod 3-In-One Charging Kit [COL] modelno [VAL] 8521 [COL] price [VAL] 9.84 [COL] shipweight [VAL] 1 [COL] brand [VAL] Inland [COL] dimensions [VAL] 9.3 x 5.8 x 2.3 inches\n\n{Certain}",
+            "time": 0.998828649520874
+        },
+        {
+            "dataset": "D8",
+            "query_id": 307,
+            "ground_truth": 10209,
+            "answer": 5,
+            "response": " [5]  [COL] title [VAL] NEC MultiSync EA221WM-BK 22 inch 1680X1050 DVI 5MS SPK USB Wide LCD Black Monitor [COL] modelno [VAL] EA221WM-BK [COL] price [VAL] 250.38 [COL] shipweight [VAL] 20.8 [COL] brand [VAL] NEC [COL] dimensions [VAL] 20.0 x 15.0 x 8.7 inches\n\n{Certain}",
+            "time": 1.3250477313995361
+        },
+        {
+            "dataset": "D8",
+            "query_id": 311,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [1]. This is {Certain} because both records refer to products from the same brand, Rubbermaid.",
+            "time": 0.4976768493652344
+        },
+        {
+            "dataset": "D8",
+            "query_id": 313,
+            "ground_truth": 8870,
+            "answer": 5,
+            "response": " The record that refers to the same real-world entity as the given record is [5]. Both records have the same model number (VD-VS2P) and brand (Sabrent). However, it's important to note that the other details such as title, price, shipweight, dimensions, and product type are different. Confidence: {Moderately-certain}",
+            "time": 0.9202241897583008
+        },
+        {
+            "dataset": "D8",
+            "query_id": 315,
+            "ground_truth": 7705,
+            "answer": 10,
+            "response": " [10]  [COL] title [VAL] PNY Micro Slide Attache 8 GB USB 2.0 Flash Drive P-FDU8 GBSL-EF SIL Silver [COL] modelno [VAL] P-FDU8GBSL-EF/SILS2 [COL] price [VAL] 14.25 [COL] shipweight [VAL] 1 [COL] brand [VAL] PNY [COL] dimensions [VAL] 6.8 x 5.0 x 0.5 inches\n\n{Moderately-certain}",
+            "time": 1.2148072719573975
+        },
+        {
+            "dataset": "D8",
+            "query_id": 319,
+            "ground_truth": 21483,
+            "answer": 6,
+            "response": " [6]  [COL] title [VAL] Toshiba DVR670 DVR670KU DVD VHS Recorder with Built in Tuner Black [COL] modelno [VAL] DVR670 [COL] price [VAL] 212.94 [COL] shipweight [VAL] 13 [COL] brand [VAL] Toshiba [COL] dimensions [VAL] 17.1 x 10.6 x 4.0 inches\n\n{Certain}",
+            "time": 1.1720671653747559
+        },
+        {
+            "dataset": "D8",
+            "query_id": 323,
+            "ground_truth": 1244,
+            "answer": 1,
+            "response": " [1] Certain, as both records refer to the same product with model number GS108B and brand ZyXEL. The difference in title and dimensions is minor and can be attributed to variations in packaging or slight differences in product specifications.",
+            "time": 0.6602039337158203
+        },
+        {
+            "dataset": "D8",
+            "query_id": 340,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [7]  [COL] title [VAL] Birdhouse Tony Hawk 16GB Full Skull SkateDrive USB Flash Drive [COL] brand [VAL] Action",
+            "time": 0.5226435661315918
+        },
+        {
+            "dataset": "D8",
+            "query_id": 358,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [2]  [COL] title [VAL] Round Stic Medium 1.0mm Black Ink Ball Pen - 8 pack of pens [COL] price [VAL] 0.49 [COL] shipweight [VAL] 1 [COL] brand [VAL] Smartbuy\n\n{Moderately-certain}",
+            "time": 0.6557278633117676
+        },
+        {
+            "dataset": "D8",
+            "query_id": 361,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [1]  [COL] title [VAL] New-Five Star 06208 - Wirebound Notebook College Rule Letter White 5 Subject 200 Sheets Pad - MEA06208 [COL] price [VAL] 21.0 [COL] shipweight [VAL] 4.5 [COL] brand [VAL] Five Star\n\n{Moderately-certain}",
+            "time": 0.9740822315216064
+        },
+        {
+            "dataset": "D8",
+            "query_id": 363,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " Answer: [3] Certain\n\nExplanation: The given record refers to a North Carolina Tar Heels-themed mouse, and the candidate record with model number MSNF05 also refers to a product of the same brand (Team ProMark) and has the same dimensions as the given record. However, it is labeled as the Carolina Panthers Pro Grip Mouse. Since the brand and dimensions match exactly, it can be inferred that this candidate record refers to the same real-world entity as the given record.",
+            "time": 1.0154626369476318
+        },
+        {
+            "dataset": "D8",
+            "query_id": 364,
+            "ground_truth": 9532,
+            "answer": 4,
+            "response": " Answer: [4] or [0] (since there is no exact match, but the record with the closest relation to the given record is [4])\n   Confidence measure: {Moderately-certain}\n\nExplanation: The given record refers to a Sony Portable Handycam AC Adaptor with model number ACL200. Record [4] also refers to an AC adapter by Sony, but it's for Info Lithium Batteries and not the Handycam specifically. However, since both records are related to Sony products and have similar attributes (brand, dimensions), I would consider this a moderately certain match.",
+            "time": 1.3239171504974365
+        },
+        {
+            "dataset": "D8",
+            "query_id": 370,
+            "ground_truth": 15071,
+            "answer": 1,
+            "response": " [1]  {Certain}",
+            "time": 0.2909226417541504
+        },
+        {
+            "dataset": "D8",
+            "query_id": 375,
+            "ground_truth": 5041,
+            "answer": 8,
+            "response": " The record that refers to the same real-world entity as the given record is [8]. Both records refer to the \"Griffin NA15005 RoadTrip Handsfree\" product, with slightly different titles and prices. However, the price in the given record (99.99) is lower than the price in the candidate record (75.46), which suggests that there might be a mistake or variation in pricing between the two records. {Moderately-certain}",
+            "time": 1.0911972522735596
+        },
+        {
+            "dataset": "D8",
+            "query_id": 384,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [7]  [COL] title [VAL] ASUS Eee PC 1015PX-PU17-WT 10.1-Inch Netbook White [COL] modelno [VAL] 1015PX-PU17-WT [COL] price [VAL] 298.0 [COL] shipweight [VAL] 4 [COL] brand [VAL] Asus\n\n{Moderately-certain}",
+            "time": 1.0321228504180908
+        },
+        {
+            "dataset": "D8",
+            "query_id": 386,
+            "ground_truth": 4058,
+            "answer": 1,
+            "response": " [7]  [COL] title [VAL] Toshiba 32SLV411U 32-Inch 720p LED-LCD HDTV with Built-in DVD Player Black [COL] modelno [VAL] 32SLV411 [COL] shipweight [VAL] 26 [COL] brand [VAL] Toshiba [COL] dimensions [VAL] 38.0 x 21.5 x 5.2 inches\n\n{Moderately-certain}",
+            "time": 1.198887586593628
+        },
+        {
+            "dataset": "D8",
+            "query_id": 389,
+            "ground_truth": 10543,
+            "answer": 0,
+            "response": " [2]  [COL] title [VAL] Digipower BP-CN4L Replacement Li-Ion Battery for Canon NB-4L [COL] modelno [VAL] BP-CN4L [COL] price [VAL] 10.44 [COL] shipweight [VAL] 1 [COL] brand [VAL] DigiPower [COL] dimensions [VAL] 4.5 x 3.4 x 1.1 inches\n\nThis record refers to the same real-world entity as the given record because both records refer to a Canon battery, specifically the BP-CN4L model. However, it is important to note that the given record refers to the NB-2LH battery while this record refers to the NB-4L battery. Therefore, I would classify my answer as {Moderately-certain}.",
+            "time": 1.6536519527435303
+        },
+        {
+            "dataset": "D8",
+            "query_id": 395,
+            "ground_truth": 99,
+            "answer": 1,
+            "response": " [1]  Certain - The given record and candidate record 1 both refer to the same real-world entity, which is a product by Avery with model number 8691. Both records also have similar titles and prices.",
+            "time": 0.6703751087188721
+        },
+        {
+            "dataset": "D8",
+            "query_id": 398,
+            "ground_truth": 16514,
+            "answer": 1,
+            "response": " [8]  [COL] title [VAL] New-Pendaflex RK152 - Two-Ply Dark Kraft File Folders Straight Cut Top Tab Letter Brown 100 Box - ESSRK152 [COL] shipweight [VAL] 17.3 [COL] brand [VAL] Pendaflex\n\n{Certain}",
+            "time": 0.8827707767486572
+        },
+        {
+            "dataset": "D8",
+            "query_id": 423,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The given record and candidate number [4] refer to the same real-world entity. This is {Certain} as both records are about a product from the \"Grip\" brand, which is heat shrink tubes.",
+            "time": 0.4985647201538086
+        },
+        {
+            "dataset": "D8",
+            "query_id": 426,
+            "ground_truth": 14868,
+            "answer": 6,
+            "response": " [6]  [COL] title [VAL] iLive iSP191B App-Enhanced Speaker with Rotating Dock for iPhone iPod [COL] modelno [VAL] iSP191B [COL] price [VAL] 31.99 [COL] shipweight [VAL] 2 [COL] brand [VAL] iLive [COL] dimensions [VAL] 6.3 x 6.3 x 4.7 inches\n\nModerately-certain",
+            "time": 1.1675496101379395
+        },
+        {
+            "dataset": "D8",
+            "query_id": 428,
+            "ground_truth": 6990,
+            "answer": 10,
+            "response": " The record that refers to the same real-world entity as the given record is [10]. Both records refer to an HP Black Inkjet Cartridge with model number C8727AN, and they have the same brand (HP) and dimensions (5.5 x 4.6 x 1.4 inches). However, the price in this record is slightly different. {Moderately-certain}",
+            "time": 0.9284696578979492
+        },
+        {
+            "dataset": "D8",
+            "query_id": 430,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [4]  [COL] title [VAL] Mobile Edge Premium 17.3-Inch V-Load Briefcase for Notebooks MEV17P [COL] modelno [VAL] MEV17P [COL] price [VAL] 59.99 [COL] shipweight [VAL] 5 [COL] brand [VAL] Mobile Edge [COL] dimensions [VAL] 18.5 x 14.5 x 6.0 inches\n\n{Moderately-certain}",
+            "time": 1.1738626956939697
+        },
+        {
+            "dataset": "D8",
+            "query_id": 446,
+            "ground_truth": 5774,
+            "answer": 3,
+            "response": " [3] is the record that refers to the same real-world entity as the given record. {Certain}",
+            "time": 0.3802154064178467
+        },
+        {
+            "dataset": "D8",
+            "query_id": 457,
+            "ground_truth": 8018,
+            "answer": 1,
+            "response": " The record that refers to the same real-world entity as the given record is [1] ASUS Eee PC 1015PX-PU17-BK 10.1-Inch Netbook Black. {Certain}",
+            "time": 0.6362383365631104
+        },
+        {
+            "dataset": "D8",
+            "query_id": 476,
+            "ground_truth": 2717,
+            "answer": 6,
+            "response": " [6]  [COL] title [VAL] Pro Click Mobile Bluetooth Wireless Notebook Mouse for Mac PC--Sugar Pink [COL] modelno [VAL] RP01-00050106-R1M1 [COL] price [VAL] 22.94 [COL] shipweight [VAL] 1 [COL] brand [VAL] Razer [COL] dimensions [VAL] 3.8 x 2.0 x 1.2 inches\n\n{Certain}",
+            "time": 1.1901402473449707
+        },
+        {
+            "dataset": "D8",
+            "query_id": 512,
+            "ground_truth": 9060,
+            "answer": 2,
+            "response": " [2]  [COL] title [VAL] HEWLETT-PACKARD 51629A HP 29 Black Ink Cartridge [COL] modelno [VAL] 51629A [COL] price [VAL] 9.95 [COL] shipweight [VAL] 1 [COL] brand [VAL] HP [COL] dimensions [VAL] 5.5 x 4.6 x 1.5 inches\n\n{Moderately-certain}",
+            "time": 1.0893340110778809
+        },
+        {
+            "dataset": "D8",
+            "query_id": 518,
+            "ground_truth": 2138,
+            "answer": 2,
+            "response": " [2]  [COL] title [VAL] SEAL SHIELD SSK107 Medical Grade Keyboard [COL] modelno [VAL] SSK107 [COL] price [VAL] 30.88 [COL] shipweight [VAL] 2.4 [COL] brand [VAL] Seal Shield\n\n{Certain}",
+            "time": 0.8696184158325195
+        },
+        {
+            "dataset": "D8",
+            "query_id": 522,
+            "ground_truth": 14014,
+            "answer": 3,
+            "response": " [3]  [COL] title [VAL] Veho VCCA002WPC Waterproof Case for Muvi Micro Camcorder [COL] modelno [VAL] VCCA002WPC [COL] price [VAL] 27.05 [COL] shipweight [VAL] 1 [COL] brand [VAL] Veho [COL] dimensions [VAL] 9.5 x 7.5 x 0.1 inches\n\n{Certain}",
+            "time": 1.0689880847930908
+        },
+        {
+            "dataset": "D8",
+            "query_id": 527,
+            "ground_truth": 485,
+            "answer": 9,
+            "response": " [2]  [COL] title [VAL] 3M Natural View Screen Protector for iPod Touch 4G [COL] modelno [VAL] iPod Touch 4G [COL] price [VAL] 12.74 [COL] shipweight [VAL] 0.8 [COL] brand [VAL] 3M [COL] dimensions [VAL] 4.2 x 2.1 inches\n\n{Certain}",
+            "time": 0.9286434650421143
+        },
+        {
+            "dataset": "D8",
+            "query_id": 529,
+            "ground_truth": 17879,
+            "answer": 9,
+            "response": " [9]  [COL] title [VAL] Rubbermaid 96600ROS - Six-Tier Jumbo Incline Sorter Plastic 9 3 8 x 10 1 2 x 7 3 8 Clear [COL] price [VAL] 41.69 [COL] shipweight [VAL] 5.5 [COL] brand [VAL] Rubbermaid\n\n{Certain}",
+            "time": 1.0282859802246094
+        },
+        {
+            "dataset": "D8",
+            "query_id": 537,
+            "ground_truth": 790,
+            "answer": 5,
+            "response": " The record that refers to the same real-world entity as the given record is [5]  [COL] title [VAL] Logitech Ultimate Ears 700 Noise-Isolating Earphones - Dark Silver [COL] modelno [VAL] 985-000172 [COL] price [VAL] 141.99 [COL] shipweight [VAL] 1 [COL] brand [VAL] Ultimate Ears [COL] dimensions [VAL] 6.1 x 4.0 x 1.7 inches\n   {Certain}",
+            "time": 1.2496294975280762
+        },
+        {
+            "dataset": "D8",
+            "query_id": 540,
+            "ground_truth": 9383,
+            "answer": 9,
+            "response": " [9]  [COL] title [VAL] TP-Link TL-WA500G 54Mbps eXtended Range Wireless Access Point [COL] modelno [VAL] TL-WA500G [COL] price [VAL] 29.99 [COL] shipweight [VAL] 2 [COL] brand [VAL] TP-Link [COL] dimensions [VAL] 5.9 x 3.9 x 1.1 inches\n\n{Certain}",
+            "time": 1.1156017780303955
+        },
+        {
+            "dataset": "D8",
+            "query_id": 541,
+            "ground_truth": 9189,
+            "answer": 7,
+            "response": " The record that refers to the same real-world entity as the given record is [7]. {Certain}",
+            "time": 0.48087096214294434
+        },
+        {
+            "dataset": "D8",
+            "query_id": 543,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (Certain)",
+            "time": 0.19656753540039062
+        },
+        {
+            "dataset": "D8",
+            "query_id": 547,
+            "ground_truth": 9295,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [0]. Both records refer to a Verbatim Store n Go USB 2.0 Flash Drive with the same brand (Verbatim) and similar dimensions (0.18 inches difference). However, the given record has a model number of 96438 and capacity of 2GB, while the record [0] has a model number of 96438 but a different capacity (not specified in the given record). Therefore, I would say this is {Moderately-certain}.",
+            "time": 1.2306733131408691
+        },
+        {
+            "dataset": "D8",
+            "query_id": 548,
+            "ground_truth": 3414,
+            "answer": 9,
+            "response": " [9]  [COL] title [VAL] Targus Expedition Small Camera Case [COL] modelno [VAL] DCFC01 [COL] price [VAL] 10.13 [COL] shipweight [VAL] 1 [COL] brand [VAL] Targus [COL] dimensions [VAL] 5.8 x 3.0 x 2.8 inches\n\n{Moderately-certain}",
+            "time": 0.9371602535247803
+        },
+        {
+            "dataset": "D8",
+            "query_id": 557,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [3]. Both records refer to a product from the \"Coby\" brand, and they share the same brand name [\"Coby\"]. However, the model number in the given record [\"MP727-8GBLK\"] does not exactly match any of the candidate records. But, the closest match in terms of product type (an 8GB video MP3 player) is record [3] with the model number [\"MP705-8G\"]. Therefore, I would say this is {Moderately-certain}.",
+            "time": 1.2970433235168457
+        },
+        {
+            "dataset": "D8",
+            "query_id": 561,
+            "ground_truth": 18152,
+            "answer": 1,
+            "response": "1, {Certain}",
+            "time": 0.24437379837036133
+        },
+        {
+            "dataset": "D8",
+            "query_id": 563,
+            "ground_truth": 18915,
+            "answer": 1,
+            "response": " The record that refers to the same real-world entity as the given record is [7] with confidence {Certain}. Both records refer to a BIC product, specifically a BIC Wite-Out Quick Dry Correction Fluid 20 ml Bottle White. However, the given record has a 12 Pack while the candidate record has a 3 Pack, but these differences are not significant enough to indicate different products.",
+            "time": 0.9361581802368164
+        },
+        {
+            "dataset": "D8",
+            "query_id": 567,
+            "ground_truth": 12173,
+            "answer": 1,
+            "response": " Answer: [1], [2], [4], [6], [7], [8] or [9]. All of these records have the same brand, which is Pioneer. However, they do not all refer to the exact same real-world entity as the given record because their titles and model numbers are different. The most likely candidates that could be referring to a CD player with MP3/WMA playback similar to the given record would be [1], [2], [4], or [8]. These records have dimensions close to the given record, but they may still not be identical due to differences in model numbers and additional features mentioned in their titles.\n\n   Confidence: Moderately-certain",
+            "time": 1.3315403461456299
+        },
+        {
+            "dataset": "D8",
+            "query_id": 579,
+            "ground_truth": 15015,
+            "answer": 7,
+            "response": " [7]  [COL] title [VAL] Green Onions Supply Glossy Screen Protector for Apple iPad [COL] modelno [VAL] RT-SPIPAD01 [COL] price [VAL] 18.36 [COL] shipweight [VAL] 1 [COL] brand [VAL] Green [COL] dimensions [VAL] 11.0 x 8.2 x 0.1 inches\n\n{Certain}",
+            "time": 1.0958633422851562
+        },
+        {
+            "dataset": "D8",
+            "query_id": 591,
+            "ground_truth": 5594,
+            "answer": 6,
+            "response": " [6]  [COL] title [VAL] Sabrent USB to DB25 Female Parallel Converter Adapter 6-Foot Cable USB-DB25F [COL] modelno [VAL] USB-DB25F [COL] price [VAL] 11.56 [COL] shipweight [VAL] 2 [COL] brand [VAL] Sabrent [COL] dimensions [VAL] 6.5 x 5.4 x 1.8 inches\n\n{Certain}",
+            "time": 1.1141407489776611
+        },
+        {
+            "dataset": "D8",
+            "query_id": 594,
+            "ground_truth": 20843,
+            "answer": 9,
+            "response": " [7]  [COL] title [VAL] Uniden DECT 6.0 Silver Cordless Digital Answering System with Caller ID and Four Handsets DECT1580-4 [COL] modelno [VAL] DECT1580-4 [COL] price [VAL] 69.53 [COL] shipweight [VAL] 4 [COL] brand [VAL] Uniden [COL] dimensions [VAL] 8.9 x 7.5 x 6.1 inches\n\nThis record is moderately certain to refer to the same real-world entity as the given record because both records have the same brand (Uniden) and share similar product type, which is a DECT cordless answering system. However, the specific model number in the candidate record does not exactly match the one in the given record, but it is close enough to suggest that they might be related products within the same product line.",
+            "time": 1.7568426132202148
+        },
+        {
+            "dataset": "D8",
+            "query_id": 599,
+            "ground_truth": 556,
+            "answer": 4,
+            "response": " [4]  [COL] title [VAL] Corsair CM2X2048-6400C5 XMS2 2GB PC2-6400 800MHz 240-Pin DDR2 CL5 Desktop Memory Module [COL] modelno [VAL] CM2X2048-6400C5 [COL] price [VAL] 29.7 [COL] shipweight [VAL] 1 [COL] brand [VAL] Corsair [COL] dimensions [VAL] 6.2 x 4.8 x 0.3 inches\n\n{Moderately-certain}",
+            "time": 1.4752821922302246
+        },
+        {
+            "dataset": "D8",
+            "query_id": 611,
+            "ground_truth": 8429,
+            "answer": 10,
+            "response": " [10]  [COL] title [VAL] Accell ProUltra Supreme B116C-007B-40 High Speed HDMI Cable with Ethernet 2m [COL] modelno [VAL] B116C-007B-40 [COL] price [VAL] 20.66 [COL] shipweight [VAL] 1 [COL] brand [VAL] Accell [COL] dimensions [VAL] 9.8 x 7.2 x 2.0 inches\n\n{Moderately-certain}",
+            "time": 1.260667085647583
+        },
+        {
+            "dataset": "D8",
+            "query_id": 614,
+            "ground_truth": 22045,
+            "answer": 4,
+            "response": " [4]  [COL] title [VAL] Atrend-Bbox A361-12CP B Box Series Speaker for Ford F150 Super Crew Cab 2009 and Up 12-Inch [COL] modelno [VAL] A361-12CP [COL] price [VAL] 56.88 [COL] shipweight [VAL] 21 [COL] brand [VAL] ATREND-BBOX [COL] dimensions [VAL] 26.0 x 15.0 x 9.0 inches\n   {Certain}",
+            "time": 1.2951059341430664
+        },
+        {
+            "dataset": "D8",
+            "query_id": 624,
+            "ground_truth": 4039,
+            "answer": 8,
+            "response": " [8]  [COL] title [VAL] Viewsonic VG2236WM-LED 22-Inch 21.5-Inch Vis Ergonomic LED Backlit Monitor with 1920x1080 Resolution - Black [COL] modelno [VAL] VG2236WM-LED [COL] price [VAL] 224.49 [COL] shipweight [VAL] 13 [COL] brand [VAL] ViewSonic [COL] dimensions [VAL] 20.5 x 16.5 x 9.4 inches\n\n{Moderately-certain}",
+            "time": 1.3798353672027588
+        },
+        {
+            "dataset": "D8",
+            "query_id": 630,
+            "ground_truth": 12817,
+            "answer": 7,
+            "response": " [7]  [COL] title [VAL] Lexar LJDTT32GASBNA Jump Drive TwistTurn 32 GB USB 2.0 Flash Drive Gray [COL] modelno [VAL] LJDTT32GASBNA [COL] price [VAL] 39.99 [COL] shipweight [VAL] 1 [COL] brand [VAL] Lexar [COL] dimensions [VAL] 7.0 x 5.0 x 0.5 inches\n\n{Certain}",
+            "time": 1.2040181159973145
+        },
+        {
+            "dataset": "D8",
+            "query_id": 637,
+            "ground_truth": 15920,
+            "answer": 1,
+            "response": " [1]  [COL] title [VAL] Blackberry Playbook 7-Inch Tablet 16GB [COL] modelno [VAL] PRD-38548-001 [COL] price [VAL] 407.98 [COL] shipweight [VAL] 2.4 [COL] brand [VAL] BlackBerry [COL] dimensions [VAL] 9.5 x 9.5 x 2.0 inches\n\n{Moderately-certain}",
+            "time": 1.1075928211212158
+        },
+        {
+            "dataset": "D8",
+            "query_id": 648,
+            "ground_truth": 4759,
+            "answer": 6,
+            "response": " [6]  [COL] title [VAL] Lexar Media 8 GB Flash Memory Card LMSPD8GBBSBNA [COL] modelno [VAL] LMSPD8GBBSBNA [COL] price [VAL] 22.51 [COL] shipweight [VAL] 1 [COL] brand [VAL] Lexar [COL] dimensions [VAL] 7.0 x 5.0 x 0.2 inches\n\n{Certain}",
+            "time": 1.0471806526184082
+        },
+        {
+            "dataset": "D8",
+            "query_id": 649,
+            "ground_truth": 1427,
+            "answer": 1,
+            "response": " [1]  Certain, as both records refer to the same brand \"Targus\" and have the same model number \"[VAL] TCM004US\". The given record is a Messenger Notebook Case while the candidate record is a Basic Messenger Case Designed for 15.6 Inch Laptops, but they are both products from the same manufacturer with the same model number.",
+            "time": 0.862764835357666
+        },
+        {
+            "dataset": "D8",
+            "query_id": 660,
+            "ground_truth": 10273,
+            "answer": 9,
+            "response": " [9]  [COL] title [VAL] BELL O HD7102 High Speed HDMI Cables [COL] modelno [VAL] HD7102 [COL] shipweight [VAL] 1 [COL] brand [VAL] Bell'O [COL] dimensions [VAL] 11.0 x 7.8 x 6.6 inches\n\nThis record is moderately-certain to refer to the same real-world entity as the given record because both records have the same model number (HD7102) and brand (Bell'O). However, there are differences in the title, price, shipweight, and dimensions.",
+            "time": 1.3454766273498535
+        },
+        {
+            "dataset": "D8",
+            "query_id": 663,
+            "ground_truth": 7135,
+            "answer": 10,
+            "response": " [10]  [COL] title [VAL] Epson WorkForce Pro GT-S50 Document Imaging Scanner [COL] modelno [VAL] B11B194011 [COL] price [VAL] 355.91 [COL] shipweight [VAL] 16 [COL] brand [VAL] Epson [COL] dimensions [VAL] 16.0 x 12.2 x 11.5 inches\n\n{Certain}",
+            "time": 1.1174299716949463
+        },
+        {
+            "dataset": "D8",
+            "query_id": 666,
+            "ground_truth": 12514,
+            "answer": 5,
+            "response": " [5]  [COL] title [VAL] Cooler Master HAF X Full Tower w SuperSpeed USB 3.0 w Window w Black Interior ATX Case RC-942-KKN1 [COL] modelno [VAL] RC-942-KKN1 [COL] price [VAL] 188.45 [COL] shipweight [VAL] 36 [COL] brand [VAL] Cooler Master [COL] dimensions [VAL] 26.0 x 24.7 x 11.5 inches\n\n{Certain}",
+            "time": 1.179239273071289
+        },
+        {
+            "dataset": "D8",
+            "query_id": 667,
+            "ground_truth": 7079,
+            "answer": 4,
+            "response": " The record that refers to the same real-world entity as the given record is [4]. Both records have the same model number \"[ENGT430/DI/1GD3(LP)]\", brand [\"Asus\"], and dimensions [\"9.0 x 6.5 x 2.0 inches\"]. However, they differ in price and title. The given record has a price of 84.92 while the candidate record [4] has a price of 59.99. This discrepancy is not significant enough to rule out the possibility that they refer to the same product, especially considering potential variations in pricing due to factors such as location or seller. Therefore, I would classify this as {Moderately-certain}.",
+            "time": 1.5530753135681152
+        },
+        {
+            "dataset": "D8",
+            "query_id": 672,
+            "ground_truth": 2944,
+            "answer": 3,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2] or [2]. This is {Certain} because both records have the same title, model number (PA50250U3YR), price ($249.99), shipweight (1), brand (ioSafe), and dimensions (10.0 x 8.0 x 3.0 inches). The only difference is that the given record specifies USB 3.0 while the candidate record mentions FireWire 800 Hi-Speed USB SuperSpeed USB, but these are both external hard drive interfaces.",
+            "time": 1.2871332168579102
+        },
+        {
+            "dataset": "D8",
+            "query_id": 675,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [3]  [COL] title [VAL] New-Xstamper 22115 - Refill Ink for Xstamper Stamps Purple 10ml-Bottle - SHA22115 [COL] shipweight [VAL] 1.4 [COL] brand [VAL] Xstamper\n\n{Certain}",
+            "time": 0.7631328105926514
+        },
+        {
+            "dataset": "D8",
+            "query_id": 678,
+            "ground_truth": 8962,
+            "answer": 4,
+            "response": " [4]  [COL] title [VAL] iLive iBP391B Portable App-Enhanced Boombox AM FM Radio with Dock for iPhone iPod [COL] modelno [VAL] iBP391B [COL] price [VAL] 41.24 [COL] shipweight [VAL] 3 [COL] brand [VAL] iLive [COL] dimensions [VAL] 12.2 x 7.1 x 3.5 inches\n\n{Certain}",
+            "time": 1.1218936443328857
+        },
+        {
+            "dataset": "D8",
+            "query_id": 680,
+            "ground_truth": 843,
+            "answer": 5,
+            "response": " [5]  [COL] title [VAL] Levelone Indoor Antenna 5DBI Omni-directional [COL] modelno [VAL] OAN-0501 [COL] price [VAL] 16.99 [COL] shipweight [VAL] 1 [COL] brand [VAL] CP Technology\n\n{Moderately-certain}",
+            "time": 0.932903528213501
+        },
+        {
+            "dataset": "D8",
+            "query_id": 684,
+            "ground_truth": 17573,
+            "answer": 6,
+            "response": " [6]  [COL] title [VAL] New-Weyerhaeuser Company 85781 - MultiUse Premium Paper 98 Brightness 24lb 8-1 2 x 14 White 500 Sheets Ream - DMR85781 [COL] price [VAL] 33.79 [COL] shipweight [VAL] 17.2 [COL] brand [VAL] Weyerhauser\n\n{Certain}",
+            "time": 1.0464715957641602
+        },
+        {
+            "dataset": "D8",
+            "query_id": 690,
+            "ground_truth": 12896,
+            "answer": 10,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [10]. {Certain}",
+            "time": 0.5244429111480713
+        },
+        {
+            "dataset": "D8",
+            "query_id": 692,
+            "ground_truth": 18704,
+            "answer": 7,
+            "response": " [2]  [COL] title [VAL] Mavis Beacon Typing Dlx 25TH Ed Typing [COL] modelno [VAL] 21741 [COL] price [VAL] 16.14 [COL] shipweight [VAL] 8 [COL] brand [VAL] Encore [COL] dimensions [VAL] 8.0 x 5.5 x 1.5 inches\n\n   {Certain}",
+            "time": 0.9398519992828369
+        },
+        {
+            "dataset": "D8",
+            "query_id": 703,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [3]  [COL] title [VAL] Elmer s School Glue - 4oz - Washable - No Run - Safe Non Toxic - White [COL] price [VAL] 1.89 [COL] shipweight [VAL] 1 [COL] brand [VAL] Smartbuy\n\n{Moderately-certain}",
+            "time": 0.821033239364624
+        },
+        {
+            "dataset": "D8",
+            "query_id": 710,
+            "ground_truth": 2945,
+            "answer": 5,
+            "response": " The record that refers to the same real-world entity as the given record is [5]. Both records refer to an IoSafe SoloPRO external hard drive, with the same brand (ioSafe), and similar dimensions (11.0 x 7.1 x 5.0 inches). However, the given record has a USB 3.0 model, while the candidate record [5] has a USB 2.0 model. Since the difference is in the type of USB interface, which might not be significant for the same product line, I would say this match is {Moderately-certain}.",
+            "time": 1.1917831897735596
+        },
+        {
+            "dataset": "D8",
+            "query_id": 711,
+            "ground_truth": 7671,
+            "answer": 3,
+            "response": " [3]  [COL] title [VAL] Premiertek PowerLink Max Distance IEEE 802.11n draft - 11BGN USB 1W Wi-Fi Adapter 9DBI Hi-Pwr Antenna [COL] modelno [VAL] PT-H9DN [COL] price [VAL] 30.27 [COL] shipweight [VAL] 1 [COL] brand [VAL] Premiertek [COL] dimensions [VAL] 15.8 x 5.8 x 1.6 inches\n\n{Certain}",
+            "time": 1.282440185546875
+        },
+        {
+            "dataset": "D8",
+            "query_id": 715,
+            "ground_truth": 7850,
+            "answer": 1,
+            "response": " [7]  [COL] title [VAL] i-tec Electronics iStereo Compact T1272 Sound System for iPods iPhones MP3 Players and Digital Players [COL] modelno [VAL] T1272 [COL] price [VAL] 22.86 [COL] shipweight [VAL] 2 [COL] brand [VAL] I-Tec [COL] dimensions [VAL] 12.0 x 4.8 x 2.8 inches\n\n{Moderately-certain}",
+            "time": 1.1871583461761475
+        },
+        {
+            "dataset": "D8",
+            "query_id": 717,
+            "ground_truth": 20106,
+            "answer": 4,
+            "response": " [4]  LCD CRT Mobile Computer Security Cabinet 26w x 24d x 63h Light Gray [COL] price [VAL] 406.52 [COL] shipweight [VAL] 1 750  [COL] brand [VAL] Alera [COL] dimensions [VAL] 63.0 x 26.0 x 24.0 inches\n\n{Certain}",
+            "time": 1.0245797634124756
+        },
+        {
+            "dataset": "D8",
+            "query_id": 724,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [1]. This is {Certain} because both records refer to a Dell power adapter with the same brand name (Dell) and share similar title structures.",
+            "time": 0.6739284992218018
+        },
+        {
+            "dataset": "D8",
+            "query_id": 738,
+            "ground_truth": 18197,
+            "answer": 5,
+            "response": " [5]  [COL] title [VAL] Bond Street Ltd. 416020SIL - 5 Attach Case Aluminum 18 x 5 x 13-1 2 Black Silver [COL] price [VAL] 91.49 [COL] shipweight [VAL] 6.9 [COL] brand [VAL] Bond Street\n\n{Certain}",
+            "time": 0.9108572006225586
+        },
+        {
+            "dataset": "D8",
+            "query_id": 742,
+            "ground_truth": 8235,
+            "answer": 9,
+            "response": " [9]  [COL] title [VAL] Logitech Wireless Mouse M305 Black [COL] modelno [VAL] 910-001752 [COL] price [VAL] 20.59 [COL] shipweight [VAL] 1 [COL] brand [VAL] Logitech [COL] dimensions [VAL] 8.3 x 5.7 x 3.5 inches\n\n{Moderately-certain}",
+            "time": 1.0516164302825928
+        },
+        {
+            "dataset": "D8",
+            "query_id": 759,
+            "ground_truth": 8381,
+            "answer": 8,
+            "response": " The record that refers to the same real-world entity as the given record is [8]. Both records have the same title, model number (A25-PL128-320), price ($99.0), shipweight (1), brand (Apricorn), and dimensions (4.7 x 3.3 x 0.8 inches). However, the given record has a different storage capacity (320GB) while the candidate record [8] has the same storage capacity but a slightly different price ($99.0 vs $99.82). Therefore, I would say this is {Moderately-certain}.",
+            "time": 1.385767936706543
+        },
+        {
+            "dataset": "D8",
+            "query_id": 765,
+            "ground_truth": 15415,
+            "answer": 9,
+            "response": " The record that refers to the same real-world entity as the given record is [9] with the model number PEXUSB3S2. {Certain}",
+            "time": 0.5588173866271973
+        },
+        {
+            "dataset": "D8",
+            "query_id": 770,
+            "ground_truth": 11223,
+            "answer": 7,
+            "response": " Answer: [2] Moderately-certain\n\nExplanation: The given record and candidate record [2] share the same model number (KB3700TPW) and brand (Gear Head). However, there are slight differences in the title, price, shipweight, and dimensions. These discrepancies make it moderately certain that they refer to the same real-world entity but not completely certain.",
+            "time": 0.88973069190979
+        },
+        {
+            "dataset": "D8",
+            "query_id": 771,
+            "ground_truth": 5517,
+            "answer": 8,
+            "response": " [8]  [COL] title [VAL] Simplism Japan Crystal Cover Set for iPad 2 - Crystal Clear TR-CCSIPD2-CC EN [COL] modelno [VAL] TR-CCSIPD2-CC/EN [COL] price [VAL] 29.99 [COL] shipweight [VAL] 1 [COL] brand [VAL] Simplism Japan [COL] dimensions [VAL] 11.5 x 9.4 x 1.3 inches\n\n{Certain}",
+            "time": 1.1985104084014893
+        },
+        {
+            "dataset": "D8",
+            "query_id": 788,
+            "ground_truth": 14901,
+            "answer": 7,
+            "response": " [7]  [COL] title [VAL] Humminbird 778c HD Fishfinder [COL] modelno [VAL] 407930-1 [COL] shipweight [VAL] 5 [COL] brand [VAL] Humminbird [COL] dimensions [VAL] 12.3 x 10.0 x 8.8 inches\n\n{Certain}",
+            "time": 0.9577407836914062
+        },
+        {
+            "dataset": "D8",
+            "query_id": 797,
+            "ground_truth": 6508,
+            "answer": 4,
+            "response": " [0] The given record and record number [4] (ARKON CMP114 CAMERA VIDEO RECORDER WINDSHEILD DASHBOARD MOUNT) are referring to the same real-world entity as they share the same brand, Arkon, and model number, CMP114. However, the given record mentions it as a camera mount while the other one is labeled as a camera video recorder mount. This discrepancy might be due to differences in product categorization or labeling. {Moderately-certain}",
+            "time": 1.1309635639190674
+        },
+        {
+            "dataset": "D8",
+            "query_id": 812,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [3]  [COL] title [VAL] Accell B103C-021F GreenCable Series HDMI 1.3 10.2 Gbps Cable 21 feet 6.5 meters White [COL] modelno [VAL] B103C-021F [COL] price [VAL] 21.54 [COL] shipweight [VAL] 2 [COL] brand [VAL] Accell [COL] dimensions [VAL] 13.0 x 7.0 x 3.0 inches\n   {Moderately-certain}",
+            "time": 1.3883435726165771
+        },
+        {
+            "dataset": "D8",
+            "query_id": 814,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [9]  [COL] title [VAL] Da-Lite 97991 Dual Vision Tensioned Cosmopolitan Electrol - AV Format 10 6 x 14 diagonal [COL] shipweight [VAL] 240 [COL] brand [VAL] Da-Lite.\n   {Certain}",
+            "time": 0.8616881370544434
+        },
+        {
+            "dataset": "D8",
+            "query_id": 817,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [3]  [COL] title [VAL] SKB Injection Molded Cubed Foam Equipment Case 18.5 x 13 x 7-Inch [COL] modelno [VAL] 3I-1813-7B-C [COL] price [VAL] 154.99 [COL] shipweight [VAL] 9.6 [COL] brand [VAL] SKB\n   {Moderately-certain}",
+            "time": 1.0952141284942627
+        },
+        {
+            "dataset": "D8",
+            "query_id": 822,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [1]. Both records refer to a Da-Lite rear projection screen, with slightly different dimensions and model numbers. However, they share the same brand name \"Da-Lite\". Confidence: {Moderately-certain}",
+            "time": 0.6386170387268066
+        },
+        {
+            "dataset": "D8",
+            "query_id": 838,
+            "ground_truth": 715,
+            "answer": 4,
+            "response": " The record that refers to the same real-world entity as the given record is [4]. Both records refer to a Motorola DECT 6.0 Cordless Phone with the model number K301, although the given record has a slightly different title and price. {Moderately-certain}",
+            "time": 0.8244962692260742
+        },
+        {
+            "dataset": "D8",
+            "query_id": 841,
+            "ground_truth": 7503,
+            "answer": 9,
+            "response": " The record that refers to the same real-world entity as the given record is [9]. This is {Certain} because both records refer to a Sony product, specifically a Sony Portable Handycam AC Adaptor (in the given record) and a Sony AC-L100 Portable Handycam AC Adaptor (in candidate record 9). Both have the same brand \"Sony\" and similar dimensions. The difference in dimensions is within the range of measurement error, so it can be considered the same for this purpose.",
+            "time": 1.0915300846099854
+        },
+        {
+            "dataset": "D8",
+            "query_id": 847,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [3]  [COL] title [VAL] SKB 3I-4214-5B-E Injection Molded Waterproof Case Empty with Wheels and Pull Handle 42.50 x 14.50 x 5.50in [COL] price [VAL] 171.99 [COL] shipweight [VAL] 1 [COL] brand [VAL] SKB [COL] dimensions [VAL] 46.0 x 18.0 x 7.0 inches\n   {Certain}",
+            "time": 1.1573002338409424
+        },
+        {
+            "dataset": "D8",
+            "query_id": 861,
+            "ground_truth": 11942,
+            "answer": 2,
+            "response": " [2]  [COL] title [VAL] Chief FWDVB Flat Panel Dual Swing Arm Wall Mount 10 -32 Displays [COL] modelno [VAL] FWD-VBLACK [COL] price [VAL] 69.99 [COL] shipweight [VAL] 9 [COL] brand [VAL] Chief [COL] dimensions [VAL] 12.2 x 8.2 x 2.2 inches\n\n{Moderately-certain}",
+            "time": 1.1479361057281494
+        },
+        {
+            "dataset": "D8",
+            "query_id": 870,
+            "ground_truth": 14930,
+            "answer": 0,
+            "response": " [3]  [COL] title [VAL] HP C4893A - C4893A HP 80 Ink Printhead Printhead Cleaner 4400 Page-Yield Yellow [COL] price [VAL] 268.78 [COL] shipweight [VAL] 4 [COL] brand [VAL] HP\n\n{Moderately-certain}",
+            "time": 0.8174521923065186
+        },
+        {
+            "dataset": "D8",
+            "query_id": 874,
+            "ground_truth": 5644,
+            "answer": 7,
+            "response": " [7]  [COL] title [VAL] Quantum Data Cartridge Dlttape S4 Warranty Mw [COL] modelno [VAL] MR-S4MQN-01 [COL] price [VAL] 95.24 [COL] shipweight [VAL] 1 [COL] brand [VAL] Quantum [COL] dimensions [VAL] 4.5 x 4.5 x 1.5 inches\n\n{Moderately-certain}",
+            "time": 1.1294848918914795
+        },
+        {
+            "dataset": "D8",
+            "query_id": 875,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [4]  [COL] title [VAL] Bravo View OVR-121WFM 12.1 Widescreen Overhead LCD [COL] modelno [VAL] OVR-121WFM [COL] shipweight [VAL] 8 [COL] brand [VAL] Bravo View\n\n{Certain}",
+            "time": 0.8230698108673096
+        },
+        {
+            "dataset": "D8",
+            "query_id": 903,
+            "ground_truth": 16989,
+            "answer": 3,
+            "response": " [3]  [COL] title [VAL] Scosche FCJ1276AB 1974-up Ford Chrysler Jeep Multi-Purpose Kit Including 1999-Up Grand Cherokee Intrepid CR1277 [COL] modelno [VAL] FCJ1276AB [COL] price [VAL] 11.37 [COL] shipweight [VAL] 0.69 [COL] brand [VAL] Scosche [COL] dimensions [VAL] 8.0 x 4.5 x 2.5 inches\n\n{Certain}",
+            "time": 1.3689794540405273
+        },
+        {
+            "dataset": "D8",
+            "query_id": 905,
+            "ground_truth": 19636,
+            "answer": 7,
+            "response": " [7]  [COL] title [VAL] Targus Slim Internet Media USB Keyboard AKB04US [COL] modelno [VAL] AKB04US [COL] price [VAL] 16.99 [COL] shipweight [VAL] 2 [COL] brand [VAL] Targus [COL] dimensions [VAL] 18.5 x 6.3 x 0.8 inches\n\n{Certain}",
+            "time": 1.0241079330444336
+        },
+        {
+            "dataset": "D8",
+            "query_id": 906,
+            "ground_truth": 3469,
+            "answer": 1,
+            "response": " [1] Moderately-certain, as the model number and brand match with the given record, but the title does not explicitly mention \"ExpressCard to PCMCIA\". However, it is reasonable to assume that an ExpressCard adapter could be used in a PCMCIA slot.",
+            "time": 0.765676736831665
+        },
+        {
+            "dataset": "D8",
+            "query_id": 908,
+            "ground_truth": 13023,
+            "answer": 2,
+            "response": " [2]  [COL] title [VAL] HP Coated Paper 42 Inches x 150 Feet Roll [COL] modelno [VAL] C6567B [COL] price [VAL] 51.96 [COL] shipweight [VAL] 12 [COL] brand [VAL] HP [COL] dimensions [VAL] 43.5 x 4.2 x 4.0 inches\n\n{Moderately-certain}",
+            "time": 1.0644218921661377
+        },
+        {
+            "dataset": "D8",
+            "query_id": 916,
+            "ground_truth": 8910,
+            "answer": 4,
+            "response": " [4]  [COL] title [VAL] IOGEAR Smartlink USB 2.0 Adapter GUN262WV Black [COL] modelno [VAL] GUN262WV [COL] price [VAL] 18.18 [COL] shipweight [VAL] 1 [COL] brand [VAL] Iogear [COL] dimensions [VAL] 8.6 x 5.8 x 1.0 inches\n   {Certain}",
+            "time": 1.0628867149353027
+        },
+        {
+            "dataset": "D8",
+            "query_id": 919,
+            "ground_truth": 17371,
+            "answer": 4,
+            "response": " [4]  [COL] title [VAL] 3-Hole Punched Plastic Edge Strip Magazine Holders [COL] shipweight [VAL] 5.3 [COL] brand [VAL] Rubbermaid\n\n{Moderately-certain}",
+            "time": 0.632713794708252
+        },
+        {
+            "dataset": "D8",
+            "query_id": 920,
+            "ground_truth": 3246,
+            "answer": 9,
+            "response": " [9]  [COL] title [VAL] XANTECH SLLC1 Speaker Level To Line Converter [COL] modelno [VAL] SLLC1 [COL] price [VAL] 28.42 [COL] shipweight [VAL] 1 [COL] brand [VAL] Xantech [COL] dimensions [VAL] 6.0 x 4.5 x 2.2 inches\n\n{Certain}",
+            "time": 1.008004903793335
+        },
+        {
+            "dataset": "D8",
+            "query_id": 925,
+            "ground_truth": 21757,
+            "answer": 1,
+            "response": " Answer: [6] or [0] (since it is the only record that refers to the same real-world entity as the given record)\n   Confidence: Certain",
+            "time": 0.47488999366760254
+        },
+        {
+            "dataset": "D8",
+            "query_id": 932,
+            "ground_truth": 2813,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [10]. Both records share the same brand \"Da-Lite\". However, the given record has a different model number (84992) and size (10 x 10 diagonal) compared to the one in candidate record 10 (97991). But since the brand is the same, it's reasonable to assume that they might be related products. Therefore, I would say this is {Moderately-certain}.",
+            "time": 1.058354377746582
+        },
+        {
+            "dataset": "D8",
+            "query_id": 934,
+            "ground_truth": 13148,
+            "answer": 6,
+            "response": " [6]  [COL] title [VAL] EVGA GeForce 210 512 MB DDR3 PCI-Express 2.0 Graphics Card Video Card 512-P3-1310-LR [COL] modelno [VAL] 512-P3-1310-LR [COL] price [VAL] 34.88 [COL] shipweight [VAL] 1 [COL] brand [VAL] EVGA [COL] dimensions [VAL] 11.0 x 7.5 x 1.5 inches\n\n{Certain}",
+            "time": 1.3809492588043213
+        },
+        {
+            "dataset": "D8",
+            "query_id": 935,
+            "ground_truth": 14800,
+            "answer": 2,
+            "response": " The record that refers to the same real-world entity as the given record is [2]. Both records have the same model number (HAF150R), brand (JVC), and color (Red). However, the price and dimensions are slightly different, which makes this a Moderately-certain match.",
+            "time": 0.6934459209442139
+        },
+        {
+            "dataset": "D8",
+            "query_id": 937,
+            "ground_truth": 19775,
+            "answer": 3,
+            "response": " [3]  [COL] title [VAL] Clingo Universal Hands-Free Car Vent Mount for iPhone 4 3G 3GS and All Cell Phones and Mobile Devices [COL] modelno [VAL] 30329 [COL] price [VAL] 15.37 [COL] shipweight [VAL] 4 [COL] brand [VAL] Allsop [COL] dimensions [VAL] 6.0 x 5.0 x 2.2 inches\n   {Moderately-certain}",
+            "time": 1.2275362014770508
+        },
+        {
+            "dataset": "D8",
+            "query_id": 938,
+            "ground_truth": 15252,
+            "answer": 6,
+            "response": " The record that refers to the same real-world entity as the given record is [6]. Both records have the same model number (PRO8500) and price ($1518.0). However, they differ in other attributes such as title, model number, dimensions, etc. Therefore, I would classify this as {Moderately-certain}.",
+            "time": 0.86623215675354
+        },
+        {
+            "dataset": "D8",
+            "query_id": 939,
+            "ground_truth": 3615,
+            "answer": 6,
+            "response": " [6]  [COL] title [VAL] Sabrent SBT-PCA4 4-Port USB 2.0 Firewire 1394 32-Bit PCMCIA CardBus Combo Adapter [COL] modelno [VAL] SBT-PCA4 [COL] price [VAL] 18.99 [COL] shipweight [VAL] 1 [COL] brand [VAL] Sabrent [COL] dimensions [VAL] 7.6 x 5.3 x 1.3 inches\n\n{Moderately-certain}",
+            "time": 1.262784481048584
+        },
+        {
+            "dataset": "D8",
+            "query_id": 944,
+            "ground_truth": 14177,
+            "answer": 1,
+            "response": " The record that refers to the same real-world entity as the given record is [6]. Both records have the same brand, model number (TN360), price, and shipweight. However, they differ in title, dimensions, and possibly other attributes not shown here. Confidence: {Moderately-certain}",
+            "time": 0.7304999828338623
+        },
+        {
+            "dataset": "D8",
+            "query_id": 947,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [1]. Both records share the same brand (StarTech) and model number prefix (DVI). However, they differ in the specific product type (DVI to HDMI vs DVI to VGA). Therefore, I would classify this as {Moderately-certain}.",
+            "time": 0.921513557434082
+        },
+        {
+            "dataset": "D8",
+            "query_id": 955,
+            "ground_truth": 4702,
+            "answer": 5,
+            "response": " The record that refers to the same real-world entity as the given record is [5]. Both records refer to a product from the Lowepro brand, with the model number LP34977 in the given record and modelno 34977 in candidate record 5. Additionally, both records have the same price value of 17.84. {Certain}",
+            "time": 0.856968879699707
+        },
+        {
+            "dataset": "D8",
+            "query_id": 961,
+            "ground_truth": 14317,
+            "answer": 10,
+            "response": " [10]  [COL] title [VAL] Amped Wireless High Power Outdoor 8dBi Omni-Directional WiFi Antenna Kit A8EX [COL] modelno [VAL] A8EX [COL] price [VAL] 79.99 [COL] shipweight [VAL] 2 [COL] brand [VAL] Amped Wireless [COL] dimensions [VAL] 23.8 x 3.5 x 3.5 inches\n\n{Certain}",
+            "time": 1.164909839630127
+        },
+        {
+            "dataset": "D8",
+            "query_id": 979,
+            "ground_truth": 9553,
+            "answer": 3,
+            "response": " [3]  [COL] title [VAL] Simplism Protector Film for iPad Anti-glare [COL] modelno [VAL] TR-PFSIPAD-AG/EN [COL] price [VAL] 11.47 [COL] shipweight [VAL] 1 [COL] brand [VAL] Simplism\n   {Certain}",
+            "time": 0.85109543800354
+        },
+        {
+            "dataset": "D8",
+            "query_id": 983,
+            "ground_truth": 18364,
+            "answer": 3,
+            "response": " [3] New-HP CB278AN - CB278AN HP 57 Ink 500 Page-Yield Tri-Color - HEWCB278AN, Certain. This record has the same model number as the given record and is also a product of HP brand.",
+            "time": 0.7676534652709961
+        },
+        {
+            "dataset": "D8",
+            "query_id": 994,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2, {Moderately-certain}",
+            "time": 0.23981285095214844
+        },
+        {
+            "dataset": "D8",
+            "query_id": 999,
+            "ground_truth": 4923,
+            "answer": 9,
+            "response": " [9] iGo PS00291-0001 KeyJuice Charger for Micro Mini USB, Certain",
+            "time": 0.5283694267272949
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1001,
+            "ground_truth": 6638,
+            "answer": 2,
+            "response": " [2] Moderately-certain, as both the given record and this candidate refer to a product by the same brand (Motorola) and have similar model number patterns (MB511 and Flipout). However, the specific model numbers are different. The dimensions also seem to be somewhat similar but not exactly the same.",
+            "time": 0.7292869091033936
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1009,
+            "ground_truth": 780,
+            "answer": 10,
+            "response": " The record that refers to the same real-world entity as the given record is [10]. Both records refer to a product from Buffalo Technology, and they share the same brand name and dimensions. However, the given record refers to a Blu-ray Writer while the candidate record [10] refers to a Portable Blu-ray Writer. Since the differences are in the specific model number and the type (writer vs portable writer), I would classify this as {Moderately-certain}.",
+            "time": 1.093912124633789
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1026,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [0] The given record and the record with modelno \"VA2248M-LED\" are referring to the same real-world entity. This is {Certain}.",
+            "time": 0.5659663677215576
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1029,
+            "ground_truth": 16791,
+            "answer": 2,
+            "response": " [2]  [COL] title [VAL] File Storage Box [COL] price [VAL] 84.99 [COL] shipweight [VAL] 27 [COL] brand [VAL] Sparco\n\n{Certain}",
+            "time": 0.6526353359222412
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1033,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [7]  [COL] title [VAL] 3PORT Firewire 800 Pcie 2X9PIN 1X6PIN [COL] modelno [VAL] NN-E38012-S3 [COL] price [VAL] 50.0 [COL] shipweight [VAL] 1 [COL] brand [VAL] SIIG [COL] dimensions [VAL] 8.8 x 6.8 x 2.0 inches\n\n{Certain}",
+            "time": 1.0906140804290771
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1035,
+            "ground_truth": 21947,
+            "answer": 5,
+            "response": " [5]  [COL] title [VAL] 22X External DVD-RW [COL] modelno [VAL] IDVD22DLE [COL] price [VAL] 25.43 [COL] shipweight [VAL] 4 [COL] brand [VAL] I/OMagic [COL] dimensions [VAL] 12.0 x 10.8 x 3.5 inches\n\n{Certain}",
+            "time": 1.0035524368286133
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1037,
+            "ground_truth": 12168,
+            "answer": 8,
+            "response": " [8]  [COL] title [VAL] Planar PL1910M-BK 19-Inch Digital Analog LCD Monitor with Speakers Black [COL] modelno [VAL] 997-2797-00 [COL] price [VAL] 179.0 [COL] shipweight [VAL] 11.5 [COL] brand [VAL] Planar [COL] dimensions [VAL] 19.8 x 19.4 x 6.0 inches\n\nThis record is {Certain} to refer to the same real-world entity as the given record because they share the same model number (997-2797-00) and brand (Planar). Additionally, both records describe a Planar LCD Monitor with similar dimensions.",
+            "time": 1.5734038352966309
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1047,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [5]  [COL] title [VAL] PC Treasures ClickIt Classic Mouse - Pink 07671 [COL] modelno [VAL] 7671 [COL] price [VAL] 11.2 [COL] shipweight [VAL] 1 [COL] brand [VAL] PC Treasures [COL] dimensions [VAL] 5.0 x 3.0 x 2.0 inches\n   {Certain}",
+            "time": 1.1516830921173096
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1064,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [3]  [COL] title [VAL] Chief RPA Elite Series RPM-094 - Mounting kit ceiling mount interface bracket for projector - aluminum steel - black [COL] modelno [VAL] RPM-094 [COL] price [VAL] 189.99 [COL] shipweight [VAL] 6 [COL] brand [VAL] Chief\n   {Certain}",
+            "time": 0.9449167251586914
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1065,
+            "ground_truth": 10600,
+            "answer": 1,
+            "response": " [10]  [COL] title [VAL] Buffalo Technology MiniStation Metro 1 TB USB 2.0 Portable External Hard Drive with Integrated Flex Cable Encryption and TurboPC HD-PXT1TU2 B Black [COL] modelno [VAL] HD-PXT1TU2/B [COL] price [VAL] 99.82 [COL] shipweight [VAL] 1 [COL] brand [VAL] Buffalo Technology [COL] dimensions [VAL] 8.7 x 5.9 x 2.0 inches\n\n{Certain}",
+            "time": 1.3170816898345947
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1066,
+            "ground_truth": 8297,
+            "answer": 7,
+            "response": " [7]  [COL] title [VAL] Belkin F8V235-12 12-Foot Y Audio Cable [COL] modelno [VAL] F8V235-12 [COL] price [VAL] 4.86 [COL] shipweight [VAL] 1 [COL] brand [VAL] Belkin [COL] dimensions [VAL] 6.5 x 4.2 x 1.5 inches\n   {Certain}",
+            "time": 1.0610551834106445
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1067,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [1]. Both records refer to a product from the brand \"Da-Lite\". They also share the common attribute of being a \"Pearlescent Tensioned Cosmopolitan Electrol\" screen, although they differ in their model numbers and diagonal sizes. Confidence: {Certain}",
+            "time": 0.7758450508117676
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1071,
+            "ground_truth": 16126,
+            "answer": 2,
+            "response": " [2]  [COL] title [VAL] Panasonic RP-HT21 Lightweight Headphones with XBS Port [COL] modelno [VAL] RP-HT21 [COL] price [VAL] 4.95 [COL] shipweight [VAL] 1 [COL] brand [VAL] Panasonic [COL] dimensions [VAL] 9.1 x 6.6 x 1.9 inches\n\n{Certain}",
+            "time": 1.0631537437438965
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1074,
+            "ground_truth": 20740,
+            "answer": 5,
+            "response": " The record that refers to the same real-world entity as the given record is [5]. Both records have the same model number (GW405AT) and brand (HP). However, they differ in other attributes such as title, price, shipweight, and dimensions. Confidence: {Certain}",
+            "time": 0.7409594058990479
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1080,
+            "ground_truth": 14454,
+            "answer": 10,
+            "response": " [3]  [COL] title [VAL] Coby Portable Mini Stereo Speaker System for MP3 Players Black [COL] modelno [VAL] CSMP16BLK [COL] price [VAL] 4.99 [COL] shipweight [VAL] 1 [COL] brand [VAL] Coby [COL] dimensions [VAL] 3.0 x 2.6 x 2.2 inches\n\n{Certain}",
+            "time": 1.041865587234497
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1083,
+            "ground_truth": 20644,
+            "answer": 2,
+            "response": " [2]  [COL] title [VAL] DISCGEAR 4310-01 BROWSER 50 BLACK GRAY [COL] modelno [VAL] 4310-01 [COL] price [VAL] 34.99 [COL] shipweight [VAL] 4.5 [COL] brand [VAL] Discgear",
+            "time": 0.8038904666900635
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1085,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [4]  [COL] title [VAL] Rubbermaid Commercial 65837 - Tilting Footrest Angle Adjustable Charcoal 17-3 4w x 13d x 3-1 2h [COL] shipweight [VAL] 7.7 [COL] brand [VAL] Rubbermaid\n\n{Certain}",
+            "time": 0.9069359302520752
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1094,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [7]. Both records refer to a product from Magna Visual, and in this case, it's Magnetic Adhesive Tape. However, the model number in the candidate record does not match the one in the given record. So, I would say {Moderately-certain} as there might be different models of the same product with slightly varying details.",
+            "time": 0.894195556640625
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1108,
+            "ground_truth": 10672,
+            "answer": 5,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [5]  [COL] title [VAL] Microsoft Arc Touch Mouse - Black [COL] modelno [VAL] RVF-00001 [COL] price [VAL] 35.36 [COL] shipweight [VAL] 1 [COL] brand [VAL] Microsoft [COL] dimensions [VAL] 6.2 x 4.0 x 1.4 inches\n\n   {Certain}",
+            "time": 1.0582756996154785
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1119,
+            "ground_truth": 3471,
+            "answer": 7,
+            "response": " [7]  [COL] title [VAL] StarTech.com 100Mbps Full Low Profile Ethernet Multi Mode SC Fiber PCI NIC Card - 2 KM PCI100MMSC [COL] modelno [VAL] PCI100MMSC [COL] price [VAL] 88.99 [COL] shipweight [VAL] 1 [COL] brand [VAL] StarTech [COL] dimensions [VAL] 8.5 x 7.0 x 2.0 inches\n\n{Certain}",
+            "time": 1.1876773834228516
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1124,
+            "ground_truth": 15647,
+            "answer": 8,
+            "response": " [8]  [COL] title [VAL] PNY nVidia GeForce GT520 1 GB DDR3 VGA DVI HDMI PCI-Express Video Card VCGGT5201XPB [COL] modelno [VAL] VCGGT5201XPB [COL] price [VAL] 61.31 [COL] shipweight [VAL] 1 [COL] brand [VAL] PNY [COL] dimensions [VAL] 11.0 x 6.5 x 2.8 inches\n\nModerately-certain",
+            "time": 1.2040209770202637
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1134,
+            "ground_truth": 8789,
+            "answer": 3,
+            "response": " [3]  [COL] title [VAL] Da-Lite Advantage Manual With CSR - Projection screen - 133 in - 16 9 - High Power [COL] price [VAL] 904.95 [COL] shipweight [VAL] 91 [COL] brand [VAL] Da-Lite\n\n{Moderately-certain}",
+            "time": 0.8068571090698242
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1136,
+            "ground_truth": 17383,
+            "answer": 3,
+            "response": " [3] CineGray Prime Vision Series Fixed Frame Screen - 135 Diagonal, Certain",
+            "time": 0.45508313179016113
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1137,
+            "ground_truth": 4429,
+            "answer": 3,
+            "response": " [3]  [COL] title [VAL] Cooler Master RR-910-HTX3-G1 130-Watt 92mm Hyper TX3 CPU Cooler for 775 1156 AMD AM2 AM3 [COL] modelno [VAL] RR-910-HTX3-G1 [COL] price [VAL] 19.97 [COL] shipweight [VAL] 2 [COL] brand [VAL] Cooler Master [COL] dimensions [VAL] 9.4 x 6.0 x 4.1 inches\n\n{Certain}",
+            "time": 1.3047478199005127
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1138,
+            "ground_truth": 9085,
+            "answer": 2,
+            "response": " [2]  [COL] title [VAL] Griffin GC23073 PowerJolt Plus Mobile [COL] modelno [VAL] GC23073 [COL] price [VAL] 11.25 [COL] shipweight [VAL] 1 [COL] brand [VAL] Griffin Technology [COL] dimensions [VAL] 0.1 x 0.1 x 0.1 inches\n\n{Certain}",
+            "time": 1.0762882232666016
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1145,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [4]  [COL] title [VAL] Kodak EasyShare M552 14 MP Digital Camera with 5x Optical Zoom and 2.7-Inch LCD - Orange New Model [COL] modelno [VAL] 8996464 [COL] price [VAL] 89.0 [COL] shipweight [VAL] 1 [COL] brand [VAL] Kodak [COL] dimensions [VAL] 5.8 x 5.8 x 2.3 inches\n\n{Certain}",
+            "time": 1.197239637374878
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1148,
+            "ground_truth": 16756,
+            "answer": 5,
+            "response": " [5]  [COL] title [VAL] New-Crown NR0310GY - Needle Rib Wipe Scrape Mat Polypropylene 36 x 120 Gray - CWNNR0310GY [COL] price [VAL] 143.0 [COL] shipweight [VAL] 44.1 [COL] brand [VAL] Crown\n\n{Uncertain}",
+            "time": 0.9908277988433838
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1151,
+            "ground_truth": 18330,
+            "answer": 7,
+            "response": " [7]  [COL] title [VAL] New-Quality Park 64126 - Antistatic Fiberboard Disk Mailer 6 x 8 5 8 White Recycled 25 Box - QUA64126 [COL] price [VAL] 51.15 [COL] shipweight [VAL] 4.2 [COL] brand [VAL] Quality Park\n\n{Certain}",
+            "time": 0.9680767059326172
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1162,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [3]  [COL] title [VAL] Quartet 307 - Bulletin Board Natural Cork Over Fiberboard 72 x 48 Solid Oak Frame [COL] shipweight [VAL] 59.5 [COL] brand [VAL] Quartet\n\n{Certain}",
+            "time": 0.7267460823059082
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1163,
+            "ground_truth": 6862,
+            "answer": 9,
+            "response": " The record that refers to the same real-world entity as the given record is [10]. This is {Certain} because both records have the same brand (Joby) and the model number in this case is GP1-D1EN, which matches the value GP3A1EN in the given record when considering that they are different versions of the same product with different color codes. However, it's important to note that the title and dimensions do not match exactly, but they are part of the same product line (Gorillapod) and share the same model number prefix (GP1).",
+            "time": 1.2270543575286865
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1168,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [9]  [COL] title [VAL] Belkin F3U138-06 Pro Series USB 5-Pin Mini-B Cable 6-Feet [COL] modelno [VAL] F3U138-06 [COL] price [VAL] 5.05 [COL] shipweight [VAL] 1 [COL] brand [VAL] Belkin [COL] dimensions [VAL] 10.0 x 5.0 x 1.1 inches\n\n{Certain}",
+            "time": 1.0834472179412842
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1174,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [3]  [COL] title [VAL] Avery Postcards for Inkjet Printers Matte 5.5 x 4.25 Inches White Box of 200 08387 [COL] modelno [VAL] 8387 [COL] price [VAL] 17.6 [COL] shipweight [VAL] 1.7 [COL] brand [VAL] Avery [COL] dimensions [VAL] 11.4 x 8.9 x 0.6 inches\n\n{Certain}",
+            "time": 1.2288844585418701
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1187,
+            "ground_truth": 5479,
+            "answer": 2,
+            "response": " [2]  [COL] title [VAL] Sony Cyber-Shot DSC-H70 16.1 MP Digital Still Camera with 10x Wide-Angle Optical Zoom G Lens and 3.0-inch LCD Black Bundle [COL] modelno [VAL] DSCH70/BBDL [COL] shipweight [VAL] 2 [COL] brand [VAL] Sony [COL] dimensions [VAL] 9.1 x 6.0 x 3.3 inches\n   {Certain}",
+            "time": 1.2266077995300293
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1191,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [1]. Both records refer to a Mini Displayport to HDMI adapter, produced by SIIG. However, the given record specifies Display Port to Display Port Adapter Cable, but it can be inferred that it's essentially the same product with a different connection type (DisplayPort to Mini DisplayPort). Therefore, my confidence is {Moderately-certain}.",
+            "time": 0.8992886543273926
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1192,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [2]  [COL] title [VAL] TRENDnet 8-Port Gigabit Web Smart PoE Switch 8x 10 100 1000Mbps TPE-80WS Black [COL] modelno [VAL] TPE-80WS [COL] price [VAL] 240.99 [COL] shipweight [VAL] 7 [COL] brand [VAL] TRENDnet [COL] dimensions [VAL] 11.0 x 8.0 x 1.8 inches\n   {Certain}",
+            "time": 1.3589375019073486
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1194,
+            "ground_truth": 14916,
+            "answer": 7,
+            "response": " [7]  [COL] title [VAL] HP 75 Tri-Color Inkjet Print Cartridge CB337WN [COL] modelno [VAL] CB337WN#140 [COL] shipweight [VAL] 1 [COL] brand [VAL] HP [COL] dimensions [VAL] 4.5 x 4.0 x 1.5 inches\n\n{Certain}",
+            "time": 0.9520277976989746
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1195,
+            "ground_truth": 5364,
+            "answer": 6,
+            "response": " [6]  [COL] title [VAL] Targus Platinum Blacktop 17 Standard Laptop Case - Notebook carrying case - 17 - gray black [COL] modelno [VAL] CPT301US [COL] price [VAL] 35.17 [COL] shipweight [VAL] 4 [COL] brand [VAL] Targus [COL] dimensions [VAL] 18.5 x 16.2 x 4.5 inches\n\nModerately-certain",
+            "time": 1.145106315612793
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1210,
+            "ground_truth": 1324,
+            "answer": 4,
+            "response": " [4]  [COL] title [VAL] Verbatim 97335 50 GB 6x Blu-ray Double Layer Recordable Disc BD-R DL 10-Disc Spindle [COL] modelno [VAL] 97335 [COL] price [VAL] 71.99 [COL] shipweight [VAL] 1 [COL] brand [VAL] Verbatim [COL] dimensions [VAL] 6.8 x 5.9 x 1.6 inches\n\n{Certain}",
+            "time": 1.2268798351287842
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1214,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [6]  [COL] title [VAL] Peace Tone 10.2IN Netbook Sleeve [COL] modelno [VAL] P10SLV73-AST [COL] price [VAL] 8.3 [COL] shipweight [VAL] 1 [COL] brand [VAL] Motion Systems [COL] dimensions [VAL] 12.5 x 9.2 x 1.8 inches\n\n{Certain}",
+            "time": 0.991685152053833
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1217,
+            "ground_truth": 5249,
+            "answer": 3,
+            "response": " [3]  [COL] title [VAL] Verbatim Acclaim 320 GB USB 2.0 Portable External Hard Drive 97185 Blue [COL] modelno [VAL] 97185 [COL] price [VAL] 59.84 [COL] shipweight [VAL] 1 [COL] brand [VAL] Verbatim [COL] dimensions [VAL] 7.1 x 5.1 x 1.9 inches\n\n{Certain}",
+            "time": 1.1192035675048828
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1219,
+            "ground_truth": 14406,
+            "answer": 1,
+            "response": " [1] Certain, the given record and candidate record [1] refer to the same real-world entity, the CyberPower CP1350PFCLCD UPS with a price of $192.12 and dimensions of 14.2 x 10.4 x 3.9 inches.",
+            "time": 0.800062894821167
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1220,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [1]. Both records refer to a product from the same brand (Powermat) and have similar dimensions. However, they are different products designed for different devices (iPhone 4 Receiver Case vs Blackberry Bold 9700). So, my answer is {Moderately-certain}.",
+            "time": 0.8749241828918457
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1223,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [7]  [COL] title [VAL] SIIG SuperSpeed USB 3.0 to SATA 2.5 Enclosure JU-SA0912-S1 [COL] modelno [VAL] JU-SA0912-S1 [COL] price [VAL] 19.53 [COL] shipweight [VAL] 1 [COL] brand [VAL] SIIG [COL] dimensions [VAL] 6.7 x 6.6 x 2.0 inches\n\n{Moderately-certain}",
+            "time": 1.1562507152557373
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1224,
+            "ground_truth": 8070,
+            "answer": 1,
+            "response": " [8]  [COL] title [VAL] Vantec NexStar MX NST-400MX-S2 Dual 3.5-Inch SATA to USB 2.0 with JBOD External Hard Drive Enclosure Black [COL] modelno [VAL] NST-400MX-S2 [COL] price [VAL] 44.99 [COL] shipweight [VAL] 4 [COL] brand [VAL] Vantec\n\n{Moderately-certain}",
+            "time": 1.166048526763916
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1230,
+            "ground_truth": 4667,
+            "answer": 6,
+            "response": " The record that refers to the same real-world entity as the given record is [6]. Both records have the same brand (Maxell), model number (665107), and price ($26.88). However, the given record has a different title (\"Maxell MyGen USB 4GB Auto Photo Backup\") while the candidate record [6] has a slightly different title (\"Maxell myGEN Flash Auto Backup 4 GB PHOTO MY4P Black\"). Since they share the same model number and price, I would say this is {Moderately-certain}.",
+            "time": 1.197988748550415
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1235,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [10]. {Certain}",
+            "time": 0.48084282875061035
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1237,
+            "ground_truth": 6974,
+            "answer": 2,
+            "response": " [2]  [COL] title [VAL] HP Q2429A 110V Printer Maintenance Kit [COL] modelno [VAL] Q2429A [COL] price [VAL] 200.0 [COL] shipweight [VAL] 6 [COL] brand [VAL] HP [COL] dimensions [VAL] 19.0 x 11.5 x 10.2 inches\n\n{Certain}",
+            "time": 1.0371613502502441
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1242,
+            "ground_truth": 2465,
+            "answer": 4,
+            "response": " [4]  [COL] title [VAL] 2.4GHz Wireless Optical Nano Mouse Black [COL] modelno [VAL] MP2800BLK [COL] price [VAL] 11.99 [COL] shipweight [VAL] 1 [COL] brand [VAL] Gear Head [COL] dimensions [VAL] 7.5 x 5.8 x 1.7 inches\n   {Certain}",
+            "time": 1.0187947750091553
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1251,
+            "ground_truth": 2073,
+            "answer": 4,
+            "response": " [4]  [COL] title [VAL] Radeon HD5450 512MB Pcie DDR3 [COL] modelno [VAL] 5450PE3512SB [COL] price [VAL] 45.03 [COL] shipweight [VAL] 1 [COL] brand [VAL] Diamond Multimedia",
+            "time": 0.885918378829956
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1252,
+            "ground_truth": 9635,
+            "answer": 7,
+            "response": " The record that refers to the same real-world entity as the given record is [7]. Both records refer to a product by Samsung, specifically a Samsung Galaxy Tab device, and both have similar dimensions. However, the model numbers are different. This match is {Moderately-certain} because while the brand and general product type match, the specific model number does not exactly match.",
+            "time": 0.8858997821807861
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1253,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [3]  [COL] title [VAL] Scotch 142 - 3850 Heavy Duty Packaging Tape in Sure Start Dispenser 2 x 22 yds Clear [COL] shipweight [VAL] 4.2 [COL] brand [VAL] Scotch\n\n{Certain}",
+            "time": 0.7440469264984131
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1254,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [1]. Both records share the common attribute of having the \"brand\" as \"Quality Park\". However, the specific product in the given record is a \"Double Window Security Tinted Invoice Check Envelope\", while the candidate record [1] is a \"New-Quality Park 63663 - White Kraft Velcro Antimicrobial Interoffice Envelope 10 x 13 100 Box\". Although they are not exactly the same product, they belong to the same brand. {Moderately-certain}",
+            "time": 1.232133388519287
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1260,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [7]  [COL] title [VAL] Netgear ProSafe Plus Switch 8-Port Gigabit Ethernet GS108E [COL] modelno [VAL] GS108E [COL] price [VAL] 77.18 [COL] shipweight [VAL] 2 [COL] brand [VAL] Netgear\n\n{Moderately-certain}",
+            "time": 0.9887995719909668
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1266,
+            "ground_truth": 4232,
+            "answer": 9,
+            "response": " [9]  [COL] title [VAL] Bower SS26 Digital Neck Strap green [COL] modelno [VAL] SS26GR [COL] price [VAL] 12.19 [COL] shipweight [VAL] 1 [COL] brand [VAL] Atlona\n\n{Uncertain} - While the brands are different, the other attributes (title, model number, price, ship weight, and dimensions) seem to suggest a similar product. However, without more context or specific details about the real-world entity, it's not completely certain that they refer to the same item.",
+            "time": 1.2412512302398682
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1268,
+            "ground_truth": 4380,
+            "answer": 3,
+            "response": " The record that refers to the same real-world entity as the given record is [2]. This is {Certain} because both records refer to a Disney product with the same brand name, and the given record's title contains \"Toy Story\" while the candidate record [2] also has \"Disney Toy Story\" in its title.",
+            "time": 0.7125298976898193
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1280,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [5]  [COL] title [VAL] Rolodex 23390 - Wood Tone Desk Pad Mahogany 24 x 19 [COL] price [VAL] 34.65 [COL] shipweight [VAL] 4 [COL] brand [VAL] Rolodex\n\n{Certain}",
+            "time": 0.8361392021179199
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1282,
+            "ground_truth": 1240,
+            "answer": 4,
+            "response": " [4]  [COL] title [VAL] D-Link Systems PowerLine AV 4-Port Switch Starter Kit DHP-347AV [COL] modelno [VAL] DHP-347AV [COL] price [VAL] 117.2 [COL] shipweight [VAL] 1 [COL] brand [VAL] D-Link [COL] dimensions [VAL] 5.8 x 4.5 x 1.5 inches\n   {Moderately-certain}",
+            "time": 1.0637037754058838
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1292,
+            "ground_truth": 18602,
+            "answer": 8,
+            "response": " [8]  [COL] title [VAL] National Brand 20122 - Rip Proof 20-lb.College Ruled Reinforced Filler Paper Letter WE 100 Sheets Pk [COL] price [VAL] 29.87 [COL] shipweight [VAL] 2.4 [COL] brand [VAL] National\n\n{Certain}",
+            "time": 0.9361801147460938
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1297,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [9]  [COL] title [VAL] V7 4GB SD Card Secure Digital High Capacity 4 GB Memory Card [COL] modelno [VAL] VASDH4GCL4R-1N [COL] price [VAL] 9.99 [COL] shipweight [VAL] 1 [COL] brand [VAL] V7 [COL] dimensions [VAL] 4.0 x 4.0 x 0.2 inches\n\nModerately-certain",
+            "time": 1.081233024597168
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1311,
+            "ground_truth": 14760,
+            "answer": 8,
+            "response": " The record that refers to the same real-world entity as the given record is [4]. Both records refer to a Kingston memory module with the same model number starting with \"KVR\" and ending with \"/512\". They also have the same brand, price range, and shipweight. However, the given record has a capacity of 1GB while the candidate record has a capacity of 512MB. Since the capacity is not specified in the given record, it can be considered that they refer to the same entity. {Moderately-certain}",
+            "time": 1.2341158390045166
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1317,
+            "ground_truth": 20506,
+            "answer": 9,
+            "response": " [2]  [COL] title [VAL] Tenba Mixx Large Camera Shoulder Bag Black Black [COL] modelno [VAL] 638-621 [COL] shipweight [VAL] 2 [COL] brand [VAL] Tenba [COL] dimensions [VAL] 10.5 x 9.5 x 8.5 inches\n\n{Certain}",
+            "time": 0.8949754238128662
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1320,
+            "ground_truth": 884,
+            "answer": 10,
+            "response": " The record that refers to the same real-world entity as the given record is [10]. {Certain}",
+            "time": 0.5451152324676514
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1324,
+            "ground_truth": 912,
+            "answer": 1,
+            "response": " [6]  [COL] title [VAL] Kensington K72355US Pro Fit USB PS2 Wired Mid-Size Mouse [COL] modelno [VAL] K72355US [COL] price [VAL] 17.99 [COL] shipweight [VAL] 1 [COL] brand [VAL] Kensington [COL] dimensions [VAL] 6.2 x 3.6 x 2.0 inches\n\nModerately-certain: Both records refer to a mouse product from the same brand (Kensington), but the given record specifies \"Full Size\" while this candidate specifies \"Mid-Size\". However, the model number is the same, which suggests that they might be different versions of the same product.",
+            "time": 1.5291502475738525
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1361,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [2]  [COL] title [VAL] LG E2260V-PN 21.5-Inch Super Slim Widescreen LED LCD Monitor - Black [COL] modelno [VAL] E2260V-PN [COL] price [VAL] 139.99 [COL] shipweight [VAL] 9.4 [COL] brand [VAL] LG [COL] dimensions [VAL] 20.0 x 15.4 x 6.8 inches\n\n{Certain}",
+            "time": 1.174769639968872
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1367,
+            "ground_truth": 12146,
+            "answer": 9,
+            "response": " [9]  [COL] title [VAL] Razer Lycosa Mirror Gaming Keyboard - Special Edition [COL] modelno [VAL] RZ03-00181400-R3U1 [COL] shipweight [VAL] 4 [COL] brand [VAL] Razer [COL] dimensions [VAL] 18.5 x 8.7 x 0.9 inches\n\n{Certain}",
+            "time": 1.0148563385009766
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1371,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [10]. This is {Certain} because both records refer to a red optical mouse, and the brand for both is \"iHome\". However, the model number in the given record (IHM153OR) does not exactly match any of the candidate records. It's possible that there might be slight variations in the model numbers due to different product lines or regions. So, while it's certain that they refer to similar entities, there is some uncertainty about the exact matching of the model number.",
+            "time": 1.2179362773895264
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1372,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [9]. Both records refer to Dymo products, specifically Dymo File Folder Labels. However, the given record has a different model number (30277) than the candidate record (30333). Since they share the same brand and product type, I would classify this as {Moderately-certain}. The difference in model numbers could be due to variations or different versions of the same product.",
+            "time": 1.0284168720245361
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1385,
+            "ground_truth": 17536,
+            "answer": 4,
+            "response": " [4] Trodat E4850L - Trodat Econ Micro 5-in-1 Message Stamp Dater Self-Inking 1 x 3 4 Blue Red, Certain",
+            "time": 0.5983536243438721
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1391,
+            "ground_truth": 2976,
+            "answer": 8,
+            "response": " [8]  [COL] title [VAL] Inland Pro 8-Sheet Paper Shredder 05302 [COL] modelno [VAL] 5302 [COL] price [VAL] 47.54 [COL] shipweight [VAL] 11 [COL] brand [VAL] Inland [COL] dimensions [VAL] 17.5 x 10.0 x 6.5 inches\n\n{Certain}",
+            "time": 1.03432035446167
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1397,
+            "ground_truth": 20805,
+            "answer": 6,
+            "response": " [6]  [COL] title [VAL] Sharp Electronics XLDH259N 160W Micro System with Docking Slot for iPod Black [COL] modelno [VAL] XLDH259N [COL] shipweight [VAL] 17.5 [COL] brand [VAL] Sharp [COL] dimensions [VAL] 18.1 x 9.3 x 8.7 inches\n\n{Certain}",
+            "time": 1.0919077396392822
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1398,
+            "ground_truth": 4586,
+            "answer": 9,
+            "response": " [9]  [COL] title [VAL] Netgear Universal Wi-Fi Range Extender WN3000RP [COL] modelno [VAL] WN3000RP [COL] price [VAL] 69.66 [COL] shipweight [VAL] 1 [COL] brand [VAL] Netgear\n\n{Certain}",
+            "time": 0.8672080039978027
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1411,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [3]. This is {Certain} because both records refer to a product from the \"Max\" brand, specifically an electric stapler, and they share similarities in title structure. However, it's important to note that the specific model number and other details differ between the two records.",
+            "time": 0.839667558670044
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1417,
+            "ground_truth": 7248,
+            "answer": 5,
+            "response": " [5]  [COL] title [VAL] Wilson Jones WCC7204RK - Wallet File Letter Recycled Kraft [COL] shipweight [VAL] 12 [COL] brand [VAL] Wilson Jones\n\n{Certain}",
+            "time": 0.6321361064910889
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1419,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [3]  [COL] title [VAL] Softskin Gel Wrist Rest Black [COL] price [VAL] 10.6 [COL] shipweight [VAL] 1.4 [COL] brand [VAL] Innovera [COL] dimensions [VAL] 4.8 x 3.1 x 1.0 inches\n\n{Moderately-certain}",
+            "time": 0.8999590873718262
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1423,
+            "ground_truth": 9727,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. Both records share the same brand (PNY), model number prefix (P-FD), and dimensions (6.8 x 5.0 x 0.5 inches). However, there are differences in title, model number, price, shipweight, and specific product details. Therefore, I would classify this as {Moderately-certain}.",
+            "time": 0.9193856716156006
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1426,
+            "ground_truth": 10692,
+            "answer": 8,
+            "response": " [8]  [COL] title [VAL] MaxWhite VMAX2 Plus2 Series 82 Overall Height ezElectric Motorized Screen - 92 Diagonal [COL] price [VAL] 379.0 [COL] shipweight [VAL] 22 [COL] brand [VAL] Elite [COL] dimensions [VAL] 85.6 x 82.0 x 3.2 inches\n   {Certain}",
+            "time": 1.1086883544921875
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1441,
+            "ground_truth": 15284,
+            "answer": 5,
+            "response": " [2]  [COL] title [VAL] Verbatim 94949 700 MB 52x DataLifePlus White Thermal Printable Recordable Disc CD-R 50-Disc Spindle [COL] modelno [VAL] 94949 [COL] price [VAL] 17.0 [COL] shipweight [VAL] 2 [COL] brand [VAL] Verbatim [COL] dimensions [VAL] 5.4 x 5.4 x 0.1 inches\n\n{Certain}",
+            "time": 1.231255292892456
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1448,
+            "ground_truth": 7902,
+            "answer": 6,
+            "response": " [6]  [COL] title [VAL] CDMP-1400 CD Player [COL] price [VAL] 299.95 [COL] shipweight [VAL] 15 [COL] brand [VAL] Gemini [COL] dimensions [VAL] 19.9 x 12.8 x 4.6 inches\n\n{Certain}",
+            "time": 0.922595739364624
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1451,
+            "ground_truth": 4719,
+            "answer": 5,
+            "response": " [5]  [COL] title [VAL] Logitech Classic Desktop MK100 920-003198 [COL] modelno [VAL] 920-003198 [COL] price [VAL] 19.99 [COL] shipweight [VAL] 3 [COL] brand [VAL] Logitech [COL] dimensions [VAL] 17.5 x 8.4 x 1.6 inches\n\n{Certain}",
+            "time": 1.0703909397125244
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1452,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [2]  [COL] title [VAL] New-Westcott 41511 - Design Line Stainless Steel Scissors 8 Length Burgundy - ACM41511 [COL] price [VAL] 19.0 [COL] shipweight [VAL] 5.3 [COL] brand [VAL] Westcott\n\n{Moderately-certain}",
+            "time": 0.9345731735229492
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1457,
+            "ground_truth": 8346,
+            "answer": 1,
+            "response": " [1] (Moderately-certain) - Both records refer to the same real-world entity, which is a product from the brand Avery. However, the given record mentions \"Avery Metal Rim Key Tags Card Stock Metal 1-1 4 Diameter 50 Pack\" while the candidate record mentions \"Avery 11025 - Metal Rim Key Tags Card Stock Metal 1-1 4 Diameter White 50 Pack\". The difference lies in the product model number and color, but they share the same title, brand, and other attributes like size, quantity, and type.",
+            "time": 1.0876729488372803
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1460,
+            "ground_truth": 14498,
+            "answer": 2,
+            "response": " [2]  [COL] title [VAL] Carapace Keyboard Cover for Macbook [COL] modelno [VAL] KP-MB [COL] price [VAL] 15.61 [COL] shipweight [VAL] 1 [COL] brand [VAL] Sonnet Technologies\n\n{Moderately-certain}",
+            "time": 0.7791566848754883
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1467,
+            "ground_truth": 16059,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]  [COL] title [VAL] Slappa SL-NSV-121 15.4-Inch Lady Damask Laptop Sleeve Black White [COL] modelno [VAL] SL-NSV-121 [COL] price [VAL] 26.99 [COL] shipweight [VAL] 1 [COL] brand [VAL] Slappa [COL] dimensions [VAL] 15.2 x 10.6 x 1.2 inches\n\n   {Certain}",
+            "time": 1.2785413265228271
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1474,
+            "ground_truth": 3961,
+            "answer": 2,
+            "response": " [2]  [COL] title [VAL] Belkin F3N401-06-ICE IEEE 1394 4-Pin 6-Pin 400 Mbps FireWire Cable 6 Feet [COL] modelno [VAL] F3N401-06-ICE [COL] price [VAL] 4.88 [COL] shipweight [VAL] 1 [COL] brand [VAL] Belkin [COL] dimensions [VAL] 11.0 x 4.0 x 2.0 inches\n   {Certain}",
+            "time": 1.2648992538452148
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1477,
+            "ground_truth": 2432,
+            "answer": 3,
+            "response": " [3]  [COL] title [VAL] Actiontec MegaPlug 85 Mbps Ethernet Adapter Twin-Pack [COL] modelno [VAL] HLE08500-01K [COL] price [VAL] 65.99 [COL] shipweight [VAL] 2 [COL] brand [VAL] Actiontec [COL] dimensions [VAL] 10.5 x 7.0 x 4.0 inches\n\n{Certain}",
+            "time": 1.158843755722046
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1482,
+            "ground_truth": 8566,
+            "answer": 8,
+            "response": " [2]  [COL] title [VAL] Cobra 29 WXNWBT 40-Channel CB Radio with Bluetooth Wireless Connectivity [COL] modelno [VAL] CBR29WXNWBT [COL] price [VAL] 158.96 [COL] shipweight [VAL] 6 [COL] brand [VAL] Cobra [COL] dimensions [VAL] 13.2 x 12.0 x 3.0 inches\n\n{Moderately-certain}",
+            "time": 1.1067237854003906
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1484,
+            "ground_truth": 15558,
+            "answer": 2,
+            "response": " [2]  [COL] title [VAL] Sakar 32070 Crayola Digital Camcorder Green [COL] modelno [VAL] 32070 [COL] price [VAL] 33.5 [COL] shipweight [VAL] 1 [COL] brand [VAL] Sakar\n\n{Certain}",
+            "time": 0.8951840400695801
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1487,
+            "ground_truth": 3573,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [1]. Both records refer to a Kingston memory module with the same brand and similar specifications (DDR2 SDRAM, 1 GB capacity). However, the model number in the candidate record slightly differs from the given record. The difference in model numbers might be due to variations in product lines or batches. Therefore, I would say this is {Moderately-certain}.",
+            "time": 1.0691797733306885
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1509,
+            "ground_truth": 9332,
+            "answer": 8,
+            "response": " The record that refers to the same real-world entity as the given record is [8]  [COL] title [VAL] USB 16GB Pocket Flash Drive [COL] modelno [VAL] 27861 [COL] price [VAL] 29.51 [COL] shipweight [VAL] 1 [COL] brand [VAL] Imation.\n   Confidence: {Certain}",
+            "time": 0.9668591022491455
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1511,
+            "ground_truth": 4519,
+            "answer": 6,
+            "response": " [6]  [COL] title [VAL] Canon PowerShot ELPH 100 HS 12 MP CMOS Digital Camera with 4X Optical Zoom Blue [COL] modelno [VAL] ELPH 100 HS - BL [COL] price [VAL] 179.0 [COL] shipweight [VAL] 1 [COL] brand [VAL] Canon [COL] dimensions [VAL] 3.7 x 2.2 x 0.8 inches\n\nModerately-certain",
+            "time": 1.2250699996948242
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1513,
+            "ground_truth": 1592,
+            "answer": 4,
+            "response": " [4]  [COL] title [VAL] Scosche snapSHIELD P2 Polycarbonate Case iPad 2 - Smoke IPD2PCBK [COL] modelno [VAL] IPD2PCBK [COL] shipweight [VAL] 1 [COL] brand [VAL] Scosche [COL] dimensions [VAL] 13.0 x 9.0 x 0.5 inches\n\n{Certain}",
+            "time": 0.9627256393432617
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1514,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [2]. Both records refer to a Universal Remote product, specifically the KP-900BL model. However, it's important to note that the specific product in the candidate record does not exactly match the one in the given record (KP-900Wh vs RCRN08GR). Therefore, the confidence is {Moderately-certain}.",
+            "time": 1.0421783924102783
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1516,
+            "ground_truth": 888,
+            "answer": 0,
+            "response": " [4]  [COL] title [VAL] Kingston ValueRAM 2 GB 667MHz PC2-5300 DDR2 SODIMM Memory KVR667D2S5 2G [COL] modelno [VAL] KVR667D2S5/2G [COL] price [VAL] 23.99 [COL] shipweight [VAL] 1 [COL] brand [VAL] Kingston [COL] dimensions [VAL] 2.7 x 1.2 x 0.2 inches\n   {Certain}",
+            "time": 1.2788450717926025
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1520,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [3]  [COL] title [VAL] Iomega 33506 REV 70GB Disk [COL] modelno [VAL] 33506 [COL] price [VAL] 20.0 [COL] shipweight [VAL] 1 [COL] brand [VAL] Iomega [COL] dimensions [VAL] 3.8 x 3.8 x 0.2 inches\n\n{Certain}",
+            "time": 1.0471889972686768
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1534,
+            "ground_truth": 1090,
+            "answer": 3,
+            "response": " [3]  [COL] title [VAL] Griffin Technology FormFit for iPod touch 4G Pink Clear [COL] modelno [VAL] GB01959 [COL] price [VAL] 7.53 [COL] shipweight [VAL] 1 [COL] brand [VAL] Griffin Technology [COL] dimensions [VAL] 6.9 x 4.1 x 1.0 inches\n\n{Certain}",
+            "time": 1.0009827613830566
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1535,
+            "ground_truth": 18999,
+            "answer": 1,
+            "response": " Answer: [1]\n   Confidence measure: {Certain}",
+            "time": 0.3107788562774658
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1542,
+            "ground_truth": 10127,
+            "answer": 1,
+            "response": " The record that refers to the same real-world entity as the given record is [4]. Both records refer to an AudioSource product with model number BI5, and they are both In-Wall Construction Bracket Mounts. However, the given record specifies 8 inches while the candidate record specifies 5.25 inches. Since the difference in size is significant, I would classify this as {Uncertain}. The other records do not seem to refer to the same real-world entity as they are either of a different model number (BI8 vs BI5), a different type (In-Ceiling instead of In-Wall), or a different brand.",
+            "time": 1.3291969299316406
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1543,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [6]. Both records refer to an APC Back-UPS ES model, specifically the BE550G, which is a battery backup power supply with 8 outlets and 550VA. However, the given record has a shipweight of 12.8 while the candidate record has a shipweight of 14. This discrepancy might be due to slight variations in packaging or shipping materials. {Moderately-certain}",
+            "time": 1.107074499130249
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1552,
+            "ground_truth": 9156,
+            "answer": 7,
+            "response": " [7]  [COL] title [VAL] Ematic EA103 Universal eBook Reader Accessory Kit [COL] modelno [VAL] EA103 [COL] price [VAL] 11.41 [COL] shipweight [VAL] 1 [COL] brand [VAL] Ematic [COL] dimensions [VAL] 8.5 x 7.1 x 1.6 inches\n\n{Certain}",
+            "time": 1.0348725318908691
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1554,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [2]  [COL] title [VAL] DYMO Labeling Tape D1 Split Back Adhesive Easy Peel 3 8 x23 Black on White [COL] modelno [VAL] 41913 [COL] price [VAL] 13.16 [COL] shipweight [VAL] 2.2 [COL] brand [VAL] DYMO [COL] dimensions [VAL] 3.5 x 2.5 x 0.8 inches\n\nModerately-certain",
+            "time": 1.1036055088043213
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1560,
+            "ground_truth": 19669,
+            "answer": 7,
+            "response": " The record with the same real-world entity as the given record is [1], [COL] title [VAL] PC Treasures Mighty Mini Mouse- 2.4 GHz Wireless [COL] modelno [VAL] 7230 [COL] price [VAL] 16.69 [COL] shipweight [VAL] 1 [COL] brand [VAL] PC Treasures [COL] dimensions [VAL] 4.0 x 3.0 x 0.5 inches. {Certain}",
+            "time": 1.1734206676483154
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1563,
+            "ground_truth": 430,
+            "answer": 5,
+            "response": " [2]  [COL] title [VAL] ASUS F1A75-M - F1 Socket - A75 - SATA 6Gbps and USB 3.0 - mATX AMD Hudson D3 Micro ATX DDR3 1800 Motherboards [COL] modelno [VAL] F1A75-M [COL] price [VAL] 98.99 [COL] shipweight [VAL] 3 [COL] brand [VAL] Asus [COL] dimensions [VAL] 11.7 x 11.3 x 2.2 inches\n   {Certain}",
+            "time": 1.3581974506378174
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1613,
+            "ground_truth": 17218,
+            "answer": 3,
+            "response": " [3]  [COL] title [VAL] Pinnacle Studio Ultimate Collection v.15 [COL] modelno [VAL] 82103002401 [COL] price [VAL] 99.99 [COL] shipweight [VAL] 1.2 [COL] brand [VAL] AVID\n\n{Moderately-certain}",
+            "time": 0.8485350608825684
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1615,
+            "ground_truth": 12973,
+            "answer": 2,
+            "response": "2, {Certain}",
+            "time": 0.30536818504333496
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1617,
+            "ground_truth": 2748,
+            "answer": 5,
+            "response": " The record that refers to the same real-world entity as the given record is [8] \"Maxell DVM60SE Mini Digital Video Cassette 2-Pack\". This is {Certain} because both records refer to Maxell miniDV tapes, have the same brand (Maxell), and share a similar model number pattern (DVM). The only difference is the quantity of the pack.",
+            "time": 0.8919520378112793
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1621,
+            "ground_truth": 16058,
+            "answer": 5,
+            "response": " The record that refers to the same real-world entity as the given record is [5]. Both records share the same model number (64259) and are from the same brand (Smead). However, the price in the given record is different. This could be due to a pricing error or variation. So, I would say {Moderately-certain} as there might be some discrepancy in the prices.",
+            "time": 0.8688502311706543
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1630,
+            "ground_truth": 10851,
+            "answer": 7,
+            "response": " [7]  [COL] title [VAL] Joby GP2-D1EN Gorillapod Flexible Tripod for Digital SLR Cameras with Bubble Level [COL] modelno [VAL] GP2-D1EN [COL] shipweight [VAL] 1 [COL] brand [VAL] Joby [COL] dimensions [VAL] 9.8 x 2.0 x 2.0 inches\n\nThe record [7] refers to the same real-world entity as the given record, specifically a Gorillapod SLR Tripod from JOBY. The model number GP2-D1EN in both records indicates that they are the same product. However, the given record has additional information about the specific version (GP2A1EN) and price ($28.01), which is not present in the candidate record. Since the model numbers match exactly, I would say this is {Certain}.",
+            "time": 1.8011081218719482
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1640,
+            "ground_truth": 9564,
+            "answer": 10,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [10]. Certain.",
+            "time": 0.4209167957305908
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1643,
+            "ground_truth": 2779,
+            "answer": 9,
+            "response": " The record that refers to the same real-world entity as the given record is [9]. Both records have the same brand (BlueLounge) and model number (CD-BL). However, the given record has a different title (\"Bluelounge CableDrop Black\") while the candidate record has a slightly different title (\"Blue Lounge Design CD-BL CableDrop Cable Management System for All Cables up to 5 16-Inch - Black\"). This discrepancy is due to differences in naming conventions, but the essential information (brand and model number) remains consistent. {Moderately-certain}",
+            "time": 1.2150382995605469
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1644,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (Moderately-certain)\n\nThe reason for choosing record 1 is that both the given and candidate records refer to a storage device, specifically a hard drive, which is used in computers, particularly for \"Back To School\" sales. While the exact product title in the given record includes \"Hard Drive Value Bundle,\" the candidate record mentions a Western Digital hard drive, which is a common brand for such products. However, it's not entirely certain that the capacity of the hard drive in the given record (3TB-4TB) matches the one in the candidate record (not specified).",
+            "time": 1.0866892337799072
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1647,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [5]. Both records refer to a product from S J Paper, have a similar title (S J Paper End Tab Classification Folder), and share the same price value. However, the model number in the given record is different from the candidate record. Therefore, I would say this match is {Moderately-certain}.",
+            "time": 0.7876415252685547
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1648,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [2]  [COL] title [VAL] Smead 24210 - Heavyweight Folders Straight Two-Ply End Tab Letter Manila 50 Box [COL] price [VAL] 33.0 [COL] shipweight [VAL] 11.9 [COL] brand [VAL] Smead\n\n{Certain}",
+            "time": 0.8356430530548096
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1652,
+            "ground_truth": 14384,
+            "answer": 3,
+            "response": " The record that refers to the same real-world entity as the given record is [3]. Both records have the same model number (QS408-811-5) and the same price ($714.28). However, the given record mentions a 8 Channel DVR system while the candidate record mentions a Digital Peripheral Solutions Q-See QS408-811-5 8 Channel H.264 DVR with 8 Indoor Outdoor Cameras and 500GB Hard Drive, which could be a variant or a different version of the same product. Therefore, my answer is {Moderately-certain}.",
+            "time": 1.3974761962890625
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1653,
+            "ground_truth": 1649,
+            "answer": 8,
+            "response": " [8]  [COL] title [VAL] Sabrent CB-USBXT USB 2.0 Type A Male to Type A Female Active Extension Cable 32 feet [COL] modelno [VAL] CB-USBXT [COL] price [VAL] 16.99 [COL] shipweight [VAL] 1 [COL] brand [VAL] Sabrent [COL] dimensions [VAL] 7.5 x 5.5 x 2.8 inches\n\n{Certain}",
+            "time": 1.1325976848602295
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1671,
+            "ground_truth": 20794,
+            "answer": 9,
+            "response": " [9]  [COL] title [VAL] Sony VMC-MHC1 1.5 Meter HD Output Adapter Cable for Cyber-shot cameras [COL] modelno [VAL] VMC-MHC1 [COL] price [VAL] 2.99 [COL] shipweight [VAL] 1 [COL] brand [VAL] Sony [COL] dimensions [VAL] 8.7 x 3.0 x 1.3 inches\n\n{Certain}",
+            "time": 1.0136065483093262
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1673,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [2]  [COL] title [VAL] Verbatim Clip-IT 4 GB USB 2.0 Flash Drive Green [COL] modelno [VAL] 97556 Green [COL] price [VAL] 10.98 [COL] shipweight [VAL] 1 [COL] brand [VAL] Verbatim [COL] dimensions [VAL] 7.1 x 4.9 x 0.6 inches\n\n{Moderately-certain}",
+            "time": 1.1064631938934326
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1681,
+            "ground_truth": 13297,
+            "answer": 3,
+            "response": " [3]  [COL] title [VAL] Veho muvi Atom - Camcorder - 2.0 Mpix - supported memory microSD microSDHC - flash card - black [COL] modelno [VAL] VCC-004-ATOM-BLK [COL] price [VAL] 69.27 [COL] shipweight [VAL] 1.7 [COL] brand [VAL] Veho [COL] dimensions [VAL] 1.6 x 0.8 x 0.8 inches\n   {Certain}",
+            "time": 1.2158842086791992
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1696,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2 (Moderately-certain)",
+            "time": 0.22453546524047852
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1701,
+            "ground_truth": 18549,
+            "answer": 1,
+            "response": " The record that refers to the same real-world entity as the given record is [9]. {Certain}",
+            "time": 0.428236722946167
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1706,
+            "ground_truth": 17026,
+            "answer": 5,
+            "response": " [5]  [COL] title [VAL] Pendaflex 4312 - Hanging File Folder Tabs 1 3 Tab 3 1 2 Inch Clear Tab White Insert 25 Pack [COL] price [VAL] 10.0 [COL] shipweight [VAL] 7 [COL] brand [VAL] Pendaflex\n\n{Certain}",
+            "time": 0.8602285385131836
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1707,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [1]. This is {Certain} because both records share the same brand (PaperPro) and have a similar title containing \"PaperPro\" and \"Desktop Stapler 20-Sheet Capacity\". Additionally, the model number in the candidate record (1710) matches the given record's model number (1710).",
+            "time": 0.9218239784240723
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1733,
+            "ground_truth": 21812,
+            "answer": 1,
+            "response": " Answer: [1] (Moderately-certain)\n\nExplanation: The given record and candidate record [1] both refer to the same real-world entity, which is a product from the brand \"Da-Lite\". However, they differ in the specific product details such as title, model number, price, shipweight, and the exact nature of the product (adapter bracket vs. portable rental screen skirt adapter clamp). Since both records share the same brand name, I would classify this match as moderately certain.",
+            "time": 0.9580636024475098
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1738,
+            "ground_truth": 20132,
+            "answer": 4,
+            "response": " [4]  [COL] title [VAL] Kodak 70554 Paper Sleeves 500 Pack [COL] modelno [VAL] 70554 [COL] price [VAL] 16.99 [COL] shipweight [VAL] 4 [COL] brand [VAL] Kodak [COL] dimensions [VAL] 17.4 x 11.2 x 2.1 inches\n\n{Certain}",
+            "time": 1.1352336406707764
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1745,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [7]  [COL] title [VAL] Duracell Coppertop Batteries [COL] price [VAL] 14.65 [COL] shipweight [VAL] 13.6 [COL] brand [VAL] Duracell [COL] dimensions [VAL] 8.8 x 4.5 x 0.9 inches\n\n{Moderately-certain}",
+            "time": 0.8931801319122314
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1753,
+            "ground_truth": 16220,
+            "answer": 6,
+            "response": " [6]  [COL] title [VAL] New-Pendaflex PN925 - Recycled Top Tab File Guides Alpha 1 5 Tab Pressboard Letter 25 Set - ESSPN925 [COL] price [VAL] 27.0 [COL] shipweight [VAL] 5.4 [COL] brand [VAL] Pendaflex\n\n{Certain}",
+            "time": 0.9505643844604492
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1757,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [2]  [COL] title [VAL] GE 73327 Coax Cable Extension Connector [COL] modelno [VAL] 73327 [COL] price [VAL] 4.99 [COL] shipweight [VAL] 1 [COL] brand [VAL] General Electric [COL] dimensions [VAL] 4.6 x 3.5 x 1.0 inches\n\n{Certain}",
+            "time": 0.9941174983978271
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1766,
+            "ground_truth": 5888,
+            "answer": 6,
+            "response": " [6]  [COL] title [VAL] 80202 Security Alarm [COL] price [VAL] 5.86 [COL] shipweight [VAL] 10.1 [COL] brand [VAL] Mace [COL] dimensions [VAL] 9.0 x 4.6 x 1.8 inches\n\n{Moderately-certain}",
+            "time": 0.9419691562652588
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1769,
+            "ground_truth": 5882,
+            "answer": 6,
+            "response": " The record that refers to the same real-world entity as the given record is [6]. This is {Certain} because both records refer to an external fan for the HDR-4 product from Middle Atlantic, with the same model number (HDR-FAN) and similar price.",
+            "time": 0.6149282455444336
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1771,
+            "ground_truth": 235,
+            "answer": 1,
+            "response": " Answer: [4]\n   Confidence measure: {Certain}",
+            "time": 0.36883115768432617
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1772,
+            "ground_truth": 2222,
+            "answer": 0,
+            "response": " [3]  [COL] title [VAL] Oki 52117101 - 52117101 Toner 33000 Page-Yield Black [COL] shipweight [VAL] 4.4 [COL] brand [VAL] OKI\n   {Certain}",
+            "time": 0.7572975158691406
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1789,
+            "ground_truth": 11778,
+            "answer": 3,
+            "response": " [3]  [COL] title [VAL] P3 International P4480 Kill A Watt Electricity Usage Monitor with Electronic Graphic Timer [COL] modelno [VAL] P4480 [COL] price [VAL] 39.99 [COL] shipweight [VAL] 9.6 [COL] brand [VAL] P3 International [COL] dimensions [VAL] 5.1 x 3.0 x 1.9 inches\n\n{Moderately-certain}",
+            "time": 1.1288576126098633
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1813,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [10]. {Certain}",
+            "time": 0.37932896614074707
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1821,
+            "ground_truth": 10711,
+            "answer": 2,
+            "response": " The record that refers to the same real-world entity as the given record is [2]. This is {Certain} because both records have the same brand, model number (Eclipse-CLD2PL), price ($22.0), and product name starting with \"Mach Speed\". Additionally, they share the same dimensions in terms of height and depth (0.4 inches) even though the width and length are different. However, since the given record specifies the color as Purple while the candidate record does not explicitly mention the color, it is possible that the candidate record could also refer to the same product if it comes in multiple colors.",
+            "time": 1.3318889141082764
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1829,
+            "ground_truth": 19353,
+            "answer": 3,
+            "response": " [3]  [COL] title [VAL] ViewSonic 3DV5 Pocket 3D HD camcorder with 5M FF Lens [COL] modelno [VAL] 3DV5 [COL] price [VAL] 99.0 [COL] shipweight [VAL] 2 [COL] brand [VAL] ViewSonic [COL] dimensions [VAL] 13.5 x 8.7 x 2.5 inches\n\n{Certain}",
+            "time": 1.0950701236724854
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1830,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [4]  [COL] title [VAL] LG WTR CUP DSP 6-12OZ VNL TRANSLU BLU 6 [COL] price [VAL] 19.87 [COL] shipweight [VAL] 1.6 [COL] brand [VAL] San Jamar\n\n{Certain}",
+            "time": 0.7692124843597412
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1834,
+            "ground_truth": 16331,
+            "answer": 2,
+            "response": " Answer: [2] (Moderately-certain)\n\nExplanation: The given record and the candidate record [2] share the same title, brand, and model number. However, they differ in price, shipweight, and dimensions. Since the title, brand, and model number are crucial for identifying the same real-world entity, I would consider this a moderately certain match.",
+            "time": 0.7524304389953613
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1837,
+            "ground_truth": 13677,
+            "answer": 2,
+            "response": " [2]  [COL] title [VAL] HDmi Cable Adapter Hdmi To Mini Hdmi Cable Adapter for m [COL] modelno [VAL] HDMIACFM [COL] price [VAL] 4.74 [COL] shipweight [VAL] 1 [COL] brand [VAL] StarTech [COL] dimensions [VAL] 5.0 x 2.0 x 0.5 inches\n\n{Moderately-certain}",
+            "time": 1.1021339893341064
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1841,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [10]  [COL] title [VAL] Belkin F2E9142-WHT Pro Series ADC to DVI Apple Monitor Adapter [COL] modelno [VAL] F2E9142-WHT [COL] price [VAL] 24.99 [COL] shipweight [VAL] 1 [COL] brand [VAL] Belkin [COL] dimensions [VAL] 9.0 x 4.6 x 1.8 inches\n   {Certain}",
+            "time": 1.109072208404541
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1845,
+            "ground_truth": 185,
+            "answer": 0,
+            "response": " [9]  [COL] title [VAL] Pioneer TS-G1643R 6.5-Inch 2-Way Speakers Pair [COL] modelno [VAL] TS-G1643R [COL] shipweight [VAL] 4 [COL] brand [VAL] Pioneer [COL] dimensions [VAL] 7.2 x 5.2 x 4.4 inches\n\n{Certain}",
+            "time": 1.097041130065918
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1860,
+            "ground_truth": 5560,
+            "answer": 1,
+            "response": " Answer: [1] or [0] (since there is no exact match)\n   Confidence measure: {Uncertain}\n\nExplanation: The given record refers to a Chicago White Sox Pink iPhone 4 Hard Case with the model number FVA4556 and price $29.99, brand Tribeca. However, none of the candidate records exactly match this combination. Record [1] is closest as it also refers to a Chicago White Sox Pink iPhone 4 Hard Case but with a different price ($23.99) and possibly a different model number (not specified). Therefore, I marked it as [1] or [0] (since there is no exact match), and the confidence measure is {Uncertain} because the difference in price and potential model number discrepancy makes the match less certain.",
+            "time": 1.430760383605957
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1862,
+            "ground_truth": 15434,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [6].\n\n   Confidence: {Certain}",
+            "time": 0.5550739765167236
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1866,
+            "ground_truth": 14359,
+            "answer": 4,
+            "response": " Answer: [2] or [9] (Moderately-certain)\n\nExplanation: Both records [2] and [9] refer to the same brand, Samsung, which is a strong indicator. Additionally, both records contain \"CLP\" in their model numbers, which could suggest they are part of the same product line or series. However, without more specific information about the product line or model number, it's not certain that these two records refer to exactly the same real-world entity as the given record.",
+            "time": 1.0692567825317383
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1879,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [1]  Certain - The given record and the first candidate both refer to a product from the same brand (Case Logic) and have similar dimensions (17.5 x 12.5 x 6.5 inches vs 17.1 x 14.6 x 3.2 inches). Additionally, they are both laptop backpacks, although the model number is different. However, the model number in the given record (120463) does not match any of the candidate records, so it's not a perfect match.",
+            "time": 1.183816909790039
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1882,
+            "ground_truth": 10854,
+            "answer": 9,
+            "response": " [9] Michigan Wolverines iPhone 3G Silicone Cover, {Certain}",
+            "time": 0.351839542388916
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1884,
+            "ground_truth": 17578,
+            "answer": 9,
+            "response": " The record that refers to the same real-world entity as the given record is [9] \"New-Universal 73700 - Manila File Jackets with Reinforced Tabs Two Inch Expansion Letter - UNV73700\". This match is {Certain}. Both records refer to file jackets from Universal Products, have reinforced tabs, and are for two inch expansion. The difference in the product model numbers (76300 vs 73700) suggests different products within the same brand.",
+            "time": 1.111992359161377
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1885,
+            "ground_truth": 2010,
+            "answer": 3,
+            "response": " [3]  [COL] title [VAL] Avery High Visibility 1-2 3 Inch Diameter White Labels 600 Pack 5293 [COL] modelno [VAL] 5293 [COL] price [VAL] 12.54 [COL] shipweight [VAL] 9.8 [COL] brand [VAL] Avery [COL] dimensions [VAL] 12.0 x 9.3 x 0.5 inches\n\n{Certain}",
+            "time": 1.0786468982696533
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1888,
+            "ground_truth": 6729,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]  [COL] title [VAL] Logitech Wireless Mouse M305 Dark Fleur [COL] modelno [VAL] 910-001898 [COL] price [VAL] 24.17 [COL] shipweight [VAL] 1 [COL] brand [VAL] Logitech [COL] dimensions [VAL] 8.3 x 5.7 x 3.5 inches\n   {Certain}",
+            "time": 1.2035086154937744
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1891,
+            "ground_truth": 15304,
+            "answer": 5,
+            "response": " [5]  [COL] title [VAL] Audio Unlimited SPK-24GX 2.4 GHz Wireless Indoor Outdoor Stereo Speaker with Remote and Dual Power Transmitter Black [COL] modelno [VAL] SPK-24GX [COL] price [VAL] 152.1 [COL] shipweight [VAL] 10 [COL] brand [VAL] Cables Unlimited [COL] dimensions [VAL] 14.0 x 14.0 x 7.5 inches\n\n{Certain}",
+            "time": 1.2539410591125488
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1901,
+            "ground_truth": 10882,
+            "answer": 6,
+            "response": " [6]  [COL] title [VAL] Inland Pro Dual LCD Monitor Arm Black 05321 [COL] modelno [VAL] 5321 [COL] price [VAL] 89.0 [COL] shipweight [VAL] 21 [COL] brand [VAL] Inland Pro [COL] dimensions [VAL] 32.7 x 17.7 x 6.2 inches\n\n{Certain}",
+            "time": 1.0190446376800537
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1904,
+            "ground_truth": 15684,
+            "answer": 9,
+            "response": " [9]  [COL] title [VAL] Peerless PT660 Universal Tilt Wall Mount for 32 to 60 Displays Black [COL] modelno [VAL] PT660 [COL] price [VAL] 71.87 [COL] shipweight [VAL] 12 [COL] brand [VAL] Peerless [COL] dimensions [VAL] 31.8 x 8.6 x 3.9 inches\n\n{Certain}",
+            "time": 1.0778393745422363
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1919,
+            "ground_truth": 543,
+            "answer": 9,
+            "response": " [9]  [COL] title [VAL] Creative D100 Wireless Bluetooth Speakers - Green 51MF8090AA004 [COL] modelno [VAL] 51MF8090AA004 [COL] price [VAL] 79.99 [COL] shipweight [VAL] 3 [COL] brand [VAL] Creative Labs [COL] dimensions [VAL] 15.6 x 5.3 x 5.1 inches\n\n{Certain}",
+            "time": 1.1060106754302979
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1927,
+            "ground_truth": 19026,
+            "answer": 4,
+            "response": " [2]  [COL] title [VAL] ioSafe Rugged Portable - Hard drive - 500 GB - external - FireWire 800 Hi-Speed USB SuperSpeed USB - with 3 years Data Recovery Service [COL] modelno [VAL] PA50500U3YR [COL] price [VAL] 290.49 [COL] shipweight [VAL] 1 [COL] brand [VAL] ioSafe\n\n{Moderately-certain}",
+            "time": 1.1499049663543701
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1930,
+            "ground_truth": 15375,
+            "answer": 9,
+            "response": " [9]  [COL] title [VAL] Targus Deluxe Zierra Case and Stylus Bundle for Apple iPad BUS0250 Black [COL] modelno [VAL] BUS0250 [COL] price [VAL] 62.46 [COL] shipweight [VAL] 3 [COL] brand [VAL] Targus [COL] dimensions [VAL] 10.7 x 8.5 x 1.4 inches\n\n{Moderately-certain}",
+            "time": 1.1456127166748047
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1934,
+            "ground_truth": 9578,
+            "answer": 9,
+            "response": " [9]  [COL] title [VAL] Seagate BlackArmor NAS 440 4-Bay 4 TB 4 x 1 TB Network Attached Storage ST340005SHA10G-RK [COL] modelno [VAL] ST340005SHA10G-RK [COL] price [VAL] 574.84 [COL] shipweight [VAL] 16 [COL] brand [VAL] Seagate [COL] dimensions [VAL] 10.6 x 8.2 x 6.3 inches\n\n{Certain}",
+            "time": 1.3626091480255127
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1944,
+            "ground_truth": 828,
+            "answer": 7,
+            "response": " [7]  [COL] title [VAL] Lexmark Pinnacle Pro901 All-in-One Printer [COL] modelno [VAL] 90T9105 [COL] price [VAL] 143.68 [COL] shipweight [VAL] 27 [COL] brand [VAL] Lexmark [COL] dimensions [VAL] 18.3 x 15.4 x 9.9 inches\n\n{Certain}",
+            "time": 1.0599901676177979
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1946,
+            "ground_truth": 1315,
+            "answer": 1,
+            "response": " [1] Moderately-certain, as both records refer to a product by the same brand (Verbatim) and have similar titles containing \"Verbatim MediaShare\" and \"1 TB\". However, there are differences in the model numbers, prices, and dimensions.",
+            "time": 0.6707272529602051
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1951,
+            "ground_truth": 20443,
+            "answer": 10,
+            "response": " The given record and record number [10] refer to the same real-world entity. {Certain}",
+            "time": 0.4321908950805664
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1976,
+            "ground_truth": 12093,
+            "answer": 10,
+            "response": " [10]  [COL] title [VAL] Swann Alpha D05 SWA49-D5 19-Inch LCD All-in-One 4 Channel H.264 DVR Security System [COL] modelno [VAL] SWA49-D5 [COL] price [VAL] 479.0 [COL] shipweight [VAL] 15 [COL] brand [VAL] Swann [COL] dimensions [VAL] 17.4 x 15.0 x 7.7 inches\n\n{Certain}",
+            "time": 1.2781262397766113
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1978,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [6]  [COL] title [VAL] Brother Laminated Tape Retail Packaging 1 Inch Black on White TZe251 [COL] modelno [VAL] TZe251 [COL] price [VAL] 15.67 [COL] shipweight [VAL] 1.6 [COL] brand [VAL] Brother [COL] dimensions [VAL] 7.8 x 5.7 x 1.3 inches\n\nModerately-certain: Both records refer to a product from the Brother brand, but the given record is for a laminated tape cartridge with specific model number TZ232 and dimensions of 6.12 x 3.87 x 0.99 inches, while the candidate record [6] refers to a laminated tape cartridge with model number TZe251 and dimensions of 7.8 x 5.7 x 1.3 inches. However, the product names in both records are \"Brother Laminated Tape Cartridge\", which suggests that they might be similar products from the same category.",
+            "time": 2.0330824851989746
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1983,
+            "ground_truth": 6913,
+            "answer": 9,
+            "response": " [9]  [COL] title [VAL] Incipio Smart Feather Case for Apple iPad 2 - Lime IPAD-228 [COL] modelno [VAL] IPAD-228 [COL] price [VAL] 29.18 [COL] shipweight [VAL] 1 [COL] brand [VAL] Incipio [COL] dimensions [VAL] 9.5 x 7.5 x 0.2 inches\n\n{Certain}",
+            "time": 1.1357927322387695
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1984,
+            "ground_truth": 1120,
+            "answer": 6,
+            "response": " The record that refers to the same real-world entity as the given record is [6]  [COL] title [VAL] Gear Head CF3000U Dual-Cool USB Laptop Cooling Fan Silver [COL] modelno [VAL] CF3000U [COL] price [VAL] 14.17 [COL] shipweight [VAL] 2 [COL] brand [VAL] Gear Head [COL] dimensions [VAL] 17.0 x 11.0 x 3.0 inches\n   {Certain}",
+            "time": 1.2137789726257324
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2006,
+            "ground_truth": 13921,
+            "answer": 1,
+            "response": " [1]  Certain, as both records refer to the same product with the same brand name \"Cables Unlimited\" and the same model number \"USB-1870\". The only difference is in the title and dimensions, which are not crucial for identifying the same real-world entity.",
+            "time": 0.7675046920776367
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2007,
+            "ground_truth": 20461,
+            "answer": 6,
+            "response": " [6]  [COL] title [VAL] Flip Ultra Video Camera - White 4 GB 2 Hours 2nd Generation OLD MODEL [COL] modelno [VAL] U1120W [COL] price [VAL] 69.99 [COL] shipweight [VAL] 1 [COL] brand [VAL] Flip Video [COL] dimensions [VAL] 6.2 x 3.1 x 3.1 inches\n\n{Moderately-certain}",
+            "time": 1.1107831001281738
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2013,
+            "ground_truth": 9226,
+            "answer": 8,
+            "response": " [8]  [COL] title [VAL] XANTECH 29110DBKit Designer Hidden Link Infrared Kit Black [COL] modelno [VAL] 29110DBKIT [COL] price [VAL] 56.88 [COL] shipweight [VAL] 2 [COL] brand [VAL] Xantech [COL] dimensions [VAL] 6.0 x 5.5 x 3.2 inches\n\n{Certain}",
+            "time": 1.125981330871582
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2021,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [4]  [COL] title [VAL] Crown CU3672BK - Cushion-Step Mat Rubber 36 x 72 Marbleized Black [COL] shipweight [VAL] 52.9 [COL] brand [VAL] Crown\n\n{Certain}",
+            "time": 0.6683032512664795
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2023,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2, {Moderately-certain}",
+            "time": 0.2673068046569824
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2025,
+            "ground_truth": 2698,
+            "answer": 1,
+            "response": " The record that refers to the same real-world entity as the given record is [6]. Both records refer to the MSI N570GTX Graphics Card, although the title in the candidate record slightly differs from the given one. However, the model number and other specifications match exactly. {Moderately-certain}",
+            "time": 0.8235123157501221
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2026,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [8]  [COL] title [VAL] Canon BCI 1421BK - Ink tank - 1 x black [COL] modelno [VAL] 4960999180663 [COL] price [VAL] 159.0 [COL] shipweight [VAL] 5 [COL] brand [VAL] Canon\n\nThis record is {Certain} as it refers to the same real-world entity, a black ink tank for the Canon PROGRAF W8200Pg Large Format Printer, as the given record. The model number in this record (4960999180663) is different from the one in the given record (8367A001AA), but it can be inferred that they both refer to the same product with slight variations in their model numbers, possibly due to regional or batch differences.",
+            "time": 1.7813198566436768
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2028,
+            "ground_truth": 12891,
+            "answer": 1,
+            "response": " [1]  {Moderately-certain} - The first candidate record shares the same brand and title (Acer Iconia Tab Bluetooth Keyboard) as the given record, but the model number is different. However, it's possible that there could be multiple models of the Acer Iconia Tablet Bluetooth Keyboard with slightly different model numbers.",
+            "time": 0.8714969158172607
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2030,
+            "ground_truth": 13167,
+            "answer": 5,
+            "response": " [3]  [COL] title [VAL] Energizer ER-P240 Cordless Phone Battery [COL] modelno [VAL] ER-P240 [COL] price [VAL] 11.88 [COL] shipweight [VAL] 0.1875 [COL] brand [VAL] Energizer [COL] dimensions [VAL] 3.0 x 1.5 x 0.5 inches\n\n{Certain}",
+            "time": 1.0510013103485107
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2031,
+            "ground_truth": 9533,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [7]. Both records refer to a product from Sony with the model number DPW30R2H, although the given record mentions it as \"3DPW30R2H\". This discrepancy might be due to differences in capitalization or formatting.\n\n   Confidence: {Certain}",
+            "time": 0.8840065002441406
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2051,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [6]  [COL] title [VAL] IOGEAR 2.4G Hz Multimedia Mini Keyboard with Trackball Scroll Wheel and Backlight LED GKM571R Black [COL] modelno [VAL] GKM571R [COL] price [VAL] 67.24 [COL] shipweight [VAL] 1 [COL] brand [VAL] Iogear\n\n{Moderately-certain}",
+            "time": 1.07106351852417
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2059,
+            "ground_truth": 5734,
+            "answer": 6,
+            "response": " [6]  [COL] title [VAL] Panasonic KX-TG6445T DECT 6.0 Cordless Phone with Answering System Metallic Black 5 Handsets [COL] modelno [VAL] KX-TG6445T [COL] price [VAL] 108.84 [COL] shipweight [VAL] 6 [COL] brand [VAL] Panasonic [COL] dimensions [VAL] 6.3 x 6.2 x 5.4 inches\n\n{Certain}",
+            "time": 1.1839327812194824
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2073,
+            "ground_truth": 15479,
+            "answer": 4,
+            "response": " [4]  [COL] title [VAL] Simplism Japan Outdoor Bag for iPad and iPad 2 White TR-ODBIPAD-WT EN [COL] modelno [VAL] TR-ODBIPAD-WT/EN [COL] price [VAL] 45.13 [COL] shipweight [VAL] 1 [COL] brand [VAL] Simplism Japan [COL] dimensions [VAL] 9.8 x 8.4 x 1.4 inches\n\n{Certain}",
+            "time": 1.0750470161437988
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2081,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [2] or [1], depending on whether the AV Format (8x8) is considered a distinguishing factor. Both records share the same title, model number (90544 in the given record and Floor Model C in candidate 1), brand (Da-Lite), and price (approximately). However, the given record specifies Silver Matte Model C with AV Format, while candidate 1 mentions matte white. Since the color of the screen surface is not a critical factor for the same real-world entity, I would say that either [2] or [1] could be considered as referring to the same real-world entity. {Moderately-certain}",
+            "time": 1.352867841720581
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2092,
+            "ground_truth": 13767,
+            "answer": 5,
+            "response": " [3]  [COL] title [VAL] Night Owl Security ZEUS-DVR5 16-Channel H.264 DVR with D1 Recording and HDMI [COL] modelno [VAL] ZEUS-DVR5 [COL] price [VAL] 402.88 [COL] shipweight [VAL] 12 [COL] brand [VAL] Night Owl Optics [COL] dimensions [VAL] 19.0 x 14.5 x 4.0 inches\n   {Moderately-certain}",
+            "time": 1.2699346542358398
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2094,
+            "ground_truth": 15247,
+            "answer": 5,
+            "response": "5 (Certain)",
+            "time": 0.23681974411010742
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2097,
+            "ground_truth": 21457,
+            "answer": 0,
+            "response": " [7]  [COL] title [VAL] HP 61XL Tri-Color Ink Cartridge CH564WN 140 [COL] modelno [VAL] CH564WN#140 [COL] price [VAL] 28.29 [COL] shipweight [VAL] 1 [COL] brand [VAL] HP [COL] dimensions [VAL] 4.5 x 4.5 x 1.4 inches\n\nModerately-certain: The record [7] refers to the same real-world entity as the given record because both records have the same brand (HP), similar model number patterns (CD994FN and CH564WN), and similar dimensions (6.38 x 4.53 x 1.44 inches vs 4.5 x 4.5 x 1.4 inches). However, there is a slight difference in the title and model number, which could be due to variations in product lines or packaging.",
+            "time": 1.9033966064453125
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2101,
+            "ground_truth": 15843,
+            "answer": 7,
+            "response": " [7]  [COL] title [VAL] Elite Screens Manual Pull Down Projection Screen 16 9 Aspect Ratio-150in Matte White [COL] modelno [VAL] M150XWV1 [COL] price [VAL] 192.77 [COL] shipweight [VAL] 39 [COL] brand [VAL] Elite Screens [COL] dimensions [VAL] 120.0 x 90.0 x 3.5 inches\n\nModerately-certain",
+            "time": 1.2369558811187744
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2111,
+            "ground_truth": 3377,
+            "answer": 10,
+            "response": " [2]  [COL] title [VAL] Motorola Multimedia Station for Motorola DROID 2 and DROID 2 Global [COL] modelno [VAL] DROID 2 Multimedia Station [Certain]",
+            "time": 0.6539819240570068
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2118,
+            "ground_truth": 20621,
+            "answer": 7,
+            "response": " [2]  [COL] title [VAL] Antec PRO 92mm Double Ball Bearing Case Fan with 3-Pin and 4-Pin Connector [COL] modelno [VAL] PRO 92mm DBB [COL] price [VAL] 7.61 [COL] shipweight [VAL] 1 [COL] brand [VAL] Antec [COL] dimensions [VAL] 3.6 x 3.6 x 1.0 inches\n   {Certain}",
+            "time": 1.150071620941162
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2123,
+            "ground_truth": 1794,
+            "answer": 6,
+            "response": " [6]  [COL] title [VAL] Panasonic Lumix DMC-TS3 12.1 MP Rugged Waterproof Digital Camera with 4.6x Wide Angle Optical Image Stabilized Zoom and 2.7-Inch LCD Silver [COL] modelno [VAL] DMC-TS3S [COL] shipweight [VAL] 2 [COL] brand [VAL] Panasonic [COL] dimensions [VAL] 7.0 x 6.0 x 2.0 inches\n\n{Certain}",
+            "time": 1.1742780208587646
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2124,
+            "ground_truth": 11564,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. Both records have the same title, model number (ST3500413AS), price ($44.99), shipweight (1.2), brand (Seagate), and dimensions (5.8 x 4.0 x 1.0 inches).\n\n   {Certain}",
+            "time": 1.002150297164917
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2133,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [1]. Both records refer to an HP LTO Ultrium tape cartridge with model number C7971A. However, the given record specifies a 1TB capacity while the candidate record [1] specifies a 200GB capacity. Since the model numbers match and both are HP products, I would classify this as {Moderately-certain}. The difference in capacities could be due to variations or errors in the data.",
+            "time": 1.0986080169677734
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2140,
+            "ground_truth": 6965,
+            "answer": 9,
+            "response": " [3]  [COL] title [VAL] HTC EVO 3D 4G Android Phone Sprint [COL] modelno [VAL] EVO 3D [COL] price [VAL] 0.0 [COL] brand [VAL] HTC [COL] dimensions [VAL] 4.5 x 2.2 x 0.5 inches\n\n{Moderately-certain}",
+            "time": 0.8837490081787109
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2142,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [2]  [COL] title [VAL] Clarion NZ500 7 In-Dash Single-Din Touchscreen DVD CD MP3 USB Receiver Built-in Navigation and Bluetooth [COL] modelno [VAL] NZ500 [COL] price [VAL] 420.99 [COL] shipweight [VAL] 9 [COL] brand [VAL] Clarion [COL] dimensions [VAL] 16.1 x 16.1 x 9.6 inches\n   {Moderately-certain}",
+            "time": 1.192131757736206
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2144,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [3] Certain",
+            "time": 0.20878005027770996
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2150,
+            "ground_truth": 21343,
+            "answer": 4,
+            "response": " [4]  [COL] title [VAL] DP Audio Video DP88 8-Guage AMP Kit with RCA [COL] modelno [VAL] DP88 [COL] price [VAL] 17.0 [COL] shipweight [VAL] 2 [COL] brand [VAL] DP Audio Video [COL] dimensions [VAL] 8.0 x 7.0 x 2.5 inches\n\n{Certain}",
+            "time": 1.0682075023651123
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2154,
+            "ground_truth": 11211,
+            "answer": 8,
+            "response": " [8]  [COL] title [VAL] XtremeMac IPP-IM4-11 InCharge Mobile iPhone 4 [COL] modelno [VAL] IPP-IM4-11 [COL] price [VAL] 48.45 [COL] shipweight [VAL] 1 [COL] brand [VAL] Memorex\n\n{Moderately-certain}",
+            "time": 0.8812148571014404
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2155,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [7]  [COL] title [VAL] APE CASE AC252 TRI-FOLD TRAVEL WALLET DIGITAL CAMERA CASE [COL] shipweight [VAL] 2.6 [COL] brand [VAL] Ape Case\n\n{Certain}",
+            "time": 0.7846894264221191
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2157,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [10]. Both records refer to a Seagate Expansion Desktop Hard Drive, specifically the 1TB model. However, they differ in the shipweight and dimensions. In this case, I am Moderately-certain because while the title and brand are the same, the given record has a different capacity (1TB) than the candidate record (2TB). But it is possible that there could be multiple models with similar names but different capacities.",
+            "time": 1.1829323768615723
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2160,
+            "ground_truth": 9858,
+            "answer": 5,
+            "response": " [5]  [COL] title [VAL] Nikon D3000 10.2MP Digital SLR Camera with 18-55mm f 3.5-5.6G AF-S DX VR Nikkor Zoom Lens [COL] modelno [VAL] D3000 18-55mm Kit [COL] shipweight [VAL] 4.4 [COL] brand [VAL] Nikon [COL] dimensions [VAL] 5.0 x 3.8 x 2.6 inches\n\n{Certain}",
+            "time": 1.2530746459960938
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2179,
+            "ground_truth": 18387,
+            "answer": 5,
+            "response": " The record that refers to the same real-world entity as the given record is [5] \"New-EXPO 8474 - Dry Erase EraserXL with Replaceable Pad Felt 10w x 2d - SAN8474\". Confidence: {Certain}",
+            "time": 0.7070035934448242
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2181,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [2]  [COL] title [VAL] Rubbermaid Commercial 256S000000 - Recycle Label Kit 44 Labels in Three Languages 8 x 1-1 2 [COL] shipweight [VAL] 8.8 [COL] brand [VAL] Rubbermaid\n\n{Certain}",
+            "time": 0.7799434661865234
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2192,
+            "ground_truth": 3144,
+            "answer": 7,
+            "response": " [7]  [COL] title [VAL] Garmin Fishfinder 140 with 4.7-Inch Display and Dual-Beam Transducer [COL] modelno [VAL] 010-00460-00 [COL] price [VAL] 92.96 [COL] shipweight [VAL] 4 [COL] brand [VAL] Garmin [COL] dimensions [VAL] 6.1 x 4.9 x 2.6 inches\n\nModerately-certain",
+            "time": 1.2050464153289795
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2195,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [1]  {Moderately-certain} - Both records refer to a product from the Memorex brand, but the given record is for DVD-RW and the candidate record is for CD. However, they are similar in terms of brand and shipweight. If we consider that both DVD and CD are types of optical media, it can be moderately certain that they refer to the same category of products.",
+            "time": 0.8707108497619629
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2203,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (Certain)",
+            "time": 0.23772358894348145
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2210,
+            "ground_truth": 16560,
+            "answer": 1,
+            "response": " [1] Moderately-certain, as the title and brand match with the given record. However, the model number in the candidate record is slightly different (TE0046AC vs CWNTE0046AC), but it could be a variation or typo. The dimensions are also not exactly the same, but they refer to the same product size (48 x 72 inches).",
+            "time": 0.9172332286834717
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2217,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [7]  [COL] title [VAL] Brother TZ541 Tape 3 4 Inch x 26.2 Feet Black on Blue for P-Touch [COL] modelno [VAL] TZ541 [COL] shipweight [VAL] 2.2 [COL] brand [VAL] Brother\n\n{Moderately-certain}",
+            "time": 0.831822395324707
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2219,
+            "ground_truth": 245,
+            "answer": 1,
+            "response": " [9]  [COL] title [VAL] Kensington Wrist Pillow Extended Platform Keyboard and Mousepad Wrist Rest in Black L36822US [COL] modelno [VAL] L36822US [COL] price [VAL] 24.61 [COL] shipweight [VAL] 2 [COL] brand [VAL] Kensington [COL] dimensions [VAL] 28.0 x 12.0 x 2.0 inches\n\n{Certain}",
+            "time": 1.1681859493255615
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2226,
+            "ground_truth": 8670,
+            "answer": 8,
+            "response": " [8]  [COL] title [VAL] MSI nVidia GeForce GT430 OC 1 GB DDR3 VGA DVI HDMI PCI-Express Video Card N430GT-MD1GD3/OC [COL] modelno [VAL] N430GT-MD1GD3/OC [COL] price [VAL] 75.96 [COL] shipweight [VAL] 2 [COL] brand [VAL] MSI\n\n{Certain}",
+            "time": 1.1024527549743652
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2237,
+            "ground_truth": 1696,
+            "answer": 7,
+            "response": " [7]  [COL] title [VAL] Verbatim 95079 4.7 GB up to 16x DataLifePlusWhite Inkjet PrintableHub Printable Recordable Disc DVD-R 50-Disc Spindle [COL] modelno [VAL] 95079 [COL] price [VAL] 16.14 [COL] shipweight [VAL] 2 [COL] brand [VAL] Verbatim [COL] dimensions [VAL] 5.4 x 5.4 x 3.4 inches\n\n{Certain}",
+            "time": 1.3207621574401855
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2239,
+            "ground_truth": 326,
+            "answer": 2,
+            "response": " [2]  [COL] title [VAL] New-101R00421 Transfer Unit Case Pack 1 - 518345 [COL] price [VAL] 768.79 [COL] shipweight [VAL] 23.6 [COL] brand [VAL] Xerox\n\n{Certain}",
+            "time": 0.830949068069458
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2243,
+            "ground_truth": 481,
+            "answer": 0,
+            "response": " [3]  [COL] title [VAL] Brother Model TX-2111 Black On White Tape 1 4in. x 50ft. [COL] modelno [VAL] TX2111 [COL] price [VAL] 14.99 [COL] shipweight [VAL] 4.8 [COL] brand [VAL] Brother [COL] dimensions [VAL] 5.8 x 3.9 x 1.2 inches\n\nThis record is moderately-certain to refer to the same real-world entity as the given record because both records share the same brand name \"Brother\" and have similar product type, which is a tape for P-Touch labeler. However, the model number in the candidate record (TX2111) slightly differs from the given record's model number (TX2411). This difference makes the match moderately-certain rather than certain.",
+            "time": 1.7315094470977783
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2248,
+            "ground_truth": 8368,
+            "answer": 7,
+            "response": " [7]  [COL] title [VAL] Arrowmounts AM-P16B Cantilever Retractable Wall Mount for Flat Panel Televisions up to 27-Inch Black [COL] modelno [VAL] AM-P16B [COL] price [VAL] 37.26 [COL] shipweight [VAL] 3 [COL] brand [VAL] Arrowmounts [COL] dimensions [VAL] 10.0 x 7.0 x 2.5 inches\n\nThis record refers to the same real-world entity as the given record because they both refer to a product from the same brand (Arrowmounts), have the same model number (AM-P16B), and are both Cantilever Retractable Wall Mounts for Flat Panel TVs with similar dimensions. However, the price is different in this record compared to the given one. {Moderately-certain}",
+            "time": 1.8907461166381836
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2255,
+            "ground_truth": 14015,
+            "answer": 7,
+            "response": " [7]  [COL] title [VAL] Vantec NexStar SuperSpeed 2.5-Inch SATA to USB 3.0 External Hard Drive Enclosure NST-280S3-BK Black [COL] modelno [VAL] NST-280S3-BK [COL] price [VAL] 26.62 [COL] shipweight [VAL] 2 [COL] brand [VAL] Vantec [COL] dimensions [VAL] 5.5 x 3.2 x 0.7 inches\n\n{Certain}",
+            "time": 1.2707397937774658
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2260,
+            "ground_truth": 13722,
+            "answer": 0,
+            "response": " [7]  [COL] title [VAL] Panasonic KX-TG6644B DECT 6.0 Cordless Phone with Answering System Black 4 Handsets [COL] modelno [VAL] KX-TG6644B [COL] price [VAL] 120.32 [COL] shipweight [VAL] 4 [COL] brand [VAL] Panasonic [COL] dimensions [VAL] 7.2 x 6.4 x 5.4 inches\n\n{Moderately-certain}",
+            "time": 1.277221918106079
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2265,
+            "ground_truth": 18698,
+            "answer": 9,
+            "response": " [9]  [COL] title [VAL] Mini Displayport To HDmi Adapter [COL] modelno [VAL] CB-DP0B11-S1 [COL] price [VAL] 15.14 [COL] shipweight [VAL] 1 [COL] brand [VAL] SIIG\n\n{Moderately-certain}",
+            "time": 0.8638436794281006
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2266,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [6]  [COL] title [VAL] Lyoto Machida Mouse Pad [COL] price [VAL] 16.99 [COL] brand [VAL] WinCraft {Certain}",
+            "time": 0.4616219997406006
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2267,
+            "ground_truth": 2527,
+            "answer": 3,
+            "response": " [3]  [COL] title [VAL] Cooler Master Storm SF 19 17 Laptop Cooler with USB 3.0 SGA-6000-KKYF1 [COL] modelno [VAL] SGA-6000-KKYF1 [COL] price [VAL] 79.99 [COL] shipweight [VAL] 8 [COL] brand [VAL] Cooler Master\n\n{Certain}",
+            "time": 1.124455451965332
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2276,
+            "ground_truth": 12760,
+            "answer": 9,
+            "response": " Answer: [9]  [COL] title [VAL] Lorex LNE1001 Easy Connect Network IP Camera [COL] modelno [VAL] LNE1001 [COL] price [VAL] 126.02 [COL] shipweight [VAL] 2 [COL] brand [VAL] Lorex [COL] dimensions [VAL] 6.0 x 3.5 x 3.0 inches\n   Confidence: Certain",
+            "time": 1.0265552997589111
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2315,
+            "ground_truth": 9548,
+            "answer": 1,
+            "response": " The record that refers to the same real-world entity as the given record is [1]. This is {Certain} because both records refer to a multipurpose label product from Seiko, although the specific product models and dimensions may differ slightly.",
+            "time": 0.6553635597229004
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2319,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [2]  [COL] title [VAL] StarTech 2-to-1 RJ45 Splitter Cable Adapter - F M RJ45SPLITTER [COL] modelno [VAL] RJ45SPLITTER [COL] price [VAL] 11.17 [COL] shipweight [VAL] 1 [COL] brand [VAL] StarTech [COL] dimensions [VAL] 8.5 x 4.8 x 0.9 inches\n   {Moderately-certain}",
+            "time": 1.21244478225708
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2327,
+            "ground_truth": 8544,
+            "answer": 4,
+            "response": " [4]  Connectland 1.20-Meter Stainless Steel Notebook Security Lock with Key, as it has the same model number (CL-NBK65016) and brand (Syba) as the given record. {Certain}",
+            "time": 0.6272761821746826
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2331,
+            "ground_truth": 21976,
+            "answer": 3,
+            "response": " [3]  [COL] title [VAL] Visual Land V-Motion Pro 4 GB Video Music 2.4-Inch MP3 player with Camera Black [COL] modelno [VAL] ME-964-4GB-BLK [COL] price [VAL] 34.74 [COL] shipweight [VAL] 1 [COL] brand [VAL] Visual Land [COL] dimensions [VAL] 3.5 x 1.9 x 0.4 inches\n   {Certain}",
+            "time": 1.206343650817871
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2334,
+            "ground_truth": 10108,
+            "answer": 2,
+            "response": " [2]  [COL] title [VAL] Targus CityLite Top-Loading Case Designed for 15.6 Inch Laptops TBT053US Black [COL] modelno [VAL] TBT053US [COL] price [VAL] 27.0 [COL] shipweight [VAL] 3 [COL] brand [VAL] Targus [COL] dimensions [VAL] 17.0 x 14.0 x 3.5 inches\n\n{Certain}",
+            "time": 1.1375327110290527
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2343,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [7]  [COL] title [VAL] Kodak EasyShare M552 14mp Digital Camera with 5x Optical Zoom and 2.7-Inch LCD in Dark Pink 4GB Accessory Kit [COL] modelno [VAL] M552 [COL] price [VAL] 119.95 [COL] shipweight [VAL] 2 [COL] brand [VAL] Kodak\n\nModerately-certain",
+            "time": 1.1135611534118652
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2345,
+            "ground_truth": 15061,
+            "answer": 10,
+            "response": " [10]  [COL] title [VAL] Fellowes 91737 Gel Wrist Rest - Graphite Platinum [COL] modelno [VAL] 91737 [COL] price [VAL] 11.29 [COL] shipweight [VAL] 3.6 [COL] brand [VAL] Fellowes [COL] dimensions [VAL] 20.0 x 3.0 x 0.9 inches\n\n{Certain}",
+            "time": 1.0808353424072266
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2349,
+            "ground_truth": 18166,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [5]  [COL] title [VAL] Brother Black Toner Cartridge TN-210BK [COL] modelno [VAL] TN-210BK [COL] price [VAL] 48.99 [COL] shipweight [VAL] 2 [COL] brand [VAL] Brother [COL] dimensions [VAL] 14.3 x 7.3 x 4.8 inches\n   {Moderately-certain}",
+            "time": 1.156102180480957
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2356,
+            "ground_truth": 5527,
+            "answer": 3,
+            "response": " [3]  [COL] title [VAL] Sharp Electronics PW-E550 Electronic Dictionary [COL] modelno [VAL] PW-E550 [COL] price [VAL] 68.65 [COL] shipweight [VAL] 1 [COL] brand [VAL] Sharp [COL] dimensions [VAL] 4.9 x 3.1 x 1.2 inches\n   {Certain}",
+            "time": 1.0083284378051758
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2359,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [2]  [COL] title [VAL] Kodak W1030S Pulse 10-Inch Digital Frame [COL] modelno [VAL] 1701622 [COL] shipweight [VAL] 3 [COL] brand [VAL] Kodak [COL] dimensions [VAL] 11.8 x 9.4 x 3.6 inches\n\n{Certain}",
+            "time": 0.9333994388580322
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2367,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [4]. This is {Certain} because both records refer to a cleaning cartridge from Tandberg Data, and they share the same brand name \"Tandberg\". Additionally, the model number in the candidate record (432631) does not match any of the other candidate model numbers, which suggests it might be a specific cleaning cartridge model for Tandberg Data.",
+            "time": 0.9990885257720947
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2405,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [10]. This is {Certain} because both records have the same model number (Q7553X) and price ($164.84). However, they differ in the title and dimensions, which may be due to slight variations in packaging or product specifications.",
+            "time": 0.8261404037475586
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2412,
+            "ground_truth": 7233,
+            "answer": 7,
+            "response": " [7]  [COL] title [VAL] X651H11A High-Yield Toner 25000 Page-Yield Black [COL] price [VAL] 413.69 [COL] shipweight [VAL] 111.6 [COL] brand [VAL] Lexmark\n\nAnswer: {Certain}",
+            "time": 0.8139863014221191
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2416,
+            "ground_truth": 5899,
+            "answer": 2,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. This is {Certain} because both records refer to a DICE 5v charging dock cable for iPod, with similar model numbers (Dock-5v and ACC-DOC-GRN) and prices ($19.0). The dimensions are slightly different but still within the same range.",
+            "time": 0.9099059104919434
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2426,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [2]  [COL] title [VAL] New-HON 10573NN - 10500 Series 3 4-Height Double Pedestal Desk 60w x 30d x 29-1 2h Mahogany - HON10573NN [COL] price [VAL] 713.0 [COL] shipweight [VAL] 271 [COL] brand [VAL] Hon\n\n{Certain}",
+            "time": 1.043889045715332
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2434,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " Answer: [0] Certain\n\nThe given record and the first candidate record both refer to a Da-Lite Model B Projection Screen with a size of 72 x 72 AV Format. The only difference is that the price in the given record is $229.99 while it's $228.95 in the first candidate record. However, since prices can be rounded or have slight variations, I would consider this a certain match.",
+            "time": 0.9630265235900879
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2438,
+            "ground_truth": 2861,
+            "answer": 2,
+            "response": " The record that refers to the same real-world entity as the given record is [2]. Both records have the same title, model number (130980), brand (LaCie), and dimensions (4.1 x 1.1 x 0.4 inches). However, the given record is a USB 3.0 Flash Drive while the candidate record is a USB 3.0 Solid State Drive. Since the differences are in the product type and not the physical entity itself, I would classify this as {Moderately-certain}.",
+            "time": 1.1503124237060547
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2441,
+            "ground_truth": 21373,
+            "answer": 3,
+            "response": " [3]  [COL] title [VAL] Samsung EC-ST65 Digital Camera with 14 MP and 5x Optical Zoom Indigo Blue [COL] modelno [VAL] EC-ST65ZZBPUUS [COL] shipweight [VAL] 1 [COL] brand [VAL] Samsung [COL] dimensions [VAL] 3.6 x 2.2 x 0.9 inches\n\n{Certain}",
+            "time": 1.0288162231445312
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2448,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [3]  [COL] title [VAL] StarTech 6-Feet Coax High Resolution VGA Monitor Cable - HD15 M M MXT101MMHQ [COL] modelno [VAL] MXT101MMHQ [COL] price [VAL] 4.99 [COL] shipweight [VAL] 1 [COL] brand [VAL] StarTech [COL] dimensions [VAL] 8.3 x 7.9 x 0.6 inches\n\n{Moderately-certain}",
+            "time": 1.1337413787841797
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2474,
+            "ground_truth": 14437,
+            "answer": 6,
+            "response": " [6]  [COL] title [VAL] Cooler Master Hyper 212 Plus 120mm Sleeve CPU Cooler RR-B10-212P-G1 [COL] modelno [VAL] RR-B10-212P-G1 [COL] price [VAL] 27.66 [COL] shipweight [VAL] 3 [COL] brand [VAL] Cooler Master [COL] dimensions [VAL] 6.2 x 4.7 x 3.1 inches\n\n{Certain}",
+            "time": 1.3214874267578125
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2476,
+            "ground_truth": 6955,
+            "answer": 9,
+            "response": " [9]  [COL] title [VAL] iFrogz IT4LL-WHT Luxe Lean for iPod Touch 4G - White [COL] modelno [VAL] IT4LL-WHT [COL] price [VAL] 12.5 [COL] shipweight [VAL] 1 [COL] brand [VAL] iFrogz [COL] dimensions [VAL] 4.5 x 2.5 x 0.5 inches\n\n{Certain}",
+            "time": 1.0718584060668945
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2488,
+            "ground_truth": 5635,
+            "answer": 9,
+            "response": " The record that refers to the same real-world entity as the given record is [9]  [COL] title [VAL] RCA AH760R CD Auto Cassette Adapter [COL] modelno [VAL] AH760R [COL] price [VAL] 6.79 [COL] shipweight [VAL] 1 [COL] brand [VAL] RCA [COL] dimensions [VAL] 5.6 x 4.2 x 1.0 inches\n\n   {Certain}",
+            "time": 1.1289710998535156
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2489,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [3]  [COL] title [VAL] Chief MTMU Fusion Universal Micro-Adjustable Tilt Wall Mount for 26-47-Inch Displays [COL] modelno [VAL] MTMU [COL] shipweight [VAL] 1 [COL] brand [VAL] Chief [COL] dimensions [VAL] 35.0 x 22.0 x 5.0 inches\n\n{Moderately-certain}",
+            "time": 0.9727873802185059
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2490,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [3]  [COL] title [VAL] Atlantic Maxsteel 3020 440 CD 228 DVD BluRay Games 8-Tier Media Rack Black [COL] modelno [VAL] 3020 [COL] price [VAL] 68.02 [COL] shipweight [VAL] 18 [COL] brand [VAL] Atlantic [COL] dimensions [VAL] 48.8 x 26.1 x 8.1 inches\n   {Certain}",
+            "time": 1.181244134902954
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2508,
+            "ground_truth": 11582,
+            "answer": 4,
+            "response": " [4]  [COL] title [VAL] Sanus Systems ELM805-B1 Power Bridge In-Wall Power and Cable Management Black [COL] modelno [VAL] ELM805-B1 [COL] price [VAL] 87.0 [COL] shipweight [VAL] 2 [COL] brand [VAL] Sanus [COL] dimensions [VAL] 6.0 x 4.3 x 3.8 inches\n\n{Moderately-certain}",
+            "time": 1.13189697265625
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2511,
+            "ground_truth": 21503,
+            "answer": 3,
+            "response": " [3]  [COL] title [VAL] LG 42LK450 42-Inch 1080p 60 Hz LCD HDTV [COL] modelno [VAL] 42LK450 [COL] shipweight [VAL] 42 [COL] brand [VAL] LG [COL] dimensions [VAL] 40.1 x 24.8 x 3.0 inches\n\n{Certain}",
+            "time": 1.028367280960083
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2513,
+            "ground_truth": 20426,
+            "answer": 10,
+            "response": " [10]  [COL] title [VAL] Mach Speed Cartunes Max FM Transmitter [COL] modelno [VAL] MP3-CARTUNES MAX [COL] price [VAL] 21.99 [COL] shipweight [VAL] 1 [COL] brand [VAL] Mach Speed [COL] dimensions [VAL] 8.5 x 6.0 x 1.2 inches\n\n{Moderately-certain}",
+            "time": 1.0916783809661865
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2539,
+            "ground_truth": 10705,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.19636154174804688
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2548,
+            "ground_truth": 19117,
+            "answer": 1,
+            "response": " [1] Moderately-certain, as both records refer to the same brand (Sabrent) and model number (CRW-EXT), but the given record's title suggests a 6-in-1 device while this candidate mentions 68 in-1. The dimensions also differ slightly, which could indicate different products. However, it is possible that these are variations of the same product with minor differences.",
+            "time": 0.942889928817749
+        }
+    ]
+}

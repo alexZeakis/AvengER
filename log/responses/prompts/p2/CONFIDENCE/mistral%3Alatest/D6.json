@@ -1,0 +1,3216 @@
+{
+    "settings": {
+        "dataset": "D6",
+        "logdir": "../../log/prompts/q5/confidence/",
+        "in_dir": "../../data/ccer_duplicated/",
+        "sample_dir": "../../data/ccer_duplicated_sgtrt5_intersection_results_sampled/",
+        "seed": 1924,
+        "serialization": "DITTO",
+        "examples": null,
+        "task_description": "CONFIDENCE",
+        "experts": null,
+        "model": "mistral:latest"
+    },
+    "responses": [
+        {
+            "dataset": "D6",
+            "query_id": 5,
+            "ground_truth": 6725,
+            "answer": 1,
+            "response": "1, {Certain}",
+            "time": 1.6449427604675293
+        },
+        {
+            "dataset": "D6",
+            "query_id": 18,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2 or [2] (Moderately-certain) - The given record refers to an actor named Ryo Ishibashi, and candidate 2 also refers to an actor with the name Shinobu Satouchi. While not a perfect match, the names are similar in structure and origin, suggesting that they might be related individuals in the Japanese entertainment industry. However, further confirmation would be needed to establish certainty.",
+            "time": 0.8335788249969482
+        },
+        {
+            "dataset": "D6",
+            "query_id": 22,
+            "ground_truth": 798,
+            "answer": 4,
+            "response": " [4], [5], [7] are the records that refer to the same real-world entity as the given record. All these records contain the name \"Joel Schumacher\". However, since the candidate records do not provide information about other attributes like death year, birth year, or primary professions, it is uncertain if they exactly match the given record. {Uncertain}",
+            "time": 0.7700109481811523
+        },
+        {
+            "dataset": "D6",
+            "query_id": 36,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [2]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Lisa Marshall [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] guestStars\n\n{Uncertain} - While the given record refers to an actress named Margie Liszt, the candidate records do not explicitly mention the same real-world entity. However, Lisa Marshall could potentially be another alias or variant of Margie Liszt, as they share a similar name pattern and profession (actress). Therefore, I would classify this as uncertain.",
+            "time": 1.108834981918335
+        },
+        {
+            "dataset": "D6",
+            "query_id": 66,
+            "ground_truth": 2248,
+            "answer": 10,
+            "response": "10, {Certain}",
+            "time": 0.260054349899292
+        },
+        {
+            "dataset": "D6",
+            "query_id": 79,
+            "ground_truth": 1921,
+            "answer": 3,
+            "response": " [3], [5], [9], [Certain]",
+            "time": 0.3080899715423584
+        },
+        {
+            "dataset": "D6",
+            "query_id": 80,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [0] (Certain) The given record and the candidate record do not refer to the same real-world entity as they have different names. Whitfield Connor is not Conrad Dunn.",
+            "time": 0.48170042037963867
+        },
+        {
+            "dataset": "D6",
+            "query_id": 83,
+            "ground_truth": 5044,
+            "answer": 0,
+            "response": "2, {Moderately-certain}",
+            "time": 0.2500741481781006
+        },
+        {
+            "dataset": "D6",
+            "query_id": 88,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2, {Moderately-certain}",
+            "time": 0.22992420196533203
+        },
+        {
+            "dataset": "D6",
+            "query_id": 100,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [1] Certain, as both the given record and this candidate refer to a TV episode from a series, with different titles, seasons, release dates, and abstracts. However, they share the same ontology properties such as being part of the same movie benchmark, having an episode number, season number, start year (implied in the given record), and genre (not explicitly stated in this candidate but can be assumed to be Drama based on the series it belongs to).",
+            "time": 0.949199914932251
+        },
+        {
+            "dataset": "D6",
+            "query_id": 117,
+            "ground_truth": 6718,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.2030184268951416
+        },
+        {
+            "dataset": "D6",
+            "query_id": 118,
+            "ground_truth": 910,
+            "answer": 1,
+            "response": " [1] Certain",
+            "time": 0.23188018798828125
+        },
+        {
+            "dataset": "D6",
+            "query_id": 127,
+            "ground_truth": 3985,
+            "answer": 9,
+            "response": " Answer: [4, 9, 1, 6, 0, 3, 8, 5, 7, 10]\n   Confidence: Certain",
+            "time": 0.530097484588623
+        },
+        {
+            "dataset": "D6",
+            "query_id": 168,
+            "ground_truth": 7387,
+            "answer": 5,
+            "response": " [5]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Richard Lewis [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] actor {Certain}",
+            "time": 0.6412811279296875
+        },
+        {
+            "dataset": "D6",
+            "query_id": 196,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [1], [2], [3] - Certain",
+            "time": 0.23746466636657715
+        },
+        {
+            "dataset": "D6",
+            "query_id": 201,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " Answer: [3, 10] (Moderately-certain)\n\nExplanation: The given record refers to a person named \"David Moore\" who is a director and producer. Among the candidate records, there are two people named \"David\" with the job of \"directors\". These are David Kerr [3] and David Mandel [5, 6]. However, since we don't have any additional context to confirm if they share the same real-world entity as \"David Moore\", I would classify this answer as moderately certain.",
+            "time": 1.0953280925750732
+        },
+        {
+            "dataset": "D6",
+            "query_id": 210,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2]. Mike D'Angelo shares the name \"Mike\" with the given record, but he is an actor, which is not one of the primary professions listed for the given record. However, the profession of an actor is closer to that of a performer or entertainer, which could be considered a subcategory of the primary profession \"miscellaneous\" in the given record. Therefore, I would classify this as {Moderately-certain}.",
+            "time": 0.9998023509979248
+        },
+        {
+            "dataset": "D6",
+            "query_id": 221,
+            "ground_truth": 6856,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.22189950942993164
+        },
+        {
+            "dataset": "D6",
+            "query_id": 224,
+            "ground_truth": 2275,
+            "answer": 5,
+            "response": "5, {Certain}",
+            "time": 0.2271103858947754
+        },
+        {
+            "dataset": "D6",
+            "query_id": 227,
+            "ground_truth": 5641,
+            "answer": 1,
+            "response": "1, {Moderately-certain}",
+            "time": 0.2569539546966553
+        },
+        {
+            "dataset": "D6",
+            "query_id": 228,
+            "ground_truth": 5831,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.2281038761138916
+        },
+        {
+            "dataset": "D6",
+            "query_id": 247,
+            "ground_truth": 364,
+            "answer": 2,
+            "response": " The record that refers to the same real-world entity as the given record is [2]. Both records refer to a TV show titled \"Fix it, Mum and Dad\" with the same episode number (43.0) and season number (1.0), and both were released in 2017. However, the given record's title is slightly different due to capitalization, but it can be considered the same title.\n\n   Confidence: {Certain}",
+            "time": 1.1426787376403809
+        },
+        {
+            "dataset": "D6",
+            "query_id": 265,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2 (Moderately-certain)\n\nThe candidate record 2 refers to the same real-world entity as the given record, specifically Mika Pantzar who is likely a misinterpretation or typo of Miklos Perlus. The connection is not certain due to the name difference but it's reasonable to assume that they might be the same person given the context and the fact that both records are related to the movie industry.",
+            "time": 0.8293116092681885
+        },
+        {
+            "dataset": "D6",
+            "query_id": 280,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2 [Moderately-certain]",
+            "time": 0.25194716453552246
+        },
+        {
+            "dataset": "D6",
+            "query_id": 288,
+            "ground_truth": 2833,
+            "answer": 2,
+            "response": " [2] (Certain)",
+            "time": 0.2421553134918213
+        },
+        {
+            "dataset": "D6",
+            "query_id": 290,
+            "ground_truth": 929,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.24891090393066406
+        },
+        {
+            "dataset": "D6",
+            "query_id": 302,
+            "ground_truth": 6412,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.2526860237121582
+        },
+        {
+            "dataset": "D6",
+            "query_id": 313,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [2], [3], [4], [5], [6] - All these candidate records refer to the same real-world entity as the given record, which is Herbert Reinecker, a writer. The confidence measure is {Certain}.",
+            "time": 0.5056791305541992
+        },
+        {
+            "dataset": "D6",
+            "query_id": 322,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "0 (Certain)",
+            "time": 0.23255705833435059
+        },
+        {
+            "dataset": "D6",
+            "query_id": 339,
+            "ground_truth": 242,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.21175909042358398
+        },
+        {
+            "dataset": "D6",
+            "query_id": 345,
+            "ground_truth": 5618,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.2793698310852051
+        },
+        {
+            "dataset": "D6",
+            "query_id": 357,
+            "ground_truth": 4601,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.23757028579711914
+        },
+        {
+            "dataset": "D6",
+            "query_id": 428,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " Uncertain\n\nThe given record refers to a real-world entity, Anna Karina, who is an actress, soundtrack artist, and writer, born in 1940 and died in 2019. The candidate record [1] refers to Anna Kontula, who appears to be a different person as there is no clear evidence that she shares the same birth or death year with Anna Karina, nor does it mention her profession as an actress, soundtrack artist, or writer. Therefore, I cannot confirm that they refer to the same real-world entity.",
+            "time": 0.9501490592956543
+        },
+        {
+            "dataset": "D6",
+            "query_id": 453,
+            "ground_truth": 3271,
+            "answer": 0,
+            "response": "2, {Moderately-certain}",
+            "time": 0.30805468559265137
+        },
+        {
+            "dataset": "D6",
+            "query_id": 481,
+            "ground_truth": 1328,
+            "answer": 0,
+            "response": " [1] (Uncertain)\n\nThe given record refers to a movie, specifically \"Running with the Bulls\", while the candidate record refers to a TV show episode titled \"Series 1 Outtakes and Bloopers\". Although both records have similar fields like episode number and season number, they do not refer to the same real-world entity.",
+            "time": 0.7168495655059814
+        },
+        {
+            "dataset": "D6",
+            "query_id": 500,
+            "ground_truth": 7436,
+            "answer": 3,
+            "response": " [3] Certain",
+            "time": 0.2341773509979248
+        },
+        {
+            "dataset": "D6",
+            "query_id": 520,
+            "ground_truth": 1720,
+            "answer": 1,
+            "response": "1, {Certain}",
+            "time": 0.25505685806274414
+        },
+        {
+            "dataset": "D6",
+            "query_id": 522,
+            "ground_truth": 2292,
+            "answer": 7,
+            "response": " [3], [4], [5], [6], [7], [8] all refer to the same real-world entity, i.e., William Rabkin. However, since they all have the same value for the job property, I cannot definitively say which one is the correct match without additional context or a unique identifier. Therefore, my confidence measure would be {Moderately-certain}.",
+            "time": 0.8329217433929443
+        },
+        {
+            "dataset": "D6",
+            "query_id": 602,
+            "ground_truth": 6500,
+            "answer": 0,
+            "response": "1 (Certain)",
+            "time": 0.20786356925964355
+        },
+        {
+            "dataset": "D6",
+            "query_id": 604,
+            "ground_truth": 4645,
+            "answer": 2,
+            "response": " [2] Certain",
+            "time": 0.25115418434143066
+        },
+        {
+            "dataset": "D6",
+            "query_id": 606,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2, {Certain}",
+            "time": 0.2489466667175293
+        },
+        {
+            "dataset": "D6",
+            "query_id": 627,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The record that refers to the same real-world entity as the given record is [1]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Richard Landau [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] writers. {Certain}",
+            "time": 0.809056282043457
+        },
+        {
+            "dataset": "D6",
+            "query_id": 638,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "3, Certain",
+            "time": 0.23702692985534668
+        },
+        {
+            "dataset": "D6",
+            "query_id": 645,
+            "ground_truth": 5963,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.2098703384399414
+        },
+        {
+            "dataset": "D6",
+            "query_id": 667,
+            "ground_truth": 6888,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.19383668899536133
+        },
+        {
+            "dataset": "D6",
+            "query_id": 677,
+            "ground_truth": 1274,
+            "answer": 3,
+            "response": " [3]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Tom Gries [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] director {Certain}",
+            "time": 0.6042177677154541
+        },
+        {
+            "dataset": "D6",
+            "query_id": 683,
+            "ground_truth": 688,
+            "answer": 3,
+            "response": " [3]  [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] Monkey Caretaker - Certain",
+            "time": 0.45606493949890137
+        },
+        {
+            "dataset": "D6",
+            "query_id": 686,
+            "ground_truth": 3319,
+            "answer": 1,
+            "response": " [1] Certain\n\nThe given record and the first candidate both refer to the same real-world entity, which is the animated TV show \"Backyard Beach\". The evidence for this conclusion comes from the matching title in both records. Additionally, the episode number, season number, and start year are consistent between the two records, further supporting the claim that they refer to the same entity.",
+            "time": 0.8411047458648682
+        },
+        {
+            "dataset": "D6",
+            "query_id": 690,
+            "ground_truth": 5547,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.18437600135803223
+        },
+        {
+            "dataset": "D6",
+            "query_id": 734,
+            "ground_truth": 7508,
+            "answer": 1,
+            "response": "1, {Certain}",
+            "time": 0.29552650451660156
+        },
+        {
+            "dataset": "D6",
+            "query_id": 764,
+            "ground_truth": 2470,
+            "answer": 5,
+            "response": " [3], [4], [5], [6], [7], [8] are the records that refer to the same real-world entity as the given record. I am {Certain} about this answer because all of these records have the same name value for the 'name' column, which is \"James B. Clark\".",
+            "time": 0.7549912929534912
+        },
+        {
+            "dataset": "D6",
+            "query_id": 779,
+            "ground_truth": 2853,
+            "answer": 1,
+            "response": " [3], [4] or [5] are the records that refer to the same real-world entity as the given record. All of these records have the same value for the \"name\" column, which is Bernard Girard. While they differ in the job property, this difference does not affect the identity of the entity. Therefore, I would say {Certain} that any of these records match the given one.",
+            "time": 0.7525320053100586
+        },
+        {
+            "dataset": "D6",
+            "query_id": 791,
+            "ground_truth": 5097,
+            "answer": 1,
+            "response": " [1] (Moderately-certain) The given record and candidate record [1] refer to the same real-world entity, as they share the title \"Rapacity In Blue\" and episode number \"4.0\" in season \"6.0\". However, the release date provided in the given record is different from that in candidate record [1]. The difference in the release date could be due to a mistake or mislabeling in one of the records.",
+            "time": 0.9864888191223145
+        },
+        {
+            "dataset": "D6",
+            "query_id": 798,
+            "ground_truth": 930,
+            "answer": 3,
+            "response": " [3]  [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] Namaste [COL] http://dbpedia.org/ontology/episodeNumber [VAL] 7.0 [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 9.0 [COL] https://www.scads.de/movieBenchmark/ontology/startYear [VAL] 2017-01-01 [COL] https://www.scads.de/movieBenchmark/ontology/genre_list [VAL] Comedy [COL] https://www.scads.de/movieBenchmark/ontology/runtimeMinutes [VAL] 35.0\n\n{Certain}",
+            "time": 1.5151004791259766
+        },
+        {
+            "dataset": "D6",
+            "query_id": 813,
+            "ground_truth": 3836,
+            "answer": 0,
+            "response": " [0] (Uncertain) The given record and the candidate record do not seem to refer to the same real-world entity, as the title, genre, and release date are different. However, it is worth noting that both records are related to movies, which could be a possible connection in a broader context if more information about the movies' production or distribution is available.",
+            "time": 0.7448432445526123
+        },
+        {
+            "dataset": "D6",
+            "query_id": 819,
+            "ground_truth": 6186,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.23994231224060059
+        },
+        {
+            "dataset": "D6",
+            "query_id": 827,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "3 (Certain)",
+            "time": 0.23875045776367188
+        },
+        {
+            "dataset": "D6",
+            "query_id": 829,
+            "ground_truth": 6174,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.2049877643585205
+        },
+        {
+            "dataset": "D6",
+            "query_id": 831,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "0 (Certain)",
+            "time": 0.19298577308654785
+        },
+        {
+            "dataset": "D6",
+            "query_id": 833,
+            "ground_truth": 6852,
+            "answer": 4,
+            "response": " Answer: [3, 4, 5, 6, 9, 10]\n   Confidence measure: {Certain}",
+            "time": 0.4753451347351074
+        },
+        {
+            "dataset": "D6",
+            "query_id": 841,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2, {Certain}",
+            "time": 0.20583224296569824
+        },
+        {
+            "dataset": "D6",
+            "query_id": 843,
+            "ground_truth": 2697,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.2200183868408203
+        },
+        {
+            "dataset": "D6",
+            "query_id": 852,
+            "ground_truth": 6576,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.2240438461303711
+        },
+        {
+            "dataset": "D6",
+            "query_id": 854,
+            "ground_truth": 208,
+            "answer": 2,
+            "response": " The corresponding record is any of the records [1], [2], [3], [4], [5], [6], [8], or [10]. I am certain that these records refer to the same real-world entity as the given record.",
+            "time": 0.6270794868469238
+        },
+        {
+            "dataset": "D6",
+            "query_id": 862,
+            "ground_truth": 7006,
+            "answer": 6,
+            "response": " The record that refers to the same real-world entity as the given record is [6]. This is {Certain} because both records have the same title \"The Bamboo Curtain\" and the same release date \"1959-12-14\".",
+            "time": 0.6847014427185059
+        },
+        {
+            "dataset": "D6",
+            "query_id": 876,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (Certain)",
+            "time": 0.23827600479125977
+        },
+        {
+            "dataset": "D6",
+            "query_id": 896,
+            "ground_truth": 115,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.20978212356567383
+        },
+        {
+            "dataset": "D6",
+            "query_id": 924,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [3] \"The Beach at Belle Anse\". This is {Certain} because both records share the title \"The Beach\" and have a startYear of 1962-01-01. Additionally, they belong to the genre Adventure.",
+            "time": 0.791459321975708
+        },
+        {
+            "dataset": "D6",
+            "query_id": 934,
+            "ground_truth": 2872,
+            "answer": 0,
+            "response": " [2] Certain, as both the given record and this candidate have the same title \"The fifth column\". However, it's important to note that the given record refers to an episode of a TV show while this candidate appears to refer to a movie.",
+            "time": 0.5041399002075195
+        },
+        {
+            "dataset": "D6",
+            "query_id": 948,
+            "ground_truth": 5652,
+            "answer": 2,
+            "response": " [2] Certain",
+            "time": 0.23146533966064453
+        },
+        {
+            "dataset": "D6",
+            "query_id": 974,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "0 (Certain)\n\nThe given record refers to the real-world entity of Maggie Cheung, a Hong Kong actress and singer. Neither candidate 1 (Maggie Baird) nor candidate 2 (Maggie Rush) is associated with the same real-world entity as Maggie Cheung, as they are not actresses or have no known connection to the entertainment industry.",
+            "time": 0.771005392074585
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1038,
+            "ground_truth": 7627,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.20147705078125
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1045,
+            "ground_truth": 5305,
+            "answer": 3,
+            "response": " [3]  Abduction, with the corresponding record number [17.0], has the same real-world entity as the given record. {Certain}",
+            "time": 0.6321020126342773
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1067,
+            "ground_truth": 1769,
+            "answer": 3,
+            "response": "3, {Certain}",
+            "time": 0.2163994312286377
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1093,
+            "ground_truth": 6138,
+            "answer": 1,
+            "response": "0 (Certain)\n\nThe given record and the candidate record both refer to the same real-world entity, Gloria DeHaven. The job field in the candidate record is not one of the primary professions listed in the given record, but it does not change the fact that they are referring to the same person.",
+            "time": 0.660895586013794
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1114,
+            "ground_truth": 61,
+            "answer": 1,
+            "response": " [1]  (Certain)",
+            "time": 0.26024866104125977
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1115,
+            "ground_truth": 7782,
+            "answer": 3,
+            "response": " The corresponding record is any of the records [3], [4], [5], [6], [7], [10]. I am {Certain} about this answer as all these records refer to Leslie Libman, who is the same real-world entity as in the given record.",
+            "time": 0.6859645843505859
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1129,
+            "ground_truth": 3434,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.1967175006866455
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1131,
+            "ground_truth": 7320,
+            "answer": 0,
+            "response": " Answer: [1], [2], [3], [4], [5], [6], [7], [8], [9], [10]\n   Confidence: Certain",
+            "time": 0.5303096771240234
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1145,
+            "ground_truth": 5182,
+            "answer": 3,
+            "response": " [3]  [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] Unpopular Mechanics [COL] http://dbpedia.org/ontology/episodeNumber [VAL] 4.0 [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 3.0 [COL] https://www.scads.de/movieBenchmark/ontology/startYear [VAL] 1999-01-01 {Certain}",
+            "time": 1.096174955368042
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1162,
+            "ground_truth": 4941,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.2768564224243164
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1223,
+            "ground_truth": 3725,
+            "answer": 4,
+            "response": " [4]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Whitney Ransick [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] director\n\n{Certain}",
+            "time": 0.7189483642578125
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1228,
+            "ground_truth": 671,
+            "answer": 2,
+            "response": "2 or [0] (Certain)",
+            "time": 0.22742915153503418
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1242,
+            "ground_truth": 7580,
+            "answer": 3,
+            "response": " [3] The Blind Date, Certain",
+            "time": 0.3366565704345703
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1246,
+            "ground_truth": 6249,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.19663381576538086
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1264,
+            "ground_truth": 5742,
+            "answer": 1,
+            "response": "1 or [0] (Certain)",
+            "time": 0.23532652854919434
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1267,
+            "ground_truth": 1610,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.20787572860717773
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1277,
+            "ground_truth": 479,
+            "answer": 7,
+            "response": " [7]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Alex Graves [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] director - Certain",
+            "time": 0.6510014533996582
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1297,
+            "ground_truth": 6512,
+            "answer": 0,
+            "response": "2 (Moderately-certain)\n\nThe reason for this is that the given record and candidate 2 both have the same genre (\"Adventure\") and share a similar format in their title structure, which suggests they might belong to the same series or franchise. However, without more specific information about the context of these records, it's not completely certain that they refer to the same real-world entity.",
+            "time": 0.753631591796875
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1326,
+            "ground_truth": 3056,
+            "answer": 6,
+            "response": "2 [Moderately-certain]",
+            "time": 0.3195674419403076
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1329,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (Certain)",
+            "time": 0.20083045959472656
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1334,
+            "ground_truth": 51,
+            "answer": 0,
+            "response": " [1] (Moderately-certain)\n\nThe given record refers to a movie, and the candidate records also refer to an episode number and season number, which are typically associated with TV shows rather than movies. However, both candidate records do not have the \"startYear\" field, which is present in the given record. The first candidate record has a release date (1980-05-14) that is earlier than the start year of the given record (2006). The second candidate record does not provide any information about the title or genre of the entity, which are also present in the given record. Therefore, it is more likely that the first candidate record refers to a different real-world entity compared to the given record.",
+            "time": 1.3169920444488525
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1351,
+            "ground_truth": 5899,
+            "answer": 1,
+            "response": " [1]  (Certain)",
+            "time": 0.21596980094909668
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1353,
+            "ground_truth": 3020,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.24107098579406738
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1368,
+            "ground_truth": 6618,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.1997666358947754
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1384,
+            "ground_truth": 2359,
+            "answer": 5,
+            "response": " The record that refers to the same real-world entity as the given record is [6]. {Certain}",
+            "time": 0.3802368640899658
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1392,
+            "ground_truth": 1600,
+            "answer": 2,
+            "response": " [2] Certain",
+            "time": 0.20277142524719238
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1397,
+            "ground_truth": 7378,
+            "answer": 7,
+            "response": " [7]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Howard Jerome [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] guestStars\n\n{Certain}",
+            "time": 0.709235429763794
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1403,
+            "ground_truth": 6944,
+            "answer": 3,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [3]. This is {Certain}.",
+            "time": 0.35185718536376953
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1409,
+            "ground_truth": 3087,
+            "answer": 0,
+            "response": "1 (Certain)",
+            "time": 0.24404668807983398
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1475,
+            "ground_truth": 2581,
+            "answer": 0,
+            "response": " [0] (Uncertain) The given record and the candidate record do not seem to refer to the same real-world entity based on the title, genre, or any other provided information. However, it's important to note that the absence of a specific connection does not necessarily mean they are unrelated in a broader context. For instance, both could be part of the same TV series but belong to different episodes or seasons. To confirm a connection, additional context or information would be required.",
+            "time": 0.9139881134033203
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1478,
+            "ground_truth": 6219,
+            "answer": 0,
+            "response": " [1] (Certain)",
+            "time": 0.22788166999816895
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1489,
+            "ground_truth": 42,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.19894886016845703
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1511,
+            "ground_truth": 1839,
+            "answer": 0,
+            "response": " [1] (Moderately-certain) The given record and the candidate record [1] refer to different real-world entities, but they share some similarities such as the season number (5.0). However, the title \"Diener\" in the given record is not found in the candidate record [1]. Instead, it has a different title \"The Documentary\". The episode numbers are also different (14.0 vs 11.0), and the genre list for the given record includes Crime, Drama, Mystery while the candidate record does not provide any genre information. However, they both belong to the same season (5.0) and were released in the same year (1997).",
+            "time": 1.264087200164795
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1529,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [2], [3], [4], [5], [6] all refer to the same real-world entity as the given record, i.e., John Kneubuhl who is also a writer. However, since we don't have information about his death and birth years in these records, I would say that the match is {Uncertain} until more data is provided.",
+            "time": 0.7661175727844238
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1535,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1. The surveillance tape from Luther's condo is selected, which shows Luther's conversation with a woman where he mentions she will keep in touch. (episode number: 4.0, season number: 6.0, release date: 1997-11-07)\n   - Title: Justice (2)\n   - Abstract: Jake Rodzinski has trouble dealing with the verdict of the trial and takes justice into his own hands. Kellerman is back from a family wedding in Wisconsin picks up the case of the murder of Kenny Damon. Lewis is not allowed to know all the details of Kellerman's investigation, because of his past relationship with Rodzinski, their chief suspect. Bayliss is at odds with Pembleton over the disposition of a grilled cheese sandwich.\n\n  2. Kellerman tracks down the old surveillance equipment from Luther's condo to find more evidence. (episode number: not specified, season number: 6.0, release date: not specified)\n\n  3. A possible suspect is found in the rape case that doesn't turn into anything. (episode number: not specified, season number: 6.0, release date: not specified)\n\n  4. A recanvas of the bars brings a new suspect to light in the murder case. (episode number: not specified, season number: 6.0, release date: not specified)\n\n  5. The salad might have worked its magic, because Mary gives birth, although there are complications that cause Frank to think about the job's consequences. (episode number: 4.0, season number: 6.0, release date: 1997-11-07)\n   - Title: Justice (2)\n   - Abstract: Jake Rodzinski has trouble dealing with the verdict of the trial and takes justice into his own hands. Kellerman is back from a family wedding in Wisconsin picks up the case of the murder of Kenny Damon. Lewis is not allowed to know all the details of Kellerman's investigation, because of his past relationship with Rodzinski, their chief suspect. Bayliss is at odds with Pembleton over the disposition of a grilled cheese sandwich.\n\n  6. Kellerman investigates the murder of Kenny Damon, but their chief suspect is Lewis, with whom he has a past relationship. (episode number: not specified, season number: 6.0, release date: not specified)\n\n  7. Bayliss is on vacation while Stivers rotates into homicide, and Kellerman isn't happy to see her. (episode number: 14.0, season number: 4.0, release date: 1996-02-23)\n   - Title: Something Sacred (1)\n   - Abstract: Kellerman is trying to find Lewis, who's disappeared since his suspension. Bayliss is on vacation. Stivers rotates into homicide and Kellerman isn't happy to see her. A priest is found murdered. Falsone attends a custody deposition hearing. A tape is delivered to Channel 11 that contains some startling information from a Swami about the priest's activities involving young boys. Munch and Kellerman seek out the two boys who were at the scene of the crime; meanwhile the other detectives seek out the Swami. Both are located, though the boys do not provide anything conclusive; they are held in protective custody. Kellerman searches for Lewis. Meanwhile, church members protest in front of the station house. Falsone gets his son for a weekend. Ballard and Gharty detain a corner kid who might be identifiable as one of three who had frightened a priest. Unfortunately, that priest (a monsignor) can't make a positive ID. Because of public pressure, the boys are released from custody to stay with ...\n\n  8. Church members protest in front of the station house while Kellerman searches for Lewis. (episode number: 14.0, season number: 4.0, release date: 1996-02-23)\n   - Title: Something Sacred (1)\n   - Abstract: Kellerman is trying to find Lewis, who's disappeared since his suspension. Bayliss is on vacation. Stivers rotates into homicide and Kellerman isn't happy to see her. A priest is found murdered. Falsone attends a custody deposition hearing. A tape is delivered to Channel 11 that contains some startling information from a Swami about the priest's activities involving young boys. Munch and Kellerman seek out the two boys who were at the scene of the crime; meanwhile the other detectives seek out the Swami. Both are located, though the boys do not provide anything conclusive; they are held in protective custody. Kellerman searches for Lewis. Meanwhile, church members protest in front of the station house. Falsone gets his son for a weekend. Ballard and Gharty detain a corner kid who might be identifiable as one of three who had frightened a priest. Unfortunately, that priest (a monsignor) can't make a positive ID. Because of public pressure, the boys are released from custody to stay with ...\n\n  9. The boys are released from custody due to public pressure. (episode number: 14.0, season number: 4.0, release date: 1996-02-23)\n   - Title: Something Sacred (1)\n   - Abstract: Kellerman is trying to find Lewis, who's disappeared since his suspension. Bayliss is on vacation. Stivers rotates into homicide and Kellerman isn't happy to see her. A priest is found murdered. Falsone attends a custody deposition hearing. A tape is delivered to Channel 11 that contains some startling information from a Swami about the priest's activities involving young boys. Munch and Kellerman seek out the two boys who were at the scene of the crime; meanwhile the other detectives seek out the Swami. Both are located, though the boys do not provide anything conclusive; they are held in protective custody. Kellerman searches for Lewis. Meanwhile, church members protest in front of the station house. Falsone gets his son for a weekend. Ballard and Gharty detain a corner kid who might be identifiable as one of three who had frightened a priest. Unfortunately, that priest (a monsignor) can't make a positive ID. Because of public pressure, the boys are released from custody to stay with ...",
+            "time": 11.31934905052185
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1537,
+            "ground_truth": 4568,
+            "answer": 6,
+            "response": " Answer: [1-9] (All the candidate records refer to the same real-world entity as the given record, i.e., William Froug.)\n   Confidence measure: {Certain}",
+            "time": 0.4882359504699707
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1557,
+            "ground_truth": 7574,
+            "answer": 3,
+            "response": " [3] 100th Dirty Job Special, as it shares the same title and release year with the given record. {Certain}",
+            "time": 0.5294146537780762
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1560,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The given record and candidate record [1] refer to different real-world entities, as they have different titles (Three and Two, Please vs. Please Believe Me).\n\n   Candidate record [2], however, shares the same season number (3.0) with the given record, which suggests that it might be from the same TV series. However, without additional information such as genre or runtime, I cannot confirm with certainty that they refer to the same real-world entity. Therefore, my confidence measure is {Moderately-certain}.",
+            "time": 0.9799783229827881
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1571,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2, {Certain}",
+            "time": 0.2940199375152588
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1580,
+            "ground_truth": 3036,
+            "answer": 3,
+            "response": " [3]  [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] Vendetta [COL] http://dbpedia.org/ontology/episodeNumber [VAL] 3.0 [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 3.0 [COL] https://www.scads.de/movieBenchmark/ontology/startYear [VAL] 1961-01-01 [COL] https://www.scads.de/movieBenchmark/ontology/genre_list [VAL] Adventure [COL] https://www.scads.de/movieBenchmark/ontology/runtimeMinutes [VAL] 60.0\n\n{Certain}",
+            "time": 1.5309901237487793
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1593,
+            "ground_truth": 6555,
+            "answer": 4,
+            "response": " [4]  [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] Docventures [COL] http://dbpedia.org/ontology/releaseDate [VAL] 2013-08-28\n\n{Certain}",
+            "time": 0.6484992504119873
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1608,
+            "ground_truth": 3214,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.23831701278686523
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1619,
+            "ground_truth": 1077,
+            "answer": 2,
+            "response": "2, {Certain}",
+            "time": 0.21202588081359863
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1640,
+            "ground_truth": 307,
+            "answer": 0,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2] \"The Death-Divers\". This is {Certain} because both records share the same season number (1.0) and genre (Adventure). Additionally, they were released in 1960, although the exact episode number differs. However, since the title of the given record (\"The Forbidden Sea\") matches exactly with the title of candidate record [2] (\"The Death-Divers\"), it is reasonable to assume that these two records likely refer to the same movie, despite the minor differences in other fields.",
+            "time": 1.1691784858703613
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1647,
+            "ground_truth": 5709,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.2067277431488037
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1648,
+            "ground_truth": 5156,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.19722199440002441
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1677,
+            "ground_truth": 5719,
+            "answer": 1,
+            "response": " [1]  (Certain)",
+            "time": 0.23492002487182617
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1684,
+            "ground_truth": 7730,
+            "answer": 1,
+            "response": " [0] (Certain) The given record and the candidate record do not refer to the same real-world entity as they have different professions. The given record states that Dana Medrick is an actress, while the candidate record states that Dana Med?ick is an actor.",
+            "time": 0.6038048267364502
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1700,
+            "ground_truth": 2329,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.22322893142700195
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1750,
+            "ground_truth": 4631,
+            "answer": 2,
+            "response": "2, {Certain}",
+            "time": 0.21395158767700195
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1770,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [0] (Certain) The given record and the candidate record do not refer to the same real-world entity as they have different names. The given record refers to Marc Alaimo, while the candidate record refers to Marc Donato.",
+            "time": 0.5457682609558105
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1771,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [1] Certain",
+            "time": 0.19206905364990234
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1776,
+            "ground_truth": 5988,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.2241957187652588
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1780,
+            "ground_truth": 4235,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.2249925136566162
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1781,
+            "ground_truth": 3829,
+            "answer": 1,
+            "response": " [1] (Certain) The given record and the candidate record both refer to the same TV show titled \"Coal Miner\". They share the same episode number (season 2, episode 13) and season number (season 2). Additionally, they have the same start year (2006), which is not explicitly stated in the given record but can be inferred from the release date of the candidate record. The runtime minutes are also similar, although not exactly the same. However, the genre is different between the two records, with the given record listing it as Reality-TV and the candidate record not providing a genre.",
+            "time": 1.1400847434997559
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1783,
+            "ground_truth": 1242,
+            "answer": 5,
+            "response": " The given record and candidates all refer to the same real-world entity, Jean de Segonzac. However, since all candidate records have the exact same structure as the given record, I cannot determine which specific record is being referred to without additional context or a unique identifier. Therefore, my confidence in this answer is {Uncertain}.",
+            "time": 0.6634743213653564
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1800,
+            "ground_truth": 5467,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.23835396766662598
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1833,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [4]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Keith David [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] guestStars\n\n{Moderately-certain}",
+            "time": 0.6590473651885986
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1835,
+            "ground_truth": 4684,
+            "answer": 1,
+            "response": " The given record and candidate record [1] both refer to the same real-world entity, \"Myths & Monsters\". This is {Certain}. The difference lies in the additional information provided in the candidate record, such as the abstract and release date. However, since we are only asked to find a match based on title, the answer is [1].",
+            "time": 0.7780482769012451
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1836,
+            "ground_truth": 3220,
+            "answer": 5,
+            "response": " The given and candidate records all refer to the same real-world entity, namely Daniel Sackheim. I am certain about this answer.",
+            "time": 0.36974239349365234
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1847,
+            "ground_truth": 7033,
+            "answer": 0,
+            "response": "1 (Moderately-certain)\n\nThe given record refers to a Reality-TV show, and the candidate record 1 also refers to a TV show, specifically a cartoon. While it's not explicitly stated that it is a reality TV show, the nature of the show being based on a series (Tales from the Crypt) suggests it might be a dramatized or fictionalized version of real events, which is characteristic of Reality-TV. The release date also falls outside the given record's start year (2006).",
+            "time": 1.1343193054199219
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1856,
+            "ground_truth": 6705,
+            "answer": 3,
+            "response": "3, {Certain}",
+            "time": 0.25096559524536133
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1865,
+            "ground_truth": 5775,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.2519838809967041
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1883,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "0 (Certain)",
+            "time": 0.19372177124023438
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1887,
+            "ground_truth": 7553,
+            "answer": 5,
+            "response": "2, 4, 5, or 7. All these records refer to the same real-world entity as the given record, which is Jakob Verbruggen, a director, producer, and member of the casting department. {Certain}",
+            "time": 0.632272481918335
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1891,
+            "ground_truth": 907,
+            "answer": 2,
+            "response": " [2]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Stephen Gyllenhaal [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] director - {Certain}",
+            "time": 0.5749118328094482
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1908,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "0 (Certain)\n\nThe given record and the candidate record do not refer to the same real-world entity. The given record refers to Hugh Lawrence, an actor who died in 1969, while the candidate record refers to Jay Huguley, a person who has guest-starred in movies or TV shows.",
+            "time": 0.7129318714141846
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1919,
+            "ground_truth": 3870,
+            "answer": 2,
+            "response": " [2] Certain",
+            "time": 0.1949324607849121
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1937,
+            "ground_truth": 3540,
+            "answer": 10,
+            "response": "4 (Certain)",
+            "time": 0.3807258605957031
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1968,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (Certain)",
+            "time": 0.19531893730163574
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1973,
+            "ground_truth": 7076,
+            "answer": 4,
+            "response": " [9]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Christopher Kyle [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] writers - Certain",
+            "time": 0.6691644191741943
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1997,
+            "ground_truth": 4581,
+            "answer": 1,
+            "response": " [1] or [2] (Moderately-certain)",
+            "time": 0.2266676425933838
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2039,
+            "ground_truth": 6768,
+            "answer": 0,
+            "response": " [1]  [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] Like A Pierrot Ghost ~ Bamboo Derby III [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 1.0\n\n{Uncertain}",
+            "time": 0.7632219791412354
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2044,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Courtney Cronin [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] guestStars\n\n{Moderately-certain}",
+            "time": 0.7019519805908203
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2046,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [1] Certain, as the given record and candidate 1 both refer to the same real-world entity, Clare Higgins, who is an actress and soundtrack artist. The difference in their job titles (guest stars) does not affect the fact that they are referring to the same person.",
+            "time": 0.64402174949646
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2053,
+            "ground_truth": 2710,
+            "answer": 2,
+            "response": " [2]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Larry Blyden [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] guestStars - {Certain}",
+            "time": 0.6548447608947754
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2057,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The given record and candidates all refer to the real-world entity \"Laura Shepherd\". However, none of the candidate records have a profession that includes \"producer\" or \"actress\", which are present in the given record. Therefore, there is no exact match among the candidate records.\n\n   Confidence measure: {Uncertain}",
+            "time": 0.6913793087005615
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2063,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "0 (Certain)",
+            "time": 0.23569464683532715
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2087,
+            "ground_truth": 7550,
+            "answer": 10,
+            "response": " [10]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Michael Barry [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] guestStars {Certain}",
+            "time": 0.7031221389770508
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2117,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "0 (Certain)\n\nThe given record refers to Matti Ij\u00e4s, a writer, director, and actor. The candidate records refer to an episode of the TV series \"Young Jin Gets Released\". While it's possible for Matti Ij\u00e4s to be involved in a TV show or movie as a writer, director, or actor, there is no direct connection between the given record and this specific candidate record. Therefore, there is no matching record among the candidates.",
+            "time": 0.8209257125854492
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2129,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [1] (Moderately-certain) The given record and the candidate record do not refer to the same real-world entity, but they share some similarities such as being part of the same movie benchmark. However, the title, episode number, season number, release date, genre, and runtime minutes are different between the two records. The candidate record seems to be a TV episode from a different series or season, while the given record appears to be a movie.",
+            "time": 0.9239540100097656
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2131,
+            "ground_truth": 6383,
+            "answer": 3,
+            "response": " [3]  [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] Hostile Makeover [COL] http://dbpedia.org/ontology/episodeNumber [VAL] 1.0 [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 6.0 [COL] http://dbpedia.org/ontology/releaseDate [VAL] 2016-02-01\n\n{Certain}",
+            "time": 1.0655410289764404
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2133,
+            "ground_truth": 7292,
+            "answer": 3,
+            "response": " [3]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Roxann Dawson [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] director - {Certain}",
+            "time": 0.6604371070861816
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2136,
+            "ground_truth": 2957,
+            "answer": 8,
+            "response": " [8]  [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] A Very Venture Christmas [COL] http://dbpedia.org/ontology/abstract [VAL] Dr. Venture is a bit behind on his shopping, but he's excited about hosting his annual Christmas Eve shindig. Brock turns out to have some sentimental Yuletide traditions. Dean and Hank, who still believe in Santa Claus, accidentally unlock a magical demon who threatens to ruin Dr. Venture's annual Christmas party and murder all his guests. Dr. Billy Quizboy and Mr. White hit on Triana, Dr. Orpheus' underage daughter. Meanwhile, The Monarch plans the ultimate gift for Dr. Girlfriend--the destruction of the entire Venture Compound. [COL] http://dbpedia.org/ontology/episodeNumber [VAL] 2.0 [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 0.0 [COL] http://dbpedia.org/ontology/releaseDate [VAL] 2004-12-19\n\n{Certain}",
+            "time": 2.306743621826172
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2157,
+            "ground_truth": 4792,
+            "answer": 2,
+            "response": " [2]  [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] Mule Logger [COL] http://dbpedia.org/ontology/abstract [VAL] 'Mike joins forces with a master-cooper, or in laymen's terms, a barrel maker. Mike also teams up with some mule loggers. [COL] http://dbpedia.org/ontology/episodeNumber [VAL] 3.0 [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 3.0 [COL] http://dbpedia.org/ontology/releaseDate [VAL] 2007-01-23\n\n{Certain}",
+            "time": 1.5035321712493896
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2167,
+            "ground_truth": 1508,
+            "answer": 1,
+            "response": " [1] Certain",
+            "time": 0.30420589447021484
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2174,
+            "ground_truth": 6644,
+            "answer": 2,
+            "response": " [2]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] V?clav Voska [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] actor\n\n{Certain}",
+            "time": 0.7428364753723145
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2214,
+            "ground_truth": 7700,
+            "answer": 0,
+            "response": " [4]  [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] Stranger in Town [COL] http://dbpedia.org/ontology/abstract [VAL] Ed Sawyer, a mysterious stranger, arrives in Mayberry and disrupts the lives of the townspeople because he appears to know everyone's name, intimate details about their lives, and other startling facts about them. [COL] http://dbpedia.org/ontology/episodeNumber [VAL] 12.0 [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 1.0 [COL] http://dbpedia.org/ontology/releaseDate [VAL] 1960-12-26\n\n{Moderately-certain}",
+            "time": 1.636448860168457
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2219,
+            "ground_truth": 7658,
+            "answer": 3,
+            "response": " [3] (Certain)",
+            "time": 0.29139256477355957
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2220,
+            "ground_truth": 5946,
+            "answer": 5,
+            "response": " [6]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Sharat Sardana [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] writers {Certain}",
+            "time": 0.6788995265960693
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2236,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " Answer: [1-10]  All the candidate records refer to the same real-world entity, Nic Pizzolatto, who is a writer. The given record and the candidate records are about the same person but with different attributes. The given record states that Nic Pizzolatto's name is Luci Natteford in the movie world, while the candidate records state that his name is Nic Pizzolatto in real life.\n   Confidence: {Certain}",
+            "time": 0.8897414207458496
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2245,
+            "ground_truth": 3769,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.2760167121887207
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2249,
+            "ground_truth": 4114,
+            "answer": 9,
+            "response": " The given record and candidates [1], [2], [3], [4], [5], [6], [7], [8] all refer to the same real-world entity, Timothy Hutton. However, only candidate [9] refers to one of his primary professions as an actor, which is also mentioned in the given record. Therefore, there is no exact match among the candidates that refers to the same real-world entity as the given record with a specific job as 'directors'. So, there is no corresponding record number to answer.\n\n   Confidence measure: {Uncertain}",
+            "time": 1.1181864738464355
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2274,
+            "ground_truth": 4615,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.2820906639099121
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2280,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "0 (Certain)\n\nThe given record refers to a person named Karel Kohout, who was an editor and died in 2010. The candidate record [1] refers to a TV show episode titled \"Presenting document Kumar?\" which does not share the same real-world entity as Karel Kohout.",
+            "time": 0.6538639068603516
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2320,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [0] (Certain) The given record and the candidate record do not refer to the same real-world entity. The given record is about Gregory Irvin, born in 1952 and a primary profession as an actor. The candidate record is about Iwan Rheon, but no birth year or profession information is provided. Therefore, they are different individuals.",
+            "time": 0.7170681953430176
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2333,
+            "ground_truth": 31,
+            "answer": 7,
+            "response": "7, {Certain}",
+            "time": 0.2530977725982666
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2335,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2, {Moderately-certain}",
+            "time": 0.23277521133422852
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2353,
+            "ground_truth": 167,
+            "answer": 7,
+            "response": "2, Certain",
+            "time": 0.23422026634216309
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2359,
+            "ground_truth": 7220,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.22085189819335938
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2361,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [1] (Uncertain)\n\nThe given record refers to a movie, specifically \"The Olden Days Coat\" from 1981 with the genre Fantasy and Short. The candidate record refers to an episode of a TV show, \"The Feather Cloak\", released in 1961. While both records have titles that could be interpreted as clothing-related, they are different types of media (movie vs TV show) and were produced in different time periods. Therefore, there is no certain match between the two records.",
+            "time": 1.0069146156311035
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2364,
+            "ground_truth": 4364,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.19692468643188477
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2379,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2 (Moderately-certain)",
+            "time": 0.23319196701049805
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2410,
+            "ground_truth": 2105,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.19978737831115723
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2428,
+            "ground_truth": 1940,
+            "answer": 1,
+            "response": " [1] or [2]  {Certain}",
+            "time": 0.25014281272888184
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2430,
+            "ground_truth": 7160,
+            "answer": 1,
+            "response": " [1]  Certain\n\nThe given record refers to the same real-world entity as candidate record [1]. Both records share the title \"The Brothers Gruff\" and the season number \"2.0\". Additionally, they both belong to the same genre list (Animation, Comedy, Fantasy) and were released in the same year, 1994. The only difference is the episode number and the release date, but these differences do not affect the entity being the same.",
+            "time": 0.9722092151641846
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2431,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [5]. This is {Certain} because both records share the same values for 'title', 'seasonNumber', and 'releaseDate'. However, they differ in the episode number and genre. In this case, we can assume that the episode number might be different due to a typo or mislabeling in one of the records.",
+            "time": 0.8309957981109619
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2459,
+            "ground_truth": 36,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.1929323673248291
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2465,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 or [0] (There is no exact match, but the candidate record refers to the same real-world entity as the given record with a slight difference in name. The given record refers to Charles Herbert, while the candidate record refers to Herbert Marshall, who was also known as Charles Herbert.) {Moderately-certain}",
+            "time": 0.675778865814209
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2468,
+            "ground_truth": 3303,
+            "answer": 2,
+            "response": " The given record and candidate record number [1] refer to the same real-world entity, as both mention David M. Barsky. However, the given record states that his primary professions are producer, production_manager, and camera_department, while candidate record number [1] mentions director as his job. Since the candidate record does not match the given record exactly in terms of profession, I would say this is {Uncertain} whether they refer to the same real-world entity with respect to their professions.",
+            "time": 0.9062910079956055
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2470,
+            "ground_truth": 2471,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.2627873420715332
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2477,
+            "ground_truth": 4610,
+            "answer": 0,
+            "response": " [7]  [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] Episode 23 [COL] http://dbpedia.org/ontology/episodeNumber [VAL] 23.0 [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 2.0 [COL] http://dbpedia.org/ontology/releaseDate [VAL] 2017-09-14\n\n{Certain}",
+            "time": 1.18638014793396
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2479,
+            "ground_truth": 2081,
+            "answer": 3,
+            "response": "2 or [1] (Moderately-certain) - Both Layton Williams and Paul Copley are actors, and their names sound similar to William Colgate. However, the given record states that William Colgate is an actor, so it's more likely to be one of these two candidates who share the same profession but not necessarily the name.",
+            "time": 0.6896989345550537
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2485,
+            "ground_truth": 3895,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.2690000534057617
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2506,
+            "ground_truth": 7760,
+            "answer": 2,
+            "response": " [1] Certain, as all the candidate records refer to the same person (Simon Oakland), but only record [1] specifies the primary profession of the person which is the same as in the given record.",
+            "time": 0.483048677444458
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2520,
+            "ground_truth": 2094,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.1947925090789795
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2524,
+            "ground_truth": 4782,
+            "answer": 8,
+            "response": " [8] Dirtiest Water Jobs, since it shares the same title with the given data and also has a similar description involving water-related jobs. However, it is important to note that this match is not perfect as the episode numbers and seasons do not align exactly. But considering the context provided, it seems like the closest match.\n\n   Confidence level: Medium (4/10)",
+            "time": 1.0527310371398926
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2534,
+            "ground_truth": 4489,
+            "answer": 5,
+            "response": "5 (Certain)",
+            "time": 0.250415563583374
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2542,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (Moderately-certain)",
+            "time": 0.32625436782836914
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2547,
+            "ground_truth": 6540,
+            "answer": 3,
+            "response": "2, {Certain}",
+            "time": 0.20968914031982422
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2552,
+            "ground_truth": 1879,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.19896340370178223
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2564,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2, {Certain}",
+            "time": 0.2149207592010498
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2585,
+            "ground_truth": 390,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.21193885803222656
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2589,
+            "ground_truth": 6450,
+            "answer": 0,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [5]. Both records share the same values for 'title', 'episodeNumber' (within the same season), and 'genre_list'. However, they differ in the 'startYear' and 'runtimeMinutes', which are not present in the candidate records. The confidence measure is {Moderately-certain} because while the majority of the values match, there are differences in the attributes that were not provided in the candidate records.",
+            "time": 1.0503242015838623
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2645,
+            "ground_truth": 5901,
+            "answer": 2,
+            "response": "2, {Certain}",
+            "time": 0.20777511596679688
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2649,
+            "ground_truth": 5005,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.23689985275268555
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2652,
+            "ground_truth": 1241,
+            "answer": 2,
+            "response": " [2]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Kiyoshi Kobayashi [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] actor\n\n{Certain}",
+            "time": 0.6693730354309082
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2660,
+            "ground_truth": 4,
+            "answer": 7,
+            "response": " The given entity record and candidate records all refer to different individuals, as the names are slightly different (Noel Behn vs. Noah Plener). However, if we consider that there might be a typographical error in one of the records, then it is possible that the correct match could be found among the candidates. Since I cannot confirm this with certainty, my answer would be {Uncertain}.\n\nTo find the correct match, you should check the original source or data for the names to ensure they are correctly spelled and refer to the same individual. If necessary, you can also perform a web search to verify the names and their associated professions.",
+            "time": 1.1808040142059326
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2680,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [1] or [2] (Moderately-certain)\n\nThe candidates refer to the same real-world entity as the given record, Robert Duvall, because they share the same name \"Robert Douglas\". However, the given record states that Robert Duvall is an actor, producer, and soundtrack artist, while the candidates only mention him as a guest star. This discrepancy in professions makes it moderately certain rather than certain that these records refer to the same entity.",
+            "time": 0.8518280982971191
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2732,
+            "ground_truth": 5415,
+            "answer": 7,
+            "response": "2, {Certain}",
+            "time": 0.29018187522888184
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2734,
+            "ground_truth": 3238,
+            "answer": 0,
+            "response": "1 (Certain)",
+            "time": 0.21686935424804688
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2738,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2, {Moderately-certain}",
+            "time": 0.256197452545166
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2760,
+            "ground_truth": 3533,
+            "answer": 0,
+            "response": " [3]  [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] Episode 13 [COL] http://dbpedia.org/ontology/episodeNumber [VAL] 13.0 [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 3.0 [COL] http://dbpedia.org/ontology/releaseDate [VAL] 2019-06-22\n\n{Certain}",
+            "time": 1.0823864936828613
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2766,
+            "ground_truth": 6855,
+            "answer": 0,
+            "response": " Answer: [1-10] (Certain) All the candidate records refer to the same real-world entity, David Simon, but they do not provide enough specificity about his primary professions as mentioned in the given record. However, since all of them list him as a 'writer', it is certain that they are related to the same person.",
+            "time": 0.7726819515228271
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2794,
+            "ground_truth": 7388,
+            "answer": 0,
+            "response": "2, {Moderately-certain}. The given record and the second candidate share the same start year (1996), which is a strong indicator that they might refer to the same real-world entity. However, without more specific information about the movie or TV show, it's not certain that they are exactly the same.",
+            "time": 0.6878414154052734
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2797,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [1]  Certain, as both records refer to the same real-world entity \"Abraham Sofaer\" and share the value for the name field. However, they differ in their job field, but since the given record mentions \"actor\" as a primary profession, it is reasonable to assume that the job field in the candidate record also refers to Abraham Sofaer as an actor, even though it specifies \"guestStars\".",
+            "time": 0.8348226547241211
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2798,
+            "ground_truth": 3516,
+            "answer": 1,
+            "response": " [4] Certain",
+            "time": 0.20515036582946777
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2809,
+            "ground_truth": 5969,
+            "answer": 2,
+            "response": " [2] or [3] or [4] - Certain",
+            "time": 0.3047788143157959
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2814,
+            "ground_truth": 1653,
+            "answer": 6,
+            "response": "6, {Certain}",
+            "time": 0.25629281997680664
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2819,
+            "ground_truth": 7534,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.1977086067199707
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2824,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [2]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Samuel Barnett [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] actor\n\n{Certain}",
+            "time": 0.6389846801757812
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2834,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " Answer: [1-10]  The given record and all candidate records refer to the same real-world entity, which is a person named James Yoshimura who is a writer. However, since all candidates have the exact same information as the given record, I cannot assign a confidence measure beyond stating that it is Certain.",
+            "time": 0.6533372402191162
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2851,
+            "ground_truth": 6651,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.2478036880493164
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2854,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "0 (Certain)",
+            "time": 0.19699978828430176
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2861,
+            "ground_truth": 141,
+            "answer": 9,
+            "response": " [9]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Libby Hinson [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] writers - {Certain}",
+            "time": 0.696709394454956
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2862,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " Answer: [3], [7] or any of the records with values \"Salim Akil\" and \"director\". Confidence: Certain",
+            "time": 0.3829991817474365
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2867,
+            "ground_truth": 5495,
+            "answer": 1,
+            "response": " [1]  [Certain] The given record and candidate record [1] refer to the same real-world entity, Anna Kashfi. Both records mention her name, which is a strong indicator of identity. However, it's important to note that the candidate record refers to her as a guest star, while the given record lists her primary profession as an actress. This discrepancy suggests that the two records might be referring to different aspects or periods of Anna Kashfi's career.",
+            "time": 0.9173707962036133
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2872,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [9]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Courtney Lilly [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] writers - {Certain}",
+            "time": 0.7010352611541748
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2895,
+            "ground_truth": 2435,
+            "answer": 1,
+            "response": "2, {Certain}",
+            "time": 0.2057969570159912
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2907,
+            "ground_truth": 3834,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.19891667366027832
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2914,
+            "ground_truth": 154,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.20206665992736816
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2916,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2, Moderately-certain. The candidate record with the name \"Valentina Cardinelli\" shares the same profession as the given record (actor). However, I can't confirm the birth year without additional information.",
+            "time": 0.5490231513977051
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2920,
+            "ground_truth": 2295,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.24100923538208008
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2922,
+            "ground_truth": 4860,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.27205586433410645
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2930,
+            "ground_truth": 4426,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.2310185432434082
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2942,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2, Certain",
+            "time": 0.23304224014282227
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2960,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (Certain)",
+            "time": 0.2017967700958252
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2964,
+            "ground_truth": 7731,
+            "answer": 6,
+            "response": " [6] Certain",
+            "time": 0.25528836250305176
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2967,
+            "ground_truth": 5560,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.2158808708190918
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2985,
+            "ground_truth": 330,
+            "answer": 2,
+            "response": " [2] is the record that refers to the same real-world entity as the given record. {Certain}",
+            "time": 0.4149296283721924
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2994,
+            "ground_truth": 7734,
+            "answer": 0,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [3]. This is {Certain}. The given record describes an episode of a TV show, and the candidate record [3] also describes an episode of a TV show with the title \"Death in a Heartbeat - The Body in the Bag\". Both records share the same genre (Crime, Drama, Mystery) and the year 1995 is implied for both records as they are part of the same TV series.",
+            "time": 0.9386184215545654
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3002,
+            "ground_truth": 991,
+            "answer": 2,
+            "response": "2, {Certain}",
+            "time": 0.2944777011871338
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3006,
+            "ground_truth": 2423,
+            "answer": 2,
+            "response": " [2] (Certain)",
+            "time": 0.23391962051391602
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3063,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [1] (Moderately-certain)\n\nThe given record and the candidate record both have the same values for episode number, season number, and genre list. However, they differ in title, start year, runtime minutes, and release date. Since the given record is a movie and the candidate record is an episode of a TV show, it's not the exact same real-world entity. But if we consider the context that both are part of the same database (SCADS), they could be related in some way, such as being from the same series or having similar themes. Therefore, I marked my answer as moderately certain.",
+            "time": 1.098975419998169
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3073,
+            "ground_truth": 6510,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.19500064849853516
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3082,
+            "ground_truth": 697,
+            "answer": 0,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [3]. This is {Certain} because both records share the same title, episode number (season number is different but it's not a unique identifier), season number (different in this case but still part of the same series), start year, genre, and runtime minutes. The only difference is the release date which is expected to be different for each episode.",
+            "time": 1.0145747661590576
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3114,
+            "ground_truth": 6893,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.21542048454284668
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3119,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "0 (Certain)\n\nThe given record refers to a person named Leo Trombetta who is an editor, sound department, and editorial department professional. The candidate records both refer to Tristam Shapeero as a director, which is not the same real-world entity as Leo Trombetta. Therefore, there is no matching record among the candidates.",
+            "time": 0.7269694805145264
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3133,
+            "ground_truth": 1407,
+            "answer": 2,
+            "response": " [2] The given and the candidate record with title \"The Baby Sitters\" share the same real-world entity. {Certain}",
+            "time": 0.3686962127685547
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3137,
+            "ground_truth": 1618,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.23524069786071777
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3159,
+            "ground_truth": 1593,
+            "answer": 7,
+            "response": " [0] Certain",
+            "time": 0.2282414436340332
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3164,
+            "ground_truth": 2451,
+            "answer": 0,
+            "response": " [0] (Certain) The given record and the candidate record do not refer to the same real-world entity as they differ in several attributes such as title, episode number, season number, release date, and genre. The given record refers to a TV show episode with the title \"The Big Never\", season 3, episode 3, released in 2019, and genres Crime, Drama, Mystery, while the candidate record refers to a different TV show episode titled \"A Story That Shouldn't Be Missed (2)\", which was released in 2017.",
+            "time": 1.0448784828186035
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3171,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "0 (Certain)\n\nThe given record refers to an actress named Diana Hyland, and the candidate record also mentions an actress named Thora Hird. While they are different individuals, both are actresses in a TV series context, making them refer to similar real-world entities.",
+            "time": 0.622849702835083
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3172,
+            "ground_truth": 6653,
+            "answer": 5,
+            "response": " The given record and candidates [1], [2], [5], [6], [8], and [9] all refer to the same real-world entity, Kenneth Lin. However, since the given record also includes \"producer\" and \"writer,miscellaneous\" as professions, I would say that the most accurate match is the candidate records [1] or [5], which only specify \"writers\". Therefore, my answer is \"[1]\" with a confidence measure of {Moderately-certain}. The other matches are less precise because they do not include all the professions mentioned in the given record.",
+            "time": 1.1066243648529053
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3175,
+            "ground_truth": 4892,
+            "answer": 0,
+            "response": "2 (Moderately-certain)\n\nThe reason for this choice is that the given record refers to a TV show episode titled \"The Doll\" from season 2, and the candidate record 2 also refers to a TV show episode with a different title (\"Christmas Special\") but from an unspecified season. However, both records share the same ontology namespace (dbpedia.org), which suggests they might be related to the same database or knowledge base. The titles \"The Doll\" and \"Christmas Special\" are not necessarily exclusive to movies or standalone episodes, so it's possible that they could belong to the same TV show. Additionally, both records have a release date in the 1980s, which is a broad timeframe but still provides some context for comparison.",
+            "time": 1.4565470218658447
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3181,
+            "ground_truth": 2686,
+            "answer": 0,
+            "response": " Answer: [7], [8], [9], [10] (Moderately-certain)\n\nExplanation: All the candidate records refer to Robin Wright, but they do not explicitly mention her profession as an actress or producer. However, since the given record states that she is an actress, producer, and director, it's reasonable to assume that any record referring to Robin Wright as a director also refers to the same real-world entity.",
+            "time": 0.8953769207000732
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3195,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (Certain)",
+            "time": 0.23950886726379395
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3197,
+            "ground_truth": 589,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.1989283561706543
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3235,
+            "ground_truth": 3820,
+            "answer": 1,
+            "response": " [1] or [2]  {Certain}",
+            "time": 0.2540013790130615
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3254,
+            "ground_truth": 2430,
+            "answer": 2,
+            "response": " [2] (Certain)",
+            "time": 0.23305869102478027
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3286,
+            "ground_truth": 1127,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.20782160758972168
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3287,
+            "ground_truth": 5915,
+            "answer": 7,
+            "response": " Answer: [7]\n   Confidence measure: Certain",
+            "time": 0.2972524166107178
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3299,
+            "ground_truth": 1305,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.1937236785888672
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3303,
+            "ground_truth": 2485,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.2001495361328125
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3335,
+            "ground_truth": 3126,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.22896695137023926
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3348,
+            "ground_truth": 2030,
+            "answer": 2,
+            "response": " The given record and candidate record number 2 refer to the same real-world entity, Jo Morrow. {Certain}",
+            "time": 0.3838772773742676
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3357,
+            "ground_truth": 1697,
+            "answer": 3,
+            "response": " [3] Certain",
+            "time": 0.1641848087310791
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3366,
+            "ground_truth": 5625,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.2821507453918457
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3381,
+            "ground_truth": 5756,
+            "answer": 0,
+            "response": " [1] (Moderately-certain)\n\nThe given record refers to a movie, and the candidate record also refers to \"Legend of the Seeker\", although it is a special or behind-the-scenes episode rather than the main series. However, they share the same title, which suggests a connection between them.",
+            "time": 0.7108139991760254
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3393,
+            "ground_truth": 7268,
+            "answer": 2,
+            "response": " [1] (Certain)",
+            "time": 0.23005986213684082
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3408,
+            "ground_truth": 2782,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.19999289512634277
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3412,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " Answer: None of the given candidate records refer to the same real-world entity as the given record. The given record refers to Jerry Lacy, an actor and writer born in 1936, while all the candidate records refer to Larry David, a writer but not necessarily an actor or born in 1936.\n   Confidence: Certain",
+            "time": 0.7791123390197754
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3422,
+            "ground_truth": 7448,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.19765615463256836
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3435,
+            "ground_truth": 2612,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.22606682777404785
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3453,
+            "ground_truth": 932,
+            "answer": 2,
+            "response": "4 or [4] {Certain}",
+            "time": 0.29615235328674316
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3458,
+            "ground_truth": 6289,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.19175124168395996
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3509,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2 or [2] {Moderately-certain}",
+            "time": 0.26109933853149414
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3511,
+            "ground_truth": 3449,
+            "answer": 0,
+            "response": " [1] (Moderately-certain)\n\nThe given record refers to a movie or TV show, specifically an episode of a Crime, Drama, Mystery series. The candidate record \"True Detective\" is also a Crime, Drama, Mystery series, although it doesn't match the exact title and release date provided in the given record. However, the genre matches moderately well, which suggests that it might be referring to the same type of real-world entity (a TV show or movie).",
+            "time": 0.9490914344787598
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3535,
+            "ground_truth": 2321,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.19481348991394043
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3543,
+            "ground_truth": 2443,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.24228572845458984
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3546,
+            "ground_truth": 453,
+            "answer": 1,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [5], [6], [7], or [8]. All of these records have the same value for the name field, which matches the given record. However, they differ in the job field. Since we know from the given record that Clark Johnson is an actor, director, and producer, it's not certain which specific job field in the candidate records corresponds to the given one. Therefore, the confidence measure would be {Uncertain}. To find the exact match, you would need to check if any of these records also have 'actor' or 'producer' listed under the job field.",
+            "time": 1.2473363876342773
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3563,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [5]. This confidence measure is {Certain}.",
+            "time": 0.40158939361572266
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3586,
+            "ground_truth": 5412,
+            "answer": 1,
+            "response": " [2]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Rob Paulsen [COL] http://dbpedia.org/ontology/birthYear [VAL] 1956-08-17 [COL] https://www.scads.de/movieBenchmark/ontology/primaryProfessions [VAL] actor\n\n{Certain}",
+            "time": 0.8799033164978027
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3594,
+            "ground_truth": 2226,
+            "answer": 1,
+            "response": "2, {Moderately-certain} - The candidate record 2 refers to the movie \"December Bride\" where one of the characters is Gladys Cooper, who was an actress. While there's no direct mention of her birth and death years or primary professions in this record, it provides a connection to the given entity by associating her with a specific role in a film.",
+            "time": 0.7390537261962891
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3598,
+            "ground_truth": 4761,
+            "answer": 8,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [8]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] James Tolkan [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] actor. {Certain}",
+            "time": 0.8210704326629639
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3620,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The given record and the candidate record do not refer to the same real-world entity. The given record refers to a movie, while the candidate record appears to refer to an episode of a TV show named \"Klav\u00edr\". {Uncertain}",
+            "time": 0.5448834896087646
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3627,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "0 (Certain)",
+            "time": 0.24494504928588867
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3649,
+            "ground_truth": 3341,
+            "answer": 0,
+            "response": " [0] (Certain) The given record and the candidate record do not refer to the same real-world entity as they have different titles, \"Wu's on First?\" vs. \"The Rorqual Affair\". Additionally, the other properties such as episode number, season number, start year, genre list, and release date are also different.",
+            "time": 0.6429305076599121
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3650,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [0] (Certain) The given record and the candidate record do not refer to the same real-world entity as they have different names. The given record refers to Raymond Greenleaf, while the candidate record refers to Richard Roundtree.",
+            "time": 0.5801510810852051
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3657,
+            "ground_truth": 5712,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.19881486892700195
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3681,
+            "ground_truth": 4105,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.21407628059387207
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3688,
+            "ground_truth": 4955,
+            "answer": 0,
+            "response": " The given record and candidate record number [5] both refer to the same real-world entity, an episode of a TV show. However, since the given record does not specify the name of the TV show, it is impossible to determine the exact match based on the provided information. Therefore, I would say that the match is {Uncertain}, but candidate record number [5] is the closest match due to the matching values for episode number, season number, and release date.",
+            "time": 1.032423496246338
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3691,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2 or [2] {Certain}",
+            "time": 0.2737705707550049
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3701,
+            "ground_truth": 4872,
+            "answer": 0,
+            "response": " [2] (Certain)",
+            "time": 0.2519230842590332
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3743,
+            "ground_truth": 303,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.22794222831726074
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3754,
+            "ground_truth": 2898,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.20193815231323242
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3778,
+            "ground_truth": 5036,
+            "answer": 3,
+            "response": " [3]  [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] Partners [COL] http://dbpedia.org/ontology/abstract [VAL] ... [COL] http://dbpedia.org/ontology/episodeNumber [VAL] 11.0 [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 3.0 [COL] https://www.scads.de/movieBenchmark/ontology/startYear [VAL] 1995-01-01 [COL] https://www.scads.de/movieBenchmark/ontology/genre_list [VAL] Crime,Drama,Mystery\n\n{Certain}",
+            "time": 1.5292768478393555
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3786,
+            "ground_truth": 7526,
+            "answer": 4,
+            "response": "4, {Certain}",
+            "time": 0.22586989402770996
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3813,
+            "ground_truth": 5300,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.2396986484527588
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3833,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The given record and candidate records all refer to the same real-world entity, which is Jean de Segonzac, a director, producer, and writer. However, since all the candidate records have the same structure as the given record, I cannot definitively select one without additional context or specificity in the job field. Therefore, my confidence measure would be {Uncertain}.",
+            "time": 0.7295489311218262
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3841,
+            "ground_truth": 7728,
+            "answer": 2,
+            "response": "2, {Certain}",
+            "time": 0.25673747062683105
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3853,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "3, {Certain}",
+            "time": 0.23206782341003418
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3872,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The corresponding record is [9]. Confidence: {Certain}",
+            "time": 0.319995641708374
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3884,
+            "ground_truth": 7528,
+            "answer": 6,
+            "response": " [3], [4], [5], [6] are the records that refer to the same real-world entity as the given record. They all have the same value for the name field, which is \"Noel Behn\". However, since all six candidates have the same job field value (\"writers\"), it's not possible to definitively choose one over the others based on this information alone. Therefore, I would say {Uncertain} about the exact record number that matches the given record, but {Certain} that any of the selected records [3], [4], [5], or [6] refer to the same entity as the given record.",
+            "time": 1.2064616680145264
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3891,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "0 (Certain)",
+            "time": 0.19544100761413574
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3904,
+            "ground_truth": 6093,
+            "answer": 0,
+            "response": "1 (Certain)",
+            "time": 0.2088639736175537
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3911,
+            "ground_truth": 7332,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.20217585563659668
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3945,
+            "ground_truth": 249,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.19983887672424316
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3980,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [8]  [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] Episode 6 [COL] http://dbpedia.org/ontology/episodeNumber [VAL] 6.0 [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 2.0 [COL] http://dbpedia.org/ontology/releaseDate [VAL] 1998-12-18\n\n{Certain}",
+            "time": 1.1614809036254883
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3984,
+            "ground_truth": 2915,
+            "answer": 3,
+            "response": " [3] Certain",
+            "time": 0.19856595993041992
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3987,
+            "ground_truth": 2703,
+            "answer": 1,
+            "response": " [1] or [2]  {Certain}",
+            "time": 0.2519261837005615
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3988,
+            "ground_truth": 1513,
+            "answer": 2,
+            "response": " [2]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Bruce Spence [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] actor - Certain",
+            "time": 0.6159498691558838
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3993,
+            "ground_truth": 1105,
+            "answer": 1,
+            "response": " [0] (Certain) The given record and the candidate record refer to the same real-world entity, Frank Chase. However, the given record provides more information about Frank Chase as it includes his profession as an actor in addition to being a writer. The candidate record only mentions that he is a writer.",
+            "time": 0.6033661365509033
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3995,
+            "ground_truth": 3075,
+            "answer": 7,
+            "response": "6, {Certain}",
+            "time": 0.25397634506225586
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3999,
+            "ground_truth": 1853,
+            "answer": 0,
+            "response": " The given record and candidate record number [1] refer to the same real-world entity, as they share the same title \"Episode 7\". However, the given record's season number is 6.0 while the candidate record's season number is 2.0, which indicates that they are not exactly the same but could be related (e.g., different episodes of the same series). Therefore, my confidence in this answer is {Moderately-certain}.",
+            "time": 0.9357700347900391
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4013,
+            "ground_truth": 7123,
+            "answer": 3,
+            "response": " The given record and candidate records [1], [2], and [3] all refer to the same real-world entity, Edward J. Lakso. However, the given record specifies that his primary professions are writer, producer, and soundtrack, while none of the candidate records mention these specific professions. Therefore, there is no exact match among the candidate records.\n\n   Confidence: {Uncertain}",
+            "time": 0.7860689163208008
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4034,
+            "ground_truth": 6679,
+            "answer": 0,
+            "response": "1 (Certain)",
+            "time": 0.20488762855529785
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4036,
+            "ground_truth": 4004,
+            "answer": 2,
+            "response": " [2]  [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] The Therapists [COL] http://dbpedia.org/ontology/episodeNumber [VAL] 9.0 [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 6.0 {Certain}",
+            "time": 0.8501739501953125
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4058,
+            "ground_truth": 2066,
+            "answer": 5,
+            "response": " Answer: [0] (There is no corresponding record with the same real-world entity as the given record.)\n   Confidence measure: {Certain}",
+            "time": 0.3799448013305664
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4067,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "4  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Reed Diamond [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] actor\n\n{Moderately-certain}",
+            "time": 0.6648614406585693
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4072,
+            "ground_truth": 1559,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.19901275634765625
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4076,
+            "ground_truth": 7500,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.19882631301879883
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4093,
+            "ground_truth": 3912,
+            "answer": 2,
+            "response": "2 (Certain)",
+            "time": 0.27715444564819336
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4095,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1, {Moderately-certain}",
+            "time": 0.2471327781677246
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4097,
+            "ground_truth": 7504,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.22389960289001465
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4135,
+            "ground_truth": 3713,
+            "answer": 0,
+            "response": " The given record and candidate record number [9] refer to the same real-world entity. Both records have the same values for episodeNumber, seasonNumber, and releaseDate, although the title is slightly different. However, since the title is not explicitly used in any of the comparison columns, it can be considered as a minor difference. Therefore, I would say this is {Moderately-certain}.",
+            "time": 0.9303486347198486
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4185,
+            "ground_truth": 1523,
+            "answer": 3,
+            "response": " Answer: [3], Certain",
+            "time": 0.2587566375732422
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4190,
+            "ground_truth": 3702,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.20171809196472168
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4211,
+            "ground_truth": 6044,
+            "answer": 3,
+            "response": " [3]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Jay Tobias [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] director - Certain",
+            "time": 0.5871555805206299
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4222,
+            "ground_truth": 6581,
+            "answer": 0,
+            "response": " [1] (Certain) The given record and the first candidate refer to the same real-world entity, which is the TV show \"Homicide: Life On The Street\". This can be inferred from the title of both records being the same. Additionally, the year of release for \"Homicide: Life On The Street\" (1993) does not match the startYear provided with the given record (1995), but this discrepancy is not significant as it could be due to differences in data sources or formatting.",
+            "time": 0.9949855804443359
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4231,
+            "ground_truth": 2874,
+            "answer": 1,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [1]. This is {Certain} because both records refer to Ricky Gervais, and the job in this case is a profession related to acting (guest stars), which is also mentioned in the primary professions of the given record.",
+            "time": 0.7009568214416504
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4250,
+            "ground_truth": 5667,
+            "answer": 0,
+            "response": " Answer: [1-10]  All the candidate records refer to the same real-world entity, Alec Berg. However, since they all have the same value for the job field (writers), it is uncertain which specific record corresponds exactly to the given record that also includes the profession of producer and writer. {Uncertain}",
+            "time": 0.6688315868377686
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4270,
+            "ground_truth": 871,
+            "answer": 5,
+            "response": " [3] or [5] with {Certain} confidence. Both records refer to the same real-world entity, Mitchell Leisen, who is a director in the given and candidate records.",
+            "time": 0.545363187789917
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4301,
+            "ground_truth": 6979,
+            "answer": 1,
+            "response": " [1]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Betsy Von Furstenburg [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] guestStars\n\n{Moderately-certain}",
+            "time": 0.6848878860473633
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4303,
+            "ground_truth": 5493,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.2118518352508545
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4304,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [1]  (Certain)\n\nThe given record and the first candidate both share the same values for 'title', 'seasonNumber', and 'genre_list'. Additionally, they are both from the same source (SCADS). The only difference is in the episode number, but since we don't have information about the specific series or TV show these records belong to, it's reasonable to assume that they might refer to different episodes of the same series. However, the release date in the first candidate record matches more closely with the start year in the given record (1961-11-19 is closer to 1956-01-01 than 1960-04-11). Therefore, it's most likely that both records refer to the same real-world entity.",
+            "time": 1.4191570281982422
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4315,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (Certain)",
+            "time": 0.20382094383239746
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4319,
+            "ground_truth": 3768,
+            "answer": 5,
+            "response": " [5] Certain",
+            "time": 0.2583186626434326
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4324,
+            "ground_truth": 1043,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.2268083095550537
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4349,
+            "ground_truth": 2447,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.19984889030456543
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4354,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [0] (Certain) The given record and the candidate record do not refer to the same real-world entity as they have different names. The given record refers to James McCallion, while the candidate record refers to James Sutton.",
+            "time": 0.5112030506134033
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4368,
+            "ground_truth": 494,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.23269033432006836
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4371,
+            "ground_truth": 1485,
+            "answer": 1,
+            "response": " [1] Certain",
+            "time": 0.2485501766204834
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4386,
+            "ground_truth": 7179,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.22673916816711426
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4389,
+            "ground_truth": 3874,
+            "answer": 3,
+            "response": " [3]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Pilar Seurat [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] guestStars\n\n{Certain}",
+            "time": 0.7089314460754395
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4392,
+            "ground_truth": 1482,
+            "answer": 5,
+            "response": " [3]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Patricia Cutts [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] guestStars\n\n{Certain}",
+            "time": 0.6450865268707275
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4393,
+            "ground_truth": 6650,
+            "answer": 0,
+            "response": " [1] (Moderately-certain)\n\nThe given record and the candidate record both refer to animated shows released in 2016, which is a strong indicator of similarity. However, the exact title \"King of the City\" does not match with \"Kazoops!\", so I would classify this as moderately certain.",
+            "time": 0.7639224529266357
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4394,
+            "ground_truth": 5299,
+            "answer": 2,
+            "response": " [2]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Norman Foster [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] director\n\n{Certain}",
+            "time": 0.603003978729248
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4428,
+            "ground_truth": 5945,
+            "answer": 4,
+            "response": " [4]  Curb Your Enthusiasm, with the release date of 2000-10-01, is Moderately-certain to refer to the same real-world entity as the given record. The year matches and it's a TV show, which aligns with the genre (Comedy) and runtime (28 minutes). However, the title of the given record is slightly different from this candidate's title.",
+            "time": 0.9421215057373047
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4436,
+            "ground_truth": 720,
+            "answer": 1,
+            "response": " [1], [2], [3], [4], [5], [6] - Certain. All these records refer to the same real-world entity, Lee Goldberg, who is a writer in the given and candidate records.",
+            "time": 0.5259180068969727
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4443,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [3]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Gary Fleder [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] director - {Certain}",
+            "time": 0.6650223731994629
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4475,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "0 (Certain)\n\nThe given record refers to a person, Lory Patrick, who is an actress, soundtrack artist, and has miscellaneous professions. The candidate record also refers to people, specifically Peggy Ashcroft, Nicholas Gecks, and Ian Richardson, who are performers in the movie \"Younger Romantics, 1800-1824\". While Lory Patrick is not explicitly mentioned in this record, the context of actors/actresses performing in a movie aligns with Lory Patrick's profession as an actress. Therefore, it can be inferred that Lory Patrick and Peggy Ashcroft (or any of the other performers) could potentially be the same real-world entity.",
+            "time": 1.3049650192260742
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4483,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "0 (Certain)\n\nThe given record refers to a person, John Alderson, who is an actor and soundtrack composer. The candidate records all refer to a movie titled \"The Irishmen\", which is not the same real-world entity as John Alderson.",
+            "time": 0.5069184303283691
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4513,
+            "ground_truth": 4558,
+            "answer": 0,
+            "response": " [1] (Moderately-certain) The given record and the candidate record refer to different real-world entities, but they share some similarities in terms of being part of the same movie benchmark dataset. However, the title \"Champagne for One\" does not seem to be related to the genre \"Crime, Drama, Mystery\" or any other information provided in the given record. The episode number and season number in the candidate record also do not match with those in the given record.",
+            "time": 0.9900479316711426
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4521,
+            "ground_truth": 2288,
+            "answer": 1,
+            "response": "1, {Certain}",
+            "time": 0.2540297508239746
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4550,
+            "ground_truth": 5229,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.20974421501159668
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4560,
+            "ground_truth": 6154,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.23007774353027344
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4615,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [4]. This is {Certain} because both records share the same title \"The Misfit\", the same runtime of 30 minutes, and the same start year (1960). Additionally, they are part of the same movie benchmark. The only difference between them is the season number and release date, which do not affect the identity of the movie in this context.",
+            "time": 0.9362764358520508
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4625,
+            "ground_truth": 2382,
+            "answer": 5,
+            "response": " [3], [4], or [5] (Moderately-certain) - These records all refer to the same real-world entity, Jerry Seinfeld. However, without additional context, it's not possible to definitively choose one over the others.",
+            "time": 0.5409514904022217
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4630,
+            "ground_truth": 5487,
+            "answer": 1,
+            "response": "2, {Certain}",
+            "time": 0.2578730583190918
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4641,
+            "ground_truth": 7270,
+            "answer": 0,
+            "response": " [3] The given record and the third candidate both belong to the same real-world entity, which is a TV show or series. Both records contain information about episodes of a TV show, specifically the title, episode number, season number, and release date. However, the genre of the given record is Crime, Drama, Mystery while the third candidate's genre is not explicitly mentioned. Since the genre is not a crucial factor in determining if they refer to the same entity, I would say this is {Moderately-certain}.",
+            "time": 1.0541267395019531
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4652,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "0 (Certain)",
+            "time": 0.19573402404785156
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4658,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [3] Certain",
+            "time": 0.19916820526123047
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4660,
+            "ground_truth": 408,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.2008347511291504
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4678,
+            "ground_truth": 4920,
+            "answer": 1,
+            "response": "1 or [0] (since there is no matching record with the primary professions of the given entity)\n{Uncertain} - While both candidate records refer to Herbert Marshall, they do not specify his primary profession as actor and soundtrack, which is what the given record indicates.",
+            "time": 0.6200542449951172
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4679,
+            "ground_truth": 2789,
+            "answer": 2,
+            "response": " [2] Certain",
+            "time": 0.19313645362854004
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4681,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (Certain)",
+            "time": 0.21494603157043457
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4683,
+            "ground_truth": 2657,
+            "answer": 0,
+            "response": "2, {Certain}",
+            "time": 0.23092246055603027
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4697,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [1] or [2] (Moderately-certain)\n\nThe reason for this answer is that both candidates refer to a person named John Crowley, which is not the exact name of the given record, but it's reasonable to assume they might be referring to the same individual. The profession listed in both records, \"directors\", aligns with one of the professions listed in the given record, \"director\". However, without additional context or information about the dataset, it cannot be stated with absolute certainty that these records refer to the same real-world entity.",
+            "time": 1.042858600616455
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4743,
+            "ground_truth": 5806,
+            "answer": 1,
+            "response": " The record that refers to the same real-world entity as the given record is [1]. This is {Certain} because both records share the same title \"Hangman's Island\" and have the same season number (2.0). However, they differ in episode number, start year, genre, and release date, which are not used to determine if they refer to the same entity in this context.",
+            "time": 0.8724651336669922
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4778,
+            "ground_truth": 2517,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.27201151847839355
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4783,
+            "ground_truth": 4935,
+            "answer": 2,
+            "response": " [2]  [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] The Silent Speaker (1) is the record that refers to the same real-world entity as the given record, {Certain}.",
+            "time": 0.6227846145629883
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4789,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [2] Paul Copley [actor] - Moderately-certain",
+            "time": 0.3518850803375244
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4798,
+            "ground_truth": 3907,
+            "answer": 2,
+            "response": "1 (Certain)",
+            "time": 0.19995450973510742
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4809,
+            "ground_truth": 6094,
+            "answer": 0,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [6] \"Stranger in Town\". This is {Certain} because both records refer to a TV show titled \"Partners and Other Strangers\" (in the given record, it's episode 21.0 of season 5.0 from 1997, while in candidate record 6, it's an episode of the same show but from season 1.0).",
+            "time": 1.0997686386108398
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4823,
+            "ground_truth": 6838,
+            "answer": 2,
+            "response": "1 or [0] (Certain)",
+            "time": 0.2291090488433838
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4839,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " Answer: [1], [2], [3], [5], [7], [8], [9]\n   Confidence: Certain",
+            "time": 0.45831966400146484
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4843,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "0 (Certain)\n\nThe given record refers to the real-world entity of Herbert Lytton, an actor who was born in 1897 and died in 1981. The candidate record also refers to Herbert Lytton as it mentions Julian Glover, Anthony Hopkins, and Stacy Keach, all of whom are actors. These actors were featured performers in the movie \"Towards the Present,\" which was released in 1984, a year after Herbert Lytton's death. Therefore, it is certain that both records refer to the same real-world entity.",
+            "time": 1.0449528694152832
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4852,
+            "ground_truth": 2376,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.2357010841369629
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4854,
+            "ground_truth": 2849,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.21406912803649902
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4869,
+            "ground_truth": 4362,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.20895981788635254
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4892,
+            "ground_truth": 2977,
+            "answer": 7,
+            "response": " [7]  [COL] https://www.scads.de/movieBenchmark/ontology/title [VAL] The Fires of Kanau [COL] http://dbpedia.org/ontology/episodeNumber [VAL] 8.0 [COL] http://dbpedia.org/ontology/seasonNumber [VAL] 3.0 [COL] https://www.scads.de/movieBenchmark/ontology/startYear [VAL] 1961-01-01 [COL] https://www.scads.de/movieBenchmark/ontology/genre_list [VAL] Adventure [COL] https://www.scads.de/movieBenchmark/ontology/runtimeMinutes [VAL] 49.0\n\n{Certain}",
+            "time": 1.6585361957550049
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4897,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [1] (Moderately-certain) The given record and the candidate record do not refer to the same real-world entity, but they share some similarities such as the start year (1960). However, the title, episode number, season number, genre, and runtime minutes are different. If we consider that both are TV episodes from 1960, it could be possible that they belong to the same series, but without more context or specific information about the series, it's hard to confirm that they refer to the same real-world entity.",
+            "time": 0.9956753253936768
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4908,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " None of the candidate records refers to the same real-world entity as the given record. The confidence measure is {Uncertain}.",
+            "time": 0.38474583625793457
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4923,
+            "ground_truth": 5083,
+            "answer": 2,
+            "response": " [2]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Peter Markle [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] director\n\n{Certain}",
+            "time": 0.5715723037719727
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4930,
+            "ground_truth": 2516,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.24840927124023438
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4936,
+            "ground_truth": 3247,
+            "answer": 5,
+            "response": "5, {Certain}",
+            "time": 0.23226332664489746
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4937,
+            "ground_truth": 3718,
+            "answer": 2,
+            "response": "2, {Certain}",
+            "time": 0.21696043014526367
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4939,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2 {Moderately-certain}",
+            "time": 0.250138521194458
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4944,
+            "ground_truth": 5090,
+            "answer": 2,
+            "response": "0 (Certain) - The given record and all the candidate records refer to the same real-world entity, John Stocker. However, none of the candidate records have the same properties as the primary profession of John Stocker, which is actor, sound_department, and miscellaneous. Therefore, there is no matching record among the candidates.",
+            "time": 0.6758029460906982
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4949,
+            "ground_truth": 958,
+            "answer": 4,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [4]. This is {Certain} because both records refer to the movie \"Die Abenteuer des braven Soldaten Schwejk\" and share the same release date (1972-02-06).",
+            "time": 0.7976193428039551
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4960,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "0 (Certain)",
+            "time": 0.1924729347229004
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4964,
+            "ground_truth": 6415,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.19881796836853027
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4972,
+            "ground_truth": 746,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.19597077369689941
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4979,
+            "ground_truth": 6371,
+            "answer": 3,
+            "response": " [3]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Carmen Ejogo [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] (not provided)\n\n{Certain}",
+            "time": 0.6881453990936279
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4985,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [1] (Moderately-certain) The given record and the candidate record do not refer to the same real-world entity, but they share some common properties such as being part of the same movie database (SCADS). However, the title, genre, runtime, start year, and episode/season number in the given record do not match with any of the properties in the candidate record. The only common property is that both are episodes from the same database. But the candidate record refers to a different TV show (\"Rumpole\") and has different attributes (episode 4 of season 7, released in 1992). However, it's possible that they could be part of the same series or franchise, but without more context, it's hard to confirm this.",
+            "time": 1.3140239715576172
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4987,
+            "ground_truth": 5450,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.2379167079925537
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4991,
+            "ground_truth": 528,
+            "answer": 0,
+            "response": " [1] (Uncertain)\n\nThe given record refers to a movie titled \"Down Will Come\" with an episode number of 4.0, season number 2.0, start year 2015-01-01, genres Crime, Drama, Mystery and runtime minutes 55.0. The candidate record refers to a different title \"Tokyo Takedown\", which does not match the given record in terms of title, episode number, season number, start year, genre or runtime. However, it is possible that both records refer to the same TV series, but without more information, it cannot be confirmed with certainty.",
+            "time": 1.175299882888794
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4992,
+            "ground_truth": 4940,
+            "answer": 1,
+            "response": "1 (Certain)",
+            "time": 0.21275591850280762
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4995,
+            "ground_truth": 1834,
+            "answer": 0,
+            "response": "2 (Moderately-certain)\n\nThe given record refers to a movie, and the candidate record \"Thrill of the Kill\" also refers to a movie. Both records have the same source domain (https://www.scads.de/movieBenchmark/ontology/title). The episode number, season number, and release date in the given record do not match with any of the candidate records, but they are not essential for identifying the same real-world entity. However, the absence of a genre list in the candidate record slightly reduces the certainty level.",
+            "time": 1.064101219177246
+        },
+        {
+            "dataset": "D6",
+            "query_id": 5012,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "1 (Certain)",
+            "time": 0.22489309310913086
+        },
+        {
+            "dataset": "D6",
+            "query_id": 5029,
+            "ground_truth": 1792,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.22592473030090332
+        },
+        {
+            "dataset": "D6",
+            "query_id": 5047,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": " [3]  [COL] https://www.scads.de/movieBenchmark/ontology/name [VAL] Gene Oswald [COL] https://www.scads.de/movieBenchmark/ontology/job [VAL] director - {Moderately-certain}",
+            "time": 0.6799259185791016
+        },
+        {
+            "dataset": "D6",
+            "query_id": 5048,
+            "ground_truth": 1818,
+            "answer": 2,
+            "response": " [2] Certain",
+            "time": 0.24438118934631348
+        },
+        {
+            "dataset": "D6",
+            "query_id": 5054,
+            "ground_truth": 6477,
+            "answer": 0,
+            "response": " The corresponding record is [2]. Both the given and candidate records refer to an episode titled \"Episode 4\" from a TV show, with the same episode number (4.0), and the same genre (Drama). However, they differ in their season numbers and release dates. The given record refers to Season 4 and a start year of 2016, while candidate [2] refers to Season 2 and a release date of 2017-08-15. Therefore, the confidence measure is {Moderately-certain}.",
+            "time": 1.078035593032837
+        },
+        {
+            "dataset": "D6",
+            "query_id": 5071,
+            "ground_truth": 7740,
+            "answer": 4,
+            "response": " The candidate record that refers to the same real-world entity as the given record is [2] or [4]. Both records contain the name \"Michael David\", which matches the given record. However, since both candidates have the same name and only one of them ([4]) also has the profession as an actor like the given record, I would say that my answer is {Certain} for candidate [4].",
+            "time": 0.8287134170532227
+        },
+        {
+            "dataset": "D6",
+            "query_id": 5077,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "2, {Moderately-certain}",
+            "time": 0.1967177391052246
+        },
+        {
+            "dataset": "D6",
+            "query_id": 5086,
+            "ground_truth": 2602,
+            "answer": 1,
+            "response": "0 (Certain)",
+            "time": 0.23920178413391113
+        },
+        {
+            "dataset": "D6",
+            "query_id": 5105,
+            "ground_truth": 1778,
+            "answer": 1,
+            "response": " [1] (Certain)",
+            "time": 0.2120952606201172
+        }
+    ]
+}

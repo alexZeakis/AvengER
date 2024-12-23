@@ -1,0 +1,3218 @@
+{
+    "settings": {
+        "dataset": "D6",
+        "logdir": "../../../log/prompts/prompts/p3/llm/",
+        "in_dir": "../../../data/ccer_duplicated_llm/",
+        "sample_dir": "../../../data/ccer_duplicated_sgtrt5_intersection_results_sampled/",
+        "seed": 1924,
+        "serialization": "llm",
+        "examples": null,
+        "task_description": "SELECT",
+        "experts": null,
+        "len_q99": 1693.5799999999986,
+        "len_q50": 516.5,
+        "model": "llama3.1:latest"
+    },
+    "responses": [
+        {
+            "dataset": "D6",
+            "query_id": 5,
+            "ground_truth": 6725,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.17360472679138184
+        },
+        {
+            "dataset": "D6",
+            "query_id": 18,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThe given entity record refers to an actor (Ryo Ishibashi), and none of the candidate records refer to the same real-world entity.",
+            "time": 0.45726990699768066
+        },
+        {
+            "dataset": "D6",
+            "query_id": 22,
+            "ground_truth": 798,
+            "answer": 4,
+            "response": "[4]",
+            "time": 0.17444968223571777
+        },
+        {
+            "dataset": "D6",
+            "query_id": 36,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record, which mentions Margie Liszt. The name \"Margie\" and \"Lisa\" are likely different spellings or variations of the same first name.",
+            "time": 0.6755688190460205
+        },
+        {
+            "dataset": "D6",
+            "query_id": 66,
+            "ground_truth": 2248,
+            "answer": 10,
+            "response": "[10]",
+            "time": 0.21579360961914062
+        },
+        {
+            "dataset": "D6",
+            "query_id": 79,
+            "ground_truth": 1921,
+            "answer": 3,
+            "response": "[1]",
+            "time": 0.2601156234741211
+        },
+        {
+            "dataset": "D6",
+            "query_id": 80,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.2119438648223877
+        },
+        {
+            "dataset": "D6",
+            "query_id": 83,
+            "ground_truth": 5044,
+            "answer": 0,
+            "response": "[0]\n\nThe given entity record refers to a TV episode, but neither candidate record matches the description (comedy film with a runtime of 30 minutes).",
+            "time": 0.4871549606323242
+        },
+        {
+            "dataset": "D6",
+            "query_id": 88,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.16332721710205078
+        },
+        {
+            "dataset": "D6",
+            "query_id": 100,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThere is no candidate record that refers to the same real-world entity as the given record. The given record mentions \"Thanksgiving in Beaver Run\", which does not match any of the candidate records.",
+            "time": 0.5806596279144287
+        },
+        {
+            "dataset": "D6",
+            "query_id": 117,
+            "ground_truth": 6718,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21317315101623535
+        },
+        {
+            "dataset": "D6",
+            "query_id": 118,
+            "ground_truth": 910,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.26173877716064453
+        },
+        {
+            "dataset": "D6",
+            "query_id": 127,
+            "ground_truth": 3985,
+            "answer": 9,
+            "response": "[1]\n\nThe given entity record and the selected candidate record both refer to a film professional named Nick Gomez who works as a director. The other records either only mention directing or add additional professions (writer, actor) that are not mentioned in the given entity record.",
+            "time": 0.5785753726959229
+        },
+        {
+            "dataset": "D6",
+            "query_id": 168,
+            "ground_truth": 7387,
+            "answer": 5,
+            "response": "[3]",
+            "time": 0.25850367546081543
+        },
+        {
+            "dataset": "D6",
+            "query_id": 196,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[None], as the given entity record refers to \"Nancy Burrage Owen\", and none of the candidate records match this name.",
+            "time": 0.40194249153137207
+        },
+        {
+            "dataset": "D6",
+            "query_id": 201,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]",
+            "time": 0.21401524543762207
+        },
+        {
+            "dataset": "D6",
+            "query_id": 210,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]",
+            "time": 0.2538924217224121
+        },
+        {
+            "dataset": "D6",
+            "query_id": 221,
+            "ground_truth": 6856,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2159268856048584
+        },
+        {
+            "dataset": "D6",
+            "query_id": 224,
+            "ground_truth": 2275,
+            "answer": 5,
+            "response": "[5]",
+            "time": 0.19719886779785156
+        },
+        {
+            "dataset": "D6",
+            "query_id": 227,
+            "ground_truth": 5641,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21598076820373535
+        },
+        {
+            "dataset": "D6",
+            "query_id": 228,
+            "ground_truth": 5831,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21799063682556152
+        },
+        {
+            "dataset": "D6",
+            "query_id": 247,
+            "ground_truth": 364,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.2719707489013672
+        },
+        {
+            "dataset": "D6",
+            "query_id": 265,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.21399664878845215
+        },
+        {
+            "dataset": "D6",
+            "query_id": 280,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]",
+            "time": 0.21396112442016602
+        },
+        {
+            "dataset": "D6",
+            "query_id": 288,
+            "ground_truth": 2833,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.22325563430786133
+        },
+        {
+            "dataset": "D6",
+            "query_id": 290,
+            "ground_truth": 929,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21880149841308594
+        },
+        {
+            "dataset": "D6",
+            "query_id": 302,
+            "ground_truth": 6412,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21487689018249512
+        },
+        {
+            "dataset": "D6",
+            "query_id": 313,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.21607160568237305
+        },
+        {
+            "dataset": "D6",
+            "query_id": 322,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.21187376976013184
+        },
+        {
+            "dataset": "D6",
+            "query_id": 339,
+            "ground_truth": 242,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21206903457641602
+        },
+        {
+            "dataset": "D6",
+            "query_id": 345,
+            "ground_truth": 5618,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.26404595375061035
+        },
+        {
+            "dataset": "D6",
+            "query_id": 357,
+            "ground_truth": 4601,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21293354034423828
+        },
+        {
+            "dataset": "D6",
+            "query_id": 428,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.21600747108459473
+        },
+        {
+            "dataset": "D6",
+            "query_id": 453,
+            "ground_truth": 3271,
+            "answer": 0,
+            "response": "[1]\n\nThe given record refers to \"Dirtiest Animals\", and candidate [1] also refers to \"Dirty Presidents\", but the word order is different. However, both records refer to a reality TV show that explores dirty jobs or animals, so they likely refer to the same real-world entity.",
+            "time": 0.7319579124450684
+        },
+        {
+            "dataset": "D6",
+            "query_id": 481,
+            "ground_truth": 1328,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.2080364227294922
+        },
+        {
+            "dataset": "D6",
+            "query_id": 500,
+            "ground_truth": 7436,
+            "answer": 3,
+            "response": "[3]\n\nThe candidate record [3] refers to \"The Pit of Silence\", which matches the given entity record.",
+            "time": 0.4320642948150635
+        },
+        {
+            "dataset": "D6",
+            "query_id": 520,
+            "ground_truth": 1720,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.17333626747131348
+        },
+        {
+            "dataset": "D6",
+            "query_id": 522,
+            "ground_truth": 2292,
+            "answer": 7,
+            "response": "[1]",
+            "time": 0.2955164909362793
+        },
+        {
+            "dataset": "D6",
+            "query_id": 602,
+            "ground_truth": 6500,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.21201062202453613
+        },
+        {
+            "dataset": "D6",
+            "query_id": 604,
+            "ground_truth": 4645,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.21306967735290527
+        },
+        {
+            "dataset": "D6",
+            "query_id": 606,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.26295900344848633
+        },
+        {
+            "dataset": "D6",
+            "query_id": 627,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe record [1] refers to Richard Landau, a writer, which is the same real-world entity as Roland Drake, a writer.",
+            "time": 0.40006375312805176
+        },
+        {
+            "dataset": "D6",
+            "query_id": 638,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThe given entity record refers to Frank McDonald, but there is no candidate record that matches this name. The closest match would be a record with the surname \"McDonald\", but none of the candidates have this exact surname.",
+            "time": 0.6459524631500244
+        },
+        {
+            "dataset": "D6",
+            "query_id": 645,
+            "ground_truth": 5963,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.20796585083007812
+        },
+        {
+            "dataset": "D6",
+            "query_id": 667,
+            "ground_truth": 6888,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21203923225402832
+        },
+        {
+            "dataset": "D6",
+            "query_id": 677,
+            "ground_truth": 1274,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.2180180549621582
+        },
+        {
+            "dataset": "D6",
+            "query_id": 683,
+            "ground_truth": 688,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to a reality TV show about monkey caretakers, and candidate record [3] also refers to a reality TV show about taking care of monkeys.",
+            "time": 0.535210132598877
+        },
+        {
+            "dataset": "D6",
+            "query_id": 686,
+            "ground_truth": 3319,
+            "answer": 1,
+            "response": "[1]\n\nThe given entity record refers to an animated comedy film from 2016, and the candidate records mention a similar entity as \"Backyard Beach\", which matches the description in record [1].",
+            "time": 0.48609256744384766
+        },
+        {
+            "dataset": "D6",
+            "query_id": 690,
+            "ground_truth": 5547,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.24563288688659668
+        },
+        {
+            "dataset": "D6",
+            "query_id": 734,
+            "ground_truth": 7508,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21400976181030273
+        },
+        {
+            "dataset": "D6",
+            "query_id": 764,
+            "ground_truth": 2470,
+            "answer": 5,
+            "response": "[4]",
+            "time": 0.25894618034362793
+        },
+        {
+            "dataset": "D6",
+            "query_id": 779,
+            "ground_truth": 2853,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21603178977966309
+        },
+        {
+            "dataset": "D6",
+            "query_id": 791,
+            "ground_truth": 5097,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21900320053100586
+        },
+        {
+            "dataset": "D6",
+            "query_id": 798,
+            "ground_truth": 930,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to the TV show \"Namaste\", which is mentioned in candidate record [3], along with other details that match.",
+            "time": 0.49497437477111816
+        },
+        {
+            "dataset": "D6",
+            "query_id": 813,
+            "ground_truth": 3836,
+            "answer": 0,
+            "response": "[0]\n\nThere is no candidate record that refers to the same real-world entity as \"Disguise for Murder\". The given entity record is about a film from 2001, while the candidate record is about a TV episode from 2015. They are unrelated.",
+            "time": 0.5965783596038818
+        },
+        {
+            "dataset": "D6",
+            "query_id": 819,
+            "ground_truth": 6186,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.25247693061828613
+        },
+        {
+            "dataset": "D6",
+            "query_id": 827,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]",
+            "time": 0.21303796768188477
+        },
+        {
+            "dataset": "D6",
+            "query_id": 829,
+            "ground_truth": 6174,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21187305450439453
+        },
+        {
+            "dataset": "D6",
+            "query_id": 831,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.21508216857910156
+        },
+        {
+            "dataset": "D6",
+            "query_id": 833,
+            "ground_truth": 6852,
+            "answer": 4,
+            "response": "[1]",
+            "time": 0.2189335823059082
+        },
+        {
+            "dataset": "D6",
+            "query_id": 841,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThe given entity record refers to Claude Brosset, but none of the candidate records refer to him. The closest match would be a record referring to someone with a similar last name, such as \"Brosse\" or \"Brosnahan\", but neither of these candidates have a matching first name or birth/death date that matches Claude Brosset's information.",
+            "time": 0.7631912231445312
+        },
+        {
+            "dataset": "D6",
+            "query_id": 843,
+            "ground_truth": 2697,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.24679040908813477
+        },
+        {
+            "dataset": "D6",
+            "query_id": 852,
+            "ground_truth": 6576,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21703147888183594
+        },
+        {
+            "dataset": "D6",
+            "query_id": 854,
+            "ground_truth": 208,
+            "answer": 2,
+            "response": "[1]",
+            "time": 0.21802258491516113
+        },
+        {
+            "dataset": "D6",
+            "query_id": 862,
+            "ground_truth": 7006,
+            "answer": 6,
+            "response": "[6]",
+            "time": 0.27509570121765137
+        },
+        {
+            "dataset": "D6",
+            "query_id": 876,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.2118380069732666
+        },
+        {
+            "dataset": "D6",
+            "query_id": 896,
+            "ground_truth": 115,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21402812004089355
+        },
+        {
+            "dataset": "D6",
+            "query_id": 924,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]",
+            "time": 0.2629518508911133
+        },
+        {
+            "dataset": "D6",
+            "query_id": 934,
+            "ground_truth": 2872,
+            "answer": 0,
+            "response": "[3]\n\nRecord [3] refers to the same real-world entity as the given record, which is a comedy film that premiered in January 2004. Record [3] also mentions an episode with a similar title (\"The 5 Wood\") and release dates close to January 1, 2004 (May 14, 1980).",
+            "time": 0.7298247814178467
+        },
+        {
+            "dataset": "D6",
+            "query_id": 948,
+            "ground_truth": 5652,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.24760770797729492
+        },
+        {
+            "dataset": "D6",
+            "query_id": 974,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.2127542495727539
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1038,
+            "ground_truth": 7627,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21915626525878906
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1045,
+            "ground_truth": 5305,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to an abduction case, and candidate [3] also refers to an abduction case.",
+            "time": 0.4509859085083008
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1067,
+            "ground_truth": 1769,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.20495367050170898
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1093,
+            "ground_truth": 6138,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2099461555480957
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1114,
+            "ground_truth": 61,
+            "answer": 1,
+            "response": "[2]\n\nThe given entity record mentions Ian McKellen's profession (actor) and his work as a writer and soundtrack contributor, which is also mentioned in candidate record [1]. However, the most direct connection to the given entity record is found in candidate record [2], which explicitly names Ian McKellen.",
+            "time": 0.7400715351104736
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1115,
+            "ground_truth": 7782,
+            "answer": 3,
+            "response": "[1]",
+            "time": 0.1694955825805664
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1129,
+            "ground_truth": 3434,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2525143623352051
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1131,
+            "ground_truth": 7320,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.2578153610229492
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1145,
+            "ground_truth": 5182,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.17958402633666992
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1162,
+            "ground_truth": 4941,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2954847812652588
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1223,
+            "ground_truth": 3725,
+            "answer": 4,
+            "response": "[4]",
+            "time": 0.21780109405517578
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1228,
+            "ground_truth": 671,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.2571384906768799
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1242,
+            "ground_truth": 7580,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.26299285888671875
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1246,
+            "ground_truth": 6249,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21326327323913574
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1264,
+            "ground_truth": 5742,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21275854110717773
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1267,
+            "ground_truth": 1610,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.17409443855285645
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1277,
+            "ground_truth": 479,
+            "answer": 7,
+            "response": "[6]",
+            "time": 0.2159414291381836
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1297,
+            "ground_truth": 6512,
+            "answer": 0,
+            "response": "[1]\n\nThe candidate record [1] refers to a movie episode with a runtime of 60 minutes, which matches the given entity record.",
+            "time": 0.4290289878845215
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1326,
+            "ground_truth": 3056,
+            "answer": 6,
+            "response": "[2]",
+            "time": 0.255871057510376
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1329,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.213043212890625
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1334,
+            "ground_truth": 51,
+            "answer": 0,
+            "response": "[1]\n\nThe given entity record refers to the episode \"Twenty Years to Midnight\", which is mentioned in candidate record [1] as being from Season 1, Episode 5.",
+            "time": 0.5299956798553467
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1351,
+            "ground_truth": 5899,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.16531157493591309
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1353,
+            "ground_truth": 3020,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record: The Secret Place is an adventure film that premiered on January 1, 1962.",
+            "time": 0.5866243839263916
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1368,
+            "ground_truth": 6618,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2119762897491455
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1384,
+            "ground_truth": 2359,
+            "answer": 5,
+            "response": "[5]",
+            "time": 0.22015619277954102
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1392,
+            "ground_truth": 1600,
+            "answer": 2,
+            "response": "[1]",
+            "time": 0.17588496208190918
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1397,
+            "ground_truth": 7378,
+            "answer": 7,
+            "response": "[7]",
+            "time": 0.216111421585083
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1403,
+            "ground_truth": 6944,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.26189422607421875
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1409,
+            "ground_truth": 3087,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.21313142776489258
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1475,
+            "ground_truth": 2581,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.2159106731414795
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1478,
+            "ground_truth": 6219,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.2140049934387207
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1489,
+            "ground_truth": 42,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21393227577209473
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1511,
+            "ground_truth": 1839,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.16690921783447266
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1529,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "None of the candidate records refer to the same real-world entity as the given record. The name \"John K. Butler\" does not match any of the candidates, which all have the last name \"Kneubuhl\". \n\nHowever, if you'd like to select a record based on the closest match in terms of first name, I would choose [1] John Kneubuhl, writer.",
+            "time": 0.8920567035675049
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1535,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]",
+            "time": 0.21864771842956543
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1537,
+            "ground_truth": 4568,
+            "answer": 6,
+            "response": "[1]",
+            "time": 0.21847105026245117
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1557,
+            "ground_truth": 7574,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to the TV show \"100th Dirty Job Special\", and record [3] also refers to this same real-world entity.",
+            "time": 0.5059545040130615
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1560,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.20689916610717773
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1571,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]",
+            "time": 0.18109941482543945
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1580,
+            "ground_truth": 3036,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.21591591835021973
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1593,
+            "ground_truth": 6555,
+            "answer": 4,
+            "response": "[4]",
+            "time": 0.262927770614624
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1608,
+            "ground_truth": 3214,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.211806058883667
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1619,
+            "ground_truth": 1077,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.21220684051513672
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1640,
+            "ground_truth": 307,
+            "answer": 0,
+            "response": "[2]\n\nThe Forbidden Sea and The Death-Divers both refer to episodes in Season 1.",
+            "time": 0.39622068405151367
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1647,
+            "ground_truth": 5709,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21091055870056152
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1648,
+            "ground_truth": 5156,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.17404651641845703
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1677,
+            "ground_truth": 5719,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2148277759552002
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1684,
+            "ground_truth": 7730,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2159726619720459
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1700,
+            "ground_truth": 2329,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21396422386169434
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1750,
+            "ground_truth": 4631,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.21208524703979492
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1770,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.20795249938964844
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1771,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.1730055809020996
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1776,
+            "ground_truth": 5988,
+            "answer": 1,
+            "response": "[1]\n\nThis candidate record refers to the same real-world entity as the given record: The Pickle Gambit is a comedy film that premiered on January 1, 2017. The candidate record also mentions \"The episode 'The Pickle Gambit' from Season 9\", which matches the given record's mention of being part of Season 9 with episode number 2.0.",
+            "time": 0.889000415802002
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1780,
+            "ground_truth": 4235,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21416258811950684
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1781,
+            "ground_truth": 3829,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2158951759338379
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1783,
+            "ground_truth": 1242,
+            "answer": 5,
+            "response": "[1]",
+            "time": 0.22688674926757812
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1800,
+            "ground_truth": 5467,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21299290657043457
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1833,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThe given entity record refers to Keith Silverstein, and the candidate records refer to various individuals with the name \"Keith\". Record [4] refers to Keith David, which shares the same first name as the given entity.",
+            "time": 0.6090002059936523
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1835,
+            "ground_truth": 4684,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record: \"Myths & Monsters\".",
+            "time": 0.3756699562072754
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1836,
+            "ground_truth": 3220,
+            "answer": 5,
+            "response": "[5]",
+            "time": 0.21228647232055664
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1847,
+            "ground_truth": 7033,
+            "answer": 0,
+            "response": "[0]\n\nThe given entity record refers to a reality TV show called \"Penguin Keeper\", but none of the candidate records mention this specific title. The closest match would be a different type of TV show or episode, but there is no direct reference to \"Penguin Keeper\" in the provided candidates.",
+            "time": 0.735020637512207
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1856,
+            "ground_truth": 6705,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.20793485641479492
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1865,
+            "ground_truth": 5775,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to a TV episode with the same title \"The Derelict\" as the given entity record. The given entity record also mentions that it is an adventure film from 1959, which matches the release year of the TV episode in record [1].",
+            "time": 0.7330210208892822
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1883,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.1641385555267334
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1887,
+            "ground_truth": 7553,
+            "answer": 5,
+            "response": "[2]",
+            "time": 0.3007938861846924
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1891,
+            "ground_truth": 907,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.21406149864196777
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1908,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.17492127418518066
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1919,
+            "ground_truth": 3870,
+            "answer": 2,
+            "response": "[1]",
+            "time": 0.2128000259399414
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1937,
+            "ground_truth": 3540,
+            "answer": 10,
+            "response": "[4]",
+            "time": 0.2413311004638672
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1968,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.21166086196899414
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1973,
+            "ground_truth": 7076,
+            "answer": 4,
+            "response": "[4]",
+            "time": 0.2170238494873047
+        },
+        {
+            "dataset": "D6",
+            "query_id": 1997,
+            "ground_truth": 4581,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2130289077758789
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2039,
+            "ground_truth": 6768,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.2569279670715332
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2044,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]",
+            "time": 0.22025632858276367
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2046,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.21274304389953613
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2053,
+            "ground_truth": 2710,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.21307587623596191
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2057,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.25891590118408203
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2063,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.17340898513793945
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2087,
+            "ground_truth": 7550,
+            "answer": 10,
+            "response": "[8]",
+            "time": 0.2605741024017334
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2117,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.21805953979492188
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2129,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.21308159828186035
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2131,
+            "ground_truth": 6383,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.264859676361084
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2133,
+            "ground_truth": 7292,
+            "answer": 3,
+            "response": "[1]",
+            "time": 0.21297502517700195
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2136,
+            "ground_truth": 2957,
+            "answer": 8,
+            "response": "[8]\n\nThe given entity record refers to \"A Very Venture Christmas\", which is also mentioned in candidate record [8].",
+            "time": 0.45914554595947266
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2157,
+            "ground_truth": 4792,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.17600393295288086
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2167,
+            "ground_truth": 1508,
+            "answer": 1,
+            "response": "[1]\n\nThis record refers to an episode with the same season number (8) as the given entity description.",
+            "time": 0.4289989471435547
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2174,
+            "ground_truth": 6644,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.21988487243652344
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2214,
+            "ground_truth": 7700,
+            "answer": 0,
+            "response": "[5]",
+            "time": 0.1930685043334961
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2219,
+            "ground_truth": 7658,
+            "answer": 3,
+            "response": "[2]\n\nThe given entity record refers to \"Krazee-Eyez Killa\", which matches the name in candidate record [3].",
+            "time": 0.5101065635681152
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2220,
+            "ground_truth": 5946,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record and the selected candidate record both refer to Sharat Sardana as an actor.",
+            "time": 0.38373494148254395
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2236,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "None of the candidate records refer to Luci Natteford. \n\nAnswer: [0]",
+            "time": 0.3440866470336914
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2245,
+            "ground_truth": 3769,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2448575496673584
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2249,
+            "ground_truth": 4114,
+            "answer": 9,
+            "response": "[9]",
+            "time": 0.21812987327575684
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2274,
+            "ground_truth": 4615,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2578730583190918
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2280,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.21304845809936523
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2320,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.20802569389343262
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2333,
+            "ground_truth": 31,
+            "answer": 7,
+            "response": "[7]",
+            "time": 0.21905255317687988
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2335,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThere are no candidate records that refer to the same real-world entity (Tatyana Rogozina) as the given record. The candidates appear to be unrelated individuals in the entertainment industry.",
+            "time": 0.5638856887817383
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2353,
+            "ground_truth": 167,
+            "answer": 7,
+            "response": "[2]",
+            "time": 0.17299365997314453
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2359,
+            "ground_truth": 7220,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.29393959045410156
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2361,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThe given entity record refers to a specific movie (a 1981 fantasy short film), while the candidate record refers to an episode of a TV show. They do not refer to the same real-world entity.",
+            "time": 0.5210773944854736
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2364,
+            "ground_truth": 4364,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.20710158348083496
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2379,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]",
+            "time": 0.21290349960327148
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2410,
+            "ground_truth": 2105,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.182204008102417
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2428,
+            "ground_truth": 1940,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2118844985961914
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2430,
+            "ground_truth": 7160,
+            "answer": 1,
+            "response": "[1]\n\nThe Brothers Gruff record mentions the same real-world entity as the given record: it's about the same episode from season 2, released on November 5, 1994.",
+            "time": 0.5189573764801025
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2431,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThe given entity record refers to a TV episode titled \"Widow's Walk\", while the candidate records all refer to episodes with titles containing \"Hand Walk\". There doesn't seem to be any connection between them.",
+            "time": 0.567979097366333
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2459,
+            "ground_truth": 36,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.20799493789672852
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2465,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThe given entity record refers to Charles Herbert, and none of the candidate records refer to him. The candidate records both refer to Herbert Marshall, who is a different person.",
+            "time": 0.4519822597503662
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2468,
+            "ground_truth": 3303,
+            "answer": 2,
+            "response": "[0]\n\nThe given entity record describes David M. Barsky as a film professional who has worked in various roles (producer, production manager, camera department member), but does not mention him being a director or guest star. Therefore, none of the candidate records refer to the same real-world entity as the given record.",
+            "time": 0.7062280178070068
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2470,
+            "ground_truth": 2471,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21193170547485352
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2477,
+            "ground_truth": 4610,
+            "answer": 0,
+            "response": "[7]",
+            "time": 0.22599458694458008
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2479,
+            "ground_truth": 2081,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.2159874439239502
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2485,
+            "ground_truth": 3895,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21773338317871094
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2506,
+            "ground_truth": 7760,
+            "answer": 2,
+            "response": "[0]",
+            "time": 0.17607617378234863
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2520,
+            "ground_truth": 2094,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.17888164520263672
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2524,
+            "ground_truth": 4782,
+            "answer": 8,
+            "response": "[8]",
+            "time": 0.28231072425842285
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2534,
+            "ground_truth": 4489,
+            "answer": 5,
+            "response": "[5]",
+            "time": 0.2179393768310547
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2542,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThe given entity record refers to Misti Ates as an individual. None of the candidate records refer to an individual with that name. The other records mention individuals (Mia Pistorious, Felix Avitia, Saki Miata, Mikko Salasuo, Zite' Bidanie, Adam Trese), but none of them are referred to as Misti Ates.",
+            "time": 0.8932123184204102
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2547,
+            "ground_truth": 6540,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.16389846801757812
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2552,
+            "ground_truth": 1879,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.29062843322753906
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2564,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.21311330795288086
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2585,
+            "ground_truth": 390,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21297717094421387
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2589,
+            "ground_truth": 6450,
+            "answer": 0,
+            "response": "[0]\n\nThe given entity record refers to a specific episode and season, but none of the candidate records match this information. The candidate records all refer to episodes from Season 2, while the given entity record refers to an episode from Season 4.",
+            "time": 0.6031756401062012
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2645,
+            "ground_truth": 5901,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.21280956268310547
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2649,
+            "ground_truth": 5005,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21198678016662598
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2652,
+            "ground_truth": 1241,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.21706223487854004
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2660,
+            "ground_truth": 4,
+            "answer": 7,
+            "response": "[7]",
+            "time": 0.21508455276489258
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2680,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.2118527889251709
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2732,
+            "ground_truth": 5415,
+            "answer": 7,
+            "response": "[6]",
+            "time": 0.21611285209655762
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2734,
+            "ground_truth": 3238,
+            "answer": 0,
+            "response": "[0]\n\nThe given entity record refers to a comedy film that premiered in January 2002 and has a runtime of 30 minutes. None of the candidate records match this description.",
+            "time": 0.5298147201538086
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2738,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.2160179615020752
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2760,
+            "ground_truth": 3533,
+            "answer": 0,
+            "response": "[3] \n\nThe given entity record refers to a TV episode from \"Chapter\" series. Record [3] is the only one that matches this description and also refers to an episode from Season 3.",
+            "time": 0.5730316638946533
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2766,
+            "ground_truth": 6855,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.2069847583770752
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2794,
+            "ground_truth": 7388,
+            "answer": 0,
+            "response": "[2]",
+            "time": 0.21805667877197266
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2797,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.21194839477539062
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2798,
+            "ground_truth": 3516,
+            "answer": 1,
+            "response": "[4]",
+            "time": 0.2130429744720459
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2809,
+            "ground_truth": 5969,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.2129228115081787
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2814,
+            "ground_truth": 1653,
+            "answer": 6,
+            "response": "[6]",
+            "time": 0.21907949447631836
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2819,
+            "ground_truth": 7534,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.17786574363708496
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2824,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]",
+            "time": 0.21194982528686523
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2834,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.21804451942443848
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2851,
+            "ground_truth": 6651,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21108007431030273
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2854,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.21293187141418457
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2861,
+            "ground_truth": 141,
+            "answer": 9,
+            "response": "[9]",
+            "time": 0.2180321216583252
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2862,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]",
+            "time": 0.18016839027404785
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2867,
+            "ground_truth": 5495,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2528107166290283
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2872,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]",
+            "time": 0.22020506858825684
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2895,
+            "ground_truth": 2435,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21197867393493652
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2907,
+            "ground_truth": 3834,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21575188636779785
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2914,
+            "ground_truth": 154,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21337437629699707
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2916,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.21365070343017578
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2920,
+            "ground_truth": 2295,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.25597071647644043
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2922,
+            "ground_truth": 4860,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.17710232734680176
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2930,
+            "ground_truth": 4426,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.25791192054748535
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2942,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]",
+            "time": 0.21902847290039062
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2960,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.2130131721496582
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2964,
+            "ground_truth": 7731,
+            "answer": 6,
+            "response": "[6]",
+            "time": 0.24495887756347656
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2967,
+            "ground_truth": 5560,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21605706214904785
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2985,
+            "ground_truth": 330,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record mentions \"part of season 5 with episode number 9.0\", and candidate record [2] also refers to \"Episode 9 of Season 5\". The other candidate records do not match the given entity's information about being part of season 5 with episode number 9.",
+            "time": 0.7672309875488281
+        },
+        {
+            "dataset": "D6",
+            "query_id": 2994,
+            "ground_truth": 7734,
+            "answer": 0,
+            "response": "[2]\n\nThe candidate record [2] refers to \"Heartbeat\" as an episode title, matching the given entity record's mention of \"Episode 7 of Season 4, 'Heartbeat'\".",
+            "time": 0.49010539054870605
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3002,
+            "ground_truth": 991,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.28952550888061523
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3006,
+            "ground_truth": 2423,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.2159404754638672
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3063,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.2530941963195801
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3073,
+            "ground_truth": 6510,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21099328994750977
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3082,
+            "ground_truth": 697,
+            "answer": 0,
+            "response": "[4]",
+            "time": 0.22586703300476074
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3114,
+            "ground_truth": 6893,
+            "answer": 1,
+            "response": "[0]\n\nThe given entity record refers to the animated series \"Faking Miracles\", while the candidate records refer to an episode of a different show (\"Adventure Time\"). There is no match between the two.",
+            "time": 0.568101167678833
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3119,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThere are no candidate records that refer to the same real-world entity as Leo Trombetta. The candidates all refer to Tristram Shapero, a different person.",
+            "time": 0.4900634288787842
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3133,
+            "ground_truth": 1407,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.20790886878967285
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3137,
+            "ground_truth": 1618,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2130417823791504
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3159,
+            "ground_truth": 1593,
+            "answer": 7,
+            "response": "[7]",
+            "time": 0.2180194854736328
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3164,
+            "ground_truth": 2451,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.21290946006774902
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3171,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThere is no candidate record that refers to the same real-world entity (Diana Hyland) as the given record. The candidate record is about a different person and TV series, Thora Hird.",
+            "time": 0.5890636444091797
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3172,
+            "ground_truth": 6653,
+            "answer": 5,
+            "response": "[1]",
+            "time": 0.21197271347045898
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3175,
+            "ground_truth": 4892,
+            "answer": 0,
+            "response": "[3]\n\nThe given entity record mentions that the film \"The Doll\" is part of Season 2, Episode 7, which matches the information in candidate record [3], indicating they refer to the same real-world entity.",
+            "time": 0.6020050048828125
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3181,
+            "ground_truth": 2686,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.21300411224365234
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3195,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.21323180198669434
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3197,
+            "ground_truth": 589,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21176838874816895
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3235,
+            "ground_truth": 3820,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21100473403930664
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3254,
+            "ground_truth": 2430,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to an episode from season 6 of the TV show \"Venture Bros.\", which matches candidate record [2].",
+            "time": 0.48502516746520996
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3286,
+            "ground_truth": 1127,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21583151817321777
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3287,
+            "ground_truth": 5915,
+            "answer": 7,
+            "response": "[7]",
+            "time": 0.2569742202758789
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3299,
+            "ground_truth": 1305,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21226215362548828
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3303,
+            "ground_truth": 2485,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21292948722839355
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3335,
+            "ground_truth": 3126,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21514010429382324
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3348,
+            "ground_truth": 2030,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.2117149829864502
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3357,
+            "ground_truth": 1697,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.21198081970214844
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3366,
+            "ground_truth": 5625,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2579793930053711
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3381,
+            "ground_truth": 5756,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.17345380783081055
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3393,
+            "ground_truth": 7268,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.2565431594848633
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3408,
+            "ground_truth": 2782,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.1739063262939453
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3412,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.22115588188171387
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3422,
+            "ground_truth": 7448,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21201729774475098
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3435,
+            "ground_truth": 2612,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given entity record: Maury Chaykin was an actor.",
+            "time": 0.48500514030456543
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3453,
+            "ground_truth": 932,
+            "answer": 2,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record, specifically mentioning Mel Brooks' Broadway show.",
+            "time": 0.3899824619293213
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3458,
+            "ground_truth": 6289,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21097397804260254
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3509,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.21200966835021973
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3511,
+            "ground_truth": 3449,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.21108126640319824
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3535,
+            "ground_truth": 2321,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21184110641479492
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3543,
+            "ground_truth": 2443,
+            "answer": 1,
+            "response": "[2]\n\nThe given entity record refers to the TV show \"Kangaroo\" (note: not \"Officer Krupke\", which is actually a song from West Side Story), and candidate record [2] also refers to this TV show.",
+            "time": 0.647026777267456
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3546,
+            "ground_truth": 453,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2089993953704834
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3563,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[5]",
+            "time": 0.2540473937988281
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3586,
+            "ground_truth": 5412,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21290135383605957
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3594,
+            "ground_truth": 2226,
+            "answer": 1,
+            "response": "[2]",
+            "time": 0.2609851360321045
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3598,
+            "ground_truth": 4761,
+            "answer": 8,
+            "response": "[4]",
+            "time": 0.21686601638793945
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3620,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.25522351264953613
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3627,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThe given entity record refers to Anthony Eisley, while the candidate record refers to a TV show. They do not refer to the same real-world entity.",
+            "time": 0.4679839611053467
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3649,
+            "ground_truth": 3341,
+            "answer": 0,
+            "response": "[0]\n\nThe given entity record refers to an episode of a TV show, and the candidate record also appears to be about an episode of a TV show. However, there is no indication that they refer to the same real-world entity (i.e., the same episode or series). The season numbers are different, and the release dates are in different years.",
+            "time": 0.811077356338501
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3650,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.17158865928649902
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3657,
+            "ground_truth": 5712,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.29226040840148926
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3681,
+            "ground_truth": 4105,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21195673942565918
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3688,
+            "ground_truth": 4955,
+            "answer": 0,
+            "response": "[5]",
+            "time": 0.22730731964111328
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3691,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]",
+            "time": 0.215864896774292
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3701,
+            "ground_truth": 4872,
+            "answer": 0,
+            "response": "[2]",
+            "time": 0.2598555088043213
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3743,
+            "ground_truth": 303,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.17725586891174316
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3754,
+            "ground_truth": 2898,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2927358150482178
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3778,
+            "ground_truth": 5036,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record, Partners, Season 3, Episode 11 (1995), which is also a TV series episode. The candidate record [3] mentions \"Russert's partner\" and \"Bayliss gets partnered with Lewis\", indicating that it is about the same characters and storyline.",
+            "time": 0.7896971702575684
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3786,
+            "ground_truth": 7526,
+            "answer": 4,
+            "response": "[4]",
+            "time": 0.24732112884521484
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3813,
+            "ground_truth": 5300,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.1742870807647705
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3833,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "None of the candidate records refer to Jeannot Szwarc. However, since there are multiple records referring to the same real-world entity (Jean de Segonzac), I will select one of them:\n\n[2]",
+            "time": 0.5759968757629395
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3841,
+            "ground_truth": 7728,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.16476655006408691
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3853,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]",
+            "time": 0.2959451675415039
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3872,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[10]\n\nThe given entity record refers to Gerd Oswald, and the candidate record [10] also refers to a person with the first name \"Gene\" which is likely a typo for \"Gerd\", and the last name \"Oswald\".",
+            "time": 0.6092443466186523
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3884,
+            "ground_truth": 7528,
+            "answer": 6,
+            "response": "[1]",
+            "time": 0.24772191047668457
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3891,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.17689776420593262
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3904,
+            "ground_truth": 6093,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.2131180763244629
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3911,
+            "ground_truth": 7332,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21192073822021484
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3945,
+            "ground_truth": 249,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2530057430267334
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3980,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[8]\n\nThe given entity record refers to an episode from season 2, and candidate [8] is the only one that matches this information. The other candidates refer to episodes from season 3 or have different release dates.",
+            "time": 0.5298638343811035
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3984,
+            "ground_truth": 2915,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.2862107753753662
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3987,
+            "ground_truth": 2703,
+            "answer": 1,
+            "response": "[0]",
+            "time": 0.21160411834716797
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3988,
+            "ground_truth": 1513,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.25536465644836426
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3993,
+            "ground_truth": 1105,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2510066032409668
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3995,
+            "ground_truth": 3075,
+            "answer": 7,
+            "response": "[4]",
+            "time": 0.2080080509185791
+        },
+        {
+            "dataset": "D6",
+            "query_id": 3999,
+            "ground_truth": 1853,
+            "answer": 0,
+            "response": "[1]\n\nThe given entity record refers to \"Chapter 71\", which is an episode of a TV series. The candidate records also refer to episodes with similar titles (e.g., \"Episode 7 of Season 2\"). Record [1] has the same season and episode number as the given entity, making it the most likely match.",
+            "time": 0.7909796237945557
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4013,
+            "ground_truth": 7123,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.2099905014038086
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4034,
+            "ground_truth": 6679,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.2518908977508545
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4036,
+            "ground_truth": 4004,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.22726702690124512
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4058,
+            "ground_truth": 2066,
+            "answer": 5,
+            "response": "[1]\n\nAll the candidate records refer to the same real-world entity as the given record.",
+            "time": 0.31090331077575684
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4067,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]",
+            "time": 0.21288084983825684
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4072,
+            "ground_truth": 1559,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.17908477783203125
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4076,
+            "ground_truth": 7500,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21083569526672363
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4093,
+            "ground_truth": 3912,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.21610212326049805
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4095,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]\n\nThe given entity record refers to a film episode, and candidate record [2] also refers to a film.",
+            "time": 0.3967924118041992
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4097,
+            "ground_truth": 7504,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.1700279712677002
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4135,
+            "ground_truth": 3713,
+            "answer": 0,
+            "response": "[1] \n\nThe given entity record refers to a drama film with a runtime of approximately 47 minutes. The candidate records refer to episodes from different seasons and have varying runtimes. However, the only record that shares some information about an episode's release date is [1], which mentions August 22, 2017.",
+            "time": 0.8172602653503418
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4185,
+            "ground_truth": 1523,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.2136702537536621
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4190,
+            "ground_truth": 3702,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.25308704376220703
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4211,
+            "ground_truth": 6044,
+            "answer": 3,
+            "response": "[4]",
+            "time": 0.21216225624084473
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4222,
+            "ground_truth": 6581,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.21793746948242188
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4231,
+            "ground_truth": 2874,
+            "answer": 1,
+            "response": "[2]",
+            "time": 0.2568986415863037
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4250,
+            "ground_truth": 5667,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.17409968376159668
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4270,
+            "ground_truth": 871,
+            "answer": 5,
+            "response": "[2]",
+            "time": 0.29705262184143066
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4301,
+            "ground_truth": 6979,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21486592292785645
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4303,
+            "ground_truth": 5493,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21305441856384277
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4304,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[None], as neither record [1] nor record [2] refers to the same real-world entity as the given record. The given record is about a TV episode of \"Gesundheit\", while records [1] and [2] are about different TV episodes with no relation to \"Gesundheit\".",
+            "time": 0.7181358337402344
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4315,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.24901199340820312
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4319,
+            "ground_truth": 3768,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record refers to the TV show \"AAMCO\", but it seems there's been a mix-up - AAMCO is actually a chain of transmission repair shops, not a TV show. However, based on the provided candidate records, [5] is the closest match, as it features a commercial for AAMCO, which is likely referring to the same entity.",
+            "time": 0.8571808338165283
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4324,
+            "ground_truth": 1043,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.17572498321533203
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4349,
+            "ground_truth": 2447,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.20791077613830566
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4354,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.20986127853393555
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4368,
+            "ground_truth": 494,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2109999656677246
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4371,
+            "ground_truth": 1485,
+            "answer": 1,
+            "response": "[3]",
+            "time": 0.262131929397583
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4386,
+            "ground_truth": 7179,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.17526841163635254
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4389,
+            "ground_truth": 3874,
+            "answer": 3,
+            "response": "[1]\n\nThe given entity record refers to Pilar Seurat as an actress, and candidate records [1] and [3] both refer to her as a guest star.",
+            "time": 0.5696301460266113
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4392,
+            "ground_truth": 1482,
+            "answer": 5,
+            "response": "[5]",
+            "time": 0.17899417877197266
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4393,
+            "ground_truth": 6650,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.2540862560272217
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4394,
+            "ground_truth": 5299,
+            "answer": 2,
+            "response": "[0]",
+            "time": 0.2129380702972412
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4428,
+            "ground_truth": 5945,
+            "answer": 4,
+            "response": "[3]\n\nRecord [3] refers to the same real-world entity as the given record, which is the TV show \"Curb Your Enthusiasm\".",
+            "time": 0.5020568370819092
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4436,
+            "ground_truth": 720,
+            "answer": 1,
+            "response": "[7]",
+            "time": 0.20593500137329102
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4443,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]",
+            "time": 0.21704530715942383
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4475,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThere is no candidate record that refers to the same real-world entity as Lory Patrick. The given entity record mentions an actress named Lory Patrick, but none of the candidate records mention her or any similar information.",
+            "time": 0.5700290203094482
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4483,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.16687870025634766
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4513,
+            "ground_truth": 4558,
+            "answer": 0,
+            "response": "[0]\n\nThe given entity record refers to the TV series \"Narcissus\", but there is no candidate record that matches this title. The candidate record appears to refer to an episode of a different TV series, possibly \"Archie\" or another show, rather than \"Narcissus\".",
+            "time": 0.6870670318603516
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4521,
+            "ground_truth": 2288,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21291208267211914
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4550,
+            "ground_truth": 5229,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21122193336486816
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4560,
+            "ground_truth": 6154,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2587590217590332
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4615,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThe given entity record mentions a drama film from 1960, lasting 30 minutes and part of season 7, episode 30. Record [4] also refers to a TV show episode with the same duration (30 minutes) and is from the same year (1960), although it's not explicitly stated that it's a drama film. However, given the context, it seems like the most likely match.\n\nNote: The other candidate records do not seem to refer to the same real-world entity as the given record.",
+            "time": 1.0406665802001953
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4625,
+            "ground_truth": 2382,
+            "answer": 5,
+            "response": "[2]",
+            "time": 0.21241354942321777
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4630,
+            "ground_truth": 5487,
+            "answer": 1,
+            "response": "[3]",
+            "time": 0.25383424758911133
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4641,
+            "ground_truth": 7270,
+            "answer": 0,
+            "response": "[3]",
+            "time": 0.18717074394226074
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4652,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.25087857246398926
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4658,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]",
+            "time": 0.2152712345123291
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4660,
+            "ground_truth": 408,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.19915485382080078
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4678,
+            "ground_truth": 4920,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.20950913429260254
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4679,
+            "ground_truth": 2789,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.21308231353759766
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4681,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]\n\nThe given entity record refers to an adventure film released in 1962, but the candidate records refer to TV series episodes. However, [2] is a Japanese anime episode, which is also a type of episodic media, so it's the closest match among the candidates.",
+            "time": 0.7150590419769287
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4683,
+            "ground_truth": 2657,
+            "answer": 0,
+            "response": "[1]\n\nThe record [1] refers to the same real-world entity as the given record, which is an adventure movie. The Venture family in record [1] is likely referring to \"The Venture\" or \"The Ventures\", but more likely it's a reference to \"The Venture\" from the TV series \"Jonny Quest\", however, the most accurate match would be \"The Venture\" from the TV series \"Jonny Quest\".",
+            "time": 0.867150068283081
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4697,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThe given entity record refers to Joe Ahearne, but none of the candidate records refer to him. The candidate records both refer to John Crowley, a different film professional.",
+            "time": 0.5317635536193848
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4743,
+            "ground_truth": 5806,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.26201796531677246
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4778,
+            "ground_truth": 2517,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2240591049194336
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4783,
+            "ground_truth": 4935,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate records [1] and [3] both refer to an episode with the title \"The Silent Speaker\", which matches the given entity record. Record [2] is the correct match because it also refers to a season 2 episode of the movie, released in July 2002, involving Wolfe and Archie investigating the murder of the Head of the Bureau of Price Regulations.",
+            "time": 0.8458676338195801
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4789,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe record [1] refers to Josh Temple, who is also an actor.",
+            "time": 0.3367743492126465
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4798,
+            "ground_truth": 3907,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.20632171630859375
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4809,
+            "ground_truth": 6094,
+            "answer": 0,
+            "response": "[4]\n\nThe given entity record refers to a TV series that aired its 21st episode of season 5 in 1997. Record [4] also refers to a TV series (Homicide: Life on the Street) and mentions an episode number (1), which implies it's likely referring to the first episode of the first season, making it the 21st episode overall if there are 20 episodes per season.",
+            "time": 0.981320858001709
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4823,
+            "ground_truth": 6838,
+            "answer": 2,
+            "response": "[1]",
+            "time": 0.19064569473266602
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4839,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[6]",
+            "time": 0.17801952362060547
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4843,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.21602511405944824
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4852,
+            "ground_truth": 2376,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2139756679534912
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4854,
+            "ground_truth": 2849,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.1730024814605713
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4869,
+            "ground_truth": 4362,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21095037460327148
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4892,
+            "ground_truth": 2977,
+            "answer": 7,
+            "response": "[7]",
+            "time": 0.2690742015838623
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4897,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]",
+            "time": 0.21597766876220703
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4908,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThere is no candidate record that refers to Casey Tibbs. However, I can tell you that there was a famous rodeo rider named Casey Tibbs (1915-1990), which might be the entity being referred to in the given record. If so, none of the provided candidate records match this entity.",
+            "time": 0.6930086612701416
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4923,
+            "ground_truth": 5083,
+            "answer": 2,
+            "response": "[4]",
+            "time": 0.1899263858795166
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4930,
+            "ground_truth": 2516,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2438662052154541
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4936,
+            "ground_truth": 3247,
+            "answer": 5,
+            "response": "[5]",
+            "time": 0.21614360809326172
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4937,
+            "ground_truth": 3718,
+            "answer": 2,
+            "response": "[2]",
+            "time": 0.21392083168029785
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4939,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.21206331253051758
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4944,
+            "ground_truth": 5090,
+            "answer": 2,
+            "response": "[1]",
+            "time": 0.21285510063171387
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4949,
+            "ground_truth": 958,
+            "answer": 4,
+            "response": "[4]\n\nThe movie \"Die Abenteuer des braven Soldaten Schwejk\" is a comedy about a bumbling soldier who outwits his superiors and enemies during World War I, with hilarious results. \n\nThis record refers to the same real-world entity as the given record: The movie \"Die Abenteuer des braven Soldaten Schwejk\" is a comedy and war film released in 1972, lasting 60 minutes.",
+            "time": 0.9623451232910156
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4960,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.20850062370300293
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4964,
+            "ground_truth": 6415,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21617913246154785
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4972,
+            "ground_truth": 746,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.2079768180847168
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4979,
+            "ground_truth": 6371,
+            "answer": 3,
+            "response": "[3]",
+            "time": 0.21198511123657227
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4985,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThe given entity record refers to the movie \"Rhubarb in Apartment B-7\", but none of the candidate records seem to be related to it. The closest match would be a record about an episode or season of a TV show, but there's no clear connection between the two.",
+            "time": 0.7219109535217285
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4987,
+            "ground_truth": 5450,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.16342997550964355
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4991,
+            "ground_truth": 528,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.21372532844543457
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4992,
+            "ground_truth": 4940,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21195149421691895
+        },
+        {
+            "dataset": "D6",
+            "query_id": 4995,
+            "ground_truth": 1834,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.26001572608947754
+        },
+        {
+            "dataset": "D6",
+            "query_id": 5012,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.21194195747375488
+        },
+        {
+            "dataset": "D6",
+            "query_id": 5029,
+            "ground_truth": 1792,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record: The Massage is an episode of a TV show (likely \"Curb Your Enthusiasm\") that features a massage, which matches the description in the given record.",
+            "time": 0.6668379306793213
+        },
+        {
+            "dataset": "D6",
+            "query_id": 5047,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]",
+            "time": 0.20816850662231445
+        },
+        {
+            "dataset": "D6",
+            "query_id": 5048,
+            "ground_truth": 1818,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to an episode of Ted and Mary, Season 1, Episode 2. Candidate record [2] also refers to an episode of Ted and Mary, making it the correct match.",
+            "time": 0.5637826919555664
+        },
+        {
+            "dataset": "D6",
+            "query_id": 5054,
+            "ground_truth": 6477,
+            "answer": 0,
+            "response": "[0]\n\nThe given entity record refers to a specific episode and season, but none of the candidate records match this information. The release date in the given entity record is January 1, 2016, which does not match any of the candidate records' release dates.",
+            "time": 0.6790387630462646
+        },
+        {
+            "dataset": "D6",
+            "query_id": 5071,
+            "ground_truth": 7740,
+            "answer": 4,
+            "response": "[4]",
+            "time": 0.2121906280517578
+        },
+        {
+            "dataset": "D6",
+            "query_id": 5077,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]",
+            "time": 0.21295428276062012
+        },
+        {
+            "dataset": "D6",
+            "query_id": 5086,
+            "ground_truth": 2602,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21119022369384766
+        },
+        {
+            "dataset": "D6",
+            "query_id": 5105,
+            "ground_truth": 1778,
+            "answer": 1,
+            "response": "[1]",
+            "time": 0.21168804168701172
+        }
+    ]
+}

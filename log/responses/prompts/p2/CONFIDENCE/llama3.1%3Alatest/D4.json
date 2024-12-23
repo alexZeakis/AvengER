@@ -1,0 +1,2928 @@
+{
+    "settings": {
+        "dataset": "D4",
+        "logdir": "../../log/prompts/q5/confidence/",
+        "in_dir": "../../data/ccer_duplicated/",
+        "sample_dir": "../../data/ccer_duplicated_sgtrt5_intersection_results_sampled/",
+        "seed": 1924,
+        "serialization": "DITTO",
+        "examples": null,
+        "task_description": "CONFIDENCE",
+        "experts": null,
+        "model": "llama3.1:latest"
+    },
+    "responses": [
+        {
+            "dataset": "D4",
+            "query_id": 8,
+            "ground_truth": 177,
+            "answer": 1,
+            "response": "[Certain]\n[1]\n\nThe selected record refers to the same real-world entity as the given record, with high confidence due to the exact match in title and authors' names (with slight variations in formatting). The venue name is slightly different, but it's still a well-known conference.",
+            "time": 3.480236530303955
+        },
+        {
+            "dataset": "D4",
+            "query_id": 12,
+            "ground_truth": 675,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.4223160743713379
+        },
+        {
+            "dataset": "D4",
+            "query_id": 16,
+            "ground_truth": 1667,
+            "answer": 1,
+            "response": "[Certain]\n[1]\n\nThe record [1] refers to the same real-world entity as the given record. The title and authors are identical, and the venue and year are also consistent (although the conference name is slightly different). The only difference is in the capitalization of some names, but this is not significant enough to consider it a different entity.",
+            "time": 1.1218533515930176
+        },
+        {
+            "dataset": "D4",
+            "query_id": 29,
+            "ground_truth": 1124,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.32494425773620605
+        },
+        {
+            "dataset": "D4",
+            "query_id": 34,
+            "ground_truth": 127,
+            "answer": 2,
+            "response": "[Certain]\n[2]\n\nThe record with ID [2] refers to the same real-world entity as the given record, which is a paper titled \"Managing Web data\" by Dan Suciu. The title, authors, venue, and year of publication in both records match exactly.",
+            "time": 1.0130326747894287
+        },
+        {
+            "dataset": "D4",
+            "query_id": 36,
+            "ground_truth": 590,
+            "answer": 5,
+            "response": "[5] {Certain}",
+            "time": 0.4261152744293213
+        },
+        {
+            "dataset": "D4",
+            "query_id": 41,
+            "ground_truth": 2274,
+            "answer": 3,
+            "response": "[Certain]\n[3]\n\nThe given entity record and the selected candidate record refer to the same real-world entity, which is a paper presented at the International Conference on Management of Data in 1999. The titles, authors, venues, and years all match exactly between the two records.",
+            "time": 1.0108351707458496
+        },
+        {
+            "dataset": "D4",
+            "query_id": 50,
+            "ground_truth": 1743,
+            "answer": 1,
+            "response": "[Certain] [1]\n\nThe candidate record [1] refers to the same real-world entity as the given record: it has the same authors (although in a different order), the same year, and a similar title that suggests the same topic. The only differences are minor variations in formatting and wording.",
+            "time": 1.0120713710784912
+        },
+        {
+            "dataset": "D4",
+            "query_id": 61,
+            "ground_truth": 2065,
+            "answer": 1,
+            "response": "[Certain]\n[1]\n\nThe record [1] refers to the same real-world entity as the given record: it has the same title (with minor variations), authors in a different order, and the same year. The venue is slightly different, but this could be considered an alias or a variant of the same conference.",
+            "time": 1.023165225982666
+        },
+        {
+            "dataset": "D4",
+            "query_id": 74,
+            "ground_truth": 1649,
+            "answer": 5,
+            "response": "[5] {Certain}",
+            "time": 0.3792107105255127
+        },
+        {
+            "dataset": "D4",
+            "query_id": 81,
+            "ground_truth": 1843,
+            "answer": 7,
+            "response": "[7] {Certain}",
+            "time": 0.48305463790893555
+        },
+        {
+            "dataset": "D4",
+            "query_id": 85,
+            "ground_truth": 2287,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.48460936546325684
+        },
+        {
+            "dataset": "D4",
+            "query_id": 86,
+            "ground_truth": 2078,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.32438087463378906
+        },
+        {
+            "dataset": "D4",
+            "query_id": 104,
+            "ground_truth": 1089,
+            "answer": 2,
+            "response": "[Certain][2]",
+            "time": 0.35460400581359863
+        },
+        {
+            "dataset": "D4",
+            "query_id": 114,
+            "ground_truth": 672,
+            "answer": 5,
+            "response": "[5] {Certain}",
+            "time": 0.4178466796875
+        },
+        {
+            "dataset": "D4",
+            "query_id": 120,
+            "ground_truth": 591,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.3982357978820801
+        },
+        {
+            "dataset": "D4",
+            "query_id": 123,
+            "ground_truth": 2304,
+            "answer": 5,
+            "response": "[Certain] [5]",
+            "time": 0.39304208755493164
+        },
+        {
+            "dataset": "D4",
+            "query_id": 127,
+            "ground_truth": 1385,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.585921049118042
+        },
+        {
+            "dataset": "D4",
+            "query_id": 128,
+            "ground_truth": 1591,
+            "answer": 1,
+            "response": "[Certain] [1]",
+            "time": 0.3118443489074707
+        },
+        {
+            "dataset": "D4",
+            "query_id": 132,
+            "ground_truth": 700,
+            "answer": 1,
+            "response": "[1] {Certain}",
+            "time": 0.35802412033081055
+        },
+        {
+            "dataset": "D4",
+            "query_id": 133,
+            "ground_truth": 969,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.43799853324890137
+        },
+        {
+            "dataset": "D4",
+            "query_id": 141,
+            "ground_truth": 1445,
+            "answer": 3,
+            "response": "[Certain][3]",
+            "time": 0.3539888858795166
+        },
+        {
+            "dataset": "D4",
+            "query_id": 144,
+            "ground_truth": 587,
+            "answer": 1,
+            "response": "[1] {Certain}",
+            "time": 0.3499283790588379
+        },
+        {
+            "dataset": "D4",
+            "query_id": 147,
+            "ground_truth": 58,
+            "answer": 1,
+            "response": "[1] {Certain}",
+            "time": 0.4271669387817383
+        },
+        {
+            "dataset": "D4",
+            "query_id": 158,
+            "ground_truth": 1762,
+            "answer": 1,
+            "response": "[Certain]\n[1]\n\nThe selected record refers to the same real-world entity as the given record, which is a research paper about Microsoft.com's data management and transaction processing solution. The candidate record [1] has the same title (with minor variations in capitalization), author, year, and venue (SIGMOD Conference) as the given record, making it a strong match.",
+            "time": 1.1538243293762207
+        },
+        {
+            "dataset": "D4",
+            "query_id": 178,
+            "ground_truth": 789,
+            "answer": 6,
+            "response": "[Certain][6]",
+            "time": 0.34311914443969727
+        },
+        {
+            "dataset": "D4",
+            "query_id": 182,
+            "ground_truth": 2465,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.461198091506958
+        },
+        {
+            "dataset": "D4",
+            "query_id": 185,
+            "ground_truth": 437,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.4658200740814209
+        },
+        {
+            "dataset": "D4",
+            "query_id": 186,
+            "ground_truth": 1348,
+            "answer": 1,
+            "response": "[1] {Certain}",
+            "time": 0.39586544036865234
+        },
+        {
+            "dataset": "D4",
+            "query_id": 190,
+            "ground_truth": 2115,
+            "answer": 5,
+            "response": "[5] {Certain}",
+            "time": 0.41507768630981445
+        },
+        {
+            "dataset": "D4",
+            "query_id": 200,
+            "ground_truth": 632,
+            "answer": 5,
+            "response": "[5] {Certain}",
+            "time": 0.35594654083251953
+        },
+        {
+            "dataset": "D4",
+            "query_id": 211,
+            "ground_truth": 1248,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.45107436180114746
+        },
+        {
+            "dataset": "D4",
+            "query_id": 213,
+            "ground_truth": 232,
+            "answer": 2,
+            "response": "[Certain][2]",
+            "time": 0.30671024322509766
+        },
+        {
+            "dataset": "D4",
+            "query_id": 217,
+            "ground_truth": 1693,
+            "answer": 6,
+            "response": "[6] {Certain}",
+            "time": 0.4640839099884033
+        },
+        {
+            "dataset": "D4",
+            "query_id": 218,
+            "ground_truth": 639,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.46503448486328125
+        },
+        {
+            "dataset": "D4",
+            "query_id": 232,
+            "ground_truth": 1577,
+            "answer": 1,
+            "response": "[1] {Certain}",
+            "time": 0.2888472080230713
+        },
+        {
+            "dataset": "D4",
+            "query_id": 245,
+            "ground_truth": 377,
+            "answer": 6,
+            "response": "[6] {Certain}",
+            "time": 0.4792764186859131
+        },
+        {
+            "dataset": "D4",
+            "query_id": 249,
+            "ground_truth": 1866,
+            "answer": 8,
+            "response": "[8] {Certain}",
+            "time": 0.4539833068847656
+        },
+        {
+            "dataset": "D4",
+            "query_id": 256,
+            "ground_truth": 1468,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.5481181144714355
+        },
+        {
+            "dataset": "D4",
+            "query_id": 265,
+            "ground_truth": 2316,
+            "answer": 1,
+            "response": "[Certain]\n[1]\n\nThe record [1] refers to the same real-world entity as the given record because it has the same title (\"Experiences in Mining Aviation Safety Data\"), authors (Zohreh Nazeri, Paul Ostwald, Eric Bloedorn), and year (2001) as the given record. The only difference is the venue, which is \"SIGMOD Conference\" instead of \"International Conference on Management of Data\". However, these are likely referring to the same conference, so this is a minor discrepancy that does not affect the overall match.",
+            "time": 1.5545430183410645
+        },
+        {
+            "dataset": "D4",
+            "query_id": 274,
+            "ground_truth": 949,
+            "answer": 4,
+            "response": "[4] {Certain}",
+            "time": 0.3872337341308594
+        },
+        {
+            "dataset": "D4",
+            "query_id": 276,
+            "ground_truth": 205,
+            "answer": 2,
+            "response": "[Certain][2]",
+            "time": 0.3480415344238281
+        },
+        {
+            "dataset": "D4",
+            "query_id": 321,
+            "ground_truth": 1172,
+            "answer": 4,
+            "response": "[Certain][4]",
+            "time": 0.3109402656555176
+        },
+        {
+            "dataset": "D4",
+            "query_id": 327,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain]\n[1]",
+            "time": 0.36271095275878906
+        },
+        {
+            "dataset": "D4",
+            "query_id": 330,
+            "ground_truth": 1231,
+            "answer": 1,
+            "response": "[Certain]\n[1]\n\nThe candidate record has the same title and authors as the given entity record, which suggests a high degree of confidence that it refers to the same real-world entity. The only difference is in the venue (ACM Trans. Database Syst. vs ACM Transactions on Database Systems), but this is likely just a minor variation in formatting rather than a significant difference in meaning.",
+            "time": 1.177778959274292
+        },
+        {
+            "dataset": "D4",
+            "query_id": 335,
+            "ground_truth": 299,
+            "answer": 4,
+            "response": "[4] {Certain}",
+            "time": 0.5177319049835205
+        },
+        {
+            "dataset": "D4",
+            "query_id": 343,
+            "ground_truth": 2371,
+            "answer": 3,
+            "response": "[Certain][5]",
+            "time": 0.38088321685791016
+        },
+        {
+            "dataset": "D4",
+            "query_id": 347,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain]\n[3]\n\nThe given entity record refers to a paper titled \"Data management issues in electronic commerce\" by Asuman Dogac, published in the ACM SIGMOD Record in 2002. The candidate record [3] also refers to a paper by Asuman Dogac, with a similar title (\"Guest Editor's Introduction\") and publication venue (SIGMOD Record), but in a different year (1998). However, given the similarity in author and venue, it is likely that this record refers to the same real-world entity as the given record.",
+            "time": 1.776932716369629
+        },
+        {
+            "dataset": "D4",
+            "query_id": 349,
+            "ground_truth": 2592,
+            "answer": 1,
+            "response": "[Certain]\n[1]",
+            "time": 0.28981447219848633
+        },
+        {
+            "dataset": "D4",
+            "query_id": 369,
+            "ground_truth": 460,
+            "answer": 1,
+            "response": "[1] {Certain}",
+            "time": 0.390103816986084
+        },
+        {
+            "dataset": "D4",
+            "query_id": 372,
+            "ground_truth": 2178,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.46213817596435547
+        },
+        {
+            "dataset": "D4",
+            "query_id": 374,
+            "ground_truth": 1366,
+            "answer": 6,
+            "response": "[6] {Certain}",
+            "time": 0.5250453948974609
+        },
+        {
+            "dataset": "D4",
+            "query_id": 379,
+            "ground_truth": 2315,
+            "answer": 4,
+            "response": "[Certain] [4] \n\nThe record [4] has the same title and year as the given entity record, and its authors are a superset of the authors in the given entity record. This suggests that it refers to the same real-world entity.",
+            "time": 0.9059848785400391
+        },
+        {
+            "dataset": "D4",
+            "query_id": 381,
+            "ground_truth": 2478,
+            "answer": 4,
+            "response": "[4] {Certain}",
+            "time": 0.4880802631378174
+        },
+        {
+            "dataset": "D4",
+            "query_id": 383,
+            "ground_truth": 374,
+            "answer": 1,
+            "response": "[Certain] [1]",
+            "time": 0.46778321266174316
+        },
+        {
+            "dataset": "D4",
+            "query_id": 386,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain]\n[1]\n\nThe record [1] refers to the same real-world entity as the given record because it mentions Ouri Wolfson as an author, which is also mentioned in the given record. Additionally, both records refer to research issues related to moving objects databases, and the year 1999 in record [1] is close enough to the year 2000 in the given record that they could be considered related.",
+            "time": 1.2585878372192383
+        },
+        {
+            "dataset": "D4",
+            "query_id": 397,
+            "ground_truth": 1841,
+            "answer": 1,
+            "response": "[Certain] [1]",
+            "time": 0.32248830795288086
+        },
+        {
+            "dataset": "D4",
+            "query_id": 399,
+            "ground_truth": 1919,
+            "answer": 1,
+            "response": "[Certain]\n[1]",
+            "time": 0.29974961280822754
+        },
+        {
+            "dataset": "D4",
+            "query_id": 433,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1] {Certain}",
+            "time": 0.2897946834564209
+        },
+        {
+            "dataset": "D4",
+            "query_id": 445,
+            "ground_truth": 595,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.3723459243774414
+        },
+        {
+            "dataset": "D4",
+            "query_id": 449,
+            "ground_truth": 1939,
+            "answer": 2,
+            "response": "[Certain] [2] \n\nThe candidate record [2] has the same title and authors as the given entity record, and also shares the same publication year. The only difference is that the venue is listed as \"SIGMOD Record\" in the candidate record, whereas it's \"ACM SIGMOD Record\" in the given entity record. However, this difference does not affect the confidence level, which remains Certain.",
+            "time": 1.3089962005615234
+        },
+        {
+            "dataset": "D4",
+            "query_id": 454,
+            "ground_truth": 1267,
+            "answer": 1,
+            "response": "[1] {Certain}",
+            "time": 0.4340641498565674
+        },
+        {
+            "dataset": "D4",
+            "query_id": 460,
+            "ground_truth": 1272,
+            "answer": 2,
+            "response": "[Certain] [2]",
+            "time": 0.4117705821990967
+        },
+        {
+            "dataset": "D4",
+            "query_id": 471,
+            "ground_truth": 1929,
+            "answer": 1,
+            "response": "[4] {Certain}",
+            "time": 0.3952617645263672
+        },
+        {
+            "dataset": "D4",
+            "query_id": 485,
+            "ground_truth": 634,
+            "answer": 1,
+            "response": "[Certain]\n[1]\n\nThe record with number [1] refers to the same real-world entity as the given record because it has the same title (\"Diluting ACID\"), authors (\"Peter Thanisch, Colin Stirling, Tim Kempster\" is in a different order but still the same people), and year (1999). The only difference is that the venue is listed as \"SIGMOD Record\" instead of \"ACM SIGMOD Record\", which could be considered a minor variation.",
+            "time": 1.4467685222625732
+        },
+        {
+            "dataset": "D4",
+            "query_id": 503,
+            "ground_truth": 2567,
+            "answer": 1,
+            "response": "[Certain]\n[1]",
+            "time": 0.3399801254272461
+        },
+        {
+            "dataset": "D4",
+            "query_id": 507,
+            "ground_truth": 113,
+            "answer": 4,
+            "response": "[Certain] [4] \n\nThe given entity record and candidate record [4] refer to the same real-world entity: SQLJ Part 1: SQL routines using the Java programming language, written by Andrew Eisenberg and Jim Melton.",
+            "time": 0.91084885597229
+        },
+        {
+            "dataset": "D4",
+            "query_id": 511,
+            "ground_truth": 1755,
+            "answer": 2,
+            "response": "[Certain]\n[2]",
+            "time": 0.3571443557739258
+        },
+        {
+            "dataset": "D4",
+            "query_id": 512,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain][4]",
+            "time": 0.36445164680480957
+        },
+        {
+            "dataset": "D4",
+            "query_id": 514,
+            "ground_truth": 574,
+            "answer": 1,
+            "response": "[3] {Certain}",
+            "time": 0.36690258979797363
+        },
+        {
+            "dataset": "D4",
+            "query_id": 516,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain] [3]",
+            "time": 0.4309537410736084
+        },
+        {
+            "dataset": "D4",
+            "query_id": 517,
+            "ground_truth": 1328,
+            "answer": 1,
+            "response": "[Certain] [0]. \n\nThe given entity record refers to a specific research paper, and none of the candidate records match this description. The title, authors, venue, and year all point to a unique publication, which is not represented among the candidates.",
+            "time": 0.8348355293273926
+        },
+        {
+            "dataset": "D4",
+            "query_id": 520,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain]\n[2]\n\nThe record [2] refers to the same real-world entity as the given record, specifically Len Seligman and the publication \"Industry Perspectives\" in the ACM SIGMOD Record. The confidence level is Certain because the title, author, venue, and year all match exactly with the given record.",
+            "time": 1.0989890098571777
+        },
+        {
+            "dataset": "D4",
+            "query_id": 522,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain] [4]",
+            "time": 0.4286766052246094
+        },
+        {
+            "dataset": "D4",
+            "query_id": 524,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain]\n[3]\n\nThe record [3] refers to the same real-world entity as the given record, which is Jim Melton and his work in standards. The shared author and venue (SIGMOD Record) confirm this match.",
+            "time": 0.879173994064331
+        },
+        {
+            "dataset": "D4",
+            "query_id": 526,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[6] {Certain}",
+            "time": 0.44910502433776855
+        },
+        {
+            "dataset": "D4",
+            "query_id": 529,
+            "ground_truth": 254,
+            "answer": 6,
+            "response": "[Certain] [6] \n\nThe given entity record refers to a paper titled \"Combining fuzzy information: an overview\" by Ronald Fagin, published in ACM SIGMOD Record in 2002. The candidate record [6] has the same title and author, and the venue is also a conference record (SIGMOD Record), which matches the given entity's publication context.",
+            "time": 1.2620651721954346
+        },
+        {
+            "dataset": "D4",
+            "query_id": 530,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain] [1]",
+            "time": 0.38793444633483887
+        },
+        {
+            "dataset": "D4",
+            "query_id": 533,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain] [2] \n\nThe record [2] refers to the same real-world entity as the given record, which is Won Kim and his work in ACM Transactions on Database Systems (TODS). The title of record [2], \"Message from Editor-in-Chief, ACM Transactions on Database Systems\", further confirms this connection.",
+            "time": 1.0651116371154785
+        },
+        {
+            "dataset": "D4",
+            "query_id": 534,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain]\n[2]\n\nThe given entity record refers to a publication, specifically an editorial in the ACM Transactions on Database Systems (TODS) journal from 1995. Record [2] has the same title (\"Charter and Scope\") and author (\"Won Kim\"), which suggests that it is referring to the same real-world entity as the given record, albeit from a different year (1994).",
+            "time": 1.25266432762146
+        },
+        {
+            "dataset": "D4",
+            "query_id": 541,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain]\n[3]\n\nThe record [3] refers to the same real-world entity as the given record, specifically Avigdor Gal. The title and authors match exactly with the given record.",
+            "time": 0.7096784114837646
+        },
+        {
+            "dataset": "D4",
+            "query_id": 544,
+            "ground_truth": 977,
+            "answer": 1,
+            "response": "[Certain][1]",
+            "time": 0.38039207458496094
+        },
+        {
+            "dataset": "D4",
+            "query_id": 546,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[5] {Certain}",
+            "time": 0.45113611221313477
+        },
+        {
+            "dataset": "D4",
+            "query_id": 549,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain]\n[2]",
+            "time": 0.3418700695037842
+        },
+        {
+            "dataset": "D4",
+            "query_id": 552,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[7] {Certain}",
+            "time": 0.4593362808227539
+        },
+        {
+            "dataset": "D4",
+            "query_id": 556,
+            "ground_truth": 2028,
+            "answer": 2,
+            "response": "[Certain][2]",
+            "time": 0.37472963333129883
+        },
+        {
+            "dataset": "D4",
+            "query_id": 559,
+            "ground_truth": 2343,
+            "answer": 1,
+            "response": "[Certain]\n[1]\n\nThe record [1] refers to the same real-world entity as the given record, with a high degree of confidence due to the exact match in title, authors, and year. The only difference is that the first author's middle name is not mentioned in the given record, but it is present in the candidate record.",
+            "time": 1.1052703857421875
+        },
+        {
+            "dataset": "D4",
+            "query_id": 560,
+            "ground_truth": 850,
+            "answer": 1,
+            "response": "[Certain]\n[1]",
+            "time": 0.2688636779785156
+        },
+        {
+            "dataset": "D4",
+            "query_id": 561,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain]\n[2]",
+            "time": 0.38173866271972656
+        },
+        {
+            "dataset": "D4",
+            "query_id": 563,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain] [1]\n\nThe record [1] refers to the same real-world entity as the given record: it has the same authors (Amit P. Sheth), same publication year (2002), and a similar venue name (SIGMOD Record). The only difference is in the title, but that's not enough to rule out the match.",
+            "time": 1.115626573562622
+        },
+        {
+            "dataset": "D4",
+            "query_id": 575,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain] [3]",
+            "time": 0.402346134185791
+        },
+        {
+            "dataset": "D4",
+            "query_id": 583,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2] {Certain}",
+            "time": 0.42429685592651367
+        },
+        {
+            "dataset": "D4",
+            "query_id": 592,
+            "ground_truth": 46,
+            "answer": 1,
+            "response": "[Certain]\n[1]\n\nThe selected record refers to the same real-world entity (SQL/MM) as the given record. The confidence is \"Certain\" because the title and authors in both records are identical, indicating a high degree of similarity between the two entities.",
+            "time": 0.8588206768035889
+        },
+        {
+            "dataset": "D4",
+            "query_id": 593,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain]\n[5]\n\nThe given entity record refers to Andrew Eisenberg, and record [5] also mentions Andrew Eisenberg as an author. The confidence level is Certain because the names of both records match exactly.",
+            "time": 0.8601374626159668
+        },
+        {
+            "dataset": "D4",
+            "query_id": 595,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain] [7]",
+            "time": 0.3969557285308838
+        },
+        {
+            "dataset": "D4",
+            "query_id": 598,
+            "ground_truth": 2583,
+            "answer": 8,
+            "response": "[Certain][8]",
+            "time": 0.4039475917816162
+        },
+        {
+            "dataset": "D4",
+            "query_id": 599,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain]\n[4]\n\nThe given entity record refers to a book review column in the ACM SIGMOD Record, and one of the candidate records also refers to a \"Guest editor's introduction\" by Karl Aberer in the SIGMOD Record in 2003. The titles are different, but the authors, venue, and year match exactly, making this a certain match.",
+            "time": 1.3261287212371826
+        },
+        {
+            "dataset": "D4",
+            "query_id": 601,
+            "ground_truth": 1834,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.4818868637084961
+        },
+        {
+            "dataset": "D4",
+            "query_id": 604,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain]\n[2]\n\nThe record [2] refers to the same real-world entity as the given record: Amit Sheth is listed as an author in both records, and the venues are also the same (SIGMOD Record). The years differ, but this could be due to different publications by the same person.",
+            "time": 1.0188405513763428
+        },
+        {
+            "dataset": "D4",
+            "query_id": 607,
+            "ground_truth": 541,
+            "answer": 1,
+            "response": "[Certain] [1]\n\nThe candidate record [1] refers to the same real-world entity as the given record: it has the same title (with minor differences in capitalization), authors, venue, and year. The only difference is that the order of the authors' names is different, but this does not affect the identity of the paper.",
+            "time": 1.1340866088867188
+        },
+        {
+            "dataset": "D4",
+            "query_id": 608,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4] {Certain}",
+            "time": 0.4089064598083496
+        },
+        {
+            "dataset": "D4",
+            "query_id": 614,
+            "ground_truth": 1648,
+            "answer": 3,
+            "response": "[Certain] [3] \n\nThe given entity record and the selected candidate record refer to the same real-world entity: QuickStore, a high-performance mapped object store, published in The VLDB Journal in 1995. The only difference is that the title has a slightly different capitalization and the venue is abbreviated as \"VLDB J.\" instead of \"The VLDB Journal &mdash; The International Journal on Very Large Data Bases\".",
+            "time": 1.4605026245117188
+        },
+        {
+            "dataset": "D4",
+            "query_id": 623,
+            "ground_truth": 1828,
+            "answer": 1,
+            "response": "[Certain] [1]",
+            "time": 0.29935193061828613
+        },
+        {
+            "dataset": "D4",
+            "query_id": 629,
+            "ground_truth": 1019,
+            "answer": 6,
+            "response": "[6] {Certain}",
+            "time": 0.5013391971588135
+        },
+        {
+            "dataset": "D4",
+            "query_id": 632,
+            "ground_truth": 1319,
+            "answer": 4,
+            "response": "[4] {Certain}",
+            "time": 0.3879408836364746
+        },
+        {
+            "dataset": "D4",
+            "query_id": 634,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain]\n[3]\n\nThe given record refers to a conference, and record [3] also refers to the same conference, SIGMOD Conference. The confidence level is Certain because the title, authors, venue, and year of both records match exactly.",
+            "time": 1.0377812385559082
+        },
+        {
+            "dataset": "D4",
+            "query_id": 640,
+            "ground_truth": 727,
+            "answer": 2,
+            "response": "[Certain]\n[2]\n\nThe record at position 2 refers to the same real-world entity as the given record because it has the same title and authors (with a slight variation in order), and the same year. The venue is different, but that's not enough to rule out the match.",
+            "time": 0.9226675033569336
+        },
+        {
+            "dataset": "D4",
+            "query_id": 645,
+            "ground_truth": 1603,
+            "answer": 1,
+            "response": "[Certain]\n[1]\n\nThe given entity record and the candidate record both refer to a research paper on cache synchronization with source cooperation by Chris Olston and Jennifer Widom in 2002. The only difference is that the venue is listed as \"International Conference on Management of Data\" in the given entity record, but as \"SIGMOD Conference\" in the candidate record. However, SIGMOD Conference is another name for International Conference on Management of Data (ICMD), so both records are referring to the same conference.",
+            "time": 1.5383832454681396
+        },
+        {
+            "dataset": "D4",
+            "query_id": 647,
+            "ground_truth": 633,
+            "answer": 4,
+            "response": "[4] {Certain}",
+            "time": 0.4701414108276367
+        },
+        {
+            "dataset": "D4",
+            "query_id": 648,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain] [1]",
+            "time": 0.24461579322814941
+        },
+        {
+            "dataset": "D4",
+            "query_id": 649,
+            "ground_truth": 2601,
+            "answer": 0,
+            "response": "[2] {Certain}",
+            "time": 0.4473884105682373
+        },
+        {
+            "dataset": "D4",
+            "query_id": 650,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[7] {Certain}",
+            "time": 0.45003509521484375
+        },
+        {
+            "dataset": "D4",
+            "query_id": 653,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain]\n[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record: it has the same author (Alexandros Labrinidis), and the title, venue, and year are all consistent with a career-related event. The only difference is that the given record mentions \"Career forum\", which is not present in the candidate record, but this can be considered a minor detail.",
+            "time": 1.2959656715393066
+        },
+        {
+            "dataset": "D4",
+            "query_id": 657,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain] [1]",
+            "time": 0.4290590286254883
+        },
+        {
+            "dataset": "D4",
+            "query_id": 661,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain]\n[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record: it has the same authors (Leonard J. Seligman), and the title mentions \"Industry Sessions\" which is related to \"industry perspective\". The venue is also the same, SIGMOD Record.",
+            "time": 1.0229284763336182
+        },
+        {
+            "dataset": "D4",
+            "query_id": 662,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain] [5]",
+            "time": 0.4081766605377197
+        },
+        {
+            "dataset": "D4",
+            "query_id": 663,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain]\n[1]\n\nThe selected record refers to the same real-world entity as the given record because it has the same title and author, and a similar venue (SIGMOD Record/SIGMOD). The only difference is in the year, but that could be due to a different edition or iteration of the work.",
+            "time": 1.058053970336914
+        },
+        {
+            "dataset": "D4",
+            "query_id": 667,
+            "ground_truth": 2433,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.45174503326416016
+        },
+        {
+            "dataset": "D4",
+            "query_id": 669,
+            "ground_truth": 386,
+            "answer": 2,
+            "response": "[Certain] [5]",
+            "time": 0.4619169235229492
+        },
+        {
+            "dataset": "D4",
+            "query_id": 693,
+            "ground_truth": 1769,
+            "answer": 3,
+            "response": "[Certain][3]",
+            "time": 0.354996919631958
+        },
+        {
+            "dataset": "D4",
+            "query_id": 707,
+            "ground_truth": 1758,
+            "answer": 4,
+            "response": "[Certain]\n[4]\n\nThe record with number 4 has the same title and authors as the given entity record. The only difference is in the order of authors, but this does not affect the confidence level.",
+            "time": 0.8779418468475342
+        },
+        {
+            "dataset": "D4",
+            "query_id": 710,
+            "ground_truth": 626,
+            "answer": 1,
+            "response": "[Certain]\n[1]\n\nThe record [1] refers to the same real-world entity as the given record because it has the same title and authors (with slight variations in name order), and the same conference venue and year. The only difference is in the title, but that's a minor variation (\"A Stream Database for Network Applications\" vs \"high performance network monitoring with an SQL interface\").",
+            "time": 1.205993413925171
+        },
+        {
+            "dataset": "D4",
+            "query_id": 716,
+            "ground_truth": 859,
+            "answer": 1,
+            "response": "[Certain]\n[1]\n\nThe given entity record and the candidate record refer to the same real-world entity: a research paper titled \"Visual COKO: a debugger for query optimizer development\" by Daniel J. Abadi and Mitch Cherniack, presented at the International Conference on Management of Data (SIGMOD Conference) in 2002. The only difference is that the venue is specified as SIGMOD Conference in the candidate record, which is consistent with the given entity record's implication that it was presented at the International Conference on Management of Data, which includes SIGMOD Conference.",
+            "time": 1.6668243408203125
+        },
+        {
+            "dataset": "D4",
+            "query_id": 722,
+            "ground_truth": 1756,
+            "answer": 7,
+            "response": "[7] {Certain}",
+            "time": 0.4813077449798584
+        },
+        {
+            "dataset": "D4",
+            "query_id": 729,
+            "ground_truth": 1703,
+            "answer": 1,
+            "response": "[Certain] [1]",
+            "time": 0.3557772636413574
+        },
+        {
+            "dataset": "D4",
+            "query_id": 732,
+            "ground_truth": 337,
+            "answer": 2,
+            "response": "[Certain][2]",
+            "time": 0.31996965408325195
+        },
+        {
+            "dataset": "D4",
+            "query_id": 736,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain] [3]",
+            "time": 0.31384754180908203
+        },
+        {
+            "dataset": "D4",
+            "query_id": 738,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain][3]",
+            "time": 0.3512578010559082
+        },
+        {
+            "dataset": "D4",
+            "query_id": 740,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain] [1]",
+            "time": 0.26563477516174316
+        },
+        {
+            "dataset": "D4",
+            "query_id": 750,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain]\n[2]",
+            "time": 0.3311805725097656
+        },
+        {
+            "dataset": "D4",
+            "query_id": 751,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2] {Certain}",
+            "time": 0.46924328804016113
+        },
+        {
+            "dataset": "D4",
+            "query_id": 754,
+            "ground_truth": 1817,
+            "answer": 7,
+            "response": "[Certain][7]",
+            "time": 0.4161076545715332
+        },
+        {
+            "dataset": "D4",
+            "query_id": 758,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain]\n[1]\n\nThe record [1] refers to the same real-world entity as the given record, specifically Avigdor Gal and his work in the ACM SIGMOD Record. The title \"Semantic Interoperability in Information Services: Experiencing with CoopWARE\" is not directly related, but the presence of Avigdor Gal as an author establishes a connection to the given record.",
+            "time": 1.3077502250671387
+        },
+        {
+            "dataset": "D4",
+            "query_id": 773,
+            "ground_truth": 831,
+            "answer": 1,
+            "response": "[Certain]\n[1]\n\nThe record with number [1] refers to the same real-world entity as the given record because it has the same title, authors (in reverse order), and year. The only difference is in the venue name, but \"VLDB\" is an abbreviation for \"Very Large Data Bases\", which matches the full name in the given record.",
+            "time": 1.0786621570587158
+        },
+        {
+            "dataset": "D4",
+            "query_id": 781,
+            "ground_truth": 2140,
+            "answer": 1,
+            "response": "[Certain]\n[1]\n\nThe confidence measure is \"Certain\" because the candidate record has the same title, authors (in a slightly different order), and year as the given entity record. The only difference is in the formatting of the authors' names, but this does not affect the identification of the real-world entity.",
+            "time": 0.9983086585998535
+        },
+        {
+            "dataset": "D4",
+            "query_id": 786,
+            "ground_truth": 2001,
+            "answer": 1,
+            "response": "[5] {Certain}",
+            "time": 0.35944390296936035
+        },
+        {
+            "dataset": "D4",
+            "query_id": 794,
+            "ground_truth": 1026,
+            "answer": 6,
+            "response": "[6] {Certain}",
+            "time": 0.5300357341766357
+        },
+        {
+            "dataset": "D4",
+            "query_id": 810,
+            "ground_truth": 82,
+            "answer": 3,
+            "response": "[Certain] [3]",
+            "time": 0.39283180236816406
+        },
+        {
+            "dataset": "D4",
+            "query_id": 811,
+            "ground_truth": 1187,
+            "answer": 5,
+            "response": "[5] {Certain}\n\nThe record with number [5] refers to the same real-world entity as the given record, which is a paper titled \"Relational Databases for Querying XML Documents: Limitations and Opportunities\" presented at VLDB in 1999. The authors of this paper are also identical to those of the given record.",
+            "time": 1.4323697090148926
+        },
+        {
+            "dataset": "D4",
+            "query_id": 814,
+            "ground_truth": 2499,
+            "answer": 1,
+            "response": "[Certain] [1]\n\nThe candidate record [1] refers to the same real-world entity as the given record: it has the same title, authors, and year, and only differs in the abbreviation of the venue from \"Very Large Data Bases\" to \"VLDB\", which is a common abbreviation for the conference.",
+            "time": 1.0389108657836914
+        },
+        {
+            "dataset": "D4",
+            "query_id": 815,
+            "ground_truth": 1487,
+            "answer": 6,
+            "response": "[Certain]\n[6]\n\nThe record with number [6] refers to the same real-world entity as the given record, which is a paper titled \"PM3: An Orthogonal Persistent Systems Programming Language - Design, Implementation, Performance\" by Antony L. Hosking and Jiawan Chen, published in VLDB in 1999.",
+            "time": 1.2616536617279053
+        },
+        {
+            "dataset": "D4",
+            "query_id": 816,
+            "ground_truth": 2085,
+            "answer": 8,
+            "response": "[8] {Certain}",
+            "time": 0.49497127532958984
+        },
+        {
+            "dataset": "D4",
+            "query_id": 823,
+            "ground_truth": 2476,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.3530592918395996
+        },
+        {
+            "dataset": "D4",
+            "query_id": 829,
+            "ground_truth": 2297,
+            "answer": 1,
+            "response": "[Certain] [1]",
+            "time": 0.3958315849304199
+        },
+        {
+            "dataset": "D4",
+            "query_id": 834,
+            "ground_truth": 1653,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.35193419456481934
+        },
+        {
+            "dataset": "D4",
+            "query_id": 836,
+            "ground_truth": 760,
+            "answer": 2,
+            "response": "[Certain][2]",
+            "time": 0.3449561595916748
+        },
+        {
+            "dataset": "D4",
+            "query_id": 846,
+            "ground_truth": 2126,
+            "answer": 5,
+            "response": "[Certain][5]",
+            "time": 0.38344335556030273
+        },
+        {
+            "dataset": "D4",
+            "query_id": 853,
+            "ground_truth": 733,
+            "answer": 2,
+            "response": "[Certain]\n[2]",
+            "time": 0.3016369342803955
+        },
+        {
+            "dataset": "D4",
+            "query_id": 868,
+            "ground_truth": 2190,
+            "answer": 4,
+            "response": "[4] {Certain}",
+            "time": 0.32993125915527344
+        },
+        {
+            "dataset": "D4",
+            "query_id": 878,
+            "ground_truth": 1433,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.40709805488586426
+        },
+        {
+            "dataset": "D4",
+            "query_id": 883,
+            "ground_truth": 873,
+            "answer": 1,
+            "response": "[1] {Certain}",
+            "time": 0.4320642948150635
+        },
+        {
+            "dataset": "D4",
+            "query_id": 890,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1] {Certain}",
+            "time": 0.2907557487487793
+        },
+        {
+            "dataset": "D4",
+            "query_id": 896,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain]\n[2]",
+            "time": 0.32102227210998535
+        },
+        {
+            "dataset": "D4",
+            "query_id": 898,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain][2]",
+            "time": 0.3111085891723633
+        },
+        {
+            "dataset": "D4",
+            "query_id": 899,
+            "ground_truth": 57,
+            "answer": 1,
+            "response": "[Certain]\n[1]\n\nThe record with number [1] refers to the same real-world entity as the given record because it has the same title, authors (in reverse order), and year. The only difference is in the venue name, but both records mention a SIGMOD Record, which is likely referring to ACM SIGMOD Record.",
+            "time": 1.069857120513916
+        },
+        {
+            "dataset": "D4",
+            "query_id": 902,
+            "ground_truth": 427,
+            "answer": 3,
+            "response": "[Certain][3]",
+            "time": 0.3861706256866455
+        },
+        {
+            "dataset": "D4",
+            "query_id": 907,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain][7] \n\nThe given entity record refers to the ACM SIGMOD Record, and record [7] also refers to the SIGMOD Record. The title of record [7] is \"David DeWitt Speaks Out\", but it's not necessary for this task since we're looking at the venue.",
+            "time": 1.190978765487671
+        },
+        {
+            "dataset": "D4",
+            "query_id": 909,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain] [1]",
+            "time": 0.2837541103363037
+        },
+        {
+            "dataset": "D4",
+            "query_id": 912,
+            "ground_truth": 452,
+            "answer": 1,
+            "response": "[10] {Certain}",
+            "time": 0.5543742179870605
+        },
+        {
+            "dataset": "D4",
+            "query_id": 915,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain][2]",
+            "time": 0.3418734073638916
+        },
+        {
+            "dataset": "D4",
+            "query_id": 922,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[6] {Certain}",
+            "time": 0.49303317070007324
+        },
+        {
+            "dataset": "D4",
+            "query_id": 924,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2] {Certain}",
+            "time": 0.514495849609375
+        },
+        {
+            "dataset": "D4",
+            "query_id": 926,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain] [6]",
+            "time": 0.3974487781524658
+        },
+        {
+            "dataset": "D4",
+            "query_id": 941,
+            "ground_truth": 456,
+            "answer": 7,
+            "response": "[7] {Certain}",
+            "time": 0.4740893840789795
+        },
+        {
+            "dataset": "D4",
+            "query_id": 943,
+            "ground_truth": 1930,
+            "answer": 7,
+            "response": "[7] {Certain}",
+            "time": 0.5229756832122803
+        },
+        {
+            "dataset": "D4",
+            "query_id": 955,
+            "ground_truth": 328,
+            "answer": 5,
+            "response": "[5] {Certain}",
+            "time": 0.5270733833312988
+        },
+        {
+            "dataset": "D4",
+            "query_id": 985,
+            "ground_truth": 514,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.3707547187805176
+        },
+        {
+            "dataset": "D4",
+            "query_id": 992,
+            "ground_truth": 1854,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.3539130687713623
+        },
+        {
+            "dataset": "D4",
+            "query_id": 993,
+            "ground_truth": 2372,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.3582725524902344
+        },
+        {
+            "dataset": "D4",
+            "query_id": 994,
+            "ground_truth": 2052,
+            "answer": 5,
+            "response": "[5] {Certain}",
+            "time": 0.4010031223297119
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1022,
+            "ground_truth": 2442,
+            "answer": 1,
+            "response": "[Certain]\n[1]",
+            "time": 0.323589563369751
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1027,
+            "ground_truth": 806,
+            "answer": 6,
+            "response": "[6] {Certain}",
+            "time": 0.4594104290008545
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1044,
+            "ground_truth": 158,
+            "answer": 9,
+            "response": "[9] {Certain}",
+            "time": 0.5588603019714355
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1047,
+            "ground_truth": 1181,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.5431110858917236
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1049,
+            "ground_truth": 1507,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.47399425506591797
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1065,
+            "ground_truth": 2510,
+            "answer": 4,
+            "response": "[4] {Certain}",
+            "time": 0.3969402313232422
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1068,
+            "ground_truth": 2340,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.398134708404541
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1076,
+            "ground_truth": 565,
+            "answer": 1,
+            "response": "[1] {Certain}",
+            "time": 0.42569851875305176
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1077,
+            "ground_truth": 694,
+            "answer": 1,
+            "response": "[Certain][1]",
+            "time": 0.30893969535827637
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1085,
+            "ground_truth": 822,
+            "answer": 4,
+            "response": "[4] {Certain}",
+            "time": 0.4722771644592285
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1086,
+            "ground_truth": 1298,
+            "answer": 4,
+            "response": "[4] {Certain}",
+            "time": 0.36579179763793945
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1094,
+            "ground_truth": 664,
+            "answer": 7,
+            "response": "[7] {Certain}",
+            "time": 0.4321258068084717
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1123,
+            "ground_truth": 1201,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.36890196800231934
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1127,
+            "ground_truth": 2061,
+            "answer": 8,
+            "response": "[8] {Certain}",
+            "time": 0.4791595935821533
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1154,
+            "ground_truth": 2456,
+            "answer": 4,
+            "response": "[4] {Certain}",
+            "time": 0.3700423240661621
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1157,
+            "ground_truth": 2385,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.424710750579834
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1161,
+            "ground_truth": 2571,
+            "answer": 1,
+            "response": "[1] {Certain}",
+            "time": 0.42720746994018555
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1165,
+            "ground_truth": 376,
+            "answer": 5,
+            "response": "[5] {Certain}",
+            "time": 0.43207406997680664
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1167,
+            "ground_truth": 2558,
+            "answer": 3,
+            "response": "[3] {Certain}\n\nThe record [3] refers to the same real-world entity as the given record, with the title \"Concurrency Control in Hierarchical Multidatabase Systems\", authors \"Henry F. Korth, Abraham Silberschatz, Sharad Mehrotra\", and year 1997, which matches the given record's information.",
+            "time": 1.3910582065582275
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1169,
+            "ground_truth": 790,
+            "answer": 5,
+            "response": "[Certain] [5] \n\nThe candidate record [5] has the same title and authors as the given entity record. The only difference is that the order of the authors' names is swapped, but this does not affect the real-world entity referred to by the record.",
+            "time": 1.0338160991668701
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1177,
+            "ground_truth": 740,
+            "answer": 5,
+            "response": "[5] {Certain}",
+            "time": 0.5060329437255859
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1178,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4] {Certain}",
+            "time": 0.48019862174987793
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1190,
+            "ground_truth": 631,
+            "answer": 2,
+            "response": "[Certain] [2]",
+            "time": 0.39671969413757324
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1193,
+            "ground_truth": 1404,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.475109338760376
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1194,
+            "ground_truth": 1655,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.5037767887115479
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1198,
+            "ground_truth": 2007,
+            "answer": 4,
+            "response": "[Certain][4]",
+            "time": 0.4400973320007324
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1201,
+            "ground_truth": 940,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.34809350967407227
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1206,
+            "ground_truth": 1295,
+            "answer": 7,
+            "response": "[7] {Certain}",
+            "time": 0.5309314727783203
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1209,
+            "ground_truth": 76,
+            "answer": 1,
+            "response": "[Certain]\n[3]\n\nThe record [3] refers to the same real-world entity as the given record: it has the same authors (Alexandra Poulovassilis and Carol Small), and a similar title that suggests it is related to algebraic query optimisation for database programming languages. The year 1994 is close enough to 1996 to suggest that this record refers to the same event or publication as the given record.",
+            "time": 1.2903430461883545
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1219,
+            "ground_truth": 855,
+            "answer": 1,
+            "response": "[4] {Certain}",
+            "time": 0.4696660041809082
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1227,
+            "ground_truth": 1218,
+            "answer": 5,
+            "response": "[5] {Certain}",
+            "time": 0.4600229263305664
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1233,
+            "ground_truth": 508,
+            "answer": 3,
+            "response": "[Certain] [3]",
+            "time": 0.39104533195495605
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1243,
+            "ground_truth": 2225,
+            "answer": 2,
+            "response": "[Certain][2]",
+            "time": 0.31173276901245117
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1248,
+            "ground_truth": 720,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.4572486877441406
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1252,
+            "ground_truth": 1878,
+            "answer": 6,
+            "response": "[6] {Certain}",
+            "time": 0.4650402069091797
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1259,
+            "ground_truth": 120,
+            "answer": 4,
+            "response": "[4] {Certain}",
+            "time": 0.4400045871734619
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1262,
+            "ground_truth": 1274,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.39780521392822266
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1263,
+            "ground_truth": 1523,
+            "answer": 1,
+            "response": "[Certain][1]",
+            "time": 0.38281798362731934
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1279,
+            "ground_truth": 2305,
+            "answer": 6,
+            "response": "[6] {Certain}",
+            "time": 0.42828798294067383
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1296,
+            "ground_truth": 2403,
+            "answer": 2,
+            "response": "[Certain]\n[2]",
+            "time": 0.39287233352661133
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1303,
+            "ground_truth": 2328,
+            "answer": 1,
+            "response": "[1] {Certain}",
+            "time": 0.385958194732666
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1309,
+            "ground_truth": 2415,
+            "answer": 3,
+            "response": "[Certain] [3] \n\nThe record [3] has the same title, author, and year as the given entity record, making it a certain match. The only difference is in the venue name (TODS vs Trans. Database Syst.), which could be considered a variant of the same entity.",
+            "time": 1.0591135025024414
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1328,
+            "ground_truth": 91,
+            "answer": 3,
+            "response": "[Certain]\n[3]\n\nThe record [3] refers to the same real-world entity as the given record: it has the same title and authors (although in a different order), and was published in the same venue and year.",
+            "time": 0.8518276214599609
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1330,
+            "ground_truth": 573,
+            "answer": 1,
+            "response": "[Certain]\n[1]",
+            "time": 0.2917776107788086
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1337,
+            "ground_truth": 2083,
+            "answer": 1,
+            "response": "[1] {Certain}",
+            "time": 0.4323587417602539
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1342,
+            "ground_truth": 713,
+            "answer": 4,
+            "response": "[4] {Certain}",
+            "time": 0.46506762504577637
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1357,
+            "ground_truth": 1256,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.3225836753845215
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1361,
+            "ground_truth": 339,
+            "answer": 2,
+            "response": "[Certain][2]",
+            "time": 0.3410148620605469
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1367,
+            "ground_truth": 548,
+            "answer": 6,
+            "response": "[6] {Certain}",
+            "time": 0.42937374114990234
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1369,
+            "ground_truth": 309,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.44594478607177734
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1376,
+            "ground_truth": 2523,
+            "answer": 4,
+            "response": "[4] {Certain}",
+            "time": 0.43410372734069824
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1378,
+            "ground_truth": 506,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.33162784576416016
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1380,
+            "ground_truth": 2016,
+            "answer": 3,
+            "response": "[Certain]\n[3]\n\nThe record [3] refers to the same real-world entity as the given record because it has the exact same title and authors (with a slight variation in order, but still referring to the same people). The venue is also the same, although it's abbreviated differently.",
+            "time": 1.0102882385253906
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1381,
+            "ground_truth": 1684,
+            "answer": 2,
+            "response": "[Certain]\n[2]",
+            "time": 0.32970380783081055
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1384,
+            "ground_truth": 2361,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.36812520027160645
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1388,
+            "ground_truth": 1643,
+            "answer": 4,
+            "response": "[4] {Certain}",
+            "time": 0.36977648735046387
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1390,
+            "ground_truth": 2581,
+            "answer": 2,
+            "response": "[Certain]\n[2]",
+            "time": 0.3241245746612549
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1392,
+            "ground_truth": 1926,
+            "answer": 5,
+            "response": "[5] {Certain}",
+            "time": 0.4722096920013428
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1394,
+            "ground_truth": 1677,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.3158152103424072
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1402,
+            "ground_truth": 1148,
+            "answer": 4,
+            "response": "[4] {Certain}",
+            "time": 0.4692697525024414
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1417,
+            "ground_truth": 615,
+            "answer": 8,
+            "response": "[8] {Certain}",
+            "time": 0.6432850360870361
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1418,
+            "ground_truth": 27,
+            "answer": 1,
+            "response": "[1] {Certain}",
+            "time": 0.2903017997741699
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1431,
+            "ground_truth": 26,
+            "answer": 1,
+            "response": "[Certain]\n[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record: it has the same title and authors, and the venue is abbreviated in a way that suggests it's referring to the Very Large Data Bases conference. The year also matches.",
+            "time": 1.0401811599731445
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1438,
+            "ground_truth": 606,
+            "answer": 1,
+            "response": "[1] {Certain}",
+            "time": 0.36402058601379395
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1440,
+            "ground_truth": 2210,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.4521465301513672
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1443,
+            "ground_truth": 2552,
+            "answer": 4,
+            "response": "[4] {Certain}",
+            "time": 0.3888509273529053
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1454,
+            "ground_truth": 83,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.3429453372955322
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1463,
+            "ground_truth": 1304,
+            "answer": 3,
+            "response": "[Certain] [3]",
+            "time": 0.47420477867126465
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1464,
+            "ground_truth": 1213,
+            "answer": 3,
+            "response": "[Certain] [3]",
+            "time": 0.35895538330078125
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1471,
+            "ground_truth": 863,
+            "answer": 9,
+            "response": "[9] {Certain}",
+            "time": 0.5280721187591553
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1477,
+            "ground_truth": 2310,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.45796895027160645
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1488,
+            "ground_truth": 1617,
+            "answer": 1,
+            "response": "[1] {Certain}",
+            "time": 0.35575175285339355
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1490,
+            "ground_truth": 838,
+            "answer": 4,
+            "response": "[4] {Certain}",
+            "time": 0.4672095775604248
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1514,
+            "ground_truth": 2388,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.5180749893188477
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1515,
+            "ground_truth": 288,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.41298460960388184
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1533,
+            "ground_truth": 2057,
+            "answer": 2,
+            "response": "[Certain]\n[2]",
+            "time": 0.3136913776397705
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1544,
+            "ground_truth": 1884,
+            "answer": 2,
+            "response": "[Certain]\n[2]",
+            "time": 0.2999002933502197
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1547,
+            "ground_truth": 1140,
+            "answer": 1,
+            "response": "[1] {Certain}",
+            "time": 0.28984713554382324
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1556,
+            "ground_truth": 345,
+            "answer": 2,
+            "response": "[Certain][2]",
+            "time": 0.30921411514282227
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1562,
+            "ground_truth": 1179,
+            "answer": 4,
+            "response": "[Certain] [4]",
+            "time": 0.354079008102417
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1566,
+            "ground_truth": 2191,
+            "answer": 3,
+            "response": "[3] {Certain}\n\nThe record [3] refers to the same real-world entity as the given record: it has the same title (\"On the issue of valid time(s) in temporal databases\"), similar authors (Themis Panayiotopoulos, Efstathios V. Ioannidis, Constantine D. Spyropoulos, and Stavros Kokkotos), and the same year (1995). The only difference is that the given record has a different venue (ACM SIGMOD Record) than the candidate record [3] (SIGMOD Record), but this is likely just a minor variation in formatting.",
+            "time": 2.172354221343994
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1568,
+            "ground_truth": 2529,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.4578523635864258
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1574,
+            "ground_truth": 439,
+            "answer": 5,
+            "response": "[5] {Certain}",
+            "time": 0.40402865409851074
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1587,
+            "ground_truth": 1568,
+            "answer": 5,
+            "response": "[Certain][5]",
+            "time": 0.40593791007995605
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1599,
+            "ground_truth": 1722,
+            "answer": 8,
+            "response": "[8] {Certain}",
+            "time": 0.48806166648864746
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1601,
+            "ground_truth": 1015,
+            "answer": 9,
+            "response": "[9] {Certain}",
+            "time": 0.46198415756225586
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1612,
+            "ground_truth": 835,
+            "answer": 4,
+            "response": "[Certain]\n\n[4] \n\nThe record [4] has the same title and authors as the given entity record, and both records refer to a conference paper published in the ACM SIGMOD Record in 1995. The only difference is that the given entity record lists Yuh-Lin Chang and Liviu Iftode as co-authors, while record [4] lists V. S. Mani instead of Yuh-Lin Chang. However, this minor discrepancy does not affect the overall confidence level, which remains Certain.",
+            "time": 1.762108325958252
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1617,
+            "ground_truth": 2053,
+            "answer": 2,
+            "response": "[Certain] [2]",
+            "time": 0.35688114166259766
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1633,
+            "ground_truth": 530,
+            "answer": 4,
+            "response": "[Certain][4]",
+            "time": 0.3578615188598633
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1638,
+            "ground_truth": 1042,
+            "answer": 1,
+            "response": "[1] {Certain}",
+            "time": 0.3138418197631836
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1643,
+            "ground_truth": 332,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.5092658996582031
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1661,
+            "ground_truth": 265,
+            "answer": 1,
+            "response": "[Certain] [1]",
+            "time": 0.28879547119140625
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1665,
+            "ground_truth": 2435,
+            "answer": 4,
+            "response": "[4] {Certain}",
+            "time": 0.45217132568359375
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1668,
+            "ground_truth": 180,
+            "answer": 1,
+            "response": "[Certain]\n[1]\n\nThe given entity record and the candidate record refer to the same real-world entity, a paper titled \"Enterprise information architectures-they're finally changing\" by Wesley P. Melling, presented at the International Conference on Management of Data in 1994. The candidate record has some minor differences in title formatting and conference name (SIGMOD instead of International Conference), but it clearly refers to the same entity.",
+            "time": 1.2830302715301514
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1689,
+            "ground_truth": 2610,
+            "answer": 1,
+            "response": "[1] {Certain}",
+            "time": 0.4818696975708008
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1692,
+            "ground_truth": 1090,
+            "answer": 6,
+            "response": "[Certain]\n[6]\n\nThe record with number [6] refers to the same real-world entity as the given record: it has the same title \"Metadata for multimedia documents\", and the authors are listed in a slightly different order, but both records mention Klemens B\u00f6hm and Thomas C. Rakow.",
+            "time": 1.1950883865356445
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1698,
+            "ground_truth": 1024,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.334735631942749
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1705,
+            "ground_truth": 1984,
+            "answer": 5,
+            "response": "[5] {Certain}",
+            "time": 0.37409257888793945
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1712,
+            "ground_truth": 93,
+            "answer": 1,
+            "response": "[Certain] [1]\n\nThe selected record has the same title and authors as the given entity record, and the year is also consistent. The only difference is in the venue (SIGMOD Conference vs International Conference on Management of Data), but this could be a minor variation or typo. Overall, I am confident that these records refer to the same real-world entity.",
+            "time": 1.1880178451538086
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1717,
+            "ground_truth": 513,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.3128666877746582
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1726,
+            "ground_truth": 1156,
+            "answer": 1,
+            "response": "[1] {Certain}",
+            "time": 0.4392218589782715
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1729,
+            "ground_truth": 588,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.4298696517944336
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1738,
+            "ground_truth": 1587,
+            "answer": 1,
+            "response": "[1] {Certain}",
+            "time": 0.3169832229614258
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1741,
+            "ground_truth": 2519,
+            "answer": 1,
+            "response": "[Certain]\n[1]\n\nThe given entity record and the candidate record refer to the same real-world entity (a research paper) with a high degree of confidence due to the identical title, authors, and year. The only difference is in the order of authors, which does not affect the identification of the entity.",
+            "time": 1.0299718379974365
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1742,
+            "ground_truth": 300,
+            "answer": 1,
+            "response": "[Certain]\n[1]\n\nThe selected record refers to the same real-world entity as the given record, with a high degree of confidence due to the identical title and authors fields. The only differences are in the conference name (SIGMOD vs International Conference on Management of Data) and minor formatting variations in the title.",
+            "time": 0.9631228446960449
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1765,
+            "ground_truth": 2075,
+            "answer": 4,
+            "response": "[4] {Certain}",
+            "time": 0.4089362621307373
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1770,
+            "ground_truth": 1526,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.3549973964691162
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1775,
+            "ground_truth": 1619,
+            "answer": 1,
+            "response": "[Certain] [2] \n\nThe given entity record and the selected candidate record refer to the same real-world entity: a research paper by Praveen Seshadri. The titles, authors, venues, and years in both records match exactly or are very similar, indicating that they describe the same publication.",
+            "time": 1.0578887462615967
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1795,
+            "ground_truth": 2294,
+            "answer": 5,
+            "response": "[5] {Certain}",
+            "time": 0.5055623054504395
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1798,
+            "ground_truth": 1363,
+            "answer": 2,
+            "response": "[Certain]\n[2]\n\nThe record [2] refers to the same real-world entity as the given record, with a high degree of confidence due to the identical title and author. The only difference is in the venue (SIGMOD Conference instead of International Conference on Management of Data), which might be considered a variant or an alias for the same conference.",
+            "time": 1.1516683101654053
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1818,
+            "ground_truth": 2292,
+            "answer": 4,
+            "response": "[4] {Certain}",
+            "time": 0.4517025947570801
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1823,
+            "ground_truth": 411,
+            "answer": 1,
+            "response": "[1] {Certain}",
+            "time": 0.462299108505249
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1826,
+            "ground_truth": 613,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.37291693687438965
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1829,
+            "ground_truth": 1496,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.42584967613220215
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1840,
+            "ground_truth": 2425,
+            "answer": 1,
+            "response": "[1] {Certain}",
+            "time": 0.4992411136627197
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1846,
+            "ground_truth": 2546,
+            "answer": 4,
+            "response": "[Certain] [4]",
+            "time": 0.3848910331726074
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1849,
+            "ground_truth": 2480,
+            "answer": 1,
+            "response": "[1] {Certain}",
+            "time": 0.37000393867492676
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1854,
+            "ground_truth": 444,
+            "answer": 3,
+            "response": "[Certain] [3] \n\nThe candidate record [3] has the same title and authors as the given entity record, and the year is also the same. The only difference is that the venue is different (SIGMOD Conference vs International Conference on Management of Data), but this could be due to a minor variation in conference name or a mistake in one of the records.",
+            "time": 1.1949834823608398
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1864,
+            "ground_truth": 2147,
+            "answer": 4,
+            "response": "[4] {Certain}",
+            "time": 0.5073058605194092
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1875,
+            "ground_truth": 696,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.4320821762084961
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1879,
+            "ground_truth": 558,
+            "answer": 5,
+            "response": "[5] {Certain}",
+            "time": 0.45284366607666016
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1891,
+            "ground_truth": 1513,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.3927779197692871
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1892,
+            "ground_truth": 2322,
+            "answer": 4,
+            "response": "[4] {Certain}",
+            "time": 0.39232802391052246
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1900,
+            "ground_truth": 1105,
+            "answer": 5,
+            "response": "[5] {Certain}",
+            "time": 0.4839613437652588
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1902,
+            "ground_truth": 635,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.41150689125061035
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1903,
+            "ground_truth": 2585,
+            "answer": 1,
+            "response": "[Certain]\n[1]\n\nThe confidence measure is \"Certain\" because the candidate record has identical title, authors, and year values to the given entity record. The only difference is in the capitalization of \"to\" (which could be considered a minor variation) and the venue name (\"ACM SIGMOD Record\" vs \"SIGMOD Record\"), but these are not significant enough to affect the confidence level.",
+            "time": 1.243213415145874
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1910,
+            "ground_truth": 486,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.45272326469421387
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1911,
+            "ground_truth": 303,
+            "answer": 4,
+            "response": "[Certain][4]",
+            "time": 0.3974144458770752
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1912,
+            "ground_truth": 1542,
+            "answer": 6,
+            "response": "[6] {Certain}",
+            "time": 0.400066614151001
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1914,
+            "ground_truth": 2295,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.3148965835571289
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1916,
+            "ground_truth": 2431,
+            "answer": 2,
+            "response": "[Certain] [2] \n\nThe candidate record [2] has the same title and authors as the given entity record, with only a slight difference in the last name of Jeffrey Ullman. The venue is also the same (SIGMOD Record), although it's not explicitly stated that it refers to ACM SIGMOD Record.",
+            "time": 1.0809648036956787
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1926,
+            "ground_truth": 71,
+            "answer": 5,
+            "response": "[Certain] [5]",
+            "time": 0.3690156936645508
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1931,
+            "ground_truth": 261,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.42931580543518066
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1940,
+            "ground_truth": 1661,
+            "answer": 1,
+            "response": "[1] {Certain}",
+            "time": 0.41457390785217285
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1941,
+            "ground_truth": 782,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.35294055938720703
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1954,
+            "ground_truth": 2037,
+            "answer": 2,
+            "response": "[Certain][2]",
+            "time": 0.34601378440856934
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1955,
+            "ground_truth": 2021,
+            "answer": 3,
+            "response": "[Certain]\n[3]",
+            "time": 0.43595457077026367
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1959,
+            "ground_truth": 1730,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.5162158012390137
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1961,
+            "ground_truth": 144,
+            "answer": 2,
+            "response": "[Certain]\n[2]\n\nThe record with ID [2] refers to the same real-world entity as the given record, which is the BIRCH data clustering method and its authors. The only difference in the titles is the capitalization of \"Birch\", but it's still referring to the same concept.",
+            "time": 0.9979324340820312
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1978,
+            "ground_truth": 1629,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.4608886241912842
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1991,
+            "ground_truth": 1488,
+            "answer": 4,
+            "response": "[4] {Certain}",
+            "time": 0.4330418109893799
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1992,
+            "ground_truth": 561,
+            "answer": 1,
+            "response": "[6] {Certain}",
+            "time": 0.5551316738128662
+        },
+        {
+            "dataset": "D4",
+            "query_id": 1998,
+            "ground_truth": 953,
+            "answer": 1,
+            "response": "[1] {Certain}",
+            "time": 0.3207979202270508
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2004,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain]\n[1]\n\nThe given entity record refers to Zachary Ives as an author, and the candidate record also lists Zachary G. Ives (which is likely a variant of the same person) as an author. The titles and venues are different, but the most important information for matching entities is the name of the author.",
+            "time": 1.0778038501739502
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2008,
+            "ground_truth": 1226,
+            "answer": 2,
+            "response": "[Certain]\n[2]",
+            "time": 0.32319164276123047
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2009,
+            "ground_truth": 1354,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.3241844177246094
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2013,
+            "ground_truth": 1794,
+            "answer": 1,
+            "response": "[Certain] [0]",
+            "time": 0.3990492820739746
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2014,
+            "ground_truth": 651,
+            "answer": 8,
+            "response": "[8] {Certain}",
+            "time": 0.638209342956543
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2019,
+            "ground_truth": 1400,
+            "answer": 1,
+            "response": "[Certain][1]",
+            "time": 0.32071805000305176
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2020,
+            "ground_truth": 260,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.4518163204193115
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2035,
+            "ground_truth": 1783,
+            "answer": 8,
+            "response": "[8] {Certain}",
+            "time": 0.5592691898345947
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2040,
+            "ground_truth": 1211,
+            "answer": 6,
+            "response": "[6] {Certain}",
+            "time": 0.5285577774047852
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2045,
+            "ground_truth": 939,
+            "answer": 1,
+            "response": "[1] {Certain}",
+            "time": 0.37317728996276855
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2052,
+            "ground_truth": 2319,
+            "answer": 1,
+            "response": "[Certain]\n[1]\n\nThe given entity record refers to a research paper on hardware acceleration for spatial selections and joins. The candidate record with number [1] has the same title, authors, and year as the given entity record, making it a certain match. However, there is a slight difference in the venue (SIGMOD Conference instead of International Conference on Management Data), but this is likely due to the SIGMOD Conference being the actual conference where the paper was presented.",
+            "time": 1.4098036289215088
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2054,
+            "ground_truth": 2092,
+            "answer": 8,
+            "response": "[8] {Certain}",
+            "time": 0.43429040908813477
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2064,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain] [7] \n\nThe given entity record refers to a \"Database principles\" column written by Leonid Libkin, and the candidate record [7] also refers to this same real-world entity. The title of the column is mentioned in both records, and the author's name matches exactly.",
+            "time": 1.1249349117279053
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2069,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain] [6]",
+            "time": 0.43303370475769043
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2071,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4] {Certain}",
+            "time": 0.31503868103027344
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2080,
+            "ground_truth": 1754,
+            "answer": 6,
+            "response": "[3] {Certain}",
+            "time": 0.4820244312286377
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2095,
+            "ground_truth": 241,
+            "answer": 1,
+            "response": "[Certain]\n[1]",
+            "time": 0.3306138515472412
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2099,
+            "ground_truth": 669,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.3403332233428955
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2101,
+            "ground_truth": 957,
+            "answer": 6,
+            "response": "[Certain]\n[6]\n\nThe given entity record refers to a guest editorial in the VLDB Journal for the year 2001, and record [6] also refers to a guest editorial with the same authors (Amr El Abbadi, Gunter Schlageter, Kyu-Young Whang) in the VLDB Journal for the year 2001.",
+            "time": 1.2779333591461182
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2102,
+            "ground_truth": 1982,
+            "answer": 5,
+            "response": "[5] {Certain}",
+            "time": 0.530275821685791
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2117,
+            "ground_truth": 1330,
+            "answer": 6,
+            "response": "[6] {Certain}",
+            "time": 0.4958517551422119
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2119,
+            "ground_truth": 1243,
+            "answer": 2,
+            "response": "[Certain]\n[2]",
+            "time": 0.3328700065612793
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2124,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain] [3]",
+            "time": 0.38506579399108887
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2127,
+            "ground_truth": 293,
+            "answer": 1,
+            "response": "[Certain]\n[1]\n\nThe record [1] refers to the same real-world entity as the given record because it has the same title and year, and only differs in the order of authors. This suggests a high degree of confidence that they refer to the same entity.",
+            "time": 0.9126894474029541
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2128,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1] {Certain}",
+            "time": 0.39615726470947266
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2129,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain]\n[1]\n\nThe given entity record refers to the \"ACM SIGMOD Record\" publication, and candidate record [1] also refers to this same real-world entity. The title is different, but the venue (SIGMOD Record) and the year (2000) match exactly.",
+            "time": 0.9857761859893799
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2130,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain] [5]",
+            "time": 0.4273393154144287
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2131,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3] {Certain}",
+            "time": 0.4598562717437744
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2132,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain][5]",
+            "time": 0.3982675075531006
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2133,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain]\n[1]\n\nThe given entity record refers to the \"ACM SIGMOD Record\" publication, and candidate record [1] also refers to this same real-world entity. The title is different, but the venue (SIGMOD Record) and the year (2000) match exactly.",
+            "time": 0.907602071762085
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2134,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain] [4] \n\nThe given entity record refers to a special section on sensor network technology and sensor data management, which is mentioned in the title of candidate record [4]. The authors of this special section are also listed as Sunil Prabhakar and Reynold Cheng.",
+            "time": 1.060276985168457
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2139,
+            "ground_truth": 521,
+            "answer": 1,
+            "response": "[Certain]\n[1]",
+            "time": 0.31386423110961914
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2142,
+            "ground_truth": 1266,
+            "answer": 1,
+            "response": "[Certain]\n[1]",
+            "time": 0.28276562690734863
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2148,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain][2]",
+            "time": 0.4182863235473633
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2150,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[Certain][4]",
+            "time": 0.3859262466430664
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2162,
+            "ground_truth": 1804,
+            "answer": 3,
+            "response": "[Certain][3]",
+            "time": 0.3529832363128662
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2166,
+            "ground_truth": 2586,
+            "answer": 1,
+            "response": "[Certain]\n[1]\n\nThe selected record refers to the same real-world entity as the given record, which is a paper about the Italian Electronic Identity Card presented at the Very Large Data Bases conference in 2001. The candidate record [1] has the same title, author, and year, and the venue \"VLDB\" is an abbreviation for \"Very Large Data Bases\", making it a perfect match.",
+            "time": 1.2532017230987549
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2169,
+            "ground_truth": 336,
+            "answer": 4,
+            "response": "[Certain][4]",
+            "time": 0.3837733268737793
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2173,
+            "ground_truth": 1419,
+            "answer": 1,
+            "response": "[Certain]\n[1]",
+            "time": 0.2849147319793701
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2177,
+            "ground_truth": 1194,
+            "answer": 1,
+            "response": "[Certain] [1]\n\nThe candidate record [1] refers to the same real-world entity as the given record: it has the same title, authors (in reverse order), and year. The only difference is in the formatting of the venue name, but this does not affect the identification of the entity.",
+            "time": 1.0309560298919678
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2178,
+            "ground_truth": 1474,
+            "answer": 10,
+            "response": "[10] {Certain}",
+            "time": 0.4562220573425293
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2190,
+            "ground_truth": 1991,
+            "answer": 6,
+            "response": "[6] {Certain}",
+            "time": 0.3920919895172119
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2192,
+            "ground_truth": 259,
+            "answer": 3,
+            "response": "[3] {Certain}",
+            "time": 0.5789718627929688
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2197,
+            "ground_truth": 2101,
+            "answer": 1,
+            "response": "[1] {Certain}",
+            "time": 0.45996522903442383
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2198,
+            "ground_truth": 1505,
+            "answer": 4,
+            "response": "[Certain] [4] \n\nThe given entity record and candidate record [4] refer to the same real-world entity, which is a research paper titled \"Distributed deviation detection in sensor networks\" published in ACM SIGMOD Record in 2003. The authors listed in both records are also identical, with some minor variations in order.",
+            "time": 1.2061140537261963
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2201,
+            "ground_truth": 141,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.4849691390991211
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2217,
+            "ground_truth": 1408,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.3167879581451416
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2223,
+            "ground_truth": 1186,
+            "answer": 2,
+            "response": "[Certain] [2]",
+            "time": 0.3118140697479248
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2225,
+            "ground_truth": 1850,
+            "answer": 2,
+            "response": "[2] {Certain}",
+            "time": 0.5303630828857422
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2239,
+            "ground_truth": 783,
+            "answer": 8,
+            "response": "[8] {Certain}",
+            "time": 0.5040159225463867
+        },
+        {
+            "dataset": "D4",
+            "query_id": 2255,
+            "ground_truth": 1415,
+            "answer": 2,
+            "response": "[Certain][2]",
+            "time": 0.38078808784484863
+        }
+    ]
+}

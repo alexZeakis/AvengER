@@ -1,0 +1,3216 @@
+{
+    "settings": {
+        "dataset": "D8",
+        "logdir": "../../log/prompts/weigh_models/",
+        "in_dir": "../../data/ccer_duplicated/",
+        "sample_dir": "../../data/ccer_duplicated_sgtrt5_sampled_FT/",
+        "seed": 1924,
+        "serialization": "DITTO",
+        "examples": null,
+        "task_description": "EXPLAIN",
+        "experts": null,
+        "model": "llama3.1:latest"
+    },
+    "responses": [
+        {
+            "dataset": "D8",
+            "query_id": 7,
+            "ground_truth": 1303,
+            "answer": 7,
+            "response": "[7]\n\nThe record [7] refers to the same real-world entity as the given record, with the model number RW120-WU matching exactly.",
+            "time": 3.2284672260284424
+        },
+        {
+            "dataset": "D8",
+            "query_id": 29,
+            "ground_truth": 6031,
+            "answer": 0,
+            "response": "[5]\n\nThe given entity record refers to a \"Vantec NexStar MX Dual 3.5 SATA Hard Drive Enclosure\", and the candidate record [5] also refers to a \"Vantec NexStar MX\" model, which is likely the same real-world entity. The dimensions of both records match as well (10.0 x 7.0 x 6.0 inches).",
+            "time": 1.643172264099121
+        },
+        {
+            "dataset": "D8",
+            "query_id": 31,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe candidate record with number [1] refers to the same real-world entity as the given record, specifically the Chicago Bears, a sports team, and the Tribeca brand. The product being sold is also a camera case, which matches the type of product in the given record.",
+            "time": 0.9926002025604248
+        },
+        {
+            "dataset": "D8",
+            "query_id": 34,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[7]\n\nThe given entity record refers to an \"HP 45 Black Inkjet Cartridge\", and the selected candidate record also refers to an \"HP 45 Black Ink Cartridge\" (note: slight difference in wording, but same product). The model number is not identical, but it's close enough to suggest that they refer to the same real-world entity.",
+            "time": 1.4687116146087646
+        },
+        {
+            "dataset": "D8",
+            "query_id": 47,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[5]\n\nThe given entity record refers to a \"Quartet Ultima Presentation Dry Erase Easel Melamine 27 x 34 White Black Frame\", and the candidate record [5] has the same brand, model type (presentation easel), material (melamine), and size (24 x 36) as the given entity record.",
+            "time": 1.3726022243499756
+        },
+        {
+            "dataset": "D8",
+            "query_id": 60,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[5]\n\nThe given entity record refers to a Draper product, and the candidate records with matching brands are [1], [2], [3], [4], [6], [7], [8], and [9]. However, only one of these candidates has a brand that matches the given entity's brand exactly: [5] is not it because its brand is Draper but its title does not match.",
+            "time": 1.5780706405639648
+        },
+        {
+            "dataset": "D8",
+            "query_id": 66,
+            "ground_truth": 3668,
+            "answer": 1,
+            "response": "[1]\n\nThe record with number [1] refers to the same real-world entity as the given record, because both records have the modelno \"QSD360\" and the brand \"Q-See\", which matches the given record's information about a Q-See Professional Indoor Dome Camera.",
+            "time": 1.2602946758270264
+        },
+        {
+            "dataset": "D8",
+            "query_id": 78,
+            "ground_truth": 12347,
+            "answer": 10,
+            "response": "[4]\n\nThe given entity record refers to a \"Laptop Case\" with the model number \"147735\", and candidate record [4] also refers to a \"Laptop Case\" from Case Logic, which matches the brand of the given entity record. The model numbers are not identical, but they refer to the same type of product (a laptop case) from the same manufacturer (Case Logic).",
+            "time": 1.6657636165618896
+        },
+        {
+            "dataset": "D8",
+            "query_id": 94,
+            "ground_truth": 9051,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to a \"Verbatim Smartdisk Optical Mini Travel Mouse Red\" and the candidate record [3] has the same title, model number (97255), brand, and dimensions as the given entity record, making it the most likely match. The other records have different titles, model numbers, or dimensions that do not exactly match the given entity record.",
+            "time": 1.4850623607635498
+        },
+        {
+            "dataset": "D8",
+            "query_id": 95,
+            "ground_truth": 10966,
+            "answer": 9,
+            "response": "[9]\n\nThe given entity record refers to a \"HP CE505XD Black LaserJet Print Cartridges 2pk\", and the candidate record [9] has the same model number (\"CE505XD\") and brand (\"HP\"), indicating that they refer to the same real-world entity.",
+            "time": 1.303877592086792
+        },
+        {
+            "dataset": "D8",
+            "query_id": 99,
+            "ground_truth": 4520,
+            "answer": 1,
+            "response": "[10]\n\nThe record [10] refers to the same real-world entity as the given record, with the same model number (A3300), camera type (PowerShot A3300 IS), and dimensions (3.7 x 2.2 x 0.9 inches). The only difference is the color option (Red instead of Black in the given record).",
+            "time": 1.593384027481079
+        },
+        {
+            "dataset": "D8",
+            "query_id": 101,
+            "ground_truth": 2593,
+            "answer": 1,
+            "response": "[1]\n\nThe record with number [1] refers to the same real-world entity as the given record because it has the same modelno (DCB-309), brand, and manufacturer (Case Logic) as the given record. The only differences are in the title, price, shipweight, and dimensions, which can be considered variations of the same product.",
+            "time": 1.4358203411102295
+        },
+        {
+            "dataset": "D8",
+            "query_id": 102,
+            "ground_truth": 11759,
+            "answer": 10,
+            "response": "[10]\n\nThe given entity record and the selected candidate record refer to the same real-world entity because they have the same model number ([COL] modelno [VAL] KX-TGA660B).",
+            "time": 1.216909408569336
+        },
+        {
+            "dataset": "D8",
+            "query_id": 107,
+            "ground_truth": 12090,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to a \"Targus 17 Groove Backpack for Laptops Black\" and candidate record [3] also refers to a \"Targus Groove Backpack Case Designed for 17 Inch Laptops CVR617 Black\", which matches the same real-world entity.",
+            "time": 1.368567705154419
+        },
+        {
+            "dataset": "D8",
+            "query_id": 126,
+            "ground_truth": 1555,
+            "answer": 2,
+            "response": "[4]\n\nThe given entity record refers to the Audiovox Sirius SCHDOC1 Home Dock, and candidate record [4] has the same model number (SCHDOC1P) which is likely a variation of the original model (SCHDOC1), making it the most relevant match.",
+            "time": 1.3423562049865723
+        },
+        {
+            "dataset": "D8",
+            "query_id": 130,
+            "ground_truth": 9890,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record refers to a \"Kensington Virtuoso iPad Stylus and Pen\", which is the same real-world entity as record [5], which also mentions \"Kensington Virtuoso\" in its title, and has the model number \"K39304US\" matching the given entity's modelno.",
+            "time": 1.4929704666137695
+        },
+        {
+            "dataset": "D8",
+            "query_id": 149,
+            "ground_truth": 8943,
+            "answer": 8,
+            "response": "[5]\n\nThe given entity record refers to a \"Imation 43347 DDS-2 Data Cartridge\", and the candidate record [5] has the same model number (\"43347\") and brand name (\"Imation\"), indicating that they refer to the same real-world entity.",
+            "time": 1.235299825668335
+        },
+        {
+            "dataset": "D8",
+            "query_id": 157,
+            "ground_truth": 16205,
+            "answer": 10,
+            "response": "[10]\n\nThe given entity record refers to a \"Quartet Total Erase 3-Month Modular Planning System Aluminum Frame 36\" and the candidate record [10] has the same title, model number (CMP32), price, shipweight, and brand as the given entity record.",
+            "time": 1.2507455348968506
+        },
+        {
+            "dataset": "D8",
+            "query_id": 160,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe given entity record refers to an \"Imation\" product, and the candidate records all have the same brand name \"Imation\". Record [1] has a title that is most similar to the given entity record's title, which mentions \"Imation\" as well. The other candidate records either mention different products or brands, so they do not match the given entity record as closely.",
+            "time": 1.5458836555480957
+        },
+        {
+            "dataset": "D8",
+            "query_id": 175,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe reason is that the candidate record has the same brand \"Tribeca\" as the given entity record, which suggests they are from the same manufacturer or supplier. Additionally, while the product types differ (camera case vs iPod Touch hard case), it's possible that they share a common design or production line, making them related in some way.",
+            "time": 1.0303304195404053
+        },
+        {
+            "dataset": "D8",
+            "query_id": 187,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[6]\n\nThe given entity record refers to a Kingston ValueRAM 2GB DDR3 SDRAM Desktop Memory Module, and the candidate record [6] also refers to a Kingston ValueRAM 2 GB 1333MHz PC3-10600 DDR3 DIMM Desktop Memory KVR1333D3N9/2G.",
+            "time": 1.5770294666290283
+        },
+        {
+            "dataset": "D8",
+            "query_id": 188,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[7]\n\nThe given entity record refers to a \"Remote Control Switch\" by Middle Atlantic, and the selected record [7] also refers to a product by Middle Atlantic with a similar model number suffix (\"-R\") which is likely related to remote control functionality.",
+            "time": 1.1025333404541016
+        },
+        {
+            "dataset": "D8",
+            "query_id": 192,
+            "ground_truth": 11131,
+            "answer": 9,
+            "response": "[9]\n\nThe record [9] has the same model number (S041595) as the given entity record, which is a strong indication that they refer to the same real-world entity. The other candidate records have different model numbers or do not match in any significant way with the given entity record.",
+            "time": 1.2968261241912842
+        },
+        {
+            "dataset": "D8",
+            "query_id": 193,
+            "ground_truth": 19880,
+            "answer": 5,
+            "response": "[5]\n\nThe record with number [5] refers to the same real-world entity as the given record, because it has the same modelno (S041378) and brand (Epson), which are the most distinctive identifiers of a product in this context. The title also mentions \"Epson S041378\", further confirming that it's the same product.",
+            "time": 1.4674482345581055
+        },
+        {
+            "dataset": "D8",
+            "query_id": 211,
+            "ground_truth": 400,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to \"Avery Laser Inkjet Mailing Labels Mini-Sheet 1 x 2-5 8 White 200 Pack\" and the candidate record [2] has a matching model number (\"2160\") and brand name (\"Avery\"), indicating that they refer to the same real-world entity.",
+            "time": 1.4350671768188477
+        },
+        {
+            "dataset": "D8",
+            "query_id": 218,
+            "ground_truth": 5046,
+            "answer": 3,
+            "response": "[3]\n\nThe reason is that the modelno field in record [3] matches exactly with the given entity record, which indicates that they refer to the same real-world entity.",
+            "time": 0.941861629486084
+        },
+        {
+            "dataset": "D8",
+            "query_id": 225,
+            "ground_truth": 12627,
+            "answer": 1,
+            "response": "[1]\n\nThe record with number [1] refers to the same real-world entity as the given record because it has the same modelno (PCM-2240-03), brand (Cables Unlimited), and title (Cables Unlimited PCM-2240-03 SVGA Video Cable HDB15 Male to Male With 3.5mm Audio) as the given record, although the price and shipweight are different.",
+            "time": 1.7458815574645996
+        },
+        {
+            "dataset": "D8",
+            "query_id": 227,
+            "ground_truth": 2202,
+            "answer": 8,
+            "response": "[1]\n\nThe reason is that the model number \"4BR\" in the given entity record matches the model number \"IC8J7534CT\" in candidate record [1], which refers to the same real-world entity, Solo Cup Company.",
+            "time": 1.0889198780059814
+        },
+        {
+            "dataset": "D8",
+            "query_id": 233,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[5]\n\nThe given entity record refers to a USB Y cable for an external hard drive, and the candidate records are all from StarTech. Record [5] is also a USB cable product from StarTech, specifically a 6-foot A-to-B cable, which shares some similarities with the given entity's purpose (connecting devices) even though it's not exactly the same type of cable.",
+            "time": 1.4034011363983154
+        },
+        {
+            "dataset": "D8",
+            "query_id": 239,
+            "ground_truth": 10617,
+            "answer": 4,
+            "response": "[4]\n\nThe reason is that the model number (WNDR37AV-100NAS) and title (\"NETGEAR Wireless Router for Video and Gaming\") of record [4] match exactly with those of the given entity record, indicating they refer to the same real-world entity.",
+            "time": 1.2827084064483643
+        },
+        {
+            "dataset": "D8",
+            "query_id": 249,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]\n\nThe reason is that the given entity record and candidate record [3] refer to the same real-world entity, a USB Mini Keyboard Touch Pad Black with built-in trackpad, as indicated by their similar titles and model numbers (KB-3910BU). The brand name \"SolidTek\" in both records also confirms this match.",
+            "time": 1.434779167175293
+        },
+        {
+            "dataset": "D8",
+            "query_id": 251,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[7]\n\nThe given entity record refers to the Samsung BD-C6500 Blu-ray Player, and record [7] also refers to a Samsung BD-C6800 Blu-ray Disc Player, which is likely the same real-world entity as the given record. The model numbers are different (BD-C6500 vs BD-C6800), but they both refer to Samsung Blu-ray players with similar dimensions (16.9 x 8.8 x 1.7 inches).",
+            "time": 1.7932124137878418
+        },
+        {
+            "dataset": "D8",
+            "query_id": 259,
+            "ground_truth": 10734,
+            "answer": 4,
+            "response": "[4]\n\nThe record [4] refers to the same real-world entity as the given record, with the model number \"910-001152\" matching exactly. This suggests that both records are referring to the same product, a Logitech G9X Programmable Laser Gaming Mouse.",
+            "time": 1.1953074932098389
+        },
+        {
+            "dataset": "D8",
+            "query_id": 260,
+            "ground_truth": 3777,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to a ribbon for an Okidata printer, and the model number is 52102001. Record [2] also refers to a ribbon with the same model number, making it the most likely match.",
+            "time": 1.1936869621276855
+        },
+        {
+            "dataset": "D8",
+            "query_id": 268,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThe given entity record refers to a \"SKB Cases RX Series Rugged Roto-X Shipping Foot Locker Case\" with dimensions of 34.0 x 26.0 x 16.0 inches, while candidate record [4] has the same brand and model number prefix (3R44), but different title and dimensions. However, it's worth noting that the \"RX Series\" in the given entity record is not explicitly mentioned in any of the candidate records. Nevertheless, considering the closest match based on the provided information, I would select [4] as the corresponding record.",
+            "time": 2.0841012001037598
+        },
+        {
+            "dataset": "D8",
+            "query_id": 275,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[8]\n\nThe given entity record refers to \"Ampad Evidence Glue Top Narrow Ruled Pads Ltr 50-Sheet Pads Pack Dozen\" and the candidate record [8] has a matching title, modelno, price, shipweight, and brand.",
+            "time": 1.220841646194458
+        },
+        {
+            "dataset": "D8",
+            "query_id": 281,
+            "ground_truth": 7824,
+            "answer": 9,
+            "response": "[9]\n\nThe reason is that the given entity record and candidate record [9] refer to the same real-world entity, which is a Nextware Jellybean Case for iPad Black, with matching model number JELPAD-BK. The only difference is in price, but it's possible that prices may vary over time or between different sellers.",
+            "time": 1.4491844177246094
+        },
+        {
+            "dataset": "D8",
+            "query_id": 286,
+            "ground_truth": 18626,
+            "answer": 6,
+            "response": "[6]\n\nThe reason is that the given entity record and candidate record [6] refer to the same real-world entity, which is a black nylon sleeve for an iPad, with the model number IPAD01-BLK. The title \"Charlie Black Nylon Sleeve for Ipad\" in record [6] matches the brand name \"MOTION SYSTEMS\" and model number \"IPAD01-BLK\" in the given entity record.",
+            "time": 1.4516892433166504
+        },
+        {
+            "dataset": "D8",
+            "query_id": 288,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThe given entity record refers to a storage enclosure for 2.5\" SATA hard disks, and the selected candidate record also refers to a storage enclosure from the same brand (SIIG) with a similar model number format (JU-SA0D12-S1 vs JU-SA0912-S1).",
+            "time": 1.441413164138794
+        },
+        {
+            "dataset": "D8",
+            "query_id": 290,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]\n\nThe given entity record refers to a \"Semi Hard Case Set for iPad 2 White\" from the brand \"Simplism\". Record [3] is the corresponding candidate record, as it also refers to a \"Semi Hard Case Set for iPad 2 - Black\" (same type of product) from the same brand \"Simplism Japan\", which implies that the white version would be similar.",
+            "time": 1.7069969177246094
+        },
+        {
+            "dataset": "D8",
+            "query_id": 292,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[6]\n\nThe given entity record refers to a \"Case Logic Universal MP3 Sport Case- Medium\" and the candidate record [6] also refers to a \"Caselogic UMA-102Gray Medium Universal MP3 Sport Case Gray\", which is the same real-world entity. The model numbers, dimensions, and brand are all consistent between the two records.",
+            "time": 1.4620037078857422
+        },
+        {
+            "dataset": "D8",
+            "query_id": 299,
+            "ground_truth": 4644,
+            "answer": 7,
+            "response": "[7]\n\nThe reason is that the modelno in record [7] matches the modelno in the given entity record, which suggests that they refer to the same real-world entity, a Microsoft Wired Desktop 600 Keyboard and Mouse set.",
+            "time": 1.1427042484283447
+        },
+        {
+            "dataset": "D8",
+            "query_id": 312,
+            "ground_truth": 13299,
+            "answer": 9,
+            "response": "[9]\n\nThe given entity record refers to a \"Vantec 2 1 SATA 6G And PATA PCI-E Combo Host Card w RAID\" and the candidate record [9] has the same model number \"UGT-IS602R\", which is likely referring to the same real-world entity.",
+            "time": 1.36726713180542
+        },
+        {
+            "dataset": "D8",
+            "query_id": 317,
+            "ground_truth": 1082,
+            "answer": 4,
+            "response": "[4]\n\nThe reason is that the model number in record [4] matches the one in the given entity record, indicating that they refer to the same real-world entity.",
+            "time": 0.979736328125
+        },
+        {
+            "dataset": "D8",
+            "query_id": 337,
+            "ground_truth": 6115,
+            "answer": 1,
+            "response": "[1]\n\nThe given entity record refers to a \"Innovera D3010\" product, and candidate record [1] also refers to the same product with the model number \"D3010\". The other records either refer to different products or do not have the model number mentioned.",
+            "time": 1.207062005996704
+        },
+        {
+            "dataset": "D8",
+            "query_id": 345,
+            "ground_truth": 8386,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has the exact same title, model number (although in a slightly different format), and brand name. The price and shipweight are also similar, but not identical. However, the match is strong enough to consider this record as referring to the same entity.",
+            "time": 1.4609696865081787
+        },
+        {
+            "dataset": "D8",
+            "query_id": 346,
+            "ground_truth": 8304,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to a \"Belkin Pro Series 6 USB 2.0 5-Pin Min-B Cable\" with model number F3U138-06, and the selected candidate record [2] also has the same title, modelno, brand, and dimensions as the given entity record.",
+            "time": 1.4940199851989746
+        },
+        {
+            "dataset": "D8",
+            "query_id": 347,
+            "ground_truth": 14458,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to a \"Clover True Day Night Vari-Focal Color Dome Camera\" with model number HDC211, and the candidate record [3] also has the same model number and is described as a \"Weather Resistant Night Vision Dome Camera with Vari-focal Lens\".",
+            "time": 1.308638334274292
+        },
+        {
+            "dataset": "D8",
+            "query_id": 356,
+            "ground_truth": 21591,
+            "answer": 3,
+            "response": "[3]\n\nThe record with number [3] refers to the same real-world entity as the given record, because it has the same modelno (T008201) and brand (Epson), which are the most distinctive features of the product in question. The slight differences in title and dimensions do not affect the identification of the product.",
+            "time": 1.5196137428283691
+        },
+        {
+            "dataset": "D8",
+            "query_id": 365,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record because it has the same brand name \"Mustang\" and model number format (SC-MXXX), which suggests that they are related products from the same manufacturer. The difference in dimensions, price, and shipweight is likely due to a different product variant or size, but the underlying entity (the Mustang brand) remains the same.",
+            "time": 1.2286512851715088
+        },
+        {
+            "dataset": "D8",
+            "query_id": 376,
+            "ground_truth": 9389,
+            "answer": 7,
+            "response": "[7]\n\nThe record with number [7] refers to the same real-world entity as the given record, as it has the same model number (PH3100U-1E3S) and brand (Toshiba).",
+            "time": 1.2503259181976318
+        },
+        {
+            "dataset": "D8",
+            "query_id": 379,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThe given entity record refers to a Casio label maker, and the candidate records are also related to Casio label makers or printers. Record [4] is specifically about the Casio KL-780 EZ Label Printer, which is likely used with the Casio Tape Cassettes for KL Label Makers mentioned in the given entity record.",
+            "time": 1.4428737163543701
+        },
+        {
+            "dataset": "D8",
+            "query_id": 382,
+            "ground_truth": 12582,
+            "answer": 9,
+            "response": "[9]\n\nThe record with number 9 refers to the same real-world entity as the given record, which is a Casio Exilim EX-ZS5 digital camera. The title and modelno fields in record 9 match the title and brand fields in the given record.",
+            "time": 1.2889325618743896
+        },
+        {
+            "dataset": "D8",
+            "query_id": 385,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[10]\n\nThe reason is that the model number \"SHE2675BP/28\" in the given entity record matches the model number \"SHE2675BP/28\" in candidate record [10]. This suggests that both records refer to the same real-world entity, a Philips Pop Color Headset Pink.",
+            "time": 1.4012949466705322
+        },
+        {
+            "dataset": "D8",
+            "query_id": 390,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[7]\n\nThe given entity record refers to a SanDisk UltraII 8GB Memory Stick PRO Duo, and candidate record [7] also refers to an 8GB SanDisk Ultra II CF Card (which is the same type of product as a Memory Stick PRO Duo), with the model number SDCFH-008G-A11 being close to the given entity's modelno SDMSPDH008GA11.",
+            "time": 1.6971750259399414
+        },
+        {
+            "dataset": "D8",
+            "query_id": 396,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe record with number [1] refers to the same real-world entity as the given record because it has the same modelno (S041062) and brand (Epson), which are the most distinctive identifiers of a product in this context. The title, price, shipweight, and dimensions may differ slightly, but they can be considered variations or different packaging options for the same product.",
+            "time": 1.6516683101654053
+        },
+        {
+            "dataset": "D8",
+            "query_id": 399,
+            "ground_truth": 713,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to the \"Motorola H17 Bluetooth Headset\", and candidate record [6] also refers to this same real-world entity, with a matching model number \"SJ0979A\" (although it's not explicitly mentioned in the given entity record). The other candidate records refer to different Motorola headsets.",
+            "time": 1.368849277496338
+        },
+        {
+            "dataset": "D8",
+            "query_id": 400,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe candidate record refers to the same real-world entity as the given record because it has the same brand, \"Draper\", which is a strong indication that they are related. The model number and other details in the candidate record do not match the given record, but the shared brand suggests that they might be different products from the same manufacturer.",
+            "time": 1.1205925941467285
+        },
+        {
+            "dataset": "D8",
+            "query_id": 414,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[5]\n\nThe given entity record refers to a Sony Blu-ray Disc Player, and the candidate records are all electronics products from various brands. Record [5] is the best match because it also refers to a Sony Blu-ray Disc Player with similar characteristics (model number, brand, dimensions), although it's a 3D model whereas the given entity record doesn't mention 3D capabilities.",
+            "time": 1.546341896057129
+        },
+        {
+            "dataset": "D8",
+            "query_id": 415,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[5]\n\nThe given entity record and the selected candidate record refer to the same real-world entity because they both have the model number \"2544M\" and a similar title, indicating that they are the same product from Quartet. The slight differences in price and shipweight between the two records can be attributed to variations in weight or packaging, but the core information about the product remains consistent.",
+            "time": 1.5109493732452393
+        },
+        {
+            "dataset": "D8",
+            "query_id": 416,
+            "ground_truth": 19475,
+            "answer": 4,
+            "response": "[4]\n\nThe reason is that the modelno (F7C009q) in the given entity record matches the modelno in candidate record [4], indicating that they refer to the same real-world entity, a Belkin Conserve Socket Power Timer.",
+            "time": 1.2001798152923584
+        },
+        {
+            "dataset": "D8",
+            "query_id": 424,
+            "ground_truth": 8534,
+            "answer": 6,
+            "response": "[6]\n\nThe record with number 6 refers to the same real-world entity as the given record, as it has the same model number (SGC-6000-KXN1-GP) and brand name (Cooler Master). The other records either have different model numbers or are not related to computer cases.",
+            "time": 1.4147953987121582
+        },
+        {
+            "dataset": "D8",
+            "query_id": 429,
+            "ground_truth": 3273,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to a \"Western Digital 2TB My Book Studio Edition II External Hard Drive\", and the candidate record [6] has the same model number (\"WDH2Q20000N\") and is also referred to as a \"My Book Studio II - 2 TB\" which matches the \"Studio Edition II\" in the given entity record.",
+            "time": 1.6794347763061523
+        },
+        {
+            "dataset": "D8",
+            "query_id": 438,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]\n\nThe record with number [2] refers to the same real-world entity as the given record, because it has the same brand \"SIIG\" and modelno \"SC-SA0E12-S1\" is not present in the given record but the modelno of the given record \"IC-710012-S2\" seems to be a variation of the modelno \"IC-510111-S1\" which is present in record [6] and also has the same brand \"SIIG\".",
+            "time": 1.808011770248413
+        },
+        {
+            "dataset": "D8",
+            "query_id": 447,
+            "ground_truth": 13174,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to the Ematic Articulating Wall Mount Kit for 15 TV, and candidate record [4] also refers to this same real-world entity with the exact model number EMW3202.",
+            "time": 1.2368338108062744
+        },
+        {
+            "dataset": "D8",
+            "query_id": 448,
+            "ground_truth": 13173,
+            "answer": 10,
+            "response": "[10]\n\nThe given entity record refers to the \"Ematic Full-Motion Wall Mount Kit for 37 TV With 6FT HDMI Cable 15FT HDMI Cable Cleaning Solution Cleaning Cloth EMW5001\", and record [10] has the same model number, brand, and similar title, indicating that it refers to the same real-world entity.",
+            "time": 1.5507993698120117
+        },
+        {
+            "dataset": "D8",
+            "query_id": 454,
+            "ground_truth": 1891,
+            "answer": 9,
+            "response": "[9]\n\nThe given entity record refers to a screen protector for the iPad 2, and record [9] also refers to a screen protector for the iPad 2 with the same model number (CL-470).",
+            "time": 1.130967378616333
+        },
+        {
+            "dataset": "D8",
+            "query_id": 462,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThe given entity record refers to a \"Da-Lite Video Spectra 1.5 Model C with CSR Manual Screen\" and the candidate record [4] also refers to a \"Da-Lite Model C with CSR - Projection screen - 1 1 - Video Spectra 1.5\", which is likely referring to the same real-world entity, given the similar model number (\"With CSR\") and the fact that it's a manual screen like the given record.",
+            "time": 1.7869324684143066
+        },
+        {
+            "dataset": "D8",
+            "query_id": 468,
+            "ground_truth": 20645,
+            "answer": 5,
+            "response": "[7]\n\nThe given entity record refers to a \"Diaper Dude Eco Green iPad Case\", and the candidate records are all related to products from Diaper Dude, but only one of them has the exact same title as the given entity record: [7] \"Diaper Dude Eco Black iPad Case\".",
+            "time": 1.195340871810913
+        },
+        {
+            "dataset": "D8",
+            "query_id": 470,
+            "ground_truth": 10874,
+            "answer": 3,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record because it has the same model number \"GBU421W6\" and brand name \"IOGEAR\". This suggests that both records are referring to the same product, a Bluetooth USB micro adapter.",
+            "time": 1.3389489650726318
+        },
+        {
+            "dataset": "D8",
+            "query_id": 474,
+            "ground_truth": 18529,
+            "answer": 1,
+            "response": "[3]\n\nThe given entity record refers to a Duracell 16GB Class 10 High-Speed SD Card, and the candidate record [3] also refers to a Duracell product with the same capacity (16 GB) and type (Class 10 Secure Digital). The model numbers are different, but they both refer to the same real-world entity.",
+            "time": 1.5774106979370117
+        },
+        {
+            "dataset": "D8",
+            "query_id": 480,
+            "ground_truth": 376,
+            "answer": 10,
+            "response": "[10]\n\nThe given entity record refers to a Belkin HDMI cable, and the candidate records are all also referring to various Belkin products. However, only one of them has the same model number (F8V3311B10) as the given entity record, which is [10].",
+            "time": 1.3675332069396973
+        },
+        {
+            "dataset": "D8",
+            "query_id": 482,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[6]\n\nThe given entity record refers to an \"8GB Kit PC38500 ECC UNBUFFERED 240 PIN DDR3 KIT APPLE\" and the selected record [6] has a similar title, \"8GB Kit PC26400 Ecc Fb Apple\", which suggests that it is referring to the same real-world entity but with different specifications.",
+            "time": 1.5390496253967285
+        },
+        {
+            "dataset": "D8",
+            "query_id": 483,
+            "ground_truth": 9130,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record and the selected candidate record refer to the same real-world entity because they have identical model numbers (MDE1000) and similar product titles, with only minor variations in wording. The dimensions and ship weight also match closely between the two records.",
+            "time": 1.302739143371582
+        },
+        {
+            "dataset": "D8",
+            "query_id": 496,
+            "ground_truth": 4496,
+            "answer": 5,
+            "response": "[7]\n\nThe reason is that the model number (UNZB-2) and price ($9.99) of record [7] match the model number (122245) and price ($9.59) of the given entity record, indicating that they refer to the same real-world entity, a Case Logic Universal Pocket-Camouflage camera case.",
+            "time": 1.3950188159942627
+        },
+        {
+            "dataset": "D8",
+            "query_id": 498,
+            "ground_truth": 5577,
+            "answer": 9,
+            "response": "[9]\n\nThe given entity record refers to a T-Mobile Samsung SGH-T249 Prepaid Slider Camera Phone with Bluetooth, and the candidate record [9] also refers to a Samsung T249 Prepaid Phone Blue T-Mobile, which is likely the same real-world entity but with different model number (t239) and price.",
+            "time": 1.3777751922607422
+        },
+        {
+            "dataset": "D8",
+            "query_id": 500,
+            "ground_truth": 12544,
+            "answer": 5,
+            "response": "[5]\n\nThe reason is that the model number \"HG S300\" in record [0] matches the model number \"HG-S300\" in record [5], indicating that they refer to the same real-world entity, a Cobra HighGear Noise-Canceling External Speaker.",
+            "time": 1.2963573932647705
+        },
+        {
+            "dataset": "D8",
+            "query_id": 504,
+            "ground_truth": 15431,
+            "answer": 5,
+            "response": "[5]\n\nThe record with number [5] refers to the same real-world entity as the given record, which is a Sony Alpha SAL-30M28 Macro Lens DT30mm F2.8 with SAM. The model numbers and prices in both records match exactly.",
+            "time": 1.3398075103759766
+        },
+        {
+            "dataset": "D8",
+            "query_id": 508,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThe given entity record refers to a wallet, and the best match among the candidate records is [4], which also refers to a wallet from the same manufacturer (Smead) with a similar product name (\"Extra-Wide Five Inch Expansion Wallets\"). The difference in color (Navy Blue vs. Blue Moon) does not seem significant enough to rule out this record as a match.",
+            "time": 1.4100890159606934
+        },
+        {
+            "dataset": "D8",
+            "query_id": 516,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]\n\nThe record with number [3] refers to the same real-world entity as the given record, which is a product from RCA. The title \"RCA RTD317W DVD Home Theater System\" and the brand \"RCA\" in record [3] match the brand mentioned in the given record \"RCA 32LA30RQ RCA Home Theater System with 6ft HDMI Cable Bundle\".",
+            "time": 1.4759032726287842
+        },
+        {
+            "dataset": "D8",
+            "query_id": 539,
+            "ground_truth": 11542,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to Satellite Speaker Mounts, and candidate record [2] has the same title and model number (CE-MT0B12-S1), indicating that it refers to the same real-world entity.",
+            "time": 1.0442004203796387
+        },
+        {
+            "dataset": "D8",
+            "query_id": 555,
+            "ground_truth": 19009,
+            "answer": 3,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record, with a matching model number (not explicitly mentioned in the candidate records, but implied by the title) and identical price and shipweight. The only difference is that it mentions \"infrared radio\" instead of \"radio frequency\", which could be considered a minor variation in terminology.",
+            "time": 1.4117825031280518
+        },
+        {
+            "dataset": "D8",
+            "query_id": 556,
+            "ground_truth": 6721,
+            "answer": 5,
+            "response": "[5]\n\nThe reason is that the given entity record and candidate record [5] refer to the same real-world entity, which is a LowePro Apex 100 AW camera bag, as indicated by the matching model number (34992) and brand name (Lowepro). The only difference is in the color specification, but it's not considered a significant variation for this purpose.",
+            "time": 1.5679666996002197
+        },
+        {
+            "dataset": "D8",
+            "query_id": 584,
+            "ground_truth": 965,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record and candidate record [4] refer to the same real-world entity, as they both have the model number \"GBHFK331\" which is a unique identifier for the IOGEAR Solar Bluetooth Caller Announce Hands-Free Car Kit.",
+            "time": 1.2515571117401123
+        },
+        {
+            "dataset": "D8",
+            "query_id": 586,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe record refers to the same real-world entity as the given record because it shares the same brand name \"Tribeca\" and a similar product type (silicone case for an iPod Touch, but also mentions iPhone), which suggests that it is likely referring to a similar product line.",
+            "time": 1.09114670753479
+        },
+        {
+            "dataset": "D8",
+            "query_id": 588,
+            "ground_truth": 20108,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to the Mionix NAOS 5000 Laser Gaming Mouse, and candidate record [2] also refers to this same real-world entity with a model number of 26426.",
+            "time": 1.0300614833831787
+        },
+        {
+            "dataset": "D8",
+            "query_id": 595,
+            "ground_truth": 14869,
+            "answer": 1,
+            "response": "[1]\n\nThe reason is that the model number, price, and brand in record [1] match those of the given entity record, indicating that they refer to the same real-world entity, a Mobile Accessory Kit by Amp Energy.",
+            "time": 1.0681593418121338
+        },
+        {
+            "dataset": "D8",
+            "query_id": 597,
+            "ground_truth": 22043,
+            "answer": 9,
+            "response": "[9]\n\nThe given entity record refers to a CD/DVD label product from Avery, and the candidate records are also about Avery's CD/DVD labels. Record [9] has the same model number (8692) as the given entity record, which suggests that it is referring to the same real-world entity.",
+            "time": 1.4651134014129639
+        },
+        {
+            "dataset": "D8",
+            "query_id": 617,
+            "ground_truth": 19540,
+            "answer": 3,
+            "response": "[1]\n\nThe reason is that the model number \"CZ101\" in the given entity record matches the model number \"CZ101\" in candidate record [1]. This suggests that both records refer to the same real-world entity, a Clarion CZ101 Single CD MP3 WMA AAC Receiver.",
+            "time": 1.2804315090179443
+        },
+        {
+            "dataset": "D8",
+            "query_id": 625,
+            "ground_truth": 18443,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to a \"Da-Lite Da-Glas Standard Rear Projection Screen 72 x 96 Video Format\" with model number 27639. Record [4] has the same title, model number, and brand as the given entity record, making it the corresponding record.",
+            "time": 1.3053970336914062
+        },
+        {
+            "dataset": "D8",
+            "query_id": 634,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThe given entity record refers to the \"JVC Marshmallow Headphones Blue\" with model number HAFX35AN, and among the candidate records, [4] is the one that matches this description, having the same brand, model name (Marshmallow), and color (Blue) as the given entity record.",
+            "time": 1.3912875652313232
+        },
+        {
+            "dataset": "D8",
+            "query_id": 635,
+            "ground_truth": 7145,
+            "answer": 9,
+            "response": "[5]\n\nThe record with number 5 refers to the same real-world entity as the given record, as it has the exact same model number (P500), brand (Nikon), and dimensions (4.6 x 4.1 x 3.3 inches). The only difference is in the color of the camera, but this does not affect the identity of the entity.",
+            "time": 1.6679084300994873
+        },
+        {
+            "dataset": "D8",
+            "query_id": 636,
+            "ground_truth": 9151,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to a \"16GB USB 2.0 Mobile SwingDrive Flash Drive\" from EP Memory, and candidate record [2] also refers to the same real-world entity with the exact same model number (\"EPSW/16GB-2.0\") and brand name (\"EP Memory\").",
+            "time": 1.5440034866333008
+        },
+        {
+            "dataset": "D8",
+            "query_id": 645,
+            "ground_truth": 6760,
+            "answer": 9,
+            "response": "[9]\n\nThe record with number 9 refers to the same real-world entity as the given record, which is a Lexmark Prospect Pro205 Wireless-N All-in-One Printer Scanner Copier Fax. The modelno in this record (90T6005) matches the modelno in the given record (Lexmark Pro205).",
+            "time": 1.3561687469482422
+        },
+        {
+            "dataset": "D8",
+            "query_id": 647,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]\n\nThe given entity record refers to a \"HP CE25 Toner 7000 Page-Yield\", and the candidate record [2] also refers to an \"HP 53X Toner 7000 Page Yield\" which is likely referring to the same real-world entity, although it's not explicitly stated.",
+            "time": 1.3046536445617676
+        },
+        {
+            "dataset": "D8",
+            "query_id": 654,
+            "ground_truth": 14489,
+            "answer": 8,
+            "response": "[8]\n\nThe given entity record refers to a \"Case Logic Universal MP3 Armband Clear Front Panel Gray\" with model number UMA-102GRAY, and among the candidate records, [8] has the same brand, modelno, price, shipweight, and dimensions as the given entity record.",
+            "time": 1.343916893005371
+        },
+        {
+            "dataset": "D8",
+            "query_id": 656,
+            "ground_truth": 10558,
+            "answer": 6,
+            "response": "[6]\n\nThis record refers to the same real-world entity as the given record because it has the same model number (ACK-DC30) and is also an AC adapter kit for Canon Powershot cameras, specifically SD700IS, SD800IS, etc., which matches the brand and modelno in the given record.",
+            "time": 1.4401745796203613
+        },
+        {
+            "dataset": "D8",
+            "query_id": 659,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe given entity record refers to \"REDI-TAG CORPORATION\", and candidate record [1] also mentions the same company, specifically as the brand of a product.",
+            "time": 0.85585618019104
+        },
+        {
+            "dataset": "D8",
+            "query_id": 681,
+            "ground_truth": 20251,
+            "answer": 1,
+            "response": "[4]\n\nThe record [4] refers to the same real-world entity as the given record, specifically a replacement lamp for an Optoma projector model (BL-FP230C), which is also mentioned in the given record's title and model number. The dimensions of this lamp are also similar (6.3 x 6.3 x 5.1 inches vs 6.3 x 6.2 x 5.0 inches).",
+            "time": 1.765151023864746
+        },
+        {
+            "dataset": "D8",
+            "query_id": 688,
+            "ground_truth": 4783,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to the \"Kodak Easyshare M530 Red\" camera, and candidate record [2] also refers to the same real-world entity, with the exact model number (\"EasyShare M530 Red\") and dimensions (5.8 x 5.8 x 2.3 inches) matching.",
+            "time": 1.4982256889343262
+        },
+        {
+            "dataset": "D8",
+            "query_id": 701,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThe given entity record refers to a \"Da-Lite High Contrast Matte White Advantage Manual with CSR - AV Format 6 x 8 diagonal\" screen, and candidate record [4] has the same title and brand, and also mentions \"AV Format Size 94 diagonal\", which is close to the given entity's \"6 x 8 diagonal\".",
+            "time": 1.4574084281921387
+        },
+        {
+            "dataset": "D8",
+            "query_id": 704,
+            "ground_truth": 18206,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has the exact model number (PCMATIC5PC1003) and brand name (PC Pitstop), which matches the given record's information.",
+            "time": 0.9491760730743408
+        },
+        {
+            "dataset": "D8",
+            "query_id": 707,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]\n\nThe given entity record refers to a product from LG, and candidate record [2] also refers to a product from LG with the same model number (E2260V-PN).",
+            "time": 1.0501008033752441
+        },
+        {
+            "dataset": "D8",
+            "query_id": 714,
+            "ground_truth": 16478,
+            "answer": 5,
+            "response": "[5]\n\nThe reason is that the model number \"VIV-43-58W\" in record [5] matches the model number in the given entity record, indicating that they refer to the same real-world entity, a Vivitar High Definition .43x Wide Angle Lens Attachment.",
+            "time": 1.3040831089019775
+        },
+        {
+            "dataset": "D8",
+            "query_id": 722,
+            "ground_truth": 12995,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to a \"Corsair Memory VS2GBKIT400C3\" memory kit, and the candidate record [3] has the same model number (\"VS2GBKIT400C3\") and brand (\"Corsair\"), making it the most likely match.",
+            "time": 1.4800419807434082
+        },
+        {
+            "dataset": "D8",
+            "query_id": 735,
+            "ground_truth": 12273,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to a \"Bell O High-Speed HDMI Cable with Ethernet 1-Meter\" and the candidate record [4] also refers to a product from Bell'O, specifically a \"BELL O HD7101 High Speed HDMI Cables\", which is likely referring to the same product.",
+            "time": 1.3543083667755127
+        },
+        {
+            "dataset": "D8",
+            "query_id": 741,
+            "ground_truth": 11537,
+            "answer": 8,
+            "response": "[8]\n\nThe given entity record refers to a \"Simplism Shoulder Case for iPad Red\", and the selected candidate record [8] also refers to a \"Simplism Leather Collection Shoulder Leather Case for iPad Deep Red\". The difference in color is not significant enough to consider them as different entities.",
+            "time": 1.427915334701538
+        },
+        {
+            "dataset": "D8",
+            "query_id": 749,
+            "ground_truth": 15430,
+            "answer": 4,
+            "response": "[4]\n\nThe record [4] refers to the same real-world entity as the given record, with the model number \"STPFSA\" being identical in both records, indicating that they refer to the same product, a Sony camera strap.",
+            "time": 1.1506707668304443
+        },
+        {
+            "dataset": "D8",
+            "query_id": 752,
+            "ground_truth": 7075,
+            "answer": 3,
+            "response": "[2]\n\nThe given entity record refers to a Golla product, specifically a digital camera bag in lime green. Record [2] also refers to a Golla product with the same brand and model number (GOLG284) is not present but it has the same brand as the given entity record.",
+            "time": 1.288902759552002
+        },
+        {
+            "dataset": "D8",
+            "query_id": 753,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]\n\nThe record from candidate [3] refers to the same real-world entity as the given record, which is an anti-glare screen protector for iPad. The model number \"SCRN-IPAD\" in [3] matches the product type of the given record, and the brand name \"Nextware\" is also consistent with a product designed for iPad.",
+            "time": 1.6122260093688965
+        },
+        {
+            "dataset": "D8",
+            "query_id": 761,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]\n\nThe reason is that the given entity record and candidate record [3] refer to the same real-world entity, which is a headset adapter from Plantronics. The model number (65581-01) in both records matches, indicating they are for the same product.",
+            "time": 1.256619930267334
+        },
+        {
+            "dataset": "D8",
+            "query_id": 769,
+            "ground_truth": 6362,
+            "answer": 4,
+            "response": "[4]\n\nThe record with number [4] refers to the same real-world entity as the given record, because it has the same modelno (B116C-013B-40) and price ($29.88), which are identical to the values in the given record. The title is also very similar, suggesting that they refer to the same product.",
+            "time": 1.5723731517791748
+        },
+        {
+            "dataset": "D8",
+            "query_id": 780,
+            "ground_truth": 14278,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record refers to the \"ATI FirePro V7800\" graphics card, and candidate record [5] also refers to the same real-world entity with the exact model number \"100-505604\".",
+            "time": 1.2307250499725342
+        },
+        {
+            "dataset": "D8",
+            "query_id": 785,
+            "ground_truth": 10845,
+            "answer": 3,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record, specifically a product from Just Mobile with model number LC-200 and similar dimensions (although different price and weight).",
+            "time": 0.9567675590515137
+        },
+        {
+            "dataset": "D8",
+            "query_id": 804,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record because it has the same model number (F8Z524tt065) and brand (Belkin), which are key identifiers for a specific product. The slight differences in title, price, and dimensions do not affect the overall identity of the product.",
+            "time": 1.4154479503631592
+        },
+        {
+            "dataset": "D8",
+            "query_id": 805,
+            "ground_truth": 14294,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to a \"Apricorn 250GB Padlock 256-Bit Hardware-Encrypted Portable Drive\", and the candidate record [6] has the same model number (A25-PL256-250) and brand (Apricorn), indicating that it is likely referring to the same real-world entity.",
+            "time": 1.6462883949279785
+        },
+        {
+            "dataset": "D8",
+            "query_id": 818,
+            "ground_truth": 979,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to the \"Incipio iPod Touch 4G SILICRYLIC Hard Shell Case with Silicone Core All Black\" and candidate record [4] has the same model number (IP-904) and dimensions (4.6 x 2.5 x 0.2 inches), indicating that they refer to the same real-world entity, a specific Incipio case for iPod Touch 4G.",
+            "time": 1.7280209064483643
+        },
+        {
+            "dataset": "D8",
+            "query_id": 819,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe record [1] refers to the same real-world entity as the given record, which is a portable DVD player from RCA with a model number DRC69705 and similar dimensions (11.8 x 8.0 x 5.8 inches). The other candidate records either have different brands or models that do not match the given record.",
+            "time": 1.5198473930358887
+        },
+        {
+            "dataset": "D8",
+            "query_id": 820,
+            "ground_truth": 6298,
+            "answer": 8,
+            "response": "[9]\n\nThe given entity record refers to an \"Asus ENGT430 DC GeForce GT430 1GB DDR3 Graphics Card\", and the candidate record [9] has a model number of \"ENGT430/DI/1GD3(LP)\" which is very similar to the given entity's model number \"ENGT430 DC\". The only difference is that the given entity's model number includes \"DC\" while the candidate record's model number does not, but it also includes \"DI\" and \"LP\", which are present in the given entity's model number.",
+            "time": 2.2041921615600586
+        },
+        {
+            "dataset": "D8",
+            "query_id": 828,
+            "ground_truth": 10887,
+            "answer": 7,
+            "response": "[7]\n\nThis record refers to the same real-world entity as the given record because it has the exact same model number (5301) and price ($28.54), which are unique identifiers for a product, making it likely that they refer to the same item. The slight difference in dimensions is not significant enough to rule out the possibility of them being the same product.",
+            "time": 1.5534489154815674
+        },
+        {
+            "dataset": "D8",
+            "query_id": 829,
+            "ground_truth": 8897,
+            "answer": 7,
+            "response": "[7]\n\nThe reason is that the model number \"GP1-0YEN\" in record [7] matches the model number \"GP1AYEN\" in the given entity record, indicating that they refer to the same real-world entity.",
+            "time": 1.1303198337554932
+        },
+        {
+            "dataset": "D8",
+            "query_id": 833,
+            "ground_truth": 18899,
+            "answer": 5,
+            "response": "[5]\n\nThe record [5] refers to the same real-world entity as the given record, with the model number \"1739\" and the brand \"AT T\", matching the given record's information.",
+            "time": 0.9436779022216797
+        },
+        {
+            "dataset": "D8",
+            "query_id": 835,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThe given entity record refers to a specific product from Sima, and none of the candidate records match this product exactly in terms of model number (SUO-200M vs SUP-100 or CB-US0712-S1), brand, dimensions, or price. The closest match would be [1] if it were for a different entity, but since we're looking for a record that refers to the same real-world entity as the given record, there is no match among the candidates.",
+            "time": 1.4860541820526123
+        },
+        {
+            "dataset": "D8",
+            "query_id": 836,
+            "ground_truth": 8739,
+            "answer": 1,
+            "response": "[4]\n\nThe given entity record refers to the \"Marware Eco-Vue for iPad\", and candidate record [4] also has this title, making them refer to the same real-world entity.",
+            "time": 1.0911839008331299
+        },
+        {
+            "dataset": "D8",
+            "query_id": 848,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe record with number [1] refers to the same real-world entity as the given record, because it has the same modelno (EQS746) and brand (Clarion), which are key identifiers for the product in question. The title also closely matches the given record's title, indicating that this is likely the correct match.",
+            "time": 1.4252450466156006
+        },
+        {
+            "dataset": "D8",
+            "query_id": 853,
+            "ground_truth": 6747,
+            "answer": 10,
+            "response": "[9]\n\nThe given entity record refers to a \"Da-Lite Matte White Concord Designer Manual Screen - 70 x 70 AV Format\", and the candidate record [9] has the same dimensions (70x70) and is also from Da-Lite, making it the most likely match.",
+            "time": 1.2586545944213867
+        },
+        {
+            "dataset": "D8",
+            "query_id": 857,
+            "ground_truth": 7347,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to the \"TRENDnet TEW-690AP Wireless N Access Point\", and candidate record [3] also refers to a product with the same model number, \"TEW-690AP\". The only difference is that [3] specifies it as \"Black\" whereas the given entity record does not specify any color.",
+            "time": 1.5104343891143799
+        },
+        {
+            "dataset": "D8",
+            "query_id": 864,
+            "ground_truth": 11894,
+            "answer": 5,
+            "response": "[5]\n\nThe reason for selecting this record is that it has the same model number (8031101) and title (\"Fellowes Monitor Riser\") as the given entity record, indicating that they refer to the same real-world entity.",
+            "time": 1.2038097381591797
+        },
+        {
+            "dataset": "D8",
+            "query_id": 885,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[10]\n\nThe given entity record refers to an \"Ampad Evidence Perf Top Pads Jr. Legal Rule\" and the selected record is also from Ampad, specifically modelno 20304, which matches the same real-world entity.",
+            "time": 1.1468498706817627
+        },
+        {
+            "dataset": "D8",
+            "query_id": 887,
+            "ground_truth": 12783,
+            "answer": 6,
+            "response": "[2]\n\nThe given entity record refers to a \"Da-Lite Dual Vision Tensioned Advantage Deluxe Electrol - HDTV Format 92 diagonal\" screen, and candidate record [2] has the same model number (not explicitly mentioned in the given entity record) but matches the description of being an \"HDTV Format Size 92 diagonal\" screen.",
+            "time": 1.3840415477752686
+        },
+        {
+            "dataset": "D8",
+            "query_id": 892,
+            "ground_truth": 21096,
+            "answer": 8,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record, specifically a wireless signal booster from Premiertek with model number ARG-23005A-11N. The brand and modelno fields in both records match, indicating that they refer to the same product.",
+            "time": 1.3941833972930908
+        },
+        {
+            "dataset": "D8",
+            "query_id": 893,
+            "ground_truth": 11620,
+            "answer": 1,
+            "response": "[6]\n\nThe given entity record refers to a Samsung solid state drive with a capacity of 128GB, and the model number MZ-5PA128/US. Record [6] has the same brand (Samsung), modelno (MZ-5PA256/US is likely a typo for MZ-5PA128/US), and dimensions as the given entity record, although it has a different capacity.",
+            "time": 1.717949628829956
+        },
+        {
+            "dataset": "D8",
+            "query_id": 895,
+            "ground_truth": 12463,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to a \"Diaper Dude Black Coated Grey Laptop Sleeve 13\" and candidate record [2] also refers to the same real-world entity, with the model number being DIGI-LP13CC400.",
+            "time": 1.1865234375
+        },
+        {
+            "dataset": "D8",
+            "query_id": 901,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe reason for selecting this record is that it refers to the same real-world entity as the given record, specifically the \"Level Mount\" brand and model number \"Lvmdc65Mcl\", which shares a similar naming convention with the given record's \"DC30T\". This suggests that they are likely from the same product line or series.",
+            "time": 1.4763903617858887
+        },
+        {
+            "dataset": "D8",
+            "query_id": 907,
+            "ground_truth": 13994,
+            "answer": 6,
+            "response": "[7]\n\nThe given entity record refers to a Samsung 64 GB Solid State Drive, and the candidate record [7] also refers to a Samsung 64 GB Solid State Drive with the same model number (MZ-5PA064/US).",
+            "time": 1.3087947368621826
+        },
+        {
+            "dataset": "D8",
+            "query_id": 931,
+            "ground_truth": 6451,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to a \"Crosley Radio Keepsake USB Turntable Tan\" with model number CR249-TA, and candidate record [3] has the same title, model number, and brand as the given entity record. The only difference is in the price and shipweight, but these are minor variations that do not affect the overall identity of the product.",
+            "time": 1.6329991817474365
+        },
+        {
+            "dataset": "D8",
+            "query_id": 941,
+            "ground_truth": 2805,
+            "answer": 7,
+            "response": "[7]\n\nThe reason is that the model number and title of record [7] match exactly with those in the given entity record, indicating that they refer to the same real-world entity: a Logitech HD 720p Webcam C310.",
+            "time": 1.1219487190246582
+        },
+        {
+            "dataset": "D8",
+            "query_id": 943,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThe reason is that the given entity record refers to a T-Mobile LG GS170 Prepaid Cell Phone, and candidate record [4] also refers to an LG phone sold by T-Mobile (although it's not the exact same model). The brand, modelno, and dimensions are different, but the carrier is the same.",
+            "time": 1.489095687866211
+        },
+        {
+            "dataset": "D8",
+            "query_id": 949,
+            "ground_truth": 7346,
+            "answer": 6,
+            "response": "[6]\n\nThe reason is that the given entity record and candidate record [6] refer to the same real-world entity, which is a TRENDnet Wireless Outdoor PoE Access Point with model number TEW-455APBO. The only difference is the color mentioned in the title of the candidate record (White vs. Black), but this does not affect the fact that they are referring to the same product.",
+            "time": 1.6869268417358398
+        },
+        {
+            "dataset": "D8",
+            "query_id": 956,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]\n\nThe given entity record refers to a product from the brand \"SCEPTRE\", and candidate record [3] also refers to a product from the same brand, with the model number X246W-1080P. The other candidates either refer to different brands or models.",
+            "time": 1.1907927989959717
+        },
+        {
+            "dataset": "D8",
+            "query_id": 975,
+            "ground_truth": 13422,
+            "answer": 7,
+            "response": "[7]\n\nThe given entity record refers to a \"StarTech.com PEX13943 4 Port PCIe 1394a FireWire Adapter Card\", and the candidate record [7] also refers to a \"StarTech.com PEX13943 4 Port PCI Express 1394a FireWire Adapter Card - 3 External 1 Internal\". The model numbers, titles, and brands are identical in both records.",
+            "time": 1.732172966003418
+        },
+        {
+            "dataset": "D8",
+            "query_id": 986,
+            "ground_truth": 6669,
+            "answer": 4,
+            "response": "[4]\n\nThe reason is that the model number \"5SH-00001\" in record [4] matches the model number in the given entity record, indicating that they refer to the same real-world entity, a Microsoft Wireless Desktop 800 for Business.",
+            "time": 1.0711257457733154
+        },
+        {
+            "dataset": "D8",
+            "query_id": 991,
+            "ground_truth": 12312,
+            "answer": 3,
+            "response": "[3]\n\nThe record with number [3] refers to the same real-world entity as the given record, because it has the same modelno (11446) and title (\"Avery Index Maker Clear Label Dividers with 5 White Tabs\") that is very similar to the given record's title (\"Avery Index Maker Clear Label Dividers 5-Tab White\").",
+            "time": 1.5118606090545654
+        },
+        {
+            "dataset": "D8",
+            "query_id": 996,
+            "ground_truth": 2750,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to \"Maxell Timbers Wood Earbuds Oak\" and the selected candidate record also refers to \"Maxell Timbers Earbud\", which is likely a typo or variation of the original title, and has the same model number \"190243\".",
+            "time": 1.3039765357971191
+        },
+        {
+            "dataset": "D8",
+            "query_id": 997,
+            "ground_truth": 4379,
+            "answer": 2,
+            "response": "[2]\n\nThe record with number 2 refers to the same real-world entity as the given record, because it has the exact model number \"iVisa 50 Light\" which is mentioned in the given record.",
+            "time": 1.0203027725219727
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1005,
+            "ground_truth": 11657,
+            "answer": 9,
+            "response": "[9]\n\nThe reason is that the model number \"VH100\" in record [9] matches the model number in the given entity record, indicating that they refer to the same real-world entity, a RCA 10dB Video Signal Amplifier.",
+            "time": 1.2237443923950195
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1014,
+            "ground_truth": 7028,
+            "answer": 8,
+            "response": "[5]\n\nThe reason is that the given entity record and candidate record [5] refer to the same real-world entity, which is a webcam product from Hercules with model number 4780585. Although the model numbers are different (4780655 in the given entity record and 4780585 in candidate record [5]), they both have the brand \"Hercules\" and the title contains the phrase \"Dualpix Emotion\", indicating that they are likely variants of the same product.",
+            "time": 1.8369109630584717
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1020,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]\n\nThe given entity record refers to a \"Dee Slimcase Gray\" product, and candidate record [2] also refers to a \"Dee Slimcase Grey\" product with the same model number (N25828P) and brand (Dicota), indicating that they refer to the same real-world entity.",
+            "time": 1.3582563400268555
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1022,
+            "ground_truth": 12116,
+            "answer": 5,
+            "response": "[5]\n\nThe reason is that the model number \"JU-SA0912-S1\" in record [5] matches the model number in the given entity record, indicating that they refer to the same real-world entity.",
+            "time": 1.1397278308868408
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1024,
+            "ground_truth": 12674,
+            "answer": 7,
+            "response": "[7]\n\nThe given entity record refers to a \"Motorola XOOM Vehicle Power Adapter\" and the selected candidate record also refers to a vehicle power adapter for the same device, with the model number matching (89453N).",
+            "time": 1.0846142768859863
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1028,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThe given entity record refers to Adobe Software PhotoShop Premiere Element Bd Version 8, which is the same real-world entity as the candidate record [4], which refers to Adobe Photoshop Elements 5.0 Premier Elements 3.0 LB Old Version.",
+            "time": 1.253615379333496
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1030,
+            "ground_truth": 10555,
+            "answer": 10,
+            "response": "[10]\n\nThe given entity record refers to a Canon X25 Toner Cartridge, and the selected record [10] also refers to the same real-world entity, with the model number being slightly different (8489A001 vs 8489A001AA), but it's likely that they refer to the same product.",
+            "time": 1.3880915641784668
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1031,
+            "ground_truth": 13438,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to a \"Sony VCT-R100 Lightweight Camera and Camcorder Tripod\", which matches the title of record [6]. The model number, price, ship weight, and brand also match between the two records.",
+            "time": 1.2745163440704346
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1063,
+            "ground_truth": 3145,
+            "answer": 8,
+            "response": "[6]\n\nThe given entity record refers to the Fujitsu ScanSnap S1500 Compact Color Duplex Scanner with Rack2File Software, and record [6] is a variant of this scanner model, specifically the Macintosh version. The model numbers (PA03586-B015) are different but refer to the same real-world entity.",
+            "time": 1.4902112483978271
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1070,
+            "ground_truth": 18620,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to the Chicago Cubs, and candidate record [2] also refers to the same team with the exact name \"Chicago Cubs\". The other records refer to different baseball teams or have different iPhone models, so they do not match.",
+            "time": 1.0153918266296387
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1073,
+            "ground_truth": 2522,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record and candidate record [4] refer to the same real-world entity, as they have identical model numbers (HX3X12G1333C9) and similar titles, indicating that they are the same memory kit product from Corsair.",
+            "time": 1.5567340850830078
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1081,
+            "ground_truth": 21587,
+            "answer": 3,
+            "response": "[3]\n\nThe record with number [3] refers to the same real-world entity as the given record, as it has the exact same title and modelno.",
+            "time": 1.013190507888794
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1082,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThe candidate record [4] refers to the same real-world entity as the given record, with a similar model number (GRE11-BLK vs GRE11BK), brand (BIC), and product type (Grip Roller Ball Stick Pen). The only difference is in the ink color (Blue vs Black) and the quantity (1-Dozen vs Dozen).",
+            "time": 1.4895212650299072
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1090,
+            "ground_truth": 16634,
+            "answer": 10,
+            "response": "[10]\n\nThe reason is that the given entity record and the selected candidate record both refer to software products from Serif, specifically \"Serif WebPlus Essentials\" in the given entity record and \"[COL] title [VAL] Serif WebPlus Essentials Software\" in the candidate record.",
+            "time": 1.2480788230895996
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1102,
+            "ground_truth": 7853,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to the IOGEAR MiniView Micro KVM Switch, and candidate record [4] has the same model number (GCS62), indicating that it is the same real-world entity.",
+            "time": 1.1871893405914307
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1107,
+            "ground_truth": 12700,
+            "answer": 9,
+            "response": "[9]\n\nThe given entity record refers to a \"Micronet 16GB Fantom DataBank Flash Drive FDB16U2 Black\", and the candidate record [9] has the same model number (\"FDB16U2\") and brand (\"Fantom\"), which suggests that it is referring to the same real-world entity.",
+            "time": 1.547910451889038
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1125,
+            "ground_truth": 8267,
+            "answer": 7,
+            "response": "[7]\n\nThe given entity record refers to a \"Bracketron ORG-332-BX Back-It ipad 2 Back Cover-Blue\" which is the same real-world entity as the record in [7] with the title \"Bracketron Back-iT Back Cover for iPad 2 - Blue ORG-332-BX\".",
+            "time": 1.4328060150146484
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1142,
+            "ground_truth": 14277,
+            "answer": 4,
+            "response": "[4]\n\nThe reason is that the model number in record [4] matches the model number in the given entity record, indicating that they refer to the same real-world entity, an internal Blu-ray writer from HP.",
+            "time": 0.9057776927947998
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1166,
+            "ground_truth": 3903,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to a Dell Inspiron i15R-7223DBK laptop, and the selected candidate record also refers to this same real-world entity with the model number \"i15RN5110-7223DBK\" matching the given entity's model number \"i15R-7223DBK\".",
+            "time": 1.4935674667358398
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1175,
+            "ground_truth": 19245,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to a cell phone car charger, and candidate record [6] also refers to the same real-world entity with the model number CA9931 matching the given entity's modelno field.",
+            "time": 1.187774658203125
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1177,
+            "ground_truth": 20811,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, specifically a \"Leg Saver Back Brace\" designed for \"Standard Fast-Fold Screens\", which matches the model number and description in the given record.",
+            "time": 0.8126037120819092
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1185,
+            "ground_truth": 11039,
+            "answer": 5,
+            "response": "[5]\n\nThe reason is that the modelno in record [5] matches exactly with the modelno in the given entity record, which suggests that they refer to the same real-world entity, an Airstrap for iPad.",
+            "time": 1.0884721279144287
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1186,
+            "ground_truth": 16092,
+            "answer": 5,
+            "response": "[5]\n\nThe reason is that the model number \"22LA45RQ\" in the given entity record matches with the model number in candidate record [5]. This suggests that both records refer to the same real-world entity, a RCA 22-inch LCD TV.",
+            "time": 1.1067874431610107
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1197,
+            "ground_truth": 4814,
+            "answer": 1,
+            "response": "[1]\n\nThe given entity record and candidate record [1] refer to the same real-world entity because they have the same model number (K72335US) and brand name (Kensington), indicating that they are the same product. The slight differences in price, shipweight, and dimensions may be due to variations in packaging or shipping, but the core product is likely the same.",
+            "time": 1.5611791610717773
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1198,
+            "ground_truth": 14823,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has the same model number (34337) and brand (Iomega), which matches the given record's modelno and brand fields.",
+            "time": 1.2039668560028076
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1200,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[9]\n\nThe given entity record refers to a \"Verbatim 95003 3x DVD-RAM Double-Sided Media\" and the selected candidate record also has the same model number (\"95003\") and brand (\"Verbatim\"), indicating that they refer to the same real-world entity.",
+            "time": 1.3428826332092285
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1205,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[6]\n\nThe reason is that the modelno, price, and dimensions of record [6] match those of the given entity record, indicating that they refer to the same real-world entity, Microsoft Project Professional 2010.",
+            "time": 1.1072092056274414
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1207,
+            "ground_truth": 6898,
+            "answer": 7,
+            "response": "[7]\n\nThis record refers to the same real-world entity as the given record because it has the same model number ([COL] modelno [VAL] 40406ROS) and brand name ([COL] brand [VAL] Rubbermaid). The title also mentions a \"Techfile Plastic Magazine File\", which is consistent with the given record's description.",
+            "time": 1.3098082542419434
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1218,
+            "ground_truth": 5267,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record and candidate record [2] refer to the same real-world entity, a V7 8GB SD Card Secure Digital High Capacity 8 GB Memory Card with model number VASDH8GCL4R-1N. The dimensions in both records are slightly different (11.65 x 9.15 x 8.48 inches vs 4.0 x 4.0 x 0.2 inches), but the title, modelno, and brand match exactly.",
+            "time": 2.0091800689697266
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1236,
+            "ground_truth": 7615,
+            "answer": 3,
+            "response": "[3]\n\nThe record with number [3] refers to the same real-world entity as the given record, because it has the exact same modelno (PX70MX) and brand (Royal), which are the most distinctive features of a product. The slight variations in title and price do not affect the match.",
+            "time": 1.2993249893188477
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1256,
+            "ground_truth": 20411,
+            "answer": 10,
+            "response": "[10]\n\nThe reason is that the modelno (WN604-100NAS) and price ($63.99) in record [10] match exactly with the modelno (WN604-100NAS) and price ($55.88) in the given entity record, indicating that they refer to the same real-world entity, a Netgear Wireless-N 150 Access Point WN604.",
+            "time": 1.6295621395111084
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1262,
+            "ground_truth": 12734,
+            "answer": 10,
+            "response": "[10]\n\nThe given entity record and the selected candidate record refer to the same real-world entity because they have identical model numbers (MB SM390-5BC), brand, price, ship weight, and dimensions, indicating that they are the same product with a different color option.",
+            "time": 1.2881104946136475
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1263,
+            "ground_truth": 22051,
+            "answer": 3,
+            "response": "[3]\n\nThe record with number [3] refers to the same real-world entity as the given record, because it has the same model number (TP-TR47DBL) and similar title (\"Digipower TP-TR47DBL Tripops 4 Section Tripod in Dark Blue for Cameras\") which suggests that it is a different name for the same product.",
+            "time": 1.6009550094604492
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1286,
+            "ground_truth": 16535,
+            "answer": 7,
+            "response": "[4]\n\nThe given entity record refers to the \"Mayline Brighton Series Suspended Box File Pedestal Cherry\", and candidate record [4] also refers to a product with the same name, model number (BTB5S36LCR), and brand (Mayline). The only difference is that it's a 5-shelf bookcase instead of a suspended box file pedestal.",
+            "time": 1.5340113639831543
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1291,
+            "ground_truth": 17829,
+            "answer": 10,
+            "response": "[10]\n\nThe given entity record refers to a \"Peerless Slimline Universal Ultra Slim Tilt Mount for 22 to 40 Ultra Thin Screens Weighing Up to 60 lb\", and the candidate record [10] has the same specifications, including weight capacity, screen size range, and brand.",
+            "time": 1.3223206996917725
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1295,
+            "ground_truth": 6405,
+            "answer": 7,
+            "response": "[7]\n\nThe given entity record refers to the \"D-Link DIR-412 Mobile Broadband Wireless Router\", and candidate record [7] has the same model number (\"DIR-412\") and brand (\"D-Link\"), indicating that it is likely referring to the same real-world entity.",
+            "time": 1.362715482711792
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1298,
+            "ground_truth": 8455,
+            "answer": 7,
+            "response": "[7]\n\nThis record refers to the same real-world entity as the given record because it has the exact same model number (41U4820) and dimensions, which are strong indicators of the same product. The price difference is likely due to different sellers or packaging options.",
+            "time": 1.1805481910705566
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1301,
+            "ground_truth": 6494,
+            "answer": 3,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record because it has the exact same model number (VIV-RW-50) and brand name (Vivitar), indicating that they are referring to the same product, a 50-in-1 Card Reader.",
+            "time": 1.3631806373596191
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1302,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[7]\n\nThe given entity record refers to the \"iHOME Rechargeable Collapsible Portable Mini Multimedia Speakers Silver\" and candidate record [7] also refers to a product from iHome with similar characteristics, specifically a \"Rechargeable Mini Speakers for iPod Purple\". The model number IHM77UC is not identical but close to the original's IHM79SC.",
+            "time": 1.5280098915100098
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1325,
+            "ground_truth": 10507,
+            "answer": 4,
+            "response": "[4]\n\nThe record with number [4] refers to the same real-world entity as the given record, because it has the exact same model number (XRS 9645) and brand name (Cobra), which are key identifiers for this product. The slight differences in price and dimensions do not affect the match.",
+            "time": 1.4461374282836914
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1335,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[5]\n\nThe given entity record refers to a \"HON Company Laminate Angled Center Drawer\", and the candidate record [5] also refers to a \"Laminate Desk Center Drawer\" from the same company, HON. The dimensions are not explicitly mentioned in this record, but it is likely that they would be similar to those of the given entity record (22w x 15-3 8d x 2-1 2h).",
+            "time": 1.666534662246704
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1338,
+            "ground_truth": 17543,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record and the selected candidate record refer to the same real-world entity because they both have the model number \"75174\" in common, which is a strong indicator of referring to the same product. Additionally, the title and description of the two records are very similar, further supporting the conclusion that they refer to the same entity.",
+            "time": 1.3973560333251953
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1340,
+            "ground_truth": 8496,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to a CTA Mini Battery Charger Kit for Nikon EN-EL9 Digital Cameras, and candidate record [6] also refers to the same real-world entity, with the same model number (MR-ENEL9) and brand (CTA).",
+            "time": 1.3392407894134521
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1347,
+            "ground_truth": 12431,
+            "answer": 9,
+            "response": "[9]\n\nThe given entity record refers to a Zoom Telephonics V.92 LP PCI Express Modem, and the candidate record [9] also refers to a Zoom product with similar characteristics (PCI Express, RJ-11 phone line, 56 Kbps), although it's not an exact match in terms of model number or price.",
+            "time": 1.5238738059997559
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1353,
+            "ground_truth": 6819,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record refers to a Kingston HyperX Grey Series 4GB desktop memory kit, and the candidate record [5] also refers to a Kingston HyperX 4GB kit with the same model number (KHX1600C9D3X2K2/4GX) and similar specifications.",
+            "time": 1.5861964225769043
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1354,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[8]\n\nThe given entity record refers to the \"Virginia Tech Hokies\" and candidate record [8] also refers to the same real-world entity, which is a college sports team from Virginia Tech.",
+            "time": 0.9505903720855713
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1359,
+            "ground_truth": 1903,
+            "answer": 7,
+            "response": "[7]\n\nThe reason is that the given entity record and candidate record [7] refer to the same real-world entity, which is a charger for W Series Batteries by Sony, with the model number BCVW1 and price $44.88. The dimensions in both records are also similar, indicating that they are likely referring to the same product.",
+            "time": 1.4290771484375
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1360,
+            "ground_truth": 994,
+            "answer": 6,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record, as both have the model number \"iCC821BLK\" and are from the brand \"iLuv\". The title also mentions the same device, \"2nd Generation Apple iPad 2 WiFi 3G Model 16GB 32GB 64GB NEWEST Model Black\".",
+            "time": 1.701169490814209
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1362,
+            "ground_truth": 17388,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to a \"Cardinal Zippered Binder Pockets 8-1 2 x 11 Clear 3 Pack\", and candidate record [4] has the same title, indicating that they refer to the same real-world entity.",
+            "time": 1.1083576679229736
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1365,
+            "ground_truth": 18372,
+            "answer": 10,
+            "response": "[6]\n\nThe given entity record refers to the Los Angeles Lakers, and record [6] is the only one that shares this information, although it has a different product (iPhone 3G Duo Case) and price. The other candidate records refer to NFL teams, but not the same team as the given entity record.",
+            "time": 1.2038328647613525
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1381,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[7]\n\nThis record refers to the same real-world entity as the given record because it is a product from the same company (Kodak) and has a similar name (\"Kodak Secure Digital SD 8GB Multi-Use High Capacity Flash Memory Card\" vs \"Kodak 8GB SD Memory Card\").",
+            "time": 1.3316974639892578
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1394,
+            "ground_truth": 19580,
+            "answer": 9,
+            "response": "[10]\n\nThe reason is that the given entity record and this candidate record both refer to a \"Joby Gorillapod Original\" product, which matches on title and brand. The modelno in the given entity record is GP1ATEN, but it's not present in the candidate records; however, [9] has a modelno of GP1 Orange, which seems to be a variant of GP1ATEN.",
+            "time": 1.6124067306518555
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1396,
+            "ground_truth": 2438,
+            "answer": 5,
+            "response": "[5]\n\nThe record with number [5] refers to the same real-world entity as the given record, because it has the same modelno (T545A) and brand (DJ-Tech), which are key identifiers for the product. The other candidate records either have different modelnos or brands, or refer to completely different products.",
+            "time": 1.5166420936584473
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1402,
+            "ground_truth": 20183,
+            "answer": 9,
+            "response": "[4]\n\nThe given entity record refers to a \"Glidepoint Touchpad\" made by Adesso, and candidate record [4] also refers to the same real-world entity with the model number GP160U-121 which is likely a variation of the GP-160PB mentioned in the given entity record.",
+            "time": 1.372239589691162
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1408,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThis record refers to the same real-world entity as the given record because it has the exact model number \"228175\" and a similar title, indicating that they are likely referring to the same camera. The dimensions in this record also match closely with the given record's dimensions of 3.6 x 2.1 x 0.78 inches, further supporting the connection between these two records.",
+            "time": 1.5896525382995605
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1412,
+            "ground_truth": 16818,
+            "answer": 8,
+            "response": "[8]\n\nThe given entity record refers to a \"Post-it Notes Dispenser w Weighted Base Plastic\" with model number C50, which matches the title of candidate record [8].",
+            "time": 1.0501365661621094
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1413,
+            "ground_truth": 2788,
+            "answer": 7,
+            "response": "[7]\n\nThe reason is that the model number (910-002463) and title (\"Logitech Wireless Mouse M305 Silver Filament\") in record [7] match exactly with those in the given entity record, indicating that they refer to the same real-world entity.",
+            "time": 1.2094030380249023
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1424,
+            "ground_truth": 8192,
+            "answer": 6,
+            "response": "[9]\n\nThe given entity record refers to the NZXT Phantom Crafted Series ATX Full Tower Steel Chassis Black, and record [9] also refers to a \"Phantom\" model from NZXT, specifically the \"Phantom Red\" variant, which is likely the same real-world entity but with different color options.",
+            "time": 1.4857094287872314
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1435,
+            "ground_truth": 7324,
+            "answer": 9,
+            "response": "[9]\n\nThe given entity record refers to a USRobotics modem, and record [9] has the same model number (USR5637) and brand name (USRobotics), indicating that it is likely referring to the same real-world entity.",
+            "time": 1.220766305923462
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1437,
+            "ground_truth": 11704,
+            "answer": 9,
+            "response": "[9]\n\nThe given entity record refers to a \"Plantronics USB-To-Headset Adapter\" with model number DA-40, and the candidate records are all related to Plantronics products. Record [9] has the same title, brand, and model number (DA40) as the given entity record, making it the most likely match.",
+            "time": 1.4311683177947998
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1439,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has a model number (CLT-R409) that matches the \"modelno\" value in the given record, and both records have Samsung as the brand. The title of this record also mentions the CLP-310 printer, which is mentioned in the given record's title.",
+            "time": 1.5268213748931885
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1461,
+            "ground_truth": 3780,
+            "answer": 1,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record, with the same model number (002S526), brand (Nokia), and similar dimensions (7.7 x 7.3 x 1.4 inches). The only differences are the color (Blue instead of Green) and a slightly different weight (14.4 vs 1.3 pounds).",
+            "time": 1.6939318180084229
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1462,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[8]\n\nThe given entity record refers to \"MMF Industries Self-Adhesive Currency Straps\", and candidate record [8] also refers to a product from MMF Industries with the same type of product (\"Self-Adhesive Currency Straps\") but in a different color.",
+            "time": 1.1850614547729492
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1481,
+            "ground_truth": 4162,
+            "answer": 6,
+            "response": "[5]\n\nThe record [5] refers to the same real-world entity as the given record, with the modelno and brand matching exactly.",
+            "time": 0.8709783554077148
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1489,
+            "ground_truth": 2077,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to a \"Quartet Contour Fabric Bulletin Board\" with model number \"7693M\". Record [6] also refers to the same real-world entity, as it has the exact title and model number.",
+            "time": 1.0567576885223389
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1504,
+            "ground_truth": 4817,
+            "answer": 5,
+            "response": "[5]\n\nThe reason for selecting this record is that it has the same model number (K72353US) and brand name (Kensington), which are strong indicators of referring to the same real-world entity as the given record. The title also closely matches, with only a slight variation in wording (\"Presenter Pro\" vs \"Wireless Presenter Pro\").",
+            "time": 1.5032970905303955
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1506,
+            "ground_truth": 16666,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to a \"Wilson Jones Super Heavy Weight Sheet Protector\" with model number \"21402\". Record [6] also refers to the same real-world entity, as it has the same title and model number.",
+            "time": 1.0764238834381104
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1507,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[7]\n\nThe given entity record refers to the \"Elite Screens MaxWhite VMAX2 Plus2 Series ezElectric Motorized Screen - 135 Diagonal in White Case\" and candidate record [7] also refers to a screen with the same model name (\"MaxWhite VMAX2 Plus2 Series\") and diagonal size (135 inches), although it has slightly different dimensions.",
+            "time": 1.5815541744232178
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1510,
+            "ground_truth": 19042,
+            "answer": 1,
+            "response": "[1]\n\nThe record [1] refers to the same real-world entity as the given record because it has the same model number (GAM-2295-06) and brand name (Cables Unlimited), which are key identifiers for a specific product. The slight differences in title, price, and dimensions do not affect the overall identity of the product.",
+            "time": 1.5840373039245605
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1525,
+            "ground_truth": 12543,
+            "answer": 9,
+            "response": "[6]\n\nThe given entity record refers to a \"Cobra 16-Mile Range 22-Channel GMRS 2-Way Radio\" with model number CX-105, and the candidate records are all Cobra radios. Record [6] is the best match because it has the same model number (CX-105) as the given entity record, indicating that they refer to the same real-world entity.",
+            "time": 1.637345552444458
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1545,
+            "ground_truth": 21374,
+            "answer": 10,
+            "response": "[10]\n\nThe reason is that the given entity record and record [10] refer to the same real-world entity, a \"Royal DS3 Postal Rate Scale\". The model number in record [10] is slightly different (\"DS-3 Digital Postal Scale\" vs \"DS3\" in the given entity), but it's likely an alternative or corrected model number for the same product.",
+            "time": 1.602576494216919
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1559,
+            "ground_truth": 14553,
+            "answer": 1,
+            "response": "[1]\n\nThe record with number [1] refers to the same real-world entity as the given record, because it has the same model number \"1739312\" and brand name \"Paper Mate\", which matches the given record's modelno and brand fields.",
+            "time": 1.1442201137542725
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1562,
+            "ground_truth": 12169,
+            "answer": 1,
+            "response": "[1]\n\nThe given entity record refers to a \"Pioneer 10 Subwoofer With Single Voice Coil 350W\", and the candidate record [1] has the same model number \"TS-W259S4\" which is likely referring to the same real-world entity, although it has some different specifications.",
+            "time": 1.398792028427124
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1566,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it is an AC adapter for a specific series of Sony VAIO laptops, which matches the brand and model number (VGP-AC19V51) in the given record.",
+            "time": 1.2479712963104248
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1571,
+            "ground_truth": 6998,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to a \"Da-Lite Honey Maple Veneer Model B Manual Screen\" while candidate record [3] also refers to the same real-world entity, with the only difference being in the video format (60 x 60 diagonal vs. diagonal Video Format Size).",
+            "time": 1.1572871208190918
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1572,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThe given entity record refers to a NEC MultiSync monitor, and record [4] also refers to a NEC MultiSync monitor with the same model number (EA221WM-BK).",
+            "time": 1.2390766143798828
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1573,
+            "ground_truth": 5415,
+            "answer": 9,
+            "response": "[9]\n\nThe given entity record refers to a \"StarTech 3 Slim 3.5mm Right Angle Stereo Audio Cable\", and the candidate record [9] also refers to a \"StarTech.com MU3MMS2RA Slim 3.5mm Right Angle Stereo Audio Cable\" which is the same real-world entity, just with a different domain name (\"com\" instead of none).",
+            "time": 1.5889718532562256
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1583,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[9]\n\nThe record with number [9] refers to the same real-world entity as the given record, because it has the same modelno \"TX2511\" and brand \"Brother\".",
+            "time": 1.1076886653900146
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1584,
+            "ground_truth": 11475,
+            "answer": 7,
+            "response": "[7]\n\nThe given entity record refers to the Sony MDR-XB40EX High Sensitive Bass Headphones, and candidate record [7] has the same model number (MDR-XB40EX) and dimensions (7.0 x 4.2 x 2.4 inches), indicating that they refer to the same real-world entity.",
+            "time": 1.5350661277770996
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1589,
+            "ground_truth": 2645,
+            "answer": 8,
+            "response": "[8]\n\nThe given entity record refers to a \"StarTech eSATA USB to SATA External Hard Drive Docking Station for 2.5 HDD\", and the candidate record [8] has the same model number (SATADOCKU2E) and brand (StarTech), indicating that it is likely referring to the same real-world entity.",
+            "time": 1.447817087173462
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1595,
+            "ground_truth": 13390,
+            "answer": 10,
+            "response": "[10]\n\nThe given entity record refers to a \"Dell SWITCH by Design Studio Lid\" with a model number of \"40N0C\", which is not present in any of the candidate records. However, record [10] has a similar title and model number (\"318-1017\") that suggests it might be related to the same product line or series as the given entity record.",
+            "time": 1.6981291770935059
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1607,
+            "ground_truth": 13172,
+            "answer": 9,
+            "response": "[9]\n\nThe given entity record refers to the \"Maxell Couleur Series Ear Buds Purple\", and candidate record [9] also refers to the \"New-Purple Couleur Series Ear Buds - DE6235\" which is likely referring to the same product, despite having a different model number.",
+            "time": 1.31276273727417
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1614,
+            "ground_truth": 11350,
+            "answer": 10,
+            "response": "[10]\n\nThe reason is that the given entity record and candidate record [10] both refer to a Toshiba Laptop Charger with USB, which has the same model number (K38085US) as the given entity record.",
+            "time": 1.135202169418335
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1618,
+            "ground_truth": 6364,
+            "answer": 3,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record, specifically the \"Lathem Time 900E Electronic Time Recorder Automatic\". The model number and brand name in both records match.",
+            "time": 1.0468735694885254
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1624,
+            "ground_truth": 5013,
+            "answer": 8,
+            "response": "[8]\n\nThe given entity record refers to an \"HP Q3675A Image Transfer Kit\", and candidate record [8] has the same model number, brand, and a similar title that suggests it's also an image transfer kit for HP color laserjet printers. The dimensions are slightly different, but this could be due to variations in packaging or design.",
+            "time": 1.411658763885498
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1626,
+            "ground_truth": 13619,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to the \"HP Universal Semi-gloss Photo Paper\" with model number Q1421A, which is also mentioned in candidate record [4]. The other records either have different model numbers or refer to different products.",
+            "time": 1.265789270401001
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1628,
+            "ground_truth": 6288,
+            "answer": 10,
+            "response": "[10]\n\nThe reason is that the modelno field in record [10] matches the modelno field in the given entity record, indicating that they refer to the same real-world entity, an outdoor home antenna from Sirius.",
+            "time": 1.1567156314849854
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1631,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]\n\nThe given entity record refers to an \"Epson T068120-D2 Dual Black Ink Cartridge\", and candidate record [2] also refers to the same real-world entity, with a model number of \"T126120-D2\" which is likely a typo or variation of \"T068120-D2\".",
+            "time": 1.3691716194152832
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1632,
+            "ground_truth": 20070,
+            "answer": 1,
+            "response": "[4]\n\nThe given entity record refers to a \"Case Logic High Zoom Camera Case\", and the best match among the candidate records is [4], which also refers to a \"Case Logic\" product, specifically a \"Medium Camera Case\". The dimensions of this case (6.8 x 6.0 x 4.0 inches) are close to those of the given entity record's suggested case size (7.5 x 7.0 x 4.75 inches), and both records refer to products from the same brand, \"Case Logic\".",
+            "time": 2.064985752105713
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1636,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[5]\n\nThe record with number [5] refers to the same real-world entity as the given record, because both records have the same brand \"BIC\" and modelno is not present in this candidate but the title of the product is similar.",
+            "time": 1.0986506938934326
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1655,
+            "ground_truth": 10361,
+            "answer": 10,
+            "response": "[6]\n\nThe given entity record refers to the \"Apple iPad Smart Cover\" and model number \"MC942LL/A\", which is also mentioned in candidate record [6]. The other records either refer to different models, brands, or products that do not match the given entity record.",
+            "time": 1.4050142765045166
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1657,
+            "ground_truth": 16332,
+            "answer": 8,
+            "response": "[8]\n\nThe given entity record refers to a \"Guardian Flexstep Antifatigue Polypropylene Rubber Mat 24 X 36 Black\", and record [8] has the same title, model number (24020300), brand, and dimensions as the given entity record.",
+            "time": 1.1354243755340576
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1660,
+            "ground_truth": 11172,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to the same real-world entity as record [2], which has the same model number (30256) and identical dimensions (3.5 x 3.0 x 2.7 inches).",
+            "time": 1.2477335929870605
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1666,
+            "ground_truth": 6194,
+            "answer": 7,
+            "response": "[7]\n\nThe reason is that the model number \"PT-18R\" in record [7] matches the model number in the given entity record, indicating that they refer to the same real-world entity, a Brother PT-18R P-Touch Label Printer.",
+            "time": 1.2298834323883057
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1670,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThe given entity record refers to a laptop sleeve or briefcase, while the candidate records refer to various types of laptop sleeves and cases from different brands (SOLO, Luxmo, Everki, U.S. Luggage). None of the candidate records match the brand \"U.S. Traveler\" mentioned in the given entity record.",
+            "time": 1.3943045139312744
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1672,
+            "ground_truth": 9027,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to a \"HP Notebook Sleeve Black Red\" and candidate record [2] has the same model number \"VZ346AA#ABA\", which is likely referring to the same product, although it's titled as a laptop sleeve instead of a notebook sleeve. The dimensions in both records are also very similar (14.9 x 10.2 x 1.7 inches vs 14.9 x 10.5 x 1.7 inches), further supporting this match.",
+            "time": 1.8585126399993896
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1683,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThe given entity record refers to a Scosche Dash Install Kit for 1995 and Newer Ford Mercury Lincoln Mazda, which matches the title of candidate record [4].",
+            "time": 1.1192724704742432
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1691,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]\n\nThe candidate record refers to the same real-world entity as the given record because it shares the same brand name, \"Rubbermaid\", which is a strong indicator of referring to the same company and potentially the same product line or specific product.",
+            "time": 0.8741805553436279
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1695,
+            "ground_truth": 17274,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record refers to a \"Smead Recycled End Tab Fastener Folders Straight Cut 11pt Legal Manila 50 Box\", and candidate record [5] has the same model number (\"37160\") and is from the same brand, suggesting that it refers to the same real-world entity.",
+            "time": 1.332643747329712
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1700,
+            "ground_truth": 13659,
+            "answer": 9,
+            "response": "[9]\n\nThe given entity record refers to a \"Post-it Notes Professional Series Dispenser for 3 x 3 Self-Stick Pop-Up Notes BLK Base\" with model number PRO330 and the candidate record [9] has the same model number, brand, and product description (although it's slightly different), making them refer to the same real-world entity.",
+            "time": 1.5110840797424316
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1703,
+            "ground_truth": 17701,
+            "answer": 6,
+            "response": "[6]\n\nThis record refers to the same real-world entity as the given record because it has the exact same title, model number, and brand name. The only difference is in the weight, but that could be a variation or an error in one of the records.",
+            "time": 1.1289558410644531
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1704,
+            "ground_truth": 16231,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to a \"Pendaflex 15-Pocket Portafile Expanding Organizer Black\". Record [2] has the same title, and it is also from Pendaflex, making it the most likely match.",
+            "time": 1.125089406967163
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1714,
+            "ground_truth": 18512,
+            "answer": 1,
+            "response": "[1]\n\nThe given entity record refers to a \"S J Paper MLA End Tab Classification Folder\", and candidate record [1] has the same title, model number (S59720), brand (\"S J Paper\"), and is also an end tab classification folder, making it the most likely match.",
+            "time": 1.240910291671753
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1715,
+            "ground_truth": 20591,
+            "answer": 9,
+            "response": "[9]\n\nThe given entity record refers to a \"Safco Stow And Go Cart Black\" with model number \"4054BL\". Record [9] has the same title and model number, indicating that it refers to the same real-world entity.",
+            "time": 1.1052849292755127
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1716,
+            "ground_truth": 17396,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to a \"Post-it Flags Dispenser\" with model number DS420VA, which is the same as the title of candidate record [2].",
+            "time": 1.0507373809814453
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1717,
+            "ground_truth": 17261,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to a \"TOPS Daily Attendance Card\", and candidate record [6] has the same title, model number (3284), and brand (\"Tops\"), making it the most likely match.",
+            "time": 0.9659533500671387
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1720,
+            "ground_truth": 20522,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to a \"Smead A-Z Indexed Expanding Files 21 Pockets Kraft Letter Brown\", and candidate record [4] has the same title, making it the corresponding record.",
+            "time": 1.07198166847229
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1727,
+            "ground_truth": 14918,
+            "answer": 2,
+            "response": "[2]\n\nThis record refers to the same real-world entity as the given record because it has the exact same title and brand, indicating that it is a charging dock for the HP TouchPad, which matches the given record's description.",
+            "time": 0.9225599765777588
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1742,
+            "ground_truth": 15527,
+            "answer": 8,
+            "response": "[8]\n\nThe given entity record refers to a \"Scosche 1974-99 Chrysler Multi Kit With 1 CD Storage Pocket\" and the selected candidate record also refers to a \"Scosche CJ1278B Multi Kit with 1 CD Storage Pocket for 1974-99 Chrysler\". The model numbers, titles, brands, and price are all identical in both records.",
+            "time": 1.7256202697753906
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1744,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]\n\nThe given entity record refers to a Pioneer DEH-44HD iPod HD, which is a specific model of CD receiver with iPod control. Record [3] also refers to a Pioneer DEH-44HD (note the slight difference in model number), which is likely the same real-world entity as the given record, considering the similarity in model numbers and features.",
+            "time": 1.5240066051483154
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1751,
+            "ground_truth": 20117,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to a CD-RW disc with the model number \"630020\" and the title \"Maxell 630020 12x High-Speed Rewritable CD-RW - Single\". Record [2] has the same model number and brand, making it the most likely match.",
+            "time": 1.3958582878112793
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1764,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[6]\n\nThe given entity record refers to a Lenovo desktop PC, and the selected record [6] also refers to a Lenovo laptop, but it is part of the IdeaPad series which has some similarities with the IdeaCentre series (the brand name \"Idea\" suggests that they are both all-in-one PCs).",
+            "time": 1.4112634658813477
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1774,
+            "ground_truth": 18402,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record and candidate record [2] refer to the same real-world entity because they share the same model number \"CS0035BR\" and similar product description, indicating that they are the same type of product from the same manufacturer.",
+            "time": 1.2456755638122559
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1777,
+            "ground_truth": 3750,
+            "answer": 8,
+            "response": "[8]\n\nThis record refers to the same real-world entity as the given record because it has the same model number (KX-FA132) and brand (Panasonic), which matches the given record's modelno and brand fields.",
+            "time": 1.0717802047729492
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1783,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]\n\nThe reason is that the given entity record and candidate record [3] both refer to products from Encore, which matches the \"brand\" field in the given entity record. The model numbers (20961) also match between the two records.",
+            "time": 1.1391503810882568
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1787,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThe given entity record refers to a specific product from the \"Rubbermaid Commercial\" brand, while none of the candidate records share the same brand or any other relevant information that would link them to the given entity.",
+            "time": 0.8097801208496094
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1788,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[6]\n\nThe given entity record refers to a \"Plantronics VistaPlus Audio Processor\", and the candidate records all refer to different products from Plantronics, but only one has a model number that is similar in style (M12) and does not have a specific product name, suggesting it might be related to the Vista series.",
+            "time": 1.3986141681671143
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1790,
+            "ground_truth": 19800,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to a \"Lathem Time VIS6008 Ribbon Purple\", and candidate record [2] has the same model number (\"VIS6008\") which is likely referring to the same real-world entity.",
+            "time": 0.9754140377044678
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1792,
+            "ground_truth": 8494,
+            "answer": 1,
+            "response": "[1]\n\nThe record [1] refers to the same real-world entity as the given record because it has the same model number \"AC401\" and brand name \"Cyber Acoustics\", which matches the given record's information about a Cyber Acoustics product with model number AC401.",
+            "time": 1.3555498123168945
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1797,
+            "ground_truth": 6004,
+            "answer": 10,
+            "response": "[5]\n\nThe given entity record refers to a VIZIO XVT553SV, which is the same model as in candidate record [5]. The other records refer to different models or sizes of VIZIO TVs.",
+            "time": 1.2458317279815674
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1802,
+            "ground_truth": 14924,
+            "answer": 4,
+            "response": "[3]\n\nThe given entity record refers to a \"HP 58 Photo Inkjet Print Cartridge C6658AN\", and candidate record [3] has the same model number, title, brand, and dimensions as the given entity record. The only difference is that record [3] mentions it's a \"Performance Plus Remanufactured\" cartridge, but this does not change the fact that it refers to the same real-world entity.",
+            "time": 1.75297212600708
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1803,
+            "ground_truth": 6872,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record refers to the IRISPen Express 6 USB Pen Scanner for PCs and Macs by IRIS, which is also mentioned in candidate record [5]. The model number USOA400 matches between the two records, confirming that they refer to the same real-world entity.",
+            "time": 1.285489797592163
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1832,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[10]\n\nThe reason is that the modelno (SGT-7SS) and title (Sun Shade for Samsung Galaxy Tab) in record [10] match exactly with those in the given entity record, indicating that they refer to the same real-world entity.",
+            "time": 1.2894189357757568
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1833,
+            "ground_truth": 9342,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to a \"Scosche SU03B Power 4-Speaker Connector for 1993-Up Select Subaru\". Record [3] has the same model number (SU03B) and similar title, making it the most likely match. The other records either have different model numbers or refer to different vehicles.",
+            "time": 1.4759085178375244
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1861,
+            "ground_truth": 18357,
+            "answer": 10,
+            "response": "[10]\n\nThe given entity record refers to a \"Innovera D2130B Black Compatible High-Yield Toner Print Cartridge\", and the candidate record [10] also refers to an \"Innovera D2130B - D2130B Compatible High-Yield Toner 2500 Page-Yield Black\" which is the same model number.",
+            "time": 1.4941213130950928
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1863,
+            "ground_truth": 21325,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to the \"Lexar JumpDrive FireFly 2GB USB 2.0 Flash Drive LJDFF2GBASBNA\". Record [6] has the same model number (LJDFF2GBASBNA) and brand (Lexar), making it a match for the given entity record.",
+            "time": 1.529994010925293
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1865,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[5]\n\nThe reason is that the given entity record and candidate record [5] both refer to a product from General Electric, specifically a GE product with a model number (45606) that matches the format of other GE products listed in the candidate records. The title \"GE 45606 Z-Wave Technology 2-Way Dimmer Switch\" also suggests that it is a type of switch, which is consistent with the given entity record's description as a \"3-Way Rocker Switch\".",
+            "time": 1.890007734298706
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1870,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThe given entity record refers to a \"Kensington Pro Fit Mobile Wireless Mouse with Nano Receiver Black K72366US\". Record [4] is the best match, as it also mentions \"Pro Fit\" and has a similar model number (K72355US) that suggests it could be related to the same product line.",
+            "time": 1.4090139865875244
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1873,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[9]\n\nThe given entity record refers to a DVD R DL (Dual Layer) disc, and the selected candidate record also refers to a DVD R DL disc with the same brand \"TDK\". The model numbers are different, but both records refer to a type of DVD disc.",
+            "time": 1.3680031299591064
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1875,
+            "ground_truth": 9386,
+            "answer": 4,
+            "response": "[4]\n\nThe record [4] refers to the same real-world entity as the given record, with the model number and dimensions being identical.",
+            "time": 0.917741060256958
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1883,
+            "ground_truth": 19123,
+            "answer": 7,
+            "response": "[7]\n\nThe reason is that the given entity record and candidate record [7] refer to the same real-world entity, which is \"Prince of Persia\", as indicated by the identical model number (21191) and brand name (Encore).",
+            "time": 1.1471753120422363
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1893,
+            "ground_truth": 11120,
+            "answer": 8,
+            "response": "[8]\n\nThe record with number 8 refers to the same real-world entity as the given record, which is an EVGA GeForce 8400 GS 1 GB DDR3 PCI-Express 2.0 Graphics Card. The model numbers and other details in both records match exactly.",
+            "time": 1.4288184642791748
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1896,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, specifically the \"Diamond\" brand, which is also mentioned in the given record's \"brand\" column with a value of \"Diamond Crystal\".",
+            "time": 0.9479227066040039
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1903,
+            "ground_truth": 10674,
+            "answer": 3,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record, with matching model number (39203), brand (Microsoft), and price ($102.88). The dimensions are slightly different, but it's likely that this is a variation of the same product.",
+            "time": 1.1301076412200928
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1908,
+            "ground_truth": 20111,
+            "answer": 8,
+            "response": "[8]\n\nThe given entity record refers to a \"Middle Atlantic Designer Inspired Ultra Quiet Fan Panel\" with model number \"UQFP-4DRA\". Record [8] has the same title, model number, and brand as the given entity record.",
+            "time": 1.066751480102539
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1922,
+            "ground_truth": 20240,
+            "answer": 4,
+            "response": "[4]\n\nThe record [4] refers to the same real-world entity as the given record, specifically \"Postage Meter Labels for Personal Post Office E700\", which is a product from Avery. The other candidate records refer to different products or have different characteristics (e.g., dimensions, pack size).",
+            "time": 1.1022703647613525
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1928,
+            "ground_truth": 13789,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has the exact same model number (KF-251-BK) and brand name (Kingwin), which are key identifiers for a specific product. The title also mentions \"Dual Bay 2.5-Inch Internal SATA Tray-Less Hot Swap Rack with Key Lock KF-251-BK\", which further confirms that it is the same product as the given record.",
+            "time": 1.6992011070251465
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1943,
+            "ground_truth": 15780,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to a Kenwood 6-Inch X 9-Inch Performance Series 5-Way Speaker System, and candidate record [4] has the same model number (KFC-6993PS) and is described as a \"6-Inch X 9-Inch Performance Series 5-Way Speaker System\", making it the most likely match.",
+            "time": 1.6349711418151855
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1949,
+            "ground_truth": 17302,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to a \"BIC Ecolutions Mechanical Pencil 0.7mm Black 24-count\", and candidate record [2] has the same real-world entity, with the model number MPEP241 matching the modelno in the given entity record.",
+            "time": 1.3059520721435547
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1952,
+            "ground_truth": 1769,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to a \"PC Treasures ClickIt Classic Mouse Black\" with model number 7667, and the same real-world entity is referred to in candidate record [6], which also has the title \"PC Treasures ClickIt Classic Mouse - Black\", modelno \"7667\", and other matching attributes.",
+            "time": 1.3935487270355225
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1957,
+            "ground_truth": 17570,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record [2] refers to the same real-world entity as the given record, with the model number \"36834NBL\" matching the given record's modelno value.",
+            "time": 1.0243291854858398
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1960,
+            "ground_truth": 2284,
+            "answer": 10,
+            "response": "[10]\n\nThe reason is that the given entity record refers to a \"Nikon Speedlight SB700 Electronic Flash for D7000\", and record [10] has the same model number (\"SB700\") and brand (\"Nikon\"), indicating that it refers to the same real-world entity.",
+            "time": 1.3125975131988525
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1962,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[7]\n\nThe given entity record refers to a \"StarTech 1 Slim 3.5mm to Right Angle Stereo Audio Cable\", and candidate record [7] also refers to a \"StarTech.com MU3MMSRA Slim 3.5mm to Right Angle Stereo Audio Cable - M M 3 Feet\" which is the same real-world entity, just with a slightly different title.",
+            "time": 1.656581163406372
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1964,
+            "ground_truth": 14803,
+            "answer": 4,
+            "response": "[4]\n\nThe record with number [4] refers to the same real-world entity as the given record, because it has the same modelno (ST-828) and brand (Just Mobile), which are unique identifiers for a product. The title also mentions \"Slide Stand for iPad\", which is consistent with the given record's title \"Just Mobile Aluminum Slide Stand for iPad Silver\".",
+            "time": 1.5569186210632324
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1966,
+            "ground_truth": 656,
+            "answer": 8,
+            "response": "[8]\n\nThe given entity record refers to a \"15 USB 2.0 A to B Cable Clear\" from Cables Unlimited, and the selected candidate record also refers to a \"USB-5010-05M 15-Foot USB 2.0 Clear A to B Cable\" from Cables Unlimited, which matches the same real-world entity.",
+            "time": 1.5198698043823242
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1973,
+            "ground_truth": 3155,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to the \"ioSafe Solo - 1 TB Fireproof Waterproof External Hard Drive includes 1k Disaster Recovery Service\". Record [2] has a matching model number (\"SL1000GBUSB20\") and brand name (\"ioSafe\"), indicating that it refers to the same real-world entity.",
+            "time": 1.5412569046020508
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1975,
+            "ground_truth": 8180,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has the same model number (7068) and a similar title (\"PC Treasures 11.6-Inch PocketPro netbook case - Red\") that matches the given record's title (\"PC Treasures PocketPro 11.6 Netbook Case Red\").",
+            "time": 1.487668752670288
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1980,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]\n\nThe record with number [3] refers to the same real-world entity as the given record, because it has the exact same modelno (MDR-AS30G), price ($19.88), shipweight (1), brand (Sony), and dimensions (9.2 x 7.2 x 2.0 inches).",
+            "time": 1.5172617435455322
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1997,
+            "ground_truth": 12451,
+            "answer": 7,
+            "response": "[7]\n\nThe given entity record refers to a \"D-Link DGS-1005G 5-Port Gigabit Desktop Switch\", and the candidate record [7] also refers to the same real-world entity, with the exact model number and price matching.",
+            "time": 1.3300092220306396
+        },
+        {
+            "dataset": "D8",
+            "query_id": 1999,
+            "ground_truth": 20189,
+            "answer": 3,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record because it has the exact model number \"JK-WR0612-S1\", which is a unique identifier for the product. This suggests that both records are referring to the same SIIG Wireless Ultra Slim Multimedia Mini Keyboard.",
+            "time": 1.332967758178711
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2008,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[5]\n\nThe given entity record refers to a \"rooCASE 2 in 1 Capacitive Stylus Ballpoint Pen for iPad 2 Tablet\", and the candidate record [5] also refers to a product that is compatible with an Apple iPad, specifically the 1st and 2nd generation models. The model numbers (YM-CAPSTYLUS-BK) are also identical in both records, indicating that they refer to the same real-world entity.",
+            "time": 1.9650835990905762
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2011,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[5]\n\nThe given entity record refers to a laptop brief, and the candidate records are also related to laptop briefs or cases. Record [5] has the same brand \"Sumdex\" and similar dimensions (16.2 x 12.4 x 3.0 inches) as the given entity record, which suggests that it is likely referring to the same real-world entity.",
+            "time": 1.603032112121582
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2014,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[7]\n\nThe record with number 7 refers to the same real-world entity as the given record, because it has the same model number \"IM2306\" and brand name \"Storm\". The title also mentions a similar product, a case with multilayer cubed foam interior in olive drab.",
+            "time": 1.3998634815216064
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2016,
+            "ground_truth": 12006,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to an \"Asus Blue 10.1\" netbook, and the candidate records all refer to different models of ASUS Eee PCs with varying colors and specifications. However, [6] is the only one that matches the model number (1015B-MU17-BU) and color (\"Blue\") of the given entity record.",
+            "time": 1.6060128211975098
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2017,
+            "ground_truth": 16793,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record and the selected candidate record refer to the same real-world entity because they have identical model numbers ([COL] modelno [VAL] ECR046CH) and similar titles, indicating that they are the same product. The other records either have different model numbers or titles, so they do not match the given entity record.",
+            "time": 1.2775969505310059
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2019,
+            "ground_truth": 16543,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to a HON Metal Bookcase with model number S82ABCP, and the candidate records are all variations of HON bookcases with different model numbers, colors, and dimensions. However, record [2] has the same model number (S82ABCP) as the given entity record, making it the most likely match.",
+            "time": 1.5443806648254395
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2033,
+            "ground_truth": 18679,
+            "answer": 8,
+            "response": "[8]\n\nThe given entity record refers to a Canon CLI-221 Magenta Ink Cartridge, and the selected record [8] also refers to the same real-world entity with the exact model number (2948B001) matching the given entity record.",
+            "time": 1.2067253589630127
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2044,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[6]\n\nThe given entity record refers to a Bluetooth keyboard for iPad and iPhone, while the candidate records refer to various other devices such as headsets, keyboards with different features, and cases. However, record [6] is from the same brand \"jWIN\" as the given entity record, which suggests that it might be related to the same real-world entity.",
+            "time": 1.5622649192810059
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2047,
+            "ground_truth": 8524,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to a Corsair DDR3 memory module with the model number CMV4GX3M1A1333C9, and candidate record [2] also has this exact model number, making them refer to the same real-world entity.",
+            "time": 1.4331538677215576
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2050,
+            "ground_truth": 21912,
+            "answer": 8,
+            "response": "[8]\n\nThe given entity record refers to a CP Technologies Clearlinks 6.6 Premium Gold HDMI Cable, and candidate record [8] also refers to the same real-world entity, with the model number CL-HDMI-PG-6.6FT matching exactly.",
+            "time": 1.2286672592163086
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2061,
+            "ground_truth": 352,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to a \"Brenthaven ProLite III Shoulder Case for Notebooks\" with model number 114717, and the selected candidate record also refers to a Brenthaven product with the same dimensions (19.0 x 14.0 x 5.0 inches), which is likely referring to the same real-world entity, although it has a different title and model number.",
+            "time": 1.7011444568634033
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2063,
+            "ground_truth": 6308,
+            "answer": 5,
+            "response": "[5]\n\nThe record with number [5] refers to the same real-world entity as the given record, because it has the exact same modelno (MP2300BLK) and brand (Gear Head).",
+            "time": 1.1132969856262207
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2069,
+            "ground_truth": 21448,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record refers to a Kodak Color Ink Cartridge, and candidate record [5] also refers to a Kodak Color Ink Cartridge with the same model number (8946501) and similar dimensions (5.3 x 3.0 x 2.0 inches).",
+            "time": 1.3776743412017822
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2074,
+            "ground_truth": 17803,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to a \"Basyx Return Shell 48-1 4 x24 x29 Medium Cherry\". Record [2] has the same title, and it also mentions that it's a \"Return Shell\" which is consistent with the given entity record. The other candidate records either have different titles or are not related to a return shell.",
+            "time": 1.4291915893554688
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2076,
+            "ground_truth": 18297,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to an \"Ampad Spiral Steno Book Gregg Rule 6 Canary 70 Sheets\", and the candidate record [3] has a matching model number (\"25473\") and brand name (\"Ampad\"), indicating that it is likely referring to the same real-world entity.",
+            "time": 1.34385347366333
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2078,
+            "ground_truth": 3894,
+            "answer": 1,
+            "response": "[1]\n\nThe given entity record refers to a \"DYMO D1 Standard Tape Cartridge for Dymo Label Makers\" with specific dimensions and weight, which matches the candidate record [1]. The model number (43610) is also identical in both records.",
+            "time": 1.3109774589538574
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2083,
+            "ground_truth": 14539,
+            "answer": 9,
+            "response": "[6]\n\nThe given entity record refers to a \"Cables Unlimited SATA II 3Gbps to eSATA Cable with Straight Connectors\" and has the model number FLT-6600-39. Record [6] is the one that matches this description, as it also refers to a Cables Unlimited cable with the same model number and type (SATA II 3Gbps to eSATA).",
+            "time": 1.6109497547149658
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2099,
+            "ground_truth": 12941,
+            "answer": 1,
+            "response": "[1]\n\nThe candidate record with the number [1] refers to the same real-world entity as the given record because it has the same modelno, \"MOU-600I\", which is a unique identifier for the product. The other records have different modelnos or other characteristics that do not match the given record.",
+            "time": 1.41196870803833
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2100,
+            "ground_truth": 20731,
+            "answer": 7,
+            "response": "[7]\n\nThe given entity record and the selected candidate record refer to the same real-world entity because they both have the model number \"26654\" which is a unique identifier for the product, and also share the brand name \"Imation\". The other fields such as title, price, shipweight, and dimensions may vary slightly between the two records, but the model number and brand name are consistent.",
+            "time": 1.5840754508972168
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2103,
+            "ground_truth": 2963,
+            "answer": 8,
+            "response": "[8]\n\nThe given entity record refers to a \"2-Port USB 2.0 Printer Auto Sharing Switch\" made by IOGEAR, and record [8] has the same title and model number (GUB211), making it the most likely match.",
+            "time": 1.32499361038208
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2106,
+            "ground_truth": 1253,
+            "answer": 4,
+            "response": "[3]\n\nThe given entity record refers to the AudioVox XMp3i Portable Satellite Radio and MP3 Player, which is also referred to in candidate record [3]. The model number \"XAPV2\" in [3] matches the \"Home Kit\" mentioned in the given entity record.",
+            "time": 1.327392816543579
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2116,
+            "ground_truth": 14495,
+            "answer": 10,
+            "response": "[10]\n\nThe given entity record refers to a \"Laptop Sleeve\" with a model number of \"147731\" and a size of \"12.1 inches\". The candidate record [10] has the same brand, title (\"Neoprene Netbook Sleeve\"), and dimensions as the given entity record, making it the most likely match.",
+            "time": 1.521622896194458
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2117,
+            "ground_truth": 14557,
+            "answer": 4,
+            "response": "[4]\n\nThe record with number [4] refers to the same real-world entity as the given record, because it has the same modelno (27329) and brand (Cables To Go).",
+            "time": 1.1130092144012451
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2119,
+            "ground_truth": 20314,
+            "answer": 9,
+            "response": "[9]\n\nThe given entity record refers to the \"Netgear ProSafe Plus 8-Port Ethernet Switch\", and record [9] has a similar title, model number (GS108E), and brand name, indicating that it refers to the same real-world entity.",
+            "time": 1.3089377880096436
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2121,
+            "ground_truth": 4432,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to the \"Cooler Master ATX Centurion 534 Tower Black\", and candidate record [3] also refers to a product with the same name, model number (RC-534-KKN2-GP), and brand (Cooler Master). The only difference is that this record mentions \"Plus\" in its title.",
+            "time": 1.5319137573242188
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2125,
+            "ground_truth": 16072,
+            "answer": 1,
+            "response": "[4]\n\nThe reason is that the modelno \"IT4SCBK\" in the given entity record matches the modelno in candidate record [4]. This suggests that both records refer to the same real-world entity, a Scosche product with the model number IT4SCBK.",
+            "time": 1.339099645614624
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2134,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[5]\n\nThe given entity record refers to a 4GB DDR2 SO-DIMM with specifications such as \"EDGE\" title, \"PE20823302\" modelno, and \"69.82\" price. Record [5] has the same real-world entity, with a matching title, brand, and capacity (4 GB 2 x 2 GB).",
+            "time": 1.6402242183685303
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2141,
+            "ground_truth": 11048,
+            "answer": 10,
+            "response": "[10]\n\nThe reason is that the modelno and title of record [10] match exactly with those of the given entity record, indicating that they refer to the same real-world entity: a Griffin DFlex Protection System for iPod Touch 4G Front Only.",
+            "time": 1.2837512493133545
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2146,
+            "ground_truth": 6470,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to the \"Cooler Master NotePal U2 Black\" notebook cooler, and candidate record [4] has the same model number (R9-NBC-8PBK-GP) and title (\"Cooler Master Notepal U2 Notebook Cooler with Two Fans\"), indicating that they refer to the same real-world entity.",
+            "time": 1.5760631561279297
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2147,
+            "ground_truth": 2887,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record and candidate record [5] refer to the same real-world entity because they have identical model numbers (A3L791-03-BLU-S), which is a strong indicator of the same product. Additionally, both records mention Belkin as the brand and have similar dimensions, further supporting the match.",
+            "time": 1.449941635131836
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2163,
+            "ground_truth": 8469,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to a DisplayPort to DVI Video Converter Cable, and candidate record [3] also refers to the same real-world entity, with the model number DP2DVI matching the given entity's modelno field.",
+            "time": 1.296018123626709
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2164,
+            "ground_truth": 3694,
+            "answer": 7,
+            "response": "[7]\n\nThe given entity record refers to a Belkin F1DD104L SOHO 4-Port DVI USB KVM Switch, and candidate record [7] has the same model number (F1DD104L) which is a strong indication that they refer to the same real-world entity.",
+            "time": 1.3539059162139893
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2167,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]\n\nThe reason is that the model number \"IH-B931NR\" in record [3] matches the model number \"IHB931NR\" in the given entity record, indicating that they refer to the same real-world entity, a notebook cooling pad from LifeWorks.",
+            "time": 1.2489802837371826
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2183,
+            "ground_truth": 10973,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to an \"HP C8563A Drum Unit\", and candidate record [4] has a title that includes the model numbers \"C8560A, C8561A, C8562A, C8563A\" which are likely related to the same drum unit.",
+            "time": 1.313985824584961
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2186,
+            "ground_truth": 13583,
+            "answer": 9,
+            "response": "[9]\n\nThe given entity record refers to a Sabrent SBT-CPS2 USB to Dual PS 2 Converter Cable, and the candidate record [9] also has the same model number (SBT-CPS2) and brand (Sabrent), indicating that they refer to the same real-world entity.",
+            "time": 1.3919098377227783
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2188,
+            "ground_truth": 2671,
+            "answer": 3,
+            "response": "[3]\n\nThe given entity record refers to a \"Buffalo Technology 2TB USB 3.0 DriveStation Duo\", which matches the title of candidate record [3]. The model numbers also match, with [3] having HD-WL2TU3R1 and the given entity record having HDWL2TU3R1 (note the slight difference in formatting).",
+            "time": 1.73637056350708
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2191,
+            "ground_truth": 16173,
+            "answer": 9,
+            "response": "[9]\n\nThe given entity record refers to the Chicago Bears, and candidate record [9] also refers to the same real-world entity, the Chicago Bears.",
+            "time": 0.7452442646026611
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2201,
+            "ground_truth": 17198,
+            "answer": 9,
+            "response": "[3]\n\nThe given entity record refers to a \"PNY 4GB Micro Swivel Attache Flash Drive\", and candidate record [3] also refers to the same real-world entity, with the title being \"PNY Micro Swivel Attach 4 GB USB 2.0 Flash Drive P-FDU4GBSV-EF GRY Grey\".",
+            "time": 1.5936298370361328
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2202,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]\n\nThe candidate record [3] refers to the same real-world entity as the given record, which is a product from the brand \"Dixie\". The title of record [3], \"DIXIE FOOD SERVICE TB9540 Plastic Lids For Hot Drink Cups 10 Oz. White 1000 carton\", suggests that it is related to Dixie products, and indeed, the model number \"TB9540\" is not present in the given record, but the brand name \"Dixie\" matches.",
+            "time": 1.7318530082702637
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2209,
+            "ground_truth": 17162,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record refers to a \"BANKERS BOX Super Stor Drawer File Ltr Steel Plastic\" and the candidate records all refer to products with the brand name \"Bankers Box\". Record [5] has the most similar title, mentioning \"Super Stor Drawer File Storage Box Letter Steel Plastic Black White\", which closely matches the given entity record.",
+            "time": 1.408681869506836
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2211,
+            "ground_truth": 4646,
+            "answer": 1,
+            "response": "[1]\n\nThe reason for selecting this record is that it shares the same model number (JSD-00007) and brand (Microsoft) as the given entity record, indicating that they refer to the same real-world entity, a Microsoft LifeCam VX-800 Black webcam.",
+            "time": 1.3333628177642822
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2213,
+            "ground_truth": 21798,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record refers to a Clarion 3.5mm Stereo Mini-Jack to RCA Extension Cable, and candidate record [5] is the exact match with the same model number (CCAAUX) and brand (Clarion).",
+            "time": 1.2262649536132812
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2224,
+            "ground_truth": 14686,
+            "answer": 3,
+            "response": "[3]\n\nThis record refers to the same real-world entity as the given record because it has the same model number \"Video Spectra 1.5\" and a similar title that includes the words \"Deluxe Model B Manual Wall Ceiling Projection Screen\", which is consistent with the given record's description of being a \"Manual Screen\".",
+            "time": 1.3267052173614502
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2236,
+            "ground_truth": 1662,
+            "answer": 6,
+            "response": "[3]\n\nThe given entity record refers to a BlackBerry PlayBook case, and record [3] also refers to the same real-world entity, with identical dimensions (8.8 x 6.2 x 1.2 inches) and brand (rooCASE).",
+            "time": 1.309058427810669
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2242,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[5]\n\nThe given entity record refers to a product from StarTech, specifically an \"8 Port USB to RS232 Serial Adapter Hub\". Record [5] is the best match because it also refers to a product from StarTech with a similar name (\"4 Port USB to RS232 Serial DB9 Adapter Hub\"), and both products are related to serial adapters.",
+            "time": 1.479799747467041
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2253,
+            "ground_truth": 11265,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to the \"VisonTek Wireless CandyBoard Mini Keyboard with Touchpad\" and model number \"900319\". Record [2] has the same title, modelno, brand, and dimensions as the given entity record, making it a strong match. The only difference is in price (49.99 vs 59.82) and shipweight (2 vs 0.55), but these could be minor variations or errors in one of the records.",
+            "time": 1.8685054779052734
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2254,
+            "ground_truth": 345,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record refers to the Brother HL-4570CDW Wireless Laser Color Printer, and candidate record [5] has the same model number (HL4570CDW) and brand (Brother), making it the most likely match.",
+            "time": 1.2426419258117676
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2257,
+            "ground_truth": 8356,
+            "answer": 3,
+            "response": "[3]\n\nThe candidate record [3] refers to the same real-world entity as the given record, with the same brand \"Master Caster\" and a similar product name (\"Big Foot Doorstop No-Slip Rubber Wedge\") that matches the description in the given record. The only difference is the color (Gray vs Brown), but it's likely that these are different versions of the same product.",
+            "time": 1.4050521850585938
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2259,
+            "ground_truth": 14834,
+            "answer": 8,
+            "response": "[8]\n\nThe given entity record refers to the IOGEAR Mobile Scribe Digital Pen Flash Drive, and candidate record [8] also refers to this same real-world entity with the model number GPEN300 matching exactly.",
+            "time": 1.2011699676513672
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2269,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[3]\n\nThe candidate record [3] refers to the same real-world entity as the given record, which is a surge protector product from Belkin (not Inland), but it's close in terms of being a surge protection device. However, the model number and dimensions are similar to the given record, suggesting that this might be a different version or model of the same type of product.",
+            "time": 1.3224594593048096
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2273,
+            "ground_truth": 5255,
+            "answer": 10,
+            "response": "[10]\n\nThe record with number 10 refers to the same real-world entity as the given record, because it has the exact same modelno (95355) and brand (Verbatim), which are key identifiers for a product. The other records have different modelnos or brands, so they do not refer to the same entity.",
+            "time": 1.573312759399414
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2274,
+            "ground_truth": 356,
+            "answer": 1,
+            "response": "[7]\n\nThe given entity record refers to a \"Brother TC20 Laminated Tape Cartridge\", and candidate record [7] also refers to a \"Tc20z1\" which is likely the same product, although it has a different model number (TC20Z1). The dimensions and shipweight in both records are similar, suggesting that they refer to the same real-world entity.",
+            "time": 1.6171236038208008
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2280,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[0]\n\nThe given entity record refers to a product from the Draper brand, while the candidate records refer to products from the Da-Lite brand. Therefore, there is no matching record among the candidates.",
+            "time": 0.7426481246948242
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2288,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[1]\n\nThe given entity record refers to a Boss Audio speaker, and the candidate records are all related to Boss Audio products. Record [1] is the most similar match because it has the same brand name \"BOSS\" and mentions \"CHAOS Series\", which is also mentioned in the given entity record's title.",
+            "time": 1.3163626194000244
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2291,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[7]\n\nThe given entity record refers to a Westinghouse HDTV, but the model number is actually VR-3225, which is not present in any of the candidate records. However, record [7] has the same brand and model size (32 Inch Class), making it the closest match among the candidates.",
+            "time": 1.5162434577941895
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2295,
+            "ground_truth": 21434,
+            "answer": 2,
+            "response": "[2]\n\nThe candidate record with the number 2 refers to the same real-world entity as the given record, because it has the same model number \"18C2249\" and a similar title that includes the product name \"36XL 37XL High-Yield Ink\".",
+            "time": 1.229593276977539
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2296,
+            "ground_truth": 12892,
+            "answer": 7,
+            "response": "[7]\n\nThe given entity record refers to a \"Kanguru Defender 1GB V2 KDV2-1G USB 2.0 Flash Drive\", and the candidate record [7] has the same model number (\"KDV2-1G\") and brand (\"Kanguru Solutions\"), indicating that it refers to the same real-world entity.",
+            "time": 1.5440351963043213
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2297,
+            "ground_truth": 10869,
+            "answer": 8,
+            "response": "[7]\n\nThis record refers to the same real-world entity as the given record because it has the same title, model type (Veneer Model B), fabric type (High Power Fabric), and wood type (Medium Oak) as the given record. The only difference is the diagonal size, which is 120 in for this record and 60 x 60 diagonal for the given record, but this could be a different aspect ratio or resolution of the same screen model.",
+            "time": 1.6728546619415283
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2305,
+            "ground_truth": 10515,
+            "answer": 8,
+            "response": "[8]\n\nThe record with number 8 refers to the same real-world entity as the given record, which is a Clickfree C2 500GB USB 3.0 Portable External Hard Drive, as indicated by the modelno \"527B3\" and title \"Clickfree Automatic Backup C2 500 GB USB 3.0 Portable External Hard Drive\".",
+            "time": 1.5249290466308594
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2310,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThe reason is that the model number \"CB-999011-S1\" in the given entity record matches the model number \"NN-E38012-S3\" in candidate record [4], which refers to a Firewire 800 Pcie card, but also has SIIG as its brand.",
+            "time": 1.352320909500122
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2311,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[5]\n\nThe given entity record refers to an \"iLive iPhone App-Enhanced Speaker Dock\", and candidate record [5] also refers to an \"iLive iSP591B App-Enhanced Speaker with Remote Control and Rotating Dock for iPhone iPod\". The model numbers are different, but the product type and brand match.",
+            "time": 1.4441063404083252
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2324,
+            "ground_truth": 20693,
+            "answer": 3,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record, specifically a Netopia router with model number 3346N-ENT, which matches the \"modelno\" field in the given record.",
+            "time": 1.147679328918457
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2328,
+            "ground_truth": 16352,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record and candidate record [5] refer to the same real-world entity, as they both have the model number \"282D\" and the brand is also Xantech. The other records either have different model numbers or brands, so they do not match the given entity record.",
+            "time": 1.3500165939331055
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2335,
+            "ground_truth": 8279,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to a product from \"Bits Limited\" with the model number \"SCG 2\", and this is matched by candidate record [6], which also has the same brand, model number, and dimensions.",
+            "time": 0.9723289012908936
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2341,
+            "ground_truth": 7893,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to a screen protector for a 10.1\" widescreen, and candidate record [4] also refers to a screen protector for the same size screen. The model numbers are slightly different (RT-SPFG10101W/M vs RT-SPFG101W/M), but they likely refer to the same product with a minor variation in packaging or accessories.",
+            "time": 1.7158923149108887
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2353,
+            "ground_truth": 13476,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to a Sony DPW30R2H camcorder, and candidate record [4] has the same model number (DPW30R2H) and brand (Sony), making it the most likely match. The other records either have different models or brands, or are not related to camcorders at all.",
+            "time": 1.4688608646392822
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2368,
+            "ground_truth": 15351,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to a Thermaltake Tt eSports Challenger Ultimate Gaming Keyboard, and candidate record [2] also refers to the same keyboard with the exact model number KB-CHU003US.",
+            "time": 1.2201423645019531
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2369,
+            "ground_truth": 20052,
+            "answer": 0,
+            "response": "[8]\n\nThe given entity record refers to a \"SIIG 4 x 1 VGA and Audio Switch with IR\", while the candidate record [8] also refers to a product from SIIG, specifically a \"4PORT VGA and Audio Switch with Ir\". The model numbers are different (CE-VG0B11-S1 vs CE-VG0H11-S1), but both products seem to be related to switching between multiple video and audio inputs.",
+            "time": 1.7510666847229004
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2371,
+            "ground_truth": 10923,
+            "answer": 7,
+            "response": "[5]\n\nThe given entity record refers to the \"iFrogz Summit Case for iPad 2 Black\", and candidate record [5] also refers to this same real-world entity, with a slight variation in the title (\"with Pink Snap-On Shell\" is added). The model number, price, shipweight, brand, and dimensions are all identical.",
+            "time": 1.4953341484069824
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2378,
+            "ground_truth": 11830,
+            "answer": 1,
+            "response": "[1]\n\nThe record [1] refers to the same real-world entity as the given record, because both records have the same model number ([COL] modelno [VAL] 32LK330) and brand ([COL] brand [VAL] LG). The slight differences in dimensions and weight are likely due to rounding or measurement errors.",
+            "time": 1.4795641899108887
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2381,
+            "ground_truth": 3482,
+            "answer": 5,
+            "response": "[5]\n\nThe given entity record refers to a \"Sony 30mm 37mm Wide End Conversion Lens\", and candidate record [5] has the same model number \"VCLHGE08B\" which is likely referring to the same real-world entity, although it has a slightly different title.",
+            "time": 1.3788518905639648
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2390,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[6]\n\nThe given entity record refers to a \"Da-Lite Video Spectra 1.5 Model B Manual Screen - 84 x 84 AV Format\", and the candidate record [6] has the same model number (\"Video Spectra 1.5\") and brand (\"Da-Lite\"), with a similar title that mentions the \"Model B\" and \"Video Spectra 1.5\". The only difference is the diagonal size, which in this case is not mentioned in the given entity record, but it's close enough to be considered the same real-world entity.",
+            "time": 1.8493542671203613
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2392,
+            "ground_truth": 15893,
+            "answer": 9,
+            "response": "[9]\n\nThe record with number 9 refers to the same real-world entity as the given record, which is a Black Neoprene Notebook Sleeve from Case Logic, model PLS-13 BLACK, with dimensions 13.5 x 10.25 x 1.75 inches. The title and modelno fields in both records match exactly.",
+            "time": 1.5987036228179932
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2396,
+            "ground_truth": 18101,
+            "answer": 3,
+            "response": "[1]\n\nThe candidate record [1] refers to the same real-world entity as the given record, with the model number SSR046CH and a similar title that includes \"Super-Soaker\" and \"Polypropylene\", indicating it is likely the same product. The only difference in the titles is the material (mat) type (\"Diamond Mat\" vs \"Wiper Mat\"), but this could be considered a minor variation of the same product.",
+            "time": 1.5964431762695312
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2397,
+            "ground_truth": 10117,
+            "answer": 9,
+            "response": "[9]\n\nThe given entity record refers to a product from ITW Dymon, and the selected record [9] also refers to a product from ITW with similar characteristics (Office Wipes Scrubs). The model number \"ITW90006\" in the given entity record matches the brand name \"ITW\" in record [9].",
+            "time": 1.557584524154663
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2409,
+            "ground_truth": 11714,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to a \"Pioneer CD-IU50V USB Interface Cable For iPod Iphone Tm\", and the candidate record [6] also refers to the same real-world entity, with the exact model number \"CD-IU50V\" matching.",
+            "time": 1.3561604022979736
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2422,
+            "ground_truth": 8663,
+            "answer": 2,
+            "response": "[2]\n\nThe record with number [2] refers to the same real-world entity as the given record, because it has the exact same model number (R6670-MD1GD5) and brand name (MSI), which are unique identifiers for a specific product. The slight price difference is not significant enough to indicate that they refer to different products.",
+            "time": 1.5296435356140137
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2427,
+            "ground_truth": 1156,
+            "answer": 1,
+            "response": "[5]\n\nThe given entity record refers to the \"EVGA GeForce GTX460 Superclock\" and candidate record [5] also refers to the same real-world entity, with a slight variation in title (\"Superclocked\" instead of \"Superclock\"). The model numbers, brand, dimensions, and other details match exactly.",
+            "time": 1.474076747894287
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2428,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[7]\n\nThe given entity record refers to a VisTablet product, and record [7] also refers to a VisTablet product with the same brand name. The model numbers are different, but both records refer to products from the same company.",
+            "time": 1.216935634613037
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2440,
+            "ground_truth": 6643,
+            "answer": 10,
+            "response": "[10]\n\nThe record [10] refers to the same real-world entity as the given record, with the model number \"TG-RA1010\" and the title \"Targus Red TG-RA1010 8-In-1 Camera Essentials Kit\" matching exactly.",
+            "time": 1.2559785842895508
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2459,
+            "ground_truth": 7486,
+            "answer": 9,
+            "response": "[9]\n\nThe given entity record refers to a Sony Eyepiece Cup, and the candidate records are all related to Sony products. Record [9] has the same model number (FDAEP5AM) as the given entity record, making it the most likely match.",
+            "time": 1.28812837600708
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2461,
+            "ground_truth": 13243,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to a \"FileMate Imagine Series K2010 USB Standard Keyboard\" with a price of $15.12, and the candidate records all refer to keyboards from the same series (K2010) by Wintec, but with different colors and prices ($15.99). Record [2] is the closest match in terms of model number and keyboard type, although it has a slightly higher price.",
+            "time": 1.7447314262390137
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2468,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[10]\n\nThe given entity record refers to a \"Mohawk Color Copy Gloss Paper Ream of 500 Sheets\" with model number \"36101\". Record [10] also refers to the same real-world entity, as it has the exact same title and model number.",
+            "time": 1.3131890296936035
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2471,
+            "ground_truth": 19283,
+            "answer": 8,
+            "response": "[8]\n\nThe given entity record and the selected candidate record refer to the same real-world entity because they have identical values for \"title\", \"modelno\", \"brand\", and similar dimensions (\"78 x 139 HDTV Format\"). The only difference is in the price, but this can be considered a minor variation.",
+            "time": 1.2980964183807373
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2478,
+            "ground_truth": 16862,
+            "answer": 4,
+            "response": "[4]\n\nThe given entity record refers to a \"Mace Security Easy Watch Hidden Camera In PIR Motion Detector Housing\", and candidate record [4] has the same brand (\"Mace\") and modelno is not provided, but the title suggests it's related to an easy watch hidden camera in PIR motion detection housing.",
+            "time": 1.4549493789672852
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2479,
+            "ground_truth": 10669,
+            "answer": 3,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record, with the model number Q2F-00001 matching exactly and the brand being Microsoft. The title also closely matches, indicating that this is likely the same product.",
+            "time": 1.1671380996704102
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2481,
+            "ground_truth": 6885,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to the \"Samsung WB700 Black 14.2MP Digital Camera w 18x Optical Zoom 3.0 LCD Display w 50 Bonus Prints\", which matches the model number and description in candidate record [2].",
+            "time": 1.3438220024108887
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2483,
+            "ground_truth": 11841,
+            "answer": 9,
+            "response": "[3]\n\nThe record [3] refers to the same real-world entity as the given record because it has the same model number \"KFC-1652\" is not present, but the title and brand match exactly with the given record, however, the dimensions are slightly different. However, upon closer inspection, I noticed that the given record's modelno is indeed KFC-1652, which matches [3]'s modelno.",
+            "time": 1.7131915092468262
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2496,
+            "ground_truth": 12024,
+            "answer": 9,
+            "response": "[2]\n\nThe given entity record refers to an Acer monitor, and candidate record [2] also refers to an Acer monitor with the same model number (V223W EJBD) although it's a different size.",
+            "time": 1.1849744319915771
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2497,
+            "ground_truth": 19525,
+            "answer": 4,
+            "response": "[1]\n\nThe given entity record refers to a \"Samsung ML1610D2 Toner Drum Black\", and candidate record [1] also refers to the same real-world entity, specifically mentioning \"ML-1630\" which is likely a typo or variation of \"ML1610D2\".",
+            "time": 1.3748517036437988
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2506,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThe record [4] refers to the same real-world entity as the given record, which is Dixie Sage paper products (specifically, \"Dixie Sage 8-1 2 Inch Paper Plates 125ct\"). The title of record [4], \"Paper Bowls 12 oz. Sage 125 Pack\", shares a similar naming convention and product type with the given record, indicating that they refer to the same brand and product line (Sage by Dixie).",
+            "time": 1.618335247039795
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2507,
+            "ground_truth": 5038,
+            "answer": 7,
+            "response": "[7]\n\nThe reason is that the modelno in record [7] matches the given entity record's modelno, indicating that they refer to the same real-world entity, a Griffin iPod Touch 4G FormFit Case Black Clear.",
+            "time": 1.2606921195983887
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2515,
+            "ground_truth": 4424,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record refers to a Corsair Force Series 115 GB Solid State Drive, and the candidate record [2] also refers to a Corsair Force Series 115 GB Solid State Drive with the same model number (CSSD-F115GB2-BRKT-A).",
+            "time": 1.4282073974609375
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2516,
+            "ground_truth": 20309,
+            "answer": 6,
+            "response": "[6]\n\nThe record with number [6] refers to the same real-world entity as the given record, which is a security monitor product from Night Owl. The model numbers and brand names match exactly between the two records.",
+            "time": 1.1929421424865723
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2519,
+            "ground_truth": 2668,
+            "answer": 6,
+            "response": "[6]\n\nThe given entity record refers to a \"Buffalo Network USB Print Server LPV3-U2\", and candidate record [6] also refers to the same real-world entity, with the model number matching exactly.",
+            "time": 1.131685495376587
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2522,
+            "ground_truth": 3324,
+            "answer": 4,
+            "response": "[4]\n\nThe record [4] refers to the same real-world entity as the given record, with the model number M30P20-7N and brand V7 matching exactly. The title is also similar, indicating that it's likely the same product.",
+            "time": 1.3211209774017334
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2531,
+            "ground_truth": 19976,
+            "answer": 8,
+            "response": "[8]\n\nThe given entity record and candidate record [8] refer to the same real-world entity, a Night Owl Security Products Wired Color Security Camera with 60 of Cable, as indicated by the identical model number (CAM-CM01-245) and similar product description.",
+            "time": 1.3380136489868164
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2536,
+            "ground_truth": 12333,
+            "answer": 2,
+            "response": "[2]\n\nThe given entity record and candidate record [2] refer to the same real-world entity, a \"ATA Molded Utility Case\", with similar dimensions (11.7 x 16.7 x 5.9 in vs 11.7 x 16.7 x 5.9) and brand name (\"Gator\" vs \"Gator Cases\").",
+            "time": 1.5641889572143555
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2538,
+            "ground_truth": 2279,
+            "answer": 5,
+            "response": "[5]\n\nThe reason for selecting this record is that it has the same model number (TN450) and brand (Brother), which are key identifiers of a product, as the given entity record. The title also mentions \"Black High Yield Toner Cartridge TN450\", which further supports the match.",
+            "time": 1.3737232685089111
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2540,
+            "ground_truth": 5175,
+            "answer": 1,
+            "response": "[1]\n\nThe record [1] refers to the same real-world entity as the given record, with the model number PLA401v3 being identical and the brand being the same (ZyXEL). The slight differences in dimensions are likely due to rounding or measurement variations.",
+            "time": 1.289773941040039
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2541,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThe candidate record [4] refers to the same real-world entity as the given record because it has the same model number \"Matte White\" and brand \"Da-Lite\", which matches the given record's modelno and brand fields. The title field in [4] also mentions a \"Model B\" which is consistent with the given record's title, although it specifies a different size (\"120 in\").",
+            "time": 1.4900424480438232
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2542,
+            "ground_truth": 6690,
+            "answer": 2,
+            "response": "[1]\n\nThe record with number [1] refers to the same real-world entity as the given record, because it has the same modelno \"VMAX92UWV2\" and brand \"Elite Screens\". The title is different, but it's likely that \"VMAX2 Electric projection Screen 1 1 Aspect Ratio-113in Max White\" is a variant of the product with model number VMAX92UWV2.",
+            "time": 1.7552826404571533
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2543,
+            "ground_truth": 2533,
+            "answer": 7,
+            "response": "[7]\n\nThe given entity record refers to a \"Cooler Master 120mm Silent Blade Master Fan\", and candidate record [7] has the same model number \"R4-BMBS-20PK-R0\" which indicates that it is referring to the same real-world entity.",
+            "time": 1.4180984497070312
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2549,
+            "ground_truth": -1,
+            "answer": 0,
+            "response": "[4]\n\nThe given entity record refers to a \"3M Dry-Erase Board Porcelain 6 x4 Aluminum Frame\" and the candidate record [4] also refers to a product from 3M, specifically a \"Melamine Dry Erase Board 48 x 36 Aluminum Frame\", which is likely referring to the same type of product as the given entity record.",
+            "time": 1.457704782485962
+        },
+        {
+            "dataset": "D8",
+            "query_id": 2550,
+            "ground_truth": 15807,
+            "answer": 4,
+            "response": "[5]\n\nThe given entity record refers to the \"HTC MyTouch 3G White Unlocked\" phone, and candidate record [5] also refers to the same real-world entity, with a slight difference in color (white vs black), but the model number, brand, dimensions, and other details match.",
+            "time": 1.351426362991333
+        }
+    ]
+}
