@@ -82,7 +82,7 @@ def test_model(path, in_dir, log_dir, dataset):
         
     # Process each message set one by one
     all_messages = [j['conversations'] for j in lines]
-    responses = []
+    # responses = []
     
     output = []
     for no, message in enumerate(all_messages):
@@ -99,7 +99,7 @@ def test_model(path, in_dir, log_dir, dataset):
                'time': qtime
             }
         output.append(out)
-    print(f"\tMessages: {len(all_messages)}, Responses: {len(responses)}")
+    print(f"\tMessages: {len(all_messages)}, Responses: {len(output)}")
     
     # Save the responses to the specified log directory
     path2 = log_dir + dataset + ".json"

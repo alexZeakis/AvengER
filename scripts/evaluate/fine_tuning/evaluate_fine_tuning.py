@@ -13,19 +13,6 @@ extras = {'Task Description': 'EXPLAIN', 'Type': 'FT', 'Vote': 'Single', 'Post-B
 scores = combine_results('../../../log/responses/fine_tuning/f1/', extras=extras)
 df += scores
 
-# F2: Justify Training
-extras = {'Task Description': 'EXPLAIN', 'Type': 'FT-Justify', 'Vote': 'Single', 'Post-Blocking Refinement': 'Reciprocal Pruning'}
-scores = calc_scores('../../../log/responses/fine_tuning/f5/llama3.1-instruct/')
-df += [transform_series(scores, extras=extras)]
-scores = calc_scores('../../../log/responses/fine_tuning/f5/mistral-v0.3-instruct/')
-df += [transform_series(scores, extras=extras)]
-
-# F3: Training Size
-for k,v in [('0','1/3x'), ('1','2/3x'), ('3','3x'), ('4','5x')]:
-    extras = {'Task Description': 'EXPLAIN', 'Type': f'FT-{v}', 'Vote': 'Single', 'Post-Blocking Refinement': 'Reciprocal Pruning'}
-    scores = calc_scores(f'../../../log/responses/fine_tuning/f2/model_{k}/')
-    df += [transform_series(scores, extras=extras)]
-
 # F4: Position Bias Mitigation
 extras = {'Task Description': 'EXPLAIN', 'Type': 'FT-Justify', 'Vote': 'Single', 'Post-Blocking Refinement': 'Left-to-Right Ranking@10'}
 scores = calc_scores('../../../log/responses/fine_tuning/f4/')
@@ -49,12 +36,10 @@ models_map = {'llama3.1': 'Llama-3.1',
               'mistral-v0.3':'Mistral-v0.3',
               'mistral-v0.3-instruct': 'Mistral-v0.3-instruct',
               'Ensemble-FT': 'Ensemble:FT',}
-df.model = df.model.apply(lambda x: models_map[x])
 df = df.set_index(['Task Description', 'model', 'Type', 'Vote', 'Post-Blocking Refinement'])
-df = df.loc[~df.index.duplicated(keep='first')]
 
 df = latex_style(df)
 df = df.reset_index()
 
-# # Export as LaTeX
+# # # Export as LaTeX
 latex_code = df.to_latex(index=False, escape=False, multirow=False)  # Disable escaping for LaTeX syntax

@@ -14,8 +14,8 @@ for dir in "${directories[@]}"; do
         python ../build_prompt.py \
         --dataset "$dir" \
         --logdir "../../../log/prompts/fine_tuning/data/train/$seed/"  \
-        --in_dir "../../../data/ccer/duplicated/original/" \
-        --sample_dir "../../../data/ccer/duplicated/sample/sgtrt5/intersection/FT/" \
+        --in_dir "../../../data/ccer/cleaned/original/" \
+        --sample_dir "../../../data/ccer/cleaned/sample/sgtrt5/intersection/FT/" \
         --seed $seed \
         --serialization "DITTO" \
         --task_description "EXPLAIN"
@@ -23,8 +23,8 @@ for dir in "${directories[@]}"; do
         python ../build_prompt.py \
         --dataset "$dir" \
         --logdir "../../../log/prompts/fine_tuning/data/test/$seed/"  \
-        --in_dir "../../../data/ccer/duplicated/original/" \
-        --sample_dir "../../../data/ccer/duplicated/sample/sgtrt5/intersection/PT/" \
+        --in_dir "../../../data/ccer/cleaned/original/" \
+        --sample_dir "../../../data/ccer/cleaned/sample/sgtrt5/intersection/PT/" \
         --seed $seed \
         --serialization "DITTO" \
         --task_description "EXPLAIN"
@@ -33,8 +33,8 @@ for dir in "${directories[@]}"; do
     python ../build_prompt.py \
     --dataset "$dir" \
     --logdir "../../../log/prompts/fine_tuning/data/test_q2i/1924/"  \
-    --in_dir "../../../data/ccer/duplicated/original/" \
-    --sample_dir "../../../data/ccer/duplicated/sample/sgtrt5/q2i/PT/" \
+    --in_dir "../../../data/ccer/cleaned/original/" \
+    --sample_dir "../../../data/ccer/cleaned/sample/sgtrt5/q2i/PT/" \
     --seed 1924 \
     --serialization "DITTO" \
     --task_description "EXPLAIN"

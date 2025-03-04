@@ -67,7 +67,6 @@ def fine_tune(model_name, in_dir, out_dir, log_dir):
             param.requires_grad = True    
     ## ADDED WHEN NOT INSTRUCT ##
     
-    
     if 'llama3' in model_name:
         chat_template = 'llama-3'
     elif 'mistral-v0.3' in model_name:
@@ -164,4 +163,5 @@ if __name__ == '__main__':
                         help='Name of output file.')
     
     args = parser.parse_args()
-    fine_tune(args.model, args.in_dir, args.out_dir, args.log_dir)
+    print('bla')
+    # fine_tune(args.model, args.in_dir, args.out_dir, args.log_dir)

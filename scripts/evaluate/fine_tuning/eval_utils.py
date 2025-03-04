@@ -169,11 +169,11 @@ def transform_series(scores, extras):
     for col in ['model']:
         x[col] = scores[col][0]
 
-    # for col in extras:
-        #x[col] = extras[col]
-        
     for col in extras:
-        x[col] = scores[col]
+        x[col] = extras[col]
+        
+    # for col in extras:
+    #     x[col] = scores[col]
     # print(x)
     return x
 

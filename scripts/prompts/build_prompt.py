@@ -5,14 +5,6 @@ import json
 from utils import settings
 
 
-def build_prompt(query_entity, candidate_entities, df1, df2, serialization='DITTO',
-                 examples=None, task_description='SELECT', experts=None,
-                 seed=1924):
-    
-    pass
-
-
-
 def serialize(row, serialization='DITTO'):
     desc = ''
     if serialization == 'llm':
@@ -161,16 +153,12 @@ def prepare_select_prompt(df1, df2, answer=None, serialization='DITTO',
     candidate_description = prepare_description(df2, serialization=serialization)
     
     prompt = define_task_description(task_description)
-    if task_description == 'EXPERT': #TODO: Add expert (and arguments to function)
-        pass
-    elif task_description == 'JUSTIFY':
+    if task_description == 'JUSTIFY':
         prompt = prompt.format(entity_description, candidate_description, answer)
     else: 
         prompt = prompt.format(entity_description, candidate_description)
 
-    if task_description == 'EXPERT': #TODO: Add expert answer and not entity answer
-        pass        
-    elif task_description == 'JUSTIFY':
+    if task_description == 'JUSTIFY':
         pass
     else: 
         if answer is not None: 
@@ -213,7 +201,7 @@ if __name__ == '__main__':
                         required=True, help='Serialization Strategy')
     parser.add_argument('--examples', type=str, choices=['SELECT', 'MATCH'],
                         required=False, help='Examples Strategy')
-    parser.add_argument('--task_description', type=str, choices=['SELECT', 'EXPLAIN', 'EXPERT', 'CONFIDENCE', 'JUSTIFY', 'MATCH', 'COMPARE'],
+    parser.add_argument('--task_description', type=str, choices=['SELECT', 'EXPLAIN', 'CONFIDENCE', 'JUSTIFY', 'MATCH', 'COMPARE'],
                         required=True, help='Task Description Strategy')
     parser.add_argument('--experts', type=str, required=False, help='Directory of expert answers.')
     parser.add_argument('--agents', type=str, required=False, help='Directory of agent answers.')
@@ -230,17 +218,10 @@ if __name__ == '__main__':
     agents=args.agents
     seed=args.seed
     
-    # serialization='DITTO'
-    # examples=None
-    # task_description='SELECT'
-    # experts=None
-    # seed=1924
-    
     # Print the values of the arguments
-    # print('Dataset: {}, Serialization: {}, Examples: {}, Task Description: {}, Experts: {}, Seed: {}'.format(dataset, serialization, examples, task_description, experts, seed))
     print(args)
     
-    datasets = settings['duplicated'][dataset]
+    datasets = settings[dataset]
     # files = os.listdir(args.emb_dir+dataset)
     file1 = '{}{}/{}.csv'.format(args.in_dir, dataset, datasets['D1'])
     file2 = '{}{}/{}.csv'.format(args.in_dir, dataset, datasets['D2'])
@@ -340,10 +321,6 @@ if __name__ == '__main__':
             
         
     logdir = args.logdir
-    # blk_alg, blk_dir = args.sample_dir.split('_')[-4:-2]
-    # logdir = '{}{}_{}_{}_{}_{}_{}_{}'.format(logdir, blk_alg, blk_dir, seed, 
-    #                                          serialization, task_description,
-    #                                          examples, experts)
     
     settings = vars(args)
     if len(lens) != 0:

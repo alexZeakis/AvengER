@@ -32,7 +32,6 @@ if __name__ == '__main__':
         
     responses = []
     # q_99 = j['settings'].get('len_q99', 0)
-    # q_99 = 8000 # TODO: Change this
     # missed = 0
     
     if args.log_prob:
@@ -42,8 +41,6 @@ if __name__ == '__main__':
         if no % 10 == 0:
             print('Query {}/{}\r'.format(no, len(j['prompts'])), end='')
             
-        # if prompt['query_id'] not in unexamined: #TODO
-        #     continue
         # if len(prompt['prompt']) >= q_99:
         #     missed += 1
         #     continue
