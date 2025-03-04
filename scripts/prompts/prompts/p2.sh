@@ -18,8 +18,8 @@ for prompt in "${prompts[@]}"; do
         python ../build_prompt.py \
         --dataset "$dir" \
         --logdir "../../log/prompts/prompts/p2/$prompt/"  \
-        --in_dir "../../data/ccer/duplicated/original/" \
-        --sample_dir "../../data/ccer/duplicated/sample/sgtrt5/intersection/PT/" \
+        --in_dir "../../data/ccer/cleaned/original/" \
+        --sample_dir "../../data/ccer/cleaned/sample/sgtrt5/intersection/PT/" \
         --seed 1924 \
         --serialization "DITTO" \
         --task_description "$prompt" \

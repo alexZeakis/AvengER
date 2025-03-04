@@ -8,12 +8,12 @@ directories=("D2" "D3" "D4" "D5" "D6" "D7" "D8" "D9" )
 ## List of serialization options
 #serializations=("DITTO" "schema_agnostic" "llm")
 ## Corresponding in_dir for each serialization option
-#in_dirs=("../../../data/ccer/duplicated/original/" "../../../data/ccer/duplicated/original/" "../../../data/ccer/duplicated/llm/")
+#in_dirs=("../../../data/ccer/cleaned/original/" "../../../data/ccer/cleaned/original/" "../../../data/ccer/cleaned/llm/")
 
 # List of serialization options
 serializations=( "schema_agnostic" "llm")
 # Corresponding in_dir for each serialization option
-in_dirs=("../../../data/ccer/duplicated/original/" "../../../data/ccer/duplicated/llm/")
+in_dirs=("../../../data/ccer/cleaned/original/" "../../../data/ccer/cleaned/llm/")
 
 # Loop over each directory
 for dir in "${directories[@]}"; do
@@ -30,7 +30,7 @@ for dir in "${directories[@]}"; do
         --dataset "$dir" \
         --logdir "../../../log/prompts/prompts/p3/$serialization/"  \
         --in_dir "$in_dir" \
-        --sample_dir "../../../data/ccer/duplicated/sample/sgtrt5/intersection/PT/" \
+        --sample_dir "../../../data/ccer/cleaned/sample/sgtrt5/intersection/PT/" \
         --seed 1924 \
         --serialization "$serialization" \
         --task_description "SELECT"

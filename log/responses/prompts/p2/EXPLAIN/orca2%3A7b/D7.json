@@ -2,8 +2,8 @@
     "settings": {
         "dataset": "D7",
         "logdir": "../../log/prompts/committee_singles_explanation/",
-        "in_dir": "../../data/ccer_duplicated/",
-        "sample_dir": "../../data/ccer_duplicated_sgtrt5_sampled/",
+        "in_dir": "../../data/ccer_cleaned/",
+        "sample_dir": "../../data/ccer_cleaned_sgtrt5_sampled/",
         "seed": 1924,
         "serialization": "DITTO",
         "examples": null,
@@ -785,7 +785,7 @@
             "query_id": 1425,
             "ground_truth": 4979,
             "answer": 2,
-            "response": "The task is to select a record from the candidates that refers to the same real-world entity as the given record. The given record is about a movie titled How to Kidnap Someone Who Knows He'll Be Kidnapped! and its director Na Young Seok. The candidates are also records from the same database, but some of them have the same name and job as the given record, while others are different or repeated.\n\nTo answer this question, we need to compare the given record with each candidate and see if they match in terms of name and job. We can use a table to organize our comparison:\n\n| Candidate | Name | Job |\n| [1]       | Na Young Seok | directors |\n| [2]       | Na Young Seok | directors |\n| [3]       | Na Young Seok | directors |\n| [4]       | Na Young Seok | directors |\n| [5]       | Na Young Seok | directors |\n| [6]       | Na Young Seok | directors |\n| [7]       | Na Young Seok | directors |\n| [8]       | Na Young Seok | directors |\n| [9]       | Na Young Seok | directors |\n| [10]      | Na Young Seok | directors |\n\nWe can see that all the candidates except [2], [3], and [4] match the given record in terms of name and job. Therefore, any of these records could be selected as a possible answer. However, since we need to select one record with corresponding number, we can choose the first one, which is [1]. This is because it has the lowest number among the matching candidates, and it also seems to be the original record that was given. The other candidates might have been duplicated or modified by some error or malfunction in the database.\n\n### Final answer: [1]",
+            "response": "The task is to select a record from the candidates that refers to the same real-world entity as the given record. The given record is about a movie titled How to Kidnap Someone Who Knows He'll Be Kidnapped! and its director Na Young Seok. The candidates are also records from the same database, but some of them have the same name and job as the given record, while others are different or repeated.\n\nTo answer this question, we need to compare the given record with each candidate and see if they match in terms of name and job. We can use a table to organize our comparison:\n\n| Candidate | Name | Job |\n| [1]       | Na Young Seok | directors |\n| [2]       | Na Young Seok | directors |\n| [3]       | Na Young Seok | directors |\n| [4]       | Na Young Seok | directors |\n| [5]       | Na Young Seok | directors |\n| [6]       | Na Young Seok | directors |\n| [7]       | Na Young Seok | directors |\n| [8]       | Na Young Seok | directors |\n| [9]       | Na Young Seok | directors |\n| [10]      | Na Young Seok | directors |\n\nWe can see that all the candidates except [2], [3], and [4] match the given record in terms of name and job. Therefore, any of these records could be selected as a possible answer. However, since we need to select one record with corresponding number, we can choose the first one, which is [1]. This is because it has the lowest number among the matching candidates, and it also seems to be the original record that was given. The other candidates might have been cleaned or modified by some error or malfunction in the database.\n\n### Final answer: [1]",
             "time": 3.443992853164673
         },
         {

@@ -11,7 +11,7 @@ for dir in "${directories[@]}"; do
     --dataset "$dir" \
     --model "llama3.1:latest" \
     --logdir "../../../log/descriptions/"  \
-    --in_dir "../../../data/ccer/duplicated/original/" \
-    --out_dir "../../../data/ccer/duplicated/llm/" \
+    --in_dir "../../../data/ccer/cleaned/original/" \
+    --out_dir "../../../data/ccer/cleaned/llm/" \
     
 done

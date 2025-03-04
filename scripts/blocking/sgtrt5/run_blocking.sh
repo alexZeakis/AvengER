@@ -10,7 +10,7 @@ for dir in "${directories[@]}"; do
     --dataset "$dir" \
     --model "sgtrt5" \
     --logfile "../../../log/blocking/serialization.txt" \
-    --in_dir "../../../data/ccer/duplicated/original/" \
+    --in_dir "../../../data/ccer/cleaned/original/" \
     --out_dir "../../../embeddings/" \
     --device "cuda:1"
     
@@ -18,7 +18,7 @@ for dir in "${directories[@]}"; do
     --dataset "$dir" \
     --model "sgtrt5" \
     --logdir "../../../log/blocking/"  
-    --in_dir "../../../data/ccer/duplicated/original/" 
+    --in_dir "../../../data/ccer/cleaned/original/" 
     --emb_dir "../../../embeddings/" 
     --device "cuda:1" 
     --k 10

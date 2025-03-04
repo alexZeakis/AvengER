@@ -5,7 +5,7 @@
 # List of directories
 directories=("D2" "D3" "D4" "D5" "D6" "D7" "D8" "D9" )
 
-models=("llama3.1:latest" "qwen2.5:32b")
+models=("llama3.1:latest")
 
 # Loop over each directory and run the Python script
 for dir in "${directories[@]}"; do
@@ -14,8 +14,8 @@ for dir in "${directories[@]}"; do
     python ../build_prompt.py \
     --dataset "$dir" \
     --logdir "../../../log/prompts/prompts/p1/ZS/"  \
-    --in_dir "../../../data/ccer/duplicated/original/" \
-    --sample_dir "../../../data/ccer/duplicated/sample/sgtrt5/intersection/PT/" \
+    --in_dir "../../../data/ccer/cleaned/original/" \
+    --sample_dir "../../../data/ccer/cleaned/sample/sgtrt5/intersection/PT/" \
     --seed 1924 \
     --serialization "DITTO" \
     --task_description "SELECT"
@@ -31,8 +31,8 @@ for dir in "${directories[@]}"; do
     python ../build_prompt.py \
     --dataset "$dir" \
     --logdir "../../../log/prompts/prompts/p1/FS/"  \
-    --in_dir "../../../data/ccer/duplicated/original/" \
-    --sample_dir "../../../data/ccer/duplicated/sample/sgtrt5/intersection/PT/" \
+    --in_dir "../../../data/ccer/cleaned/original/" \
+    --sample_dir "../../../data/ccer/cleaned/sample/sgtrt5/intersection/PT/" \
     --seed 1924 \
     --serialization "DITTO" \
     --task_description "SELECT" \
