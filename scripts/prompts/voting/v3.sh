@@ -1,5 +1,7 @@
 #!/bin/bash
 
+# Aggregated Majority
+
 # List of directories
 directories=("D2" "D3" "D4" "D5" "D6" "D7" "D8" "D9")
 
@@ -18,8 +20,8 @@ for seed in "${seeds[@]}"; do
         python ../build_prompt.py \
         --dataset "$dir" \
         --logdir "../../../log/prompts/voting/v3/$seed/"  \
-        --in_dir "../../../data/ccer/duplicated/original/" \
-        --sample_dir "../../../data/ccer/duplicated/sample/sgtrt5/intersection/PT/" \
+        --in_dir "../../../data/ccer/cleaned/original/" \
+        --sample_dir "../../../data/ccer/cleaned/sample/sgtrt5/intersection/PT/" \
         --seed "$seed" \
         --serialization "DITTO" \
         --task_description "EXPLAIN"

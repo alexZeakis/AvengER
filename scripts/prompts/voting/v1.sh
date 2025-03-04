@@ -1,6 +1,6 @@
 #!/bin/bash
 
-#V1: Do models exhibit complementarity?
+#V1: Internal Voting
 
 # List of directories
 directories=("D2" "D3" "D4" "D5" "D6" "D7" "D8" "D9")
@@ -18,8 +18,8 @@ for dir in "${directories[@]}"; do
     python ../build_prompt.py \
     --dataset "$dir" \
     --logdir "../../../log/prompts/voting/v1/weighted/"  \
-    --in_dir "../../../data/ccer/duplicated/original/" \
-    --sample_dir "../../../data/ccer/duplicated/sample/sgtrt5/intersection/FT/" \
+    --in_dir "../../../data/ccer/cleaned/original/" \
+    --sample_dir "../../../data/ccer/cleaned/sample/sgtrt5/intersection/FT/" \
     --seed 1924 \
     --serialization "DITTO" \
     --task_description "EXPLAIN" 
@@ -41,8 +41,8 @@ for seed in "${seeds[@]}"; do
         python ../build_prompt.py \
         --dataset "$dir" \
         --logdir "../../../log/prompts/voting/v1/seeds/$seed/"  \
-        --in_dir "../../../data/ccer/duplicated/original/" \
-        --sample_dir "../../../data/ccer/duplicated/sample/sgtrt5/intersection/PT/" \
+        --in_dir "../../../data/ccer/cleaned/original/" \
+        --sample_dir "../../../data/ccer/cleaned/sample/sgtrt5/intersection/PT/" \
         --seed "$seed" \
         --serialization "DITTO" \
         --task_description "EXPLAIN"

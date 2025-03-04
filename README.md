@@ -18,6 +18,7 @@ Datasets can be found [here](data/ccer/cleaned/).
 - Datasets: [Blocking](scripts/blocking/sgtrt5/README.md) [Sampling](scripts/datasets/README.md)
 - Post-Blocking Strategies: [Experiments](scripts/prompts/blocking/README.md) [Evaluations](scripts/evaluate/blocking/README.md)
 - Prompts: [Experiments](scripts/prompts/prompts/README.md) [Evaluations](scripts/evaluate/prompts/README.md)
+- Voting: [Experiments](scripts/prompts/voting/README.md) [Evaluations](scripts/evaluate/voting/README.md)
 
 
 

@@ -4,6 +4,20 @@ import pandas as pd
 import json
 import os
 import matplotlib.pyplot as plt
+from matplotlib.lines import Line2D
+import numpy as np
+
+prop_cycle = plt.rcParams['axes.prop_cycle']
+colors2 = prop_cycle.by_key()['color']
+
+
+def export_legend(legend, filename="legend.png", expand=[-5,-5,5,5]):
+    fig  = legend.figure
+    fig.canvas.draw()
+    bbox  = legend.get_window_extent()
+    bbox = bbox.from_extents(*(bbox.extents + np.array(expand)))
+    bbox = bbox.transformed(fig.dpi_scale_trans.inverted())
+    fig.savefig(filename, dpi="figure", bbox_inches=bbox)   
 
 def mean(x):
     y = [yy for yy in x if yy>0]
@@ -15,6 +29,21 @@ def measure_responses(d_dir):
         j = json.load(open(d_dir+file))
         lens[j['settings']['dataset']] = len(j['responses'])
     return lens
+
+def save_legend(methods, filename):
+    fig = plt.figure()
+    fig.add_subplot(111)
+    
+    plt.rcParams.update({'font.size': 20, 'hatch.linewidth': 2})
+    
+    leg = []
+    for no, t in enumerate(methods):
+        leg.append(Line2D([], [], color=colors2[no], fillstyle='none', 
+                          label=t))
+            
+    leg = fig.legend(handles=leg, ncol=len(leg), bbox_to_anchor=(1.5, 1.5))    
+    export_legend(leg, filename)
+    plt.show() 
 
 #V3: How do different external voting strategies perform?
 
@@ -46,18 +75,27 @@ for t in range(1,11):
     votes.append((threshold, mean(s), mean(judge_s), mean(vote_s)))
     # break
 
+plt.rcParams.update({'font.size': 20, 'hatch.linewidth': 2})
 votes = pd.DataFrame(votes, columns=['Threshold', 'Hybrid', 'External', 'Internal'])
 votes = votes.set_index('Threshold')
-ax = votes.plot.line()
+ax = votes.plot.line(legend=None)
 ax.set_ylabel('F1 Score')
 ax.set_xlabel('Threshold θ')
+#ax.legend(loc='upper right', bbox_to_anchor=(0, 1.5), ncol=1)
+plt.tight_layout()
 plt.savefig("../figures/hybrid_voting.pdf")
 plt.show()
 
+plt.rcParams.update({'font.size': 20, 'hatch.linewidth': 2})
 judge_used = pd.DataFrame(judge_used).pivot(index=0, columns=2, values=1)
 judge_used_means = judge_used.mean(axis=1)
 ax = judge_used_means.plot.line()
-ax.set_ylabel('Average Frequency Judge Decisions')
+ax.set_ylabel('Average Frequency \n Judge Decisions')
 ax.set_xlabel('Threshold θ')
+plt.tight_layout()
 plt.savefig("../figures/hybrid_percentage.pdf")
 plt.show()
+
+
+save_legend(['Hybrid', 'External', 'Internal'],
+            "../figures/hybrid_legend.pdf")  
