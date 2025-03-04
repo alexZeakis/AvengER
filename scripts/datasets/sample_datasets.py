@@ -1,5 +1,4 @@
 import pandas as pd
-from utils import settings
 import json
 from random import sample, seed
 from collections import Counter
@@ -33,8 +32,8 @@ def calc_f1(precision, recall):
     return 2 * precision * recall / (precision+recall)
 
 in_log_dir = '../../log/'
-in_data_dir = '../../data/ccer/duplicated/original/'
-or_out_data_dir = '../../data/ccer/duplicated/sample/'
+in_data_dir = '../../data/ccer/cleaned/original/'
+or_out_data_dir = '../../data/ccer/cleaned/sample/'
 
 
 def create_sample(no_pos, no_neg, t_edges, blocking_model):
@@ -149,14 +148,8 @@ def filter_results(sampled_ids, t_edges, blocking_model):
 
     return stats_df
 
-
-
-
-
-    
 sampled_ids = create_sample(300, 100, 'intersection_results', 'sgtrt5')
 # with open('../../log/datasets/sampled_ids.json') as f:
     # sampled_ids = json.load(f)
 stats = filter_results(sampled_ids, 'intersection_results', 'sgtrt5')
 stats = filter_results(sampled_ids, 'q2i_results', 'sgtrt5')
-stats = filter_results(sampled_ids, 'q2i_results', 'sparkly')

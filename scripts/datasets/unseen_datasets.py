@@ -71,6 +71,6 @@ def get_examples(no_pos, no_neg, t_edges, blocking_model):
 if __name__ == '__main__':
     seed(1924)
     in_log_dir = '../../log/'
-    in_data_dir = '../../data/ccer/duplicated/original/'
-    or_out_data_dir = '../../data/ccer/duplicated/sample/'
+    in_data_dir = '../../data/ccer/cleaned/original/'
+    or_out_data_dir = '../../data/ccer/cleaned/sample/'
     get_examples(300, 100, 'intersection_results', 'sgtrt5')

@@ -11,13 +11,13 @@ def read_csv_file(file, d_dir):
         df = pd.read_csv(file, sep=',')
     return df
 
-def transform_datasets(in_dir, out_dir, allow_duplicates=True):
+def transform_datasets(in_dir, out_dir):
     total_d = {}
     for d_dir in os.listdir(in_dir):
         # print(d_dir)
         temp_d = {}
         for file in os.listdir(in_dir+d_dir):
-            if (allow_duplicates and 'clean' in file) or (not allow_duplicates and 'clean' not in file):
+            if 'clean' in file:
                 continue
             df = read_csv_file(in_dir+d_dir+"/"+file, d_dir)
             if 'aggregate value' in df.columns:
@@ -60,12 +60,6 @@ def transform_datasets(in_dir, out_dir, allow_duplicates=True):
 if __name__ == "__main__":
     
     in_dir = '../../data/ccer/original/'
-    out_duplicated_dir = '../../data/ccer/duplicated/original/'
-    out_deduplicated_dir = '../../data/ccer/deduplicated/original/'
+    out_dir = '../../data/ccer/cleaned/original/'
     
-    stats_duplicated = transform_datasets(in_dir, out_duplicated_dir, True)
-    stats_deduplicated = transform_datasets(in_dir, out_deduplicated_dir, False)
-    
-    total_stats = pd.concat([stats_duplicated, stats_deduplicated], 
-                            keys=["Duplicated", "Deduplicated"], 
-                            names=["Status"])
+    stats = transform_datasets(in_dir, out_dir)
