@@ -1,0 +1,1676 @@
+{
+    "settings": {
+        "dataset": "D9",
+        "logdir": "../../../log/prompts/blocking/b3/sgtrt5/q2i/SELECT/",
+        "in_dir": "../../../data/ccer/cleaned/original/",
+        "sample_dir": "../../../data/ccer/cleaned/sample/sgtrt5/q2i/COMEM/",
+        "seed": 1924,
+        "serialization": "DITTO",
+        "examples": null,
+        "task_description": "SELECT",
+        "experts": null,
+        "reverse": null,
+        "len_q99": 810.3399999999999,
+        "len_q50": 632.0
+    },
+    "prompts": [
+        {
+            "query_id": 5,
+            "ground_truth": 45565,
+            "answer": 2,
+            "options": [
+                35799,
+                45565
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Efficient Geometry-based Similarity Search of 3D Spatial Databases [COL] authors [VAL] Daniel A. Keim [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1999\n \nCandidate records:\n[1]  [COL] title [VAL] KEIM.(1999) Efficient Geometry-based Similarity Search of 3D Spatial Databases [COL] authors [VAL] A DANIEL [COL] venue [VAL] SIGMOD???99 Philadelphia PA Copyright ACM 1999 1-58113-084-8\n[2]  [COL] title [VAL] Efficient Geometry-based Similarity Search of 3D Spatial Databases [COL] authors [VAL] DA Keim [COL] venue [VAL] SIGMOD Conference, [COL] year [VAL] 1999.0\n\n"
+        },
+        {
+            "query_id": 10,
+            "ground_truth": 19424,
+            "answer": 1,
+            "options": [
+                19424
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Dual-Buffering Strategies in Object Bases [COL] authors [VAL] Alfons Kemper, Donald Kossmann [COL] venue [VAL] VLDB [COL] year [VAL] 1994\n \nCandidate records:\n[1]  [COL] title [VAL] Dual-buffer strategies in object bases [COL] authors [VAL] A Kemper, D Kossmann [COL] venue [VAL] 20th Int. Conf. on Very Large Data Bases\n\n"
+        },
+        {
+            "query_id": 27,
+            "ground_truth": 21036,
+            "answer": 1,
+            "options": [
+                21036
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] A Logical View of Structured Files [COL] authors [VAL] Tova Milo, Serge Abiteboul, Sophie Cluet [COL] venue [VAL] VLDB J. [COL] year [VAL] 1998\n \nCandidate records:\n[1]  [COL] title [VAL] A logical view over structured files [COL] authors [VAL] S Abiteboul, S Cluet, T Milo [COL] venue [VAL] VLDB Journal,\n\n"
+        },
+        {
+            "query_id": 33,
+            "ground_truth": 51622,
+            "answer": 1,
+            "options": [
+                51622
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Efficient Snapshot Differential Algorithms for Data Warehousing [COL] authors [VAL] Hector Garcia-Molina, Wilburt Labio [COL] venue [VAL] VLDB [COL] year [VAL] 1996\n \nCandidate records:\n[1]  [COL] title [VAL] Efficient Snapshot Differential Algorithms for Data Warehousing [COL] authors [VAL] W Labio, H Garcia-Molina [COL] venue [VAL] VLDB, [COL] year [VAL] 1996.0\n\n"
+        },
+        {
+            "query_id": 36,
+            "ground_truth": 1425,
+            "answer": 1,
+            "options": [
+                1425
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Temporal Coalescing with Now, Granularity, and Incomplete Information [COL] authors [VAL] Curtis E. Dyreson [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] Temporal Coalescing with Now, Granularity, and Incomplete Information [COL] authors [VAL] CE Dyreson [COL] venue [VAL] SIGMOD Conference, [COL] year [VAL] 2003.0\n\n"
+        },
+        {
+            "query_id": 43,
+            "ground_truth": 61205,
+            "answer": 1,
+            "options": [
+                61205
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Fact: A Learning Based Web Query Processing System [COL] authors [VAL] Zengping Tian, Hongjun Lu, Yanlei Diao, Songting Chen [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2000\n \nCandidate records:\n[1]  [COL] title [VAL] FACT: a learning based Web query processing system [COL] authors [VAL] S Chen, Y Diao, H Lu, Z Tian [COL] venue [VAL] Proceedings of the 2000 ACM SIGMOD international conference  &hellip;, [COL] year [VAL] 2000.0\n\n"
+        },
+        {
+            "query_id": 45,
+            "ground_truth": 57521,
+            "answer": 1,
+            "options": [
+                57521
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Bellcore's ADAPT/X Harness System for Managing Information on Internet and Intranets [COL] authors [VAL] Amit P. Sheth [COL] venue [VAL] VLDB [COL] year [VAL] 1996\n \nCandidate records:\n[1]  [COL] title [VAL] Bellcore's ADAPT/X Harness System for Managing Information on Internet and Intranets [COL] authors [VAL] A Sheth [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 1996.0\n\n"
+        },
+        {
+            "query_id": 64,
+            "ground_truth": 3385,
+            "answer": 1,
+            "options": [
+                3385
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Expiring Data in a Warehouse [COL] authors [VAL] Wilburt Labio, Jun Yang, Hector Garcia-Molina [COL] venue [VAL] VLDB [COL] year [VAL] 1998\n \nCandidate records:\n[1]  [COL] title [VAL] Expiring Data in a Warehouse [COL] authors [VAL] H Garcia-Molina, W Labio, J Yang [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 1998.0\n\n"
+        },
+        {
+            "query_id": 86,
+            "ground_truth": 22002,
+            "answer": 1,
+            "options": [
+                22002
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Space Optimization in Deductive Databases [COL] authors [VAL] S. Sudarshan, Divesh Srivastava, Raghu Ramakrishnan, Jeffrey F. Naughton [COL] venue [VAL] ACM Trans. Database Syst. [COL] year [VAL] 1995\n \nCandidate records:\n[1]  [COL] title [VAL] Space optimization in deductive databases [COL] authors [VAL] A Baltrunas, D Srivastava, S Sudarshan, R [COL] venue [VAL] ACM Transactions on Database Systems, [COL] year [VAL] 1995.0\n\n"
+        },
+        {
+            "query_id": 119,
+            "ground_truth": 46497,
+            "answer": 1,
+            "options": [
+                46497
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Loading the Data Warehouse Across Various Parallel Architectures [COL] authors [VAL] Vijay V. Raghavan [COL] venue [VAL] VLDB [COL] year [VAL] 1996\n \nCandidate records:\n[1]  [COL] title [VAL] Loading the Data Warehouse Across Various Parallel Architectures [COL] authors [VAL] V ay Raghavan\n\n"
+        },
+        {
+            "query_id": 127,
+            "ground_truth": 36204,
+            "answer": 1,
+            "options": [
+                36204
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Revisiting Commit Processing in Distributed Database Systems [COL] authors [VAL] Krithi Ramamritham, Jayant R. Haritsa, Ramesh Gupta [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1997\n \nCandidate records:\n[1]  [COL] title [VAL] Revisiting Commit Processing Performance in Distributed Database Systems [COL] authors [VAL] R Gupta, J Haritsa, K Ramamritham [COL] venue [VAL] Proc. ACM SIGMOD Int&#39;l Conf. Management of Data,\n\n"
+        },
+        {
+            "query_id": 132,
+            "ground_truth": 6678,
+            "answer": 1,
+            "options": [
+                6678
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Catching the Boat with Strudel: Experiences with a Web-Site Management System [COL] authors [VAL] Jaewoo Kang, Dan Suciu, Alon Y. Levy, Daniela Florescu, Mary F. Fernandez [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1998\n \nCandidate records:\n[1]  [COL] title [VAL] ????\u00ac ??Catching the Boat with Strudel: Experiences with a Web-Site Management System????\u00ac?? [COL] authors [VAL] MF Fernandez, D Florescu, J Kang, AY Levy, D Suciu [COL] venue [VAL] Proc. of the ACM SIGMOD\n\n"
+        },
+        {
+            "query_id": 151,
+            "ground_truth": 41133,
+            "answer": 1,
+            "options": [
+                41133
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] An ebXML infrastructure implementation through UDDI registries and RosettaNet PIPs [COL] authors [VAL] Yildiray Kabak, Gokce Laleci, Sait Pektas, Serkan Toprak, Yusuf Tambag, Gokhan Kurt, Asuman Dogac, Pinar Pembecioglu [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2002\n \nCandidate records:\n[1]  [COL] title [VAL] Y. Kabak (2002)???An ebXML Infrastructure Implementation through UDDI Registries and RosettaNet PIPs [COL] authors [VAL] A Dogac, Y Tambag, P Pembecioglu, S Pektas, GB [COL] venue [VAL] Proceedings of the 2002 ACM SIGMOD International Conference\n\n"
+        },
+        {
+            "query_id": 156,
+            "ground_truth": 8167,
+            "answer": 1,
+            "options": [
+                8167
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Logical Logging to Extend Recovery to New Domains [COL] authors [VAL] David B. Lomet, Mark R. Tuttle [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1999\n \nCandidate records:\n[1]  [COL] title [VAL] Logical Logging to Extend Recovery to New Domains [COL] authors [VAL] D Lomet, MR Tuttle\n\n"
+        },
+        {
+            "query_id": 194,
+            "ground_truth": 16572,
+            "answer": 1,
+            "options": [
+                16572
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Clustering Techniques for Minimizing External Path Length [COL] authors [VAL] A. A. Diwan, S. Sudarshan, Sanjeeva Rane, S. Seshadri [COL] venue [VAL] VLDB [COL] year [VAL] 1996\n \nCandidate records:\n[1]  [COL] title [VAL] Clustering Techniques for Minimizing External Path Length [COL] authors [VAL] AA Diwan, S Rane, S Seshadri, S Sudarshan [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 1996.0\n\n"
+        },
+        {
+            "query_id": 195,
+            "ground_truth": 12398,
+            "answer": 1,
+            "options": [
+                12398
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] The National Medical Knowledge Bank [COL] authors [VAL] Warren Sterling [COL] venue [VAL] VLDB [COL] year [VAL] 1998\n \nCandidate records:\n[1]  [COL] title [VAL] The National Medical Knowledge Bank [COL] authors [VAL] W Sterling [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 1998.0\n\n"
+        },
+        {
+            "query_id": 203,
+            "ground_truth": 10676,
+            "answer": 1,
+            "options": [
+                10676
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Oracle Industrial Exhibit [COL] authors [VAL] Amy Pogue [COL] venue [VAL] VLDB [COL] year [VAL] 1998\n \nCandidate records:\n[1]  [COL] title [VAL] Oracle Industrial Exhibit [COL] authors [VAL] A Pogue [COL] venue [VAL] VLDB, [COL] year [VAL] 1998.0\n\n"
+        },
+        {
+            "query_id": 211,
+            "ground_truth": 54669,
+            "answer": 1,
+            "options": [
+                54669
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Implementing XQuery [COL] authors [VAL] Paul Cotton [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2002\n \nCandidate records:\n[1]  [COL] title [VAL] Implementing XQuery [COL] authors [VAL] P Cotton\n\n"
+        },
+        {
+            "query_id": 219,
+            "ground_truth": 1829,
+            "answer": 1,
+            "options": [
+                1829
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] A Structured Approach for the Definition of the Semantics of Active Databases [COL] authors [VAL] Letizia Tanca, Piero Fraternali [COL] venue [VAL] ACM Trans. Database Syst. [COL] year [VAL] 1995\n \nCandidate records:\n[1]  [COL] title [VAL] A structural approach for the definition of semantics of active database [COL] authors [VAL] P Fraernali, L Tanca [COL] venue [VAL] ACM TODS,\n\n"
+        },
+        {
+            "query_id": 224,
+            "ground_truth": 44442,
+            "answer": 1,
+            "options": [
+                44442
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Optimal Grid-Clustering: Towards Breaking the Curse of Dimensionality in High-Dimensional Clustering [COL] authors [VAL] Daniel A. Keim, Alexander Hinneburg [COL] venue [VAL] VLDB [COL] year [VAL] 1999\n \nCandidate records:\n[1]  [COL] title [VAL] Optimal Grid-Clustering: Towards Breaking the Curse of Dimensionality in High-Dimensional Clustering [COL] authors [VAL] A Hinneburg, DA Keim [COL] venue [VAL] VLDB, [COL] year [VAL] 1999.0\n\n"
+        },
+        {
+            "query_id": 238,
+            "ground_truth": 35146,
+            "answer": 1,
+            "options": [
+                35146
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Processing Object-Oriented Queries with Invertible Late Bound Functions [COL] authors [VAL] Tore Risch, Staffan Flodin [COL] venue [VAL] VLDB [COL] year [VAL] 1995\n \nCandidate records:\n[1]  [COL] title [VAL] Processing Object-Oriented Queries with Invertible Late Bound Functions [COL] authors [VAL] S Flodin, T Risch [COL] venue [VAL] Proceedings of the 21th International Conference on Very  &hellip;, [COL] year [VAL] 1995.0\n\n"
+        },
+        {
+            "query_id": 241,
+            "ground_truth": 21076,
+            "answer": 1,
+            "options": [
+                21076
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Incremental Clustering for Mining in a Data Warehousing Environment [COL] authors [VAL] Xiaowei Xu, Michael Wimmer, J?rg Sander, Martin Ester, Hans-Peter Kriegel [COL] venue [VAL] VLDB [COL] year [VAL] 1998\n \nCandidate records:\n[1]  [COL] title [VAL] Incremental Cluster for Mining in a Data Warehousing Environment [COL] authors [VAL] M Ester, H Kriegel, J Sander, M Wimmer, X Xu [COL] venue [VAL] Proc. of 24 thInt???l Conf. Of VLDB,\n\n"
+        },
+        {
+            "query_id": 252,
+            "ground_truth": 29257,
+            "answer": 1,
+            "options": [
+                29257
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Data Access for the Masses through OLE DB [COL] authors [VAL] Jos? A. Blakeley [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1996\n \nCandidate records:\n[1]  [COL] title [VAL] Data AccessfortheMasses through OLEDB [COL] authors [VAL] J Blakeley [COL] venue [VAL] Proc. ACM SIGMOD Conf,\n\n"
+        },
+        {
+            "query_id": 291,
+            "ground_truth": 57958,
+            "answer": 1,
+            "options": [
+                57958
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Very Large Databases: How Large, How Different? [COL] authors [VAL] David Vaskevitch [COL] venue [VAL] VLDB [COL] year [VAL] 1995\n \nCandidate records:\n[1]  [COL] title [VAL] Very Large Databases: How Large, How Different? [COL] authors [VAL] D Vaskevitch [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 1995.0\n\n"
+        },
+        {
+            "query_id": 302,
+            "ground_truth": 34203,
+            "answer": 1,
+            "options": [
+                34203
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] A Novel Index Supporting High Volume Data Warehouse Insertion [COL] authors [VAL] Anindya Datta, Chris Jermaine, Edward Omiecinski [COL] venue [VAL] VLDB [COL] year [VAL] 1999\n \nCandidate records:\n[1]  [COL] title [VAL] A Novel Index Supporting High Volume Data Warehouse Insertion [COL] authors [VAL] C Jermaine, A Datta, E Omiecinski [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 1999.0\n\n"
+        },
+        {
+            "query_id": 308,
+            "ground_truth": 2464,
+            "answer": 2,
+            "options": [
+                60382,
+                2464
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] The Case for Enhanced Abstract Data Types [COL] authors [VAL] Raghu Ramakrishnan, Miron Livny, Praveen Seshadri [COL] venue [VAL] VLDB [COL] year [VAL] 1997\n \nCandidate records:\n[1]  [COL] title [VAL] andR. Ramakrishnan. Thecaseforenhancedabstractdatatypes [COL] authors [VAL] P Seshadri, M Livny [COL] venue [VAL] InProceedings ofthe 23thVLDB Conference, Athens, Greece, Aug,\n[2]  [COL] title [VAL] The Case for Enhanced Abstract Data Types [COL] authors [VAL] P Seshadri, M Livny, R Ramakrishnan [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 1997.0\n\n"
+        },
+        {
+            "query_id": 325,
+            "ground_truth": 53065,
+            "answer": 1,
+            "options": [
+                53065
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Outlier Detection for High Dimensional Data [COL] authors [VAL] Charu C. Aggarwal, Philip S. Yu [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2001\n \nCandidate records:\n[1]  [COL] title [VAL] Outlier Detection for High Dimensional Data [COL] authors [VAL] CC Aggarwal, PS Yu\n\n"
+        },
+        {
+            "query_id": 345,
+            "ground_truth": 55925,
+            "answer": 1,
+            "options": [
+                55925
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Some Issues in Design of Distributed Deductive Databases [COL] authors [VAL] Nandlal L. Sarda, Mukesh K. Mohania [COL] venue [VAL] VLDB [COL] year [VAL] 1994\n \nCandidate records:\n[1]  [COL] title [VAL] Some Issues in Design of Distributed Deductive Databases [COL] authors [VAL] MK Mohania, NL Sarda [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 1994.0\n\n"
+        },
+        {
+            "query_id": 355,
+            "ground_truth": 834,
+            "answer": 1,
+            "options": [
+                834
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Practical Predicate Placement [COL] authors [VAL] Joseph M. Hellerstein [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1994\n \nCandidate records:\n[1]  [COL] title [VAL] Practical Predicate Placement [COL] authors [VAL] JM Hellerstein\n\n"
+        },
+        {
+            "query_id": 358,
+            "ground_truth": 41770,
+            "answer": 1,
+            "options": [
+                41770
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Cost-driven vertical class partitioning for methods in object oriented databases [COL] authors [VAL] Qing Li, Chi-Wai Fung, Kamalakar Karlapalem [COL] venue [VAL] VLDB J. [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] Cost-driven vertical class partitioning for methods in object oriented databases [COL] authors [VAL] CW Fung, K Karlapalem, Q Li [COL] venue [VAL] The VLDB Journal The International Journal on Very Large  &hellip;, [COL] year [VAL] 2003.0\n\n"
+        },
+        {
+            "query_id": 362,
+            "ground_truth": 14819,
+            "answer": 1,
+            "options": [
+                14819
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] A Framework for Change Diagnosis of Data Streams [COL] authors [VAL] Charu C. Aggarwal [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] A Framework for Diagnosing Changes in Evolving Data Streams [COL] authors [VAL] CC Aggarwal\n\n"
+        },
+        {
+            "query_id": 368,
+            "ground_truth": 18795,
+            "answer": 1,
+            "options": [
+                18795
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] W3QS: A Query System for the World-Wide Web [COL] authors [VAL] David Konopnicki, Oded Shmueli [COL] venue [VAL] VLDB [COL] year [VAL] 1995\n \nCandidate records:\n[1]  [COL] title [VAL] W3QS: A QuerySystem fortheWorld-Wide Web [COL] authors [VAL] DKO Shmueli [COL] venue [VAL] Intl. Conference on Very Large Data Bases\n\n"
+        },
+        {
+            "query_id": 379,
+            "ground_truth": 6136,
+            "answer": 1,
+            "options": [
+                6136
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] A survey of approaches to automatic schema matching [COL] authors [VAL] Philip A. Bernstein, Erhard Rahm [COL] venue [VAL] VLDB J. [COL] year [VAL] 2001\n \nCandidate records:\n[1]  [COL] title [VAL] A survey of approaches to automatic schema matching [COL] authors [VAL] PA Bernstein, E Rahm [COL] venue [VAL] VLDB Journal,\n\n"
+        },
+        {
+            "query_id": 425,
+            "ground_truth": 39480,
+            "answer": 1,
+            "options": [
+                39480
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Management of Multidimensional Discrete Data [COL] authors [VAL] Peter Baumann [COL] venue [VAL] VLDB J. [COL] year [VAL] 1994\n \nCandidate records:\n[1]  [COL] title [VAL] Management of multidimensional discrete data [COL] authors [VAL] P Baumann [COL] venue [VAL] The VLDB Journal The International Journal on Very Large  &hellip;, [COL] year [VAL] 1994.0\n\n"
+        },
+        {
+            "query_id": 444,
+            "ground_truth": 1115,
+            "answer": 1,
+            "options": [
+                1115
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Chain : Operator Scheduling for Memory Minimization in Data Stream Systems [COL] authors [VAL] Brian Babcock, Shivnath Babu, Rajeev Motwani, Mayur Datar [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] Chain : Operator Scheduling for Memory Minimization in Data Stream Systems [COL] authors [VAL] B Babcock, S Babu, M Datar, R Motwani [COL] venue [VAL] SIGMOD Conference, [COL] year [VAL] 2003.0\n\n"
+        },
+        {
+            "query_id": 461,
+            "ground_truth": 42727,
+            "answer": 1,
+            "options": [
+                42727
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] New Standard for Stored Procedures in SQL [COL] authors [VAL] Andrew Eisenberg [COL] venue [VAL] SIGMOD Record [COL] year [VAL] 1996\n \nCandidate records:\n[1]  [COL] title [VAL] New Standard for Stored Procedures in [COL] authors [VAL] A Eisenberg [COL] venue [VAL] SIGMOD Record, [COL] year [VAL] 1996.0\n\n"
+        },
+        {
+            "query_id": 464,
+            "ground_truth": 32121,
+            "answer": 1,
+            "options": [
+                32121
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Database Buffer Size Investigation for OLTP Workloads (Experience Paper) [COL] authors [VAL] Thin-Fong Tsuei, Allan Packer, Keng-Tai Ko [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1997\n \nCandidate records:\n[1]  [COL] title [VAL] Database buffer size investigation for OLTP workloads [COL] authors [VAL] TF Tsuei, AN Packer, KT Ko [COL] venue [VAL] Proceedings of the 1997 ACM SIGMOD international conference  &hellip;, [COL] year [VAL] 1997.0\n\n"
+        },
+        {
+            "query_id": 511,
+            "ground_truth": 5406,
+            "answer": 1,
+            "options": [
+                5406
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] BIRN-M: A Semantic Mediator for Solving Real-World Neuroscience Problems [COL] authors [VAL] Bertram Lud?scher, Maryann E. Martone, Amarnath Gupta [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] BIRN-M: A Semantic Mediator for Solving Real-World Neuroscience Problems [COL] authors [VAL] A Gupta, ME Martone [COL] venue [VAL] SIGMOD Conference, [COL] year [VAL] 2003.0\n\n"
+        },
+        {
+            "query_id": 512,
+            "ground_truth": 16624,
+            "answer": 1,
+            "options": [
+                16624
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] A Comparative Study of Alternative Middle Tier Caching Solutions to Support Dynamic Web Content Acceleration [COL] authors [VAL] Anindya Datta, Kaushik Dutta, Helen M. Thomas, Debra E. VanderMeer, Krithi Ramamritham, Dan Fishman [COL] venue [VAL] VLDB [COL] year [VAL] 2001\n \nCandidate records:\n[1]  [COL] title [VAL] A comparative study of alternative middle tier caching solutions [COL] authors [VAL] A Datta, K Dutta, D Fishman, K Ramamritham, H [COL] venue [VAL] Proceedings of the 2001 VLDB\n\n"
+        },
+        {
+            "query_id": 526,
+            "ground_truth": 10981,
+            "answer": 1,
+            "options": [
+                10981
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Integration Approaches for CIM [COL] authors [VAL] Moira C. Norrie [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1995\n \nCandidate records:\n[1]  [COL] title [VAL] Integration Approaches for CIM [COL] authors [VAL] MC Norrie\n\n"
+        },
+        {
+            "query_id": 535,
+            "ground_truth": 3690,
+            "answer": 1,
+            "options": [
+                3690
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] A Query Language and Optimization Techniques for Unstructured Data [COL] authors [VAL] Gerd G. Hillebrand, Peter Buneman, Susan B. Davidson, Dan Suciu [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1996\n \nCandidate records:\n[1]  [COL] title [VAL] A Query Language And Optimization Techniques For Unstructured Data?\u00bb In SIGMOD [COL] authors [VAL] P Buneman, S Davidson, G Hillebrand, D Suciu [COL] venue [VAL] San Diego,\n\n"
+        },
+        {
+            "query_id": 573,
+            "ground_truth": 7668,
+            "answer": 1,
+            "options": [
+                7668
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Fast, Randomized Join-Order Selection - Why Use Transformations? [COL] authors [VAL] Arjan Pellenkoft, C?sar A. Galindo-Legaria, Martin L. Kersten [COL] venue [VAL] VLDB [COL] year [VAL] 1994\n \nCandidate records:\n[1]  [COL] title [VAL] Fast, Randomized Join-Order Selection-Why Use Transformations? [COL] authors [VAL] C Galindo-Legaria, A Pellenkoft, ML Kersten [COL] venue [VAL] VLDB, [COL] year [VAL] 1994.0\n\n"
+        },
+        {
+            "query_id": 574,
+            "ground_truth": 36420,
+            "answer": 1,
+            "options": [
+                36420
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Expressing Business Rules [COL] authors [VAL] Ronald G. Ross [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2000\n \nCandidate records:\n[1]  [COL] title [VAL] Expressing Business Rules [COL] authors [VAL] RG Ross\n\n"
+        },
+        {
+            "query_id": 586,
+            "ground_truth": 59215,
+            "answer": 1,
+            "options": [
+                59215
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Eliminating Costly Redundant Computations from SQL Trigger Executions [COL] authors [VAL] Fran?ois Llirbat, Fran?oise Fabret, Eric Simon [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1997\n \nCandidate records:\n[1]  [COL] title [VAL] Eliminating Costly Redundant Computations from SQL Trigger Executions [COL] authors [VAL] F Llirbat, F Fabret, E Simon [COL] venue [VAL] SIGMOD Conference, [COL] year [VAL] 1997.0\n\n"
+        },
+        {
+            "query_id": 592,
+            "ground_truth": 20302,
+            "answer": 1,
+            "options": [
+                20302
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] DataSplash [COL] authors [VAL] Vuk Ercegovac, Allison Woodruff, Michael Stonebraker, Mark Lin, Mybrid Spalding, Alexander Aiken, Chris Olston, Michael Chu [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1998\n \nCandidate records:\n[1]  [COL] title [VAL] DataSplash [COL] authors [VAL] C Olston, A Woodruff, A Aiken, M Chu, V Ercegovac, [COL] venue [VAL] SIGMOD Conference, [COL] year [VAL] 1998.0\n\n"
+        },
+        {
+            "query_id": 597,
+            "ground_truth": 54393,
+            "answer": 1,
+            "options": [
+                54393
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] ANSI SQL Hierarchical Processing Can Fully Integrate Native XML [COL] authors [VAL] Michael M. David [COL] venue [VAL] SIGMOD Record [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] ANSI SQL Hierarchical Processing Can Fully Integrate Native XML. [COL] authors [VAL] MM David [COL] venue [VAL] SIGMOD Record, [COL] year [VAL] 2003.0\n\n"
+        },
+        {
+            "query_id": 603,
+            "ground_truth": 7068,
+            "answer": 1,
+            "options": [
+                7068
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Fast High-Dimensional Data Search in Incomplete Databases [COL] authors [VAL] Kian-Lee Tan, Cheng Hian Goh, Beng Chin Ooi [COL] venue [VAL] VLDB [COL] year [VAL] 1998\n \nCandidate records:\n[1]  [COL] title [VAL] Fast High-Dimensional Data Search in Incomplete Databases [COL] authors [VAL] BC Ooi, CH Goh, KL Tan [COL] venue [VAL] VLDB, [COL] year [VAL] 1998.0\n\n"
+        },
+        {
+            "query_id": 618,
+            "ground_truth": 11767,
+            "answer": 1,
+            "options": [
+                11767
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Continuous Nearest Neighbor Search [COL] authors [VAL] Dimitris Papadias, Yufei Tao, Qiongmao Shen [COL] venue [VAL] VLDB [COL] year [VAL] 2002\n \nCandidate records:\n[1]  [COL] title [VAL] Continuous Nearest Search [COL] authors [VAL] T Tao, D Papadias, Q Shen [COL] venue [VAL] 2002\n\n"
+        },
+        {
+            "query_id": 632,
+            "ground_truth": 20611,
+            "answer": 1,
+            "options": [
+                20611
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] A Theory of Redo Recovery [COL] authors [VAL] Mark R. Tuttle, David B. Lomet [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] A Theory of Redo Recovery [COL] authors [VAL] DB Lomet, MR Tuttle\n\n"
+        },
+        {
+            "query_id": 664,
+            "ground_truth": 2867,
+            "answer": 1,
+            "options": [
+                2867
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Repositories and Object Oriented Databases [COL] authors [VAL] Philip A. Bernstein [COL] venue [VAL] SIGMOD Record [COL] year [VAL] 1998\n \nCandidate records:\n[1]  [COL] title [VAL] Repositories and Object Oriented Databases [COL] authors [VAL] PA Bernstein [COL] venue [VAL] SIGMOD Record, [COL] year [VAL] 1998.0\n\n"
+        },
+        {
+            "query_id": 672,
+            "ground_truth": 19924,
+            "answer": 1,
+            "options": [
+                19924
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Inverted Files Versus Signature Files for Text Indexing [COL] authors [VAL] Kotagiri Ramamohanarao, Justin Zobel, Alistair Moffat [COL] venue [VAL] ACM Trans. Database Syst. [COL] year [VAL] 1998\n \nCandidate records:\n[1]  [COL] title [VAL] Inverted files versus signature files for text indexing [COL] authors [VAL] J Zobel, A Moffat, K Ramamohanarao [COL] venue [VAL] ACM Transactions on Database Systems, [COL] year [VAL] 1998.0\n\n"
+        },
+        {
+            "query_id": 689,
+            "ground_truth": 46598,
+            "answer": 1,
+            "options": [
+                46598
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Controlling Access to Published Data Using Cryptography [COL] authors [VAL] Gerome Miklau, Dan Suciu [COL] venue [VAL] VLDB [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] Controlling Access to Published Data Using Cryptography [COL] authors [VAL] G Miklau, D Suciu [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 2003.0\n\n"
+        },
+        {
+            "query_id": 694,
+            "ground_truth": 40289,
+            "answer": 1,
+            "options": [
+                40289
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] An Aspect of Query Optimization in Multidatabase Systems (Extended Abstract) [COL] authors [VAL] Chiang Lee, Hongjun Lu, Chia-Jung Chen [COL] venue [VAL] SIGMOD Record [COL] year [VAL] 1995\n \nCandidate records:\n[1]  [COL] title [VAL] An Aspect of Query Optimization in Multidatabase Systems [COL] authors [VAL] C Lee, CJ Chen, H Lu [COL] venue [VAL] SIGMOD RECORD, [COL] year [VAL] 1995.0\n\n"
+        },
+        {
+            "query_id": 718,
+            "ground_truth": 53843,
+            "answer": 1,
+            "options": [
+                53843
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] VQBD: Exploring Semistructured Data [COL] authors [VAL] Jihwang Yeo, Sudarshan S. Chawathe, Thomas Baby [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2001\n \nCandidate records:\n[1]  [COL] title [VAL] VQBD: Exploring Semistructured Data [COL] authors [VAL] SS Chawathe, T Baby, J Yeo\n\n"
+        },
+        {
+            "query_id": 736,
+            "ground_truth": 54270,
+            "answer": 1,
+            "options": [
+                54270
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] EOS: An Extensible Object Store [COL] authors [VAL] Euthimios Panagos, Alexandros Biliris [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1994\n \nCandidate records:\n[1]  [COL] title [VAL] EOS: An Extensible Object Store [COL] authors [VAL] A Biliris, E Panagos [COL] venue [VAL] SIGMOD Conference, [COL] year [VAL] 1994.0\n\n"
+        },
+        {
+            "query_id": 768,
+            "ground_truth": 26661,
+            "answer": 1,
+            "options": [
+                26661
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] MPEG-7 and Multimedia Database Systems [COL] authors [VAL] Harald Kosch [COL] venue [VAL] SIGMOD Record [COL] year [VAL] 2002\n \nCandidate records:\n[1]  [COL] title [VAL] MPEG-7 and Multimedia Database Systems [COL] authors [VAL] H Kosch [COL] venue [VAL] SIGMOD Record, [COL] year [VAL] 2002.0\n\n"
+        },
+        {
+            "query_id": 783,
+            "ground_truth": 29261,
+            "answer": 1,
+            "options": [
+                29261
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Holistic Twig Joins on Indexed XML Documents [COL] authors [VAL] Wei Wang, Haifeng Jiang, Hongjun Lu, Jeffrey Xu Yu [COL] venue [VAL] VLDB [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] Holistic Twig Joins on Indexed XML Documents [COL] authors [VAL] H Jiang, W Wang, H Lu, JX Yu [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 2003.0\n\n"
+        },
+        {
+            "query_id": 797,
+            "ground_truth": 24649,
+            "answer": 1,
+            "options": [
+                24649
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] SQL Open Heterogeneous Data Access [COL] authors [VAL] Berthold Reinwald, Hamid Pirahesh [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1998\n \nCandidate records:\n[1]  [COL] title [VAL] SQL Open Heterogeneous Data Access [COL] authors [VAL] B Reinwald, H Pirahesh\n\n"
+        },
+        {
+            "query_id": 801,
+            "ground_truth": 22705,
+            "answer": 1,
+            "options": [
+                22705
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] TOPAZ: a Cost-Based, Rule-Driven, Multi-Phase Parallelizer [COL] authors [VAL] Bernhard Mitschang, Clara Nippl [COL] venue [VAL] VLDB [COL] year [VAL] 1998\n \nCandidate records:\n[1]  [COL] title [VAL] TOPAZ: a Cost-Based, Rule-Driven, Multi-Phase Parallelizer [COL] authors [VAL] C Nippl, B Mitschang [COL] venue [VAL] 1998\n\n"
+        },
+        {
+            "query_id": 803,
+            "ground_truth": 51385,
+            "answer": 1,
+            "options": [
+                51385
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] COMBI-Operator: Database Support for Data Mining Applications [COL] authors [VAL] Wolfgang Lehner, Alexander Hinneburg, Dirk Habich [COL] venue [VAL] VLDB [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] COMBI-Operator: Database Support for Data Mining Applications [COL] authors [VAL] A Hinneburg, D Habich, W Lehner [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 2003.0\n\n"
+        },
+        {
+            "query_id": 804,
+            "ground_truth": 38816,
+            "answer": 1,
+            "options": [
+                38816
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] The Semantic Web: Semantics for Data on the Web [COL] authors [VAL] Vipul Kashyap, Stefan Decker [COL] venue [VAL] VLDB [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] The Semantic Web: Semantics for Data on the Web [COL] authors [VAL] S Decker, V Kashyap [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 2003.0\n\n"
+        },
+        {
+            "query_id": 816,
+            "ground_truth": 23840,
+            "answer": 1,
+            "options": [
+                23840
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] ToXgene: a template-based data generator for XML [COL] authors [VAL] Alberto O. Mendelzon, John Keenleyside, Denilson Barbosa, Kelly A. Lyons [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2002\n \nCandidate records:\n[1]  [COL] title [VAL] ToXgene: An extensible template-based data generator for XML. [COL] authors [VAL] D Barbosa, AO Mendelzon, J Keenleyside, KA Lyons\n\n"
+        },
+        {
+            "query_id": 819,
+            "ground_truth": 48541,
+            "answer": 1,
+            "options": [
+                48541
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Datawarehousing Has More Colours Than Just Black & White [COL] authors [VAL] Thomas Zurek, Markus Sinnwell [COL] venue [VAL] VLDB [COL] year [VAL] 1999\n \nCandidate records:\n[1]  [COL] title [VAL] Datawarehousing has more colours than just black and white [COL] authors [VAL] T Zurek, M Sinnwell [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 1999.0\n\n"
+        },
+        {
+            "query_id": 838,
+            "ground_truth": 1234,
+            "answer": 1,
+            "options": [
+                1234
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] QC-Trees: An Efficient Summary Structure for Semantic OLAP [COL] authors [VAL] Laks V. S. Lakshmanan, Jian Pei, Yan Zhao [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] QC-Trees: An Efficient Summary Structure for Semantic OLAP. [COL] authors [VAL] LVS Lakshmanan, J Pei, Y Zhao [COL] venue [VAL] SIGMOD Conference, [COL] year [VAL] 2003.0\n\n"
+        },
+        {
+            "query_id": 870,
+            "ground_truth": 5447,
+            "answer": 1,
+            "options": [
+                5447
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Web Services (Industrial Session) [COL] authors [VAL] Felipe Cabrera [COL] venue [VAL] VLDB [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] Web Services (Industrial Session) [COL] authors [VAL] F Cabrera\n\n"
+        },
+        {
+            "query_id": 871,
+            "ground_truth": 2041,
+            "answer": 1,
+            "options": [
+                2041
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Query Flocks: A Generalization of Association-Rule Mining [COL] authors [VAL] Chris Clifton, Svetlozar Nestorov, Rajeev Motwani, Shalom Tsur, Jeffrey D. Ullman, Arnon Rosenthal, Serge Abiteboul [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1998\n \nCandidate records:\n[1]  [COL] title [VAL] Query flocks: A generalization of association rules [COL] authors [VAL] D Tsur, S Abbiteboul, C Clifton, R Motwani, S [COL] venue [VAL] &hellip;  of ACM SIGMOD Conference on Management of Data (SIGMOD???98 &hellip;,\n\n"
+        },
+        {
+            "query_id": 877,
+            "ground_truth": 31696,
+            "answer": 1,
+            "options": [
+                31696
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Synthesis of Extended Transaction Models Using ACTA [COL] authors [VAL] Panos K. Chrysanthis, Krithi Ramamritham [COL] venue [VAL] ACM Trans. Database Syst. [COL] year [VAL] 1994\n \nCandidate records:\n[1]  [COL] title [VAL] Synthesis of extended transaction models using ACTA [COL] authors [VAL] PK Chrysanthis, K Ramamritham [COL] venue [VAL] ACM Transactions on Database Systems, [COL] year [VAL] 1994.0\n\n"
+        },
+        {
+            "query_id": 917,
+            "ground_truth": 17820,
+            "answer": 1,
+            "options": [
+                17820
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Improving Business Process Quality through Exception Understanding, Prediction, and Prevention [COL] authors [VAL] Fabio Casati, Daniela Grigori, Umeshwar Dayal, Ming-Chien Shan [COL] venue [VAL] VLDB [COL] year [VAL] 2001\n \nCandidate records:\n[1]  [COL] title [VAL] Improving Business Process Quality through Exception Understanding, Prediction, and Prevention [COL] authors [VAL] F Casati, U Dayal, D Grigori, MC Shan [COL] venue [VAL] Procs. of\n\n"
+        },
+        {
+            "query_id": 927,
+            "ground_truth": 28727,
+            "answer": 1,
+            "options": [
+                28727
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Inferring Function Semantics to Optimize Queries [COL] authors [VAL] Mitch Cherniack, Stanley B. Zdonik [COL] venue [VAL] VLDB [COL] year [VAL] 1998\n \nCandidate records:\n[1]  [COL] title [VAL] Inferring Function Semantics to Optimize Queries [COL] authors [VAL] M Cherniack, SB Zdonik [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 1998.0\n\n"
+        },
+        {
+            "query_id": 929,
+            "ground_truth": 55083,
+            "answer": 1,
+            "options": [
+                55083
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Efficient Testing of High Performance Transaction Processing Systems [COL] authors [VAL] D. Wildfogel, Ramana Yerneni [COL] venue [VAL] VLDB [COL] year [VAL] 1997\n \nCandidate records:\n[1]  [COL] title [VAL] Efficient Testing of High Performance Transaction Processing Systems [COL] authors [VAL] D Wildfogel, R Yerneni [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 1997.0\n\n"
+        },
+        {
+            "query_id": 937,
+            "ground_truth": 34400,
+            "answer": 1,
+            "options": [
+                34400
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Synchronization and Recovery in a Client-Server Storage System [COL] authors [VAL] Alexandros Biliris, Euthimios Panagos [COL] venue [VAL] VLDB J. [COL] year [VAL] 1997\n \nCandidate records:\n[1]  [COL] title [VAL] Synchronization and recovery in a client-server storage system [COL] authors [VAL] E Panagos, A Biliris [COL] venue [VAL] The VLDB Journal The International Journal on Very Large  &hellip;, [COL] year [VAL] 1997.0\n\n"
+        },
+        {
+            "query_id": 940,
+            "ground_truth": 58897,
+            "answer": 1,
+            "options": [
+                58897
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Index Research: Forest or Trees? (Panel Abstract) [COL] authors [VAL] Joseph M. Hellerstein [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2000\n \nCandidate records:\n[1]  [COL] title [VAL] Indexing Research: Forest or Trees? [COL] authors [VAL] JM Hellerstein [COL] venue [VAL] SIGMOD RECORD, [COL] year [VAL] 2000.0\n\n"
+        },
+        {
+            "query_id": 941,
+            "ground_truth": 36875,
+            "answer": 1,
+            "options": [
+                36875
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] NonStop SQL: Scalability and Availability for Decision Support [COL] authors [VAL] Susanne Englert [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1994\n \nCandidate records:\n[1]  [COL] title [VAL] NonStop SQL: Scalability and Availability for Decision Support [COL] authors [VAL] S Englert [COL] venue [VAL] SIGMOD Conference, [COL] year [VAL] 1994.0\n\n"
+        },
+        {
+            "query_id": 953,
+            "ground_truth": 11996,
+            "answer": 1,
+            "options": [
+                11996
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Materialized Views Selection in a Multidimensional Database [COL] authors [VAL] Ernest Teniente, Elena Baralis, Stefano Paraboschi [COL] venue [VAL] VLDB [COL] year [VAL] 1997\n \nCandidate records:\n[1]  [COL] title [VAL] andE. Teniente. Materialized view selection in a multidimensional database [COL] authors [VAL] E Baralis, S Paraboschi [COL] venue [VAL] Proc. of the 23rd VLDB\n\n"
+        },
+        {
+            "query_id": 979,
+            "ground_truth": 45205,
+            "answer": 1,
+            "options": [
+                45205
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Red Brick Warehouse: A Read-Mostly RDBMS for Open SMP Platforms [COL] authors [VAL] Phillip M. Fernandez [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1994\n \nCandidate records:\n[1]  [COL] title [VAL] Red Brick Warehouse: A Read-Mostly RDBMS for Open SMP Platforms [COL] authors [VAL] PM Fernandez [COL] venue [VAL] Proc. ACM SIGMOD International Conference on Management of  &hellip;, [COL] year [VAL] 1994.0\n\n"
+        },
+        {
+            "query_id": 981,
+            "ground_truth": 4390,
+            "answer": 1,
+            "options": [
+                4390
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Implementation Aspects of an Object-Oriented DBMS [COL] authors [VAL] Ilker Durusoy, Cetin Ozkan, Mehmet Altinel, Asuman Dogac [COL] venue [VAL] SIGMOD Record [COL] year [VAL] 1995\n \nCandidate records:\n[1]  [COL] title [VAL] Implementation Aspects of an Object-Oriented DBMS [COL] authors [VAL] A Dogac, M Altinel, C Ozkan, I Durusoy [COL] venue [VAL] SIGMOD RECORD, [COL] year [VAL] 1995.0\n\n"
+        },
+        {
+            "query_id": 991,
+            "ground_truth": 22692,
+            "answer": 1,
+            "options": [
+                22692
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Building Hierarchical Classifiers Using Class Proximity [COL] authors [VAL] Shiang Chen Liew, Senqiang Zhou, Ke Wang [COL] venue [VAL] VLDB [COL] year [VAL] 1999\n \nCandidate records:\n[1]  [COL] title [VAL] Building Hierarchical Classifiers Using Class Proximity [COL] authors [VAL] K Wang, S Zhou, SC Liew [COL] venue [VAL] VLDB, [COL] year [VAL] 1999.0\n\n"
+        },
+        {
+            "query_id": 1004,
+            "ground_truth": 6154,
+            "answer": 1,
+            "options": [
+                6154
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Fault-tolerant, Load-balancing Queries in Telegraph [COL] authors [VAL] Mehul A. Shah, Sirish Chandrasekaran [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2001\n \nCandidate records:\n[1]  [COL] title [VAL] Fault-tolerant, Load-balancing Queries in Telegraph [COL] authors [VAL] MA Shah, S Chandrasekaran [COL] venue [VAL] Proceedings of the 2001 ACM SIGMOD international conference  &hellip;, [COL] year [VAL] 2001.0\n\n"
+        },
+        {
+            "query_id": 1045,
+            "ground_truth": 51870,
+            "answer": 1,
+            "options": [
+                51870
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Goal-Oriented Buffer Management Revisited [COL] authors [VAL] Kurt P. Brown, Michael J. Carey, Miron Livny [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1996\n \nCandidate records:\n[1]  [COL] title [VAL] Goal-oriented buffer management revisited [COL] authors [VAL] KP Brown, MJ Carey, M Livny [COL] venue [VAL] Proceedings of the 1996 ACM SIGMOD international conference  &hellip;, [COL] year [VAL] 1996.0\n\n"
+        },
+        {
+            "query_id": 1062,
+            "ground_truth": 4529,
+            "answer": 1,
+            "options": [
+                4529
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Ptool: A Scalable Persistent Object Manager [COL] authors [VAL] Xiao Qin, Robert L. Grossman [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1994\n \nCandidate records:\n[1]  [COL] title [VAL] Ptool: a scalable persistent object manager [COL] authors [VAL] RL Grossman, X Qin [COL] venue [VAL] Proceedings of the 1994 ACM SIGMOD international conference  &hellip;, [COL] year [VAL] 1994.0\n\n"
+        },
+        {
+            "query_id": 1086,
+            "ground_truth": 35919,
+            "answer": 1,
+            "options": [
+                35919
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Declustering of Key-Based Partitioned Signature Files [COL] authors [VAL] Pavel Zezula, Paolo Ciaccia, Paolo Tiberio [COL] venue [VAL] ACM Trans. Database Syst. [COL] year [VAL] 1996\n \nCandidate records:\n[1]  [COL] title [VAL] Declustering of key-based partitioned signature files [COL] authors [VAL] P Ciaccia, P Tiberio, P Zezula [COL] venue [VAL] ACM Transactions on Database Systems, [COL] year [VAL] 1996.0\n\n"
+        },
+        {
+            "query_id": 1090,
+            "ground_truth": 2633,
+            "answer": 1,
+            "options": [
+                2633
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] PicoDBMS: Validation and Experience [COL] authors [VAL] Philippe Pucheral, Christophe Bobineau, Luc Bouganim, Patrick Valduriez, Nicolas Anciaux [COL] venue [VAL] VLDB [COL] year [VAL] 2001\n \nCandidate records:\n[1]  [COL] title [VAL] PicoDBMS: Validation and Experience'. 27th Int [COL] authors [VAL] N Anciaux, C Bobineau, L Bouganim, P Pucheral, P [COL] venue [VAL] Conf. on Very Large Data Bases,\n\n"
+        },
+        {
+            "query_id": 1093,
+            "ground_truth": 18061,
+            "answer": 1,
+            "options": [
+                18061
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Extracting Entity Profiles from Semistructured Information Spaces [COL] authors [VAL] Robert A. Nado, Scott B. Huffman [COL] venue [VAL] SIGMOD Record [COL] year [VAL] 1997\n \nCandidate records:\n[1]  [COL] title [VAL] Extracting Entity Profiles from Semistructured Information Spaces [COL] authors [VAL] RA Nado, SB Huffman [COL] venue [VAL] SIGMOD Record, [COL] year [VAL] 1997.0\n\n"
+        },
+        {
+            "query_id": 1100,
+            "ground_truth": 28085,
+            "answer": 1,
+            "options": [
+                28085
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Use of a Component Architecture in Integrating Relational and Non-relational Storage Systems [COL] authors [VAL] Robert G. Atkinson [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1995\n \nCandidate records:\n[1]  [COL] title [VAL] Use of a component architecture in integrating relational and non-relational [COL] authors [VAL] R Atkinson [COL] venue [VAL] Proceedings of the 1995 ACM SIGMOD international conference  &hellip;, [COL] year [VAL] 1995.0\n\n"
+        },
+        {
+            "query_id": 1125,
+            "ground_truth": 7080,
+            "answer": 1,
+            "options": [
+                7080
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Shutdown, Budget, and Funding [COL] authors [VAL] Xiaolei Qian [COL] venue [VAL] SIGMOD Record [COL] year [VAL] 1996\n \nCandidate records:\n[1]  [COL] title [VAL] Shutdown, Budget, and Funding [COL] authors [VAL] X Qian [COL] venue [VAL] SIGMOD Record, [COL] year [VAL] 1996.0\n\n"
+        },
+        {
+            "query_id": 1151,
+            "ground_truth": 584,
+            "answer": 1,
+            "options": [
+                584
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] A performance study of four index structures for set-valued attributes of low cardinality [COL] authors [VAL] Guido Moerkotte, Sven Helmer [COL] venue [VAL] VLDB J. [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] A performance study of four index structures for set-valued attributes of low cardinality [COL] authors [VAL] S Helmer, G Moerkotte [COL] venue [VAL] The VLDB Journal The International Journal on Very Large  &hellip;, [COL] year [VAL] 2003.0\n\n"
+        },
+        {
+            "query_id": 1161,
+            "ground_truth": 1068,
+            "answer": 1,
+            "options": [
+                1068
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Semantic and Schematic Similarities Between Database Objects: A Context-Based Approach [COL] authors [VAL] Vipul Kashyap, Amit P. Sheth [COL] venue [VAL] VLDB J. [COL] year [VAL] 1996\n \nCandidate records:\n[1]  [COL] title [VAL] Semantic and schematic similarities between database objects: A context-based approach [COL] authors [VAL] V Kashayp, A Sheth [COL] venue [VAL] The VLDB journal,\n\n"
+        },
+        {
+            "query_id": 1172,
+            "ground_truth": 40181,
+            "answer": 1,
+            "options": [
+                40181
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Online Association Rule Mining [COL] authors [VAL] Christian Hidber [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1999\n \nCandidate records:\n[1]  [COL] title [VAL] Online Association Rule Mining, SIGMOD 1999 [COL] authors [VAL] C Hidber [COL] venue [VAL] Proceedings ACM SIGMOD International Conference on  &hellip;,\n\n"
+        },
+        {
+            "query_id": 1200,
+            "ground_truth": 43293,
+            "answer": 1,
+            "options": [
+                43293
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Dynamic Multi-Resource Load Balancing in Parallel Database Systems [COL] authors [VAL] Robert Marek, Erhard Rahm [COL] venue [VAL] VLDB [COL] year [VAL] 1995\n \nCandidate records:\n[1]  [COL] title [VAL] Dynamic multi-resource load balancing in parallel DB systems [COL] authors [VAL] E Rahm, R Marek [COL] venue [VAL] International Conf. on Very Large Data Bases (VLDB),\n\n"
+        },
+        {
+            "query_id": 1215,
+            "ground_truth": 35307,
+            "answer": 1,
+            "options": [
+                35307
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] BHUNT: Automatic Discovery of Fuzzy Algebraic Constraints in Relational Data [COL] authors [VAL] Peter J. Haas, Paul Brown [COL] venue [VAL] VLDB [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] BHUNT: Automatic discovery of fuzzy algebraic constraints in relational data [COL] authors [VAL] PJ Haas, PG Brown [COL] venue [VAL] Proc. 29th\n\n"
+        },
+        {
+            "query_id": 1219,
+            "ground_truth": 42767,
+            "answer": 1,
+            "options": [
+                42767
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] In Cyber Space No One can Hear You Scream [COL] authors [VAL] Chris Pound [COL] venue [VAL] VLDB [COL] year [VAL] 1999\n \nCandidate records:\n[1]  [COL] title [VAL] In Cyber Space No One can Hear You Scream [COL] authors [VAL] C Pound [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 1999.0\n\n"
+        },
+        {
+            "query_id": 1269,
+            "ground_truth": 33510,
+            "answer": 1,
+            "options": [
+                33510
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Efficient Algorithms for Mining Outliers from Large Data Sets [COL] authors [VAL] Kyuseok Shim, Sridhar Ramaswamy, Rajeev Rastogi [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2000\n \nCandidate records:\n[1]  [COL] title [VAL] Efficient Algorithms for Mining Outliers from Large Data Sets [COL] authors [VAL] R Sridhar, R Rajeev, S Kyuseok [COL] venue [VAL] Proceedings of the ACM SIGMOD Conference,\n\n"
+        },
+        {
+            "query_id": 1275,
+            "ground_truth": 54104,
+            "answer": 1,
+            "options": [
+                54104
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Efficient Processing of Joins on Set-valued Attributes [COL] authors [VAL] Nikos Mamoulis [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] Efficient Processing of Joins on Set-valued Attributes [COL] authors [VAL] N Mamoulis [COL] venue [VAL] SIGMOD Conference, [COL] year [VAL] 2003.0\n\n"
+        },
+        {
+            "query_id": 1280,
+            "ground_truth": 12611,
+            "answer": 1,
+            "options": [
+                12611
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Automata Theory for XML Researchers [COL] authors [VAL] Frank Neven [COL] venue [VAL] SIGMOD Record [COL] year [VAL] 2002\n \nCandidate records:\n[1]  [COL] title [VAL] Automata Theory for XML Researchers [COL] authors [VAL] F Neven [COL] venue [VAL] SIGMOD Record, [COL] year [VAL] 2002.0\n\n"
+        },
+        {
+            "query_id": 1302,
+            "ground_truth": 39303,
+            "answer": 1,
+            "options": [
+                39303
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] RP*: A Family of Order Preserving Scalable Distributed Data Structures [COL] authors [VAL] Witold Litwin, Marie-Anne Neimat, Donovan A. Schneider [COL] venue [VAL] VLDB [COL] year [VAL] 1994\n \nCandidate records:\n[1]  [COL] title [VAL] RP*: A Family of Order-Preserving Scalable Distributed Data Structures, 20 thIntl [COL] authors [VAL] W Litwin, MA Neimat, D Schneider [COL] venue [VAL] Conf. on Very Large Databases (VLDB???94),\n\n"
+        },
+        {
+            "query_id": 1304,
+            "ground_truth": 5941,
+            "answer": 1,
+            "options": [
+                5941
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Going public: open-source databases and database research [COL] authors [VAL] Philippe Bonnet [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2002\n \nCandidate records:\n[1]  [COL] title [VAL] Going public: open-source databases and database research [COL] authors [VAL] P Bonnet [COL] venue [VAL] SIGMOD Conference, [COL] year [VAL] 2002.0\n\n"
+        },
+        {
+            "query_id": 1306,
+            "ground_truth": 18513,
+            "answer": 1,
+            "options": [
+                18513
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] QXtract: A Building Block for Efficient Information Extraction from Plain-Text Databases [COL] authors [VAL] Luis Gravano, Eugene Agichtein [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] QXtract: a building block for efficient information extraction from text databases [COL] authors [VAL] E Agichtein, L Gravano [COL] venue [VAL] Proceedings of the 2003 ACM SIGMOD international conference  &hellip;, [COL] year [VAL] 2003.0\n\n"
+        },
+        {
+            "query_id": 1328,
+            "ground_truth": 28191,
+            "answer": 1,
+            "options": [
+                28191
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] A Framework for Information Visualisation [COL] authors [VAL] Peter J. Barclay, Kenneth J. Mitchell, Jessie B. Kennedy [COL] venue [VAL] SIGMOD Record [COL] year [VAL] 1996\n \nCandidate records:\n[1]  [COL] title [VAL] A Framework for Information Visualisation [COL] authors [VAL] JB Kennedy, KJ Mitchell, PJ Barclay [COL] venue [VAL] SIGMOD Record, [COL] year [VAL] 1996.0\n\n"
+        },
+        {
+            "query_id": 1345,
+            "ground_truth": 4485,
+            "answer": 1,
+            "options": [
+                4485
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Optimizing Disjunctive Queries with Expensive Predicates [COL] authors [VAL] Alfons Kemper, Guido Moerkotte, Michael Steinbrunn, Klaus Peithner [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1994\n \nCandidate records:\n[1]  [COL] title [VAL] Optimizing Disjunctive Queries with Expensive Predicates [COL] authors [VAL] A Kernper, G Moerkotte, K Peithnert, M Steinbrunn\n\n"
+        },
+        {
+            "query_id": 1359,
+            "ground_truth": 2303,
+            "answer": 1,
+            "options": [
+                2303
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Congressional Samples for Approximate Answering of Group-By Queries [COL] authors [VAL] Viswanath Poosala, Swarup Acharya, Phillip B. Gibbons [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2000\n \nCandidate records:\n[1]  [COL] title [VAL] Congressional Samples for Approximate Answering of Group-By Queries [COL] authors [VAL] S Acharya, PB Gibbons, V Poosala [COL] venue [VAL] SIGMOD Conference, [COL] year [VAL] 2000.0\n\n"
+        },
+        {
+            "query_id": 1375,
+            "ground_truth": 20476,
+            "answer": 1,
+            "options": [
+                20476
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Analysis of predictive spatio-temporal queries [COL] authors [VAL] Dimitris Papadias, Jimeng Sun, Yufei Tao [COL] venue [VAL] ACM Trans. Database Syst. [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] Analysis of Predictive Spatio-Temporal Queries [COL] authors [VAL] Y Tao, J Sun, D Papadias [COL] venue [VAL] ACM Transactions on Database Systems, [COL] year [VAL] 2003.0\n\n"
+        },
+        {
+            "query_id": 1387,
+            "ground_truth": 39924,
+            "answer": 1,
+            "options": [
+                39924
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Implementing Deletion in B+-Trees [COL] authors [VAL] Jan Jannink [COL] venue [VAL] SIGMOD Record [COL] year [VAL] 1995\n \nCandidate records:\n[1]  [COL] title [VAL] Implementing Deletion in B+-Trees [COL] authors [VAL] J Jannink [COL] venue [VAL] SIGMOD Record, [COL] year [VAL] 1995.0\n\n"
+        },
+        {
+            "query_id": 1422,
+            "ground_truth": 2434,
+            "answer": 1,
+            "options": [
+                2434
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] On the Discovery of Interesting Patterns in Association Rules [COL] authors [VAL] Sridhar Ramaswamy, Sameer Mahajan, Abraham Silberschatz [COL] venue [VAL] VLDB [COL] year [VAL] 1998\n \nCandidate records:\n[1]  [COL] title [VAL] On the Discovery of Interesting Patterns in Association Rules [COL] authors [VAL] S Ramaswamy, S Mahajan, A Silberschatz [COL] venue [VAL] VLDB, [COL] year [VAL] 1998.0\n\n"
+        },
+        {
+            "query_id": 1427,
+            "ground_truth": 55179,
+            "answer": 1,
+            "options": [
+                55179
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Estimating the Selectivity of XML Path Expressions for Internet Scale Applications [COL] authors [VAL] Ashraf Aboulnaga, Jeffrey F. Naughton, Alaa R. Alameldeen [COL] venue [VAL] VLDB [COL] year [VAL] 2001\n \nCandidate records:\n[1]  [COL] title [VAL] Estimating the selectivity of XML path expressions for internet scale applications, in ???VLDB 2001 [COL] authors [VAL] A Aboulnaga, AR Alameldeen, JF Naughton [COL] venue [VAL] Proceedings of 27th International Conference on Very Large  &hellip;,\n\n"
+        },
+        {
+            "query_id": 1433,
+            "ground_truth": 2806,
+            "answer": 1,
+            "options": [
+                2806
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Query Execution Techniques for Caching Expensive Methods [COL] authors [VAL] Joseph M. Hellerstein, Jeffrey F. Naughton [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1996\n \nCandidate records:\n[1]  [COL] title [VAL] Query execution techniques forcaching expensive methods [COL] authors [VAL] JM Hellerstein, J Naughton [COL] venue [VAL] Proc. of the ACM SIGMOD Intl. Conferenceon Managementof\n\n"
+        },
+        {
+            "query_id": 1450,
+            "ground_truth": 18160,
+            "answer": 1,
+            "options": [
+                18160
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Response to A Close Look at the IFO Data Model [COL] authors [VAL] Serge Abiteboul, Richard Hull [COL] venue [VAL] SIGMOD Record [COL] year [VAL] 1995\n \nCandidate records:\n[1]  [COL] title [VAL] Response to ???A close look at the IFO data model??? [COL] authors [VAL] S Abiteboul, R Hull [COL] venue [VAL] ACM SIGMOD Record, [COL] year [VAL] 1995.0\n\n"
+        },
+        {
+            "query_id": 1459,
+            "ground_truth": 20430,
+            "answer": 1,
+            "options": [
+                20430
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] SEQUOIA 2000 Metadata Schema for Satellite Images [COL] authors [VAL] Michael Stonebraker, Jean T. Anderson [COL] venue [VAL] SIGMOD Record [COL] year [VAL] 1994\n \nCandidate records:\n[1]  [COL] title [VAL] SEQUOIA 2000 Metadata Schema for Satellite Images [COL] authors [VAL] JT Anderson, M Stonebraker [COL] venue [VAL] SIGMOD Record, [COL] year [VAL] 1994.0\n\n"
+        },
+        {
+            "query_id": 1478,
+            "ground_truth": 11551,
+            "answer": 1,
+            "options": [
+                11551
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Innovation in Database Management: Computer Science vs. Engineering [COL] authors [VAL] Kenneth R. Jacobs [COL] venue [VAL] VLDB [COL] year [VAL] 1997\n \nCandidate records:\n[1]  [COL] title [VAL] Innovation in Database Management: Computer Science vs. Engineering [COL] authors [VAL] KR Jacobs [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 1997.0\n\n"
+        },
+        {
+            "query_id": 1504,
+            "ground_truth": 40796,
+            "answer": 1,
+            "options": [
+                40796
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Computing complete answers to queries in the presence of limited access patterns [COL] authors [VAL] Chen Li [COL] venue [VAL] VLDB J. [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] Computing Complete Answers to Queries in the Presence of Limited Access Patterns (Revision) [COL] authors [VAL] C Li\n\n"
+        },
+        {
+            "query_id": 1509,
+            "ground_truth": 53775,
+            "answer": 1,
+            "options": [
+                53775
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Counting, Enumerating, and Sampling of Execution Plans in a Cost-Based Query Optimizer [COL] authors [VAL] C?sar A. Galindo-Legaria, Florian Waas [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2000\n \nCandidate records:\n[1]  [COL] title [VAL] Counting, Enumerating, and Sampling of Execution Plans in a Cost-Based Query Optimizer [COL] authors [VAL] F Waas, C Galindo-Legaria [COL] venue [VAL] SIGMOD Conference, [COL] year [VAL] 2000.0\n\n"
+        },
+        {
+            "query_id": 1514,
+            "ground_truth": 11104,
+            "answer": 1,
+            "options": [
+                11104
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Local Dimensionality Reduction: A New Approach to Indexing High Dimensional Spaces [COL] authors [VAL] Kaushik Chakrabarti, Sharad Mehrotra [COL] venue [VAL] VLDB [COL] year [VAL] 2000\n \nCandidate records:\n[1]  [COL] title [VAL] Local dimensionality reduction: A new approach to indexing high dimensional databases [COL] authors [VAL] K Chakrabarti, S Mehrotra [COL] venue [VAL] Proc. 26th Int. Conf. Very Large\n\n"
+        },
+        {
+            "query_id": 1522,
+            "ground_truth": 27846,
+            "answer": 1,
+            "options": [
+                27846
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Optimizing Relational Queries in Connection Hypergraphs: Nested Queries, Views, and Binding Propagations [COL] authors [VAL] Jia Liang Han [COL] venue [VAL] VLDB J. [COL] year [VAL] 1998\n \nCandidate records:\n[1]  [COL] title [VAL] Optimizing relational queries in connection hypergraphs: nested queries, views, and binding [COL] authors [VAL] JL Han [COL] venue [VAL] The VLDB Journal The International Journal on Very Large  &hellip;, [COL] year [VAL] 1998.0\n\n"
+        },
+        {
+            "query_id": 1536,
+            "ground_truth": 60898,
+            "answer": 1,
+            "options": [
+                60898
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] The TreeScape System: Reuse of Pre-Computed Aggregates over Irregular OLAP Hierarchies [COL] authors [VAL] Curtis E. Dyreson, Torben Bach Pedersen, Christian S. Jensen [COL] venue [VAL] VLDB [COL] year [VAL] 2000\n \nCandidate records:\n[1]  [COL] title [VAL] The TreeScape System: Reuse of Pre-Computed Aggregates over Irregular OLAP Hierarchies [COL] authors [VAL] TB Pedersen, CS Jensen, CE Dyreson [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 2000.0\n\n"
+        },
+        {
+            "query_id": 1553,
+            "ground_truth": 32752,
+            "answer": 1,
+            "options": [
+                32752
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Ordered Shared Locks for Real-Time Databases [COL] authors [VAL] Richard Jeffers, Divyakant Agrawal, Amr El Abbadi, Lijing Lin [COL] venue [VAL] VLDB J. [COL] year [VAL] 1995\n \nCandidate records:\n[1]  [COL] title [VAL] Ordered shared locks for real-time databases [COL] authors [VAL] D Agrawal, A El Abbadi, R Jeffers, L Lin [COL] venue [VAL] The VLDB Journal The International Journal on Very Large  &hellip;, [COL] year [VAL] 1995.0\n\n"
+        },
+        {
+            "query_id": 1592,
+            "ground_truth": 40550,
+            "answer": 1,
+            "options": [
+                40550
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] The Mirror MMDBMS Architecture [COL] authors [VAL] Mark G. L. M. van Doorn, Arjen P. de Vries, Henk M. Blanken, Peter M. G. Apers [COL] venue [VAL] VLDB [COL] year [VAL] 1999\n \nCandidate records:\n[1]  [COL] title [VAL] The Mirror MMDBMS architecture [COL] authors [VAL] A De Vries, M Van Doorn, H Blanken, P Apers [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 1999.0\n\n"
+        },
+        {
+            "query_id": 1609,
+            "ground_truth": 3502,
+            "answer": 1,
+            "options": [
+                3502
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] The Jungle Database Search Engine [COL] authors [VAL] Linas Bukauskas, Curtis E. Dyreson, Michael H. B?hlen [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1999\n \nCandidate records:\n[1]  [COL] title [VAL] The Jungle Database Search Engine [COL] authors [VAL] M Bohlen, L Bukauskas, C Dyreson\n\n"
+        },
+        {
+            "query_id": 1610,
+            "ground_truth": 7403,
+            "answer": 1,
+            "options": [
+                7403
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Semantic Video Indexing: Approach and Issue [COL] authors [VAL] Arun Hampapur [COL] venue [VAL] SIGMOD Record [COL] year [VAL] 1999\n \nCandidate records:\n[1]  [COL] title [VAL] Semantic Video Indexing: Approach and Issues [COL] authors [VAL] A Hampapur [COL] venue [VAL] SIGMOD Record, [COL] year [VAL] 1999.0\n\n"
+        },
+        {
+            "query_id": 1614,
+            "ground_truth": 6710,
+            "answer": 1,
+            "options": [
+                6710
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Computing Geographical Scopes of Web Resources [COL] authors [VAL] Luis Gravano, Junyan Ding, Narayanan Shivakumar [COL] venue [VAL] VLDB [COL] year [VAL] 2000\n \nCandidate records:\n[1]  [COL] title [VAL] Computing Geographical Scopes of Web Resources. in proceedings of the 26th [COL] authors [VAL] J Ding, L Gravano, N Shivakumar [COL] venue [VAL] VLBD Conference,\n\n"
+        },
+        {
+            "query_id": 1628,
+            "ground_truth": 44735,
+            "answer": 1,
+            "options": [
+                44735
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] The LyriC Language: Querying Constraint Objects [COL] authors [VAL] Alexander Brodsky, Yoram Kornatzky [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1995\n \nCandidate records:\n[1]  [COL] title [VAL] The LyriC Language: Querying Constraint Objects [COL] authors [VAL] A Brodsky, Y Kornatzky\n\n"
+        },
+        {
+            "query_id": 1650,
+            "ground_truth": 18459,
+            "answer": 1,
+            "options": [
+                18459
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Caprera: An Activity Framework for Transaction Processing on Wide-Area Networks [COL] authors [VAL] Suresh Kumar, Eng-Kee Kwang, Divyakant Agrawal [COL] venue [VAL] VLDB [COL] year [VAL] 1997\n \nCandidate records:\n[1]  [COL] title [VAL] Caprera: An Activity Framework for Transaction Processing on Wide-Area Networks [COL] authors [VAL] S Kumar, EK Kwang, D Agrawal [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 1997.0\n\n"
+        },
+        {
+            "query_id": 1651,
+            "ground_truth": 16024,
+            "answer": 1,
+            "options": [
+                16024
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] WISE-Integrator: An Automatic Integrator of Web Search Interfaces for E-Commerce [COL] authors [VAL] Clement T. Yu, Hai He, Zonghuan Wu, Weiyi Meng [COL] venue [VAL] VLDB [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] WISE-Integrator: An Automatic Integrator of Web Search Interfaces for E-Commerce [COL] authors [VAL] H He, W Meng, C Yu, Z Wu [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 2003.0\n\n"
+        },
+        {
+            "query_id": 1664,
+            "ground_truth": 1020,
+            "answer": 1,
+            "options": [
+                1020
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Coalescing in Temporal Databases [COL] authors [VAL] Michael D. Soo, Richard T. Snodgrass, Michael H. B?hlen [COL] venue [VAL] VLDB [COL] year [VAL] 1996\n \nCandidate records:\n[1]  [COL] title [VAL] Coalescing in Temporal Databases [COL] authors [VAL] MH Bijhlen, RT Snodgrass, MD Soo\n\n"
+        },
+        {
+            "query_id": 1686,
+            "ground_truth": 2222,
+            "answer": 1,
+            "options": [
+                2222
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] An Introduction to Spatial Database Systems [COL] authors [VAL] Ralf Hartmut G?ting [COL] venue [VAL] VLDB J. [COL] year [VAL] 1994\n \nCandidate records:\n[1]  [COL] title [VAL] An Introduction to Spatial Database Systems [COL] authors [VAL] RH Gtlting [COL] venue [VAL] Spatial Database Systems of the VLDB Journal,\n\n"
+        },
+        {
+            "query_id": 1691,
+            "ground_truth": 31291,
+            "answer": 1,
+            "options": [
+                31291
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] CubeExplorer: online exploration of data cubes [COL] authors [VAL] Jian Pei, Guozhu Dong, Ke Wang, Jiawei Han, Jianyong Wang [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2002\n \nCandidate records:\n[1]  [COL] title [VAL] CubeExplorer: online exploration of data cubes [COL] authors [VAL] J Han, J Wang, G Dong, J Pei, K Wang\n\n"
+        },
+        {
+            "query_id": 1700,
+            "ground_truth": 44608,
+            "answer": 1,
+            "options": [
+                44608
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Query by Humming - in Action with its Technology Revealed [COL] authors [VAL] Yunyue Zhu, Xiaojian Zhao, Dennis Shasha [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] Query by Humming - in Action with its Technology Revealed [COL] authors [VAL] Y Zhu, D Shasha, X Zhao [COL] venue [VAL] SIGMOD Conference, [COL] year [VAL] 2003.0\n\n"
+        },
+        {
+            "query_id": 1707,
+            "ground_truth": 42389,
+            "answer": 1,
+            "options": [
+                42389
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Using SQL to Build New Aggregates and Extenders for Object- Relational Systems [COL] authors [VAL] Haixun Wang, Carlo Zaniolo [COL] venue [VAL] VLDB [COL] year [VAL] 2000\n \nCandidate records:\n[1]  [COL] title [VAL] Using SQL to Build New Aggregates and Extenders for Object-Relational Systems [COL] authors [VAL] H Wang, C Zaniolo [COL] venue [VAL] Proceedings of the 26th International Conference on Very  &hellip;, [COL] year [VAL] 2000.0\n\n"
+        },
+        {
+            "query_id": 1709,
+            "ground_truth": 31800,
+            "answer": 1,
+            "options": [
+                31800
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Influence Sets Based on Reverse Nearest Neighbor Queries [COL] authors [VAL] S. Muthukrishnan, Flip Korn [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2000\n \nCandidate records:\n[1]  [COL] title [VAL] Influence Sets Based on Reverse Nearest Neighbor Queries [COL] authors [VAL] F Korn, S Muthukrishnan [COL] venue [VAL] SIGMOD Conference, [COL] year [VAL] 2000.0\n\n"
+        },
+        {
+            "query_id": 1714,
+            "ground_truth": 2178,
+            "answer": 1,
+            "options": [
+                2178
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Fast Computation of Sparse Datacubes [COL] authors [VAL] Divesh Srivastava, Kenneth A. Ross [COL] venue [VAL] VLDB [COL] year [VAL] 1997\n \nCandidate records:\n[1]  [COL] title [VAL] Fast computation of sparse datacubes [C] [COL] authors [VAL] KA Ross, D Strivastava [COL] venue [VAL] Proc of the 23a VLDB Conf, Athens, Green,\n\n"
+        },
+        {
+            "query_id": 1726,
+            "ground_truth": 12066,
+            "answer": 1,
+            "options": [
+                12066
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Querying a Multilevel Database: A Logical Analysis [COL] authors [VAL] Fr?d?ric Cuppens [COL] venue [VAL] VLDB [COL] year [VAL] 1996\n \nCandidate records:\n[1]  [COL] title [VAL] Querying a Multilevel Database: A Logical Analysis [COL] authors [VAL] F Cuppens [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 1996.0\n\n"
+        },
+        {
+            "query_id": 1737,
+            "ground_truth": 21764,
+            "answer": 1,
+            "options": [
+                21764
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Practical Applications of Triggers and Constraints: Success and Lingering Issues (10-Year Award) [COL] authors [VAL] Jennifer Widom, Stefano Ceri, Roberta Cochrane [COL] venue [VAL] VLDB [COL] year [VAL] 2000\n \nCandidate records:\n[1]  [COL] title [VAL] Practical applications of triggers and constraints: Success and lingering issues [COL] authors [VAL] S Ceri, R Cochrane, J Widom [COL] venue [VAL] Proc. 26th Int. Conf. on Very Large Databases, [COL] year [VAL] 2000.0\n\n"
+        },
+        {
+            "query_id": 1742,
+            "ground_truth": 19747,
+            "answer": 1,
+            "options": [
+                19747
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Comparative Analysis of Five XML Query Languages [COL] authors [VAL] Angela Bonifati, Stefano Ceri [COL] venue [VAL] SIGMOD Record [COL] year [VAL] 2000\n \nCandidate records:\n[1]  [COL] title [VAL] Comparative analysis of five XML languages [COL] authors [VAL] A Bonifati, S Ceri [COL] venue [VAL] SIGMOD Record,\n\n"
+        },
+        {
+            "query_id": 1764,
+            "ground_truth": 5235,
+            "answer": 1,
+            "options": [
+                5235
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Small Materialized Aggregates: A Light Weight Index Structure for Data Warehousing [COL] authors [VAL] Guido Moerkotte [COL] venue [VAL] VLDB [COL] year [VAL] 1998\n \nCandidate records:\n[1]  [COL] title [VAL] Small Materialized Aggregates: A Light Weight Index Structure [COL] authors [VAL] G MOERKOTTE [COL] venue [VAL] VERY LARGE DATA BASES CONFERENCE (VLDB???98),\n\n"
+        },
+        {
+            "query_id": 1791,
+            "ground_truth": 47251,
+            "answer": 1,
+            "options": [
+                47251
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] The SPIFFI Scalable Video-on-Demand System [COL] authors [VAL] Craig S. Freedman, David J. DeWitt [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1995\n \nCandidate records:\n[1]  [COL] title [VAL] The SPIFFI scalable video-on-demand system [COL] authors [VAL] CS Freedman, DJ DeWitt [COL] venue [VAL] Proceedings of the 1995 ACM SIGMOD international conference  &hellip;, [COL] year [VAL] 1995.0\n\n"
+        },
+        {
+            "query_id": 1826,
+            "ground_truth": 1806,
+            "answer": 1,
+            "options": [
+                1806
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] An Online Video Placement Policy based on Bandwith to Space Ratio (BSR) [COL] authors [VAL] Dinkar Sitaram, Asit Dan [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1995\n \nCandidate records:\n[1]  [COL] title [VAL] An online video placement policy based on bandwidth to space ratio [COL] authors [VAL] A Dan, D Sitaram [COL] venue [VAL] Proceedings of the ACM SIGMOD Conference,\n\n"
+        },
+        {
+            "query_id": 1835,
+            "ground_truth": 54201,
+            "answer": 1,
+            "options": [
+                54201
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Index Structures for Selective Dissemination of Information Under the Boolean Model [COL] authors [VAL] Tak W. Yan, Hector Garcia-Molina [COL] venue [VAL] ACM Trans. Database Syst. [COL] year [VAL] 1994\n \nCandidate records:\n[1]  [COL] title [VAL] Index structures for selective dissemination of information [COL] authors [VAL] TW Yan, H Garcia-Molina\n\n"
+        },
+        {
+            "query_id": 1880,
+            "ground_truth": 4062,
+            "answer": 1,
+            "options": [
+                4062
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] AniPQO: Almost Non-intrusive Parametric Query Optimization for Nonlinear Cost Functions [COL] authors [VAL] Arvind Hulgeri, S. Sudarshan [COL] venue [VAL] VLDB [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] AniPQO: Almost Non-intrusive Parametric Query Optimization for Nonlinear Cost Functions [COL] authors [VAL] A Hulgeri, S Sudarshan [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 2003.0\n\n"
+        },
+        {
+            "query_id": 1927,
+            "ground_truth": 44227,
+            "answer": 1,
+            "options": [
+                44227
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Curio: A Novel Solution for Efficient Storage and Indexing in Data Warehouses [COL] authors [VAL] Helen M. Thomas, Krithi Ramamritham, Anindya Datta [COL] venue [VAL] VLDB [COL] year [VAL] 1999\n \nCandidate records:\n[1]  [COL] title [VAL] Curio: A Novel Solution for Efficient Storage and Indexing in Data Warehouses [COL] authors [VAL] A Datta, K Ramamritham, H Thomas [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 1999.0\n\n"
+        },
+        {
+            "query_id": 1938,
+            "ground_truth": 14355,
+            "answer": 1,
+            "options": [
+                14355
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Incremental Maintenance for Materialized Views over Semistructured Data [COL] authors [VAL] Vasilis Vassalos, Janet L. Wiener, Michael Rys, Serge Abiteboul, Jason McHugh [COL] venue [VAL] VLDB [COL] year [VAL] 1998\n \nCandidate records:\n[1]  [COL] title [VAL] ????\u00ac ??Incremental Maintenance for Materialized Views over Semistructured Data????\u00ac?? [COL] authors [VAL] S Abiteboul, J McHugh, M Rys, V Vassalos, JL [COL] venue [VAL] Proc. of the 24th VLDB\n\n"
+        },
+        {
+            "query_id": 1957,
+            "ground_truth": 1528,
+            "answer": 1,
+            "options": [
+                1528
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Fast Similarity Search in the Presence of Noise, Scaling, and Translation in Time-Series Databases [COL] authors [VAL] King-Ip Lin, Harpreet S. Sawhney, Rakesh Agrawal, Kyuseok Shim [COL] venue [VAL] VLDB [COL] year [VAL] 1995\n \nCandidate records:\n[1]  [COL] title [VAL] Fast Similarity Search in the Presence of Noise, Scaling, and Translation in Time-Series Databases [COL] authors [VAL] R Agrawal, KI Lin, HS Sawhney, K Shim [COL] venue [VAL] VLDB, [COL] year [VAL] 1995.0\n\n"
+        },
+        {
+            "query_id": 1960,
+            "ground_truth": 1100,
+            "answer": 1,
+            "options": [
+                1100
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] S3: Similarity Search in CAD Database Systems [COL] authors [VAL] Hans-Peter Kriegel, Stefan Berchtold [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1997\n \nCandidate records:\n[1]  [COL] title [VAL] S3: Similarity Search in CAD Database Systems [COL] authors [VAL] S Berchtold, HP Kriegel\n\n"
+        },
+        {
+            "query_id": 1973,
+            "ground_truth": 15675,
+            "answer": 1,
+            "options": [
+                15675
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] StorHouse Metanoia - New Applications for Database, Storage & Data Warehousing [COL] authors [VAL] Felipe Cari?o, Pekka Kostamaa, Art Kaufmann, John Burgess [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2001\n \nCandidate records:\n[1]  [COL] title [VAL] StorHouse Metanoia: New Applications for Database, Storage &amp; Data Warehousing [COL] authors [VAL] F Cari?\u00b1o Jr, P Kostamaa, A Kaufmann, J Burgess [COL] venue [VAL] Proceedings of the 2001 ACM SIGMOD international conference  &hellip;, [COL] year [VAL] 2001.0\n\n"
+        },
+        {
+            "query_id": 1985,
+            "ground_truth": 37856,
+            "answer": 1,
+            "options": [
+                37856
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Optimizing Multiple Dimensional Queries Simultaneously in Multidimensional Databases [COL] authors [VAL] Jeffrey Xu Yu, Weifa Liang, Maria E. Orlowska [COL] venue [VAL] VLDB J. [COL] year [VAL] 2000\n \nCandidate records:\n[1]  [COL] title [VAL] Optimizing multiple dimensional queries simultaneously in multidimensional databases [COL] authors [VAL] W Liang, ME Orlowska, JX Yu [COL] venue [VAL] The VLDB Journal The International Journal on Very Large  &hellip;, [COL] year [VAL] 2000.0\n\n"
+        },
+        {
+            "query_id": 2014,
+            "ground_truth": 15736,
+            "answer": 1,
+            "options": [
+                15736
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] The Database and Information System Research Group at the University of Ulm [COL] authors [VAL] Peter Dadam, Wolfgang Klas [COL] venue [VAL] SIGMOD Record [COL] year [VAL] 1997\n \nCandidate records:\n[1]  [COL] title [VAL] The Database and Information System Research Group at the University of Ulm [COL] authors [VAL] P Dadam, W Klas [COL] venue [VAL] SIGMOD Record, [COL] year [VAL] 1997.0\n\n"
+        },
+        {
+            "query_id": 2015,
+            "ground_truth": 40694,
+            "answer": 1,
+            "options": [
+                40694
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] XPath Queries on Streaming Data [COL] authors [VAL] Sudarshan S. Chawathe, Feng Peng [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] XPath Queries on Streaming Data [COL] authors [VAL] F Peng, SS Chawathe\n\n"
+        },
+        {
+            "query_id": 2029,
+            "ground_truth": 28833,
+            "answer": 1,
+            "options": [
+                28833
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Indexing Multiple Sets [COL] authors [VAL] Christoph Kilger, Guido Moerkotte [COL] venue [VAL] VLDB [COL] year [VAL] 1994\n \nCandidate records:\n[1]  [COL] title [VAL] Indexing Multiple Sets [COL] authors [VAL] C Kilger, G Moerkotte [COL] venue [VAL] VLDB, [COL] year [VAL] 1994.0\n\n"
+        },
+        {
+            "query_id": 2035,
+            "ground_truth": 35241,
+            "answer": 1,
+            "options": [
+                35241
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] A Performance Study of Transitive Closure Algorithms [COL] authors [VAL] Raghu Ramakrishnan, Shaul Dar [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1994\n \nCandidate records:\n[1]  [COL] title [VAL] A Performance Study of Transitive Closure Algorithms [COL] authors [VAL] S Dar, R Ramakrishnan [COL] venue [VAL] SIGMOD Conference, [COL] year [VAL] 1994.0\n\n"
+        },
+        {
+            "query_id": 2052,
+            "ground_truth": 31297,
+            "answer": 1,
+            "options": [
+                31297
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] The TriGS Active Object-Oriented Database System - An Overview [COL] authors [VAL] Gerti Kappel, Werner Retschitzegger [COL] venue [VAL] SIGMOD Record [COL] year [VAL] 1998\n \nCandidate records:\n[1]  [COL] title [VAL] The TriGS Active Object-Oriented Database System - An Overview [COL] authors [VAL] G Kappel, W Retschitzegger [COL] venue [VAL] SIGMOD Record, [COL] year [VAL] 1998.0\n\n"
+        },
+        {
+            "query_id": 2071,
+            "ground_truth": 15747,
+            "answer": 1,
+            "options": [
+                15747
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Adaptive Selectivity Estimation Using Query Feedback [COL] authors [VAL] Chung-Min Chen, Nick Roussopoulos [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1994\n \nCandidate records:\n[1]  [COL] title [VAL] Adaptive Selective Estimation Using Query Feedback [COL] authors [VAL] CM Chen, N Roussopoulos [COL] venue [VAL] &hellip;  of ACM-SIGMOD International Conference on Management of  &hellip;,\n\n"
+        },
+        {
+            "query_id": 2084,
+            "ground_truth": 6348,
+            "answer": 1,
+            "options": [
+                6348
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Bifocal Sampling for Skew-Resistant Join Size Estimation [COL] authors [VAL] Abraham Silberschatz, Sumit Ganguly, Yossi Matias, Phillip B. Gibbons [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1996\n \nCandidate records:\n[1]  [COL] title [VAL] Bifocal Sampling for Skew-Resistant Join Size Estimation [COL] authors [VAL] S Ganguly, PB Gibbons, Y Matias, A Silberschatz [COL] venue [VAL] SIGMOD Conference, [COL] year [VAL] 1996.0\n\n"
+        },
+        {
+            "query_id": 2087,
+            "ground_truth": 49384,
+            "answer": 1,
+            "options": [
+                49384
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Topological Relations in the World of Minimum Bounding Rectangles: A Study with R-trees [COL] authors [VAL] Dimitris Papadias, Timos K. Sellis, Yannis Theodoridis, Max J. Egenhofer [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1995\n \nCandidate records:\n[1]  [COL] title [VAL] Topological relations in theworld of minimumboundingrectangles: Astudywith R-trees [COL] authors [VAL] D Papadias, Y Theodoridis, T Sellis, M Egenhofer [COL] venue [VAL] Proceedings of ACM SIGMOD International Conference on\n\n"
+        },
+        {
+            "query_id": 2100,
+            "ground_truth": 475,
+            "answer": 1,
+            "options": [
+                475
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Comparing Hierarchical Data in External Memory [COL] authors [VAL] Sudarshan S. Chawathe [COL] venue [VAL] VLDB [COL] year [VAL] 1999\n \nCandidate records:\n[1]  [COL] title [VAL] Comparing Hierarchical Data in External Memory. University of Maryland [COL] authors [VAL] SS Chawathe [COL] venue [VAL] Proceedings of the 25th VLDB Conference\n\n"
+        },
+        {
+            "query_id": 2121,
+            "ground_truth": 32385,
+            "answer": 1,
+            "options": [
+                32385
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] The Oracle Universal Server Buffer [COL] authors [VAL] Ashok Joshi, N. MacNaughton, Juan Loaiza, M. Keihl, Tirthankar Lahiri, William Bridge [COL] venue [VAL] VLDB [COL] year [VAL] 1997\n \nCandidate records:\n[1]  [COL] title [VAL] The Oracle Universal Server Buer [COL] authors [VAL] W Bridge, A Joshi, M Keihl, T Lahiri, J Loaiza, N\n\n"
+        },
+        {
+            "query_id": 2151,
+            "ground_truth": 35524,
+            "answer": 1,
+            "options": [
+                35524
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Query Unnesting in Object-Oriented Databases [COL] authors [VAL] Leonidas Fegaras [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1998\n \nCandidate records:\n[1]  [COL] title [VAL] Query Unnesting in Object-Oriented Databases [COL] authors [VAL] L Fegaras\n\n"
+        },
+        {
+            "query_id": 2159,
+            "ground_truth": 23220,
+            "answer": 1,
+            "options": [
+                23220
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] New TPC Benchmarks for Decision Support and Web Commerce [COL] authors [VAL] Meikel P?ss, Chris Floyd [COL] venue [VAL] SIGMOD Record [COL] year [VAL] 2000\n \nCandidate records:\n[1]  [COL] title [VAL] New TPC Benchmarks for Decision Support and Web Commerce [COL] authors [VAL] M Poess, C Floyd [COL] venue [VAL] ACM SIGMOD Record, [COL] year [VAL] 2000.0\n\n"
+        },
+        {
+            "query_id": 2181,
+            "ground_truth": 39148,
+            "answer": 1,
+            "options": [
+                39148
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] An environmental sensor network to determine drinking water quality and security [COL] authors [VAL] Jeanne VanBriesen, Paul S. Fischbeck, Christos Faloutsos, Anastassia Ailamaki, Mitchell J. Small [COL] venue [VAL] SIGMOD Record [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] An Environmental Sensor Network to Determine Drinking Water Quality and Security [COL] authors [VAL] A Ailamaki, C Faloutsos, P Fischbeck, M Small, J [COL] venue [VAL] SIGMOD RECORD, [COL] year [VAL] 2003.0\n\n"
+        },
+        {
+            "query_id": 2183,
+            "ground_truth": 38490,
+            "answer": 1,
+            "options": [
+                38490
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Indexing Large Metric Spaces for Similarity Search Queries [COL] authors [VAL] Z. Meral ?zsoyoglu, Tolga Bozkaya [COL] venue [VAL] ACM Trans. Database Syst. [COL] year [VAL] 1999\n \nCandidate records:\n[1]  [COL] title [VAL] Indexing large metric spaces for similarity search queries [COL] authors [VAL] T Bozkaya, M Ozsoyoglu [COL] venue [VAL] ACM Transactions on Database Systems, [COL] year [VAL] 1999.0\n\n"
+        },
+        {
+            "query_id": 2184,
+            "ground_truth": 13343,
+            "answer": 1,
+            "options": [
+                13343
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Approximating Multi-Dimensional Aggregate Range Queries over Real Attributes [COL] authors [VAL] Carlotta Domeniconi, Vassilis J. Tsotras, George Kollios, Dimitrios Gunopulos [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2000\n \nCandidate records:\n[1]  [COL] title [VAL] Approximating Multi-Dimensional Aggregate Range Queries over Real Attributes [COL] authors [VAL] C Domeniconi, D Gunopulos, G Kollios, VJ Tsotras [COL] venue [VAL] Proc. ACM SIGMOD,\n\n"
+        },
+        {
+            "query_id": 2190,
+            "ground_truth": 5014,
+            "answer": 1,
+            "options": [
+                5014
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] E-Commerce Database Issues and Experience [COL] authors [VAL] Anand Rajaraman [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1999\n \nCandidate records:\n[1]  [COL] title [VAL] E-Commerce Database Issues and Experience [COL] authors [VAL] A Rajaraman\n\n"
+        },
+        {
+            "query_id": 2198,
+            "ground_truth": 39940,
+            "answer": 1,
+            "options": [
+                39940
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Robust Estimation With Sampling and Approximate Pre-Aggregation [COL] authors [VAL] Chris Jermaine [COL] venue [VAL] VLDB [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] Robust Estimation With Sampling and Approximate Pre-Aggregation [COL] authors [VAL] C Jermaine [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 2003.0\n\n"
+        },
+        {
+            "query_id": 2236,
+            "ground_truth": 55263,
+            "answer": 1,
+            "options": [
+                55263
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Dictionary-Based Order-Preserving String Compression [COL] authors [VAL] Gennady Antoshenkov [COL] venue [VAL] VLDB J. [COL] year [VAL] 1997\n \nCandidate records:\n[1]  [COL] title [VAL] Dictionary-based order-preserving string compression [COL] authors [VAL] G Antoshenkov [COL] venue [VAL] The VLDB Journal The International Journal on Very Large  &hellip;, [COL] year [VAL] 1997.0\n\n"
+        },
+        {
+            "query_id": 2244,
+            "ground_truth": 17103,
+            "answer": 1,
+            "options": [
+                17103
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Normalization in OODB Design [COL] authors [VAL] Byung Suk Lee [COL] venue [VAL] SIGMOD Record [COL] year [VAL] 1995\n \nCandidate records:\n[1]  [COL] title [VAL] Normalization in OODB design [COL] authors [VAL] BS Lee [COL] venue [VAL] ACM SIGMOD Record, [COL] year [VAL] 1995.0\n\n"
+        },
+        {
+            "query_id": 2254,
+            "ground_truth": 11253,
+            "answer": 1,
+            "options": [
+                11253
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Mining Deviants in a Time Series Database [COL] authors [VAL] S. Muthukrishnan, H. V. Jagadish, Nick Koudas [COL] venue [VAL] VLDB [COL] year [VAL] 1999\n \nCandidate records:\n[1]  [COL] title [VAL] Mining Deviants in a Time Series Database [COL] authors [VAL] HV Jagadish, N Koudas, S Muthukrishnan [COL] venue [VAL] Proceedings of the 25th International Conference on Very  &hellip;, [COL] year [VAL] 1999.0\n\n"
+        },
+        {
+            "query_id": 2264,
+            "ground_truth": 13721,
+            "answer": 1,
+            "options": [
+                13721
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] HyperStorM - Administering Structured Documents Using Object-Oriented Database Technology [COL] authors [VAL] Karl Aberer, Klemens B?hm [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1996\n \nCandidate records:\n[1]  [COL] title [VAL] HyperStorM???administering structured documents using object-oriented database technology [COL] authors [VAL] K B?\u00b6hm, K Aberer [COL] venue [VAL] Proceedings of the 1996 ACM SIGMOD international conference  &hellip;, [COL] year [VAL] 1996.0\n\n"
+        },
+        {
+            "query_id": 2286,
+            "ground_truth": 10781,
+            "answer": 1,
+            "options": [
+                10781
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] The Garlic Project [COL] authors [VAL] Manish Arya, Mary Tork Roth, Laura M. Haas, Joachim Thomas II, Michael J. Carey, Edward L. Wimmers, Peter M. Schwarz, William F. Cody, Ronald Fagin [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1996\n \nCandidate records:\n[1]  [COL] title [VAL] TheGarlicProject [COL] authors [VAL] MT Roth, M Arya, LM Haas, MJ Carey, WF Cody, R [COL] venue [VAL] Proceedings of the 1996 ACM SIGMOD International Conference  &hellip;,\n\n"
+        },
+        {
+            "query_id": 2288,
+            "ground_truth": 20066,
+            "answer": 1,
+            "options": [
+                20066
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Towards an ODMG-Compliant Visual Object Query Language [COL] authors [VAL] Manoj Chavda, Peter T. Wood [COL] venue [VAL] VLDB [COL] year [VAL] 1997\n \nCandidate records:\n[1]  [COL] title [VAL] Towards an ODMG-Compliant Visual Object Query Language [COL] authors [VAL] M Chavda, PT Wood [COL] venue [VAL] VLDB, [COL] year [VAL] 1997.0\n\n"
+        },
+        {
+            "query_id": 2296,
+            "ground_truth": 57360,
+            "answer": 1,
+            "options": [
+                57360
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Data Stream Query Processing: A Tutorial [COL] authors [VAL] Divesh Srivastava, Nick Koudas [COL] venue [VAL] VLDB [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] Data Stream Query Processing: A Tutorial [COL] authors [VAL] N Koudas, D Srivastava [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 2003.0\n\n"
+        },
+        {
+            "query_id": 2301,
+            "ground_truth": 2665,
+            "answer": 1,
+            "options": [
+                2665
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] NiagaraCQ: A Scalable Continuous Query System for Internet Databases [COL] authors [VAL] Yuan Wang, Feng Tian, David J. DeWitt, Jianjun Chen [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2000\n \nCandidate records:\n[1]  [COL] title [VAL] WangY (2000) NiagaraCQ: a scalable continuous query system for internet databases [COL] authors [VAL] J Chen, DT DeWitt, F Tian [COL] venue [VAL] Proceedings of the ACM SIGMOD\n\n"
+        },
+        {
+            "query_id": 2323,
+            "ground_truth": 29212,
+            "answer": 1,
+            "options": [
+                29212
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] On Optimal Node Splitting for R-trees [COL] authors [VAL] Yv?n J. Garc?a, Scott T. Leutenegger, Mario A. Lopez [COL] venue [VAL] VLDB [COL] year [VAL] 1998\n \nCandidate records:\n[1]  [COL] title [VAL] On Optimal Node Splitting for R-trees [COL] authors [VAL] YJ Garcia, MA Lopez, ST Leutenegger [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 1998.0\n\n"
+        },
+        {
+            "query_id": 2333,
+            "ground_truth": 19048,
+            "answer": 1,
+            "options": [
+                19048
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Efficient dynamic mining of constrained frequent sets [COL] authors [VAL] Laks V. S. Lakshmanan, Raymond T. Ng, Carson Kai-Sang Leung [COL] venue [VAL] ACM Trans. Database Syst. [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] Efficient dynamic mining of constrained frequent sets [COL] authors [VAL] LVS Lakshmanan, CKS Leung, RT Ng [COL] venue [VAL] ACM Transactions on Database Systems, [COL] year [VAL] 2003.0\n\n"
+        },
+        {
+            "query_id": 2334,
+            "ground_truth": 51686,
+            "answer": 1,
+            "options": [
+                51686
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Agents, Turst, and Information Access on the Semantic Web [COL] authors [VAL] Timothy W. Finin, Anupam Joshi [COL] venue [VAL] SIGMOD Record [COL] year [VAL] 2002\n \nCandidate records:\n[1]  [COL] title [VAL] Agents, Turst, and Information Access on the Semantic Web [COL] authors [VAL] T Finin, A Joshi [COL] venue [VAL] SIGMOD Record, [COL] year [VAL] 2002.0\n\n"
+        },
+        {
+            "query_id": 2341,
+            "ground_truth": 8917,
+            "answer": 1,
+            "options": [
+                8917
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Mediator Languages - a Proposal for a Standard [COL] authors [VAL] Peter Buneman, Louiqa Raschid, Jeffrey D. Ullman [COL] venue [VAL] SIGMOD Record [COL] year [VAL] 1997\n \nCandidate records:\n[1]  [COL] title [VAL] Mediator languages???a proposal for a standard: report of an I 3/POB working group held at the [COL] authors [VAL] P Buneman, L Raschid, J Ullman [COL] venue [VAL] ACM SIGMOD Record, [COL] year [VAL] 1997.0\n\n"
+        },
+        {
+            "query_id": 2345,
+            "ground_truth": 673,
+            "answer": 1,
+            "options": [
+                673
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] A Language Based Multidatabase System [COL] authors [VAL] Konrad Schwarz, eva K?hn, Thomas Tschernko [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1994\n \nCandidate records:\n[1]  [COL] title [VAL] A language based multidatabase system [COL] authors [VAL] E K??hn, T Tschernko, K Schwarz [COL] venue [VAL] Proceedings of the 1994 ACM SIGMOD international conference  &hellip;, [COL] year [VAL] 1994.0\n\n"
+        },
+        {
+            "query_id": 2348,
+            "ground_truth": 59195,
+            "answer": 1,
+            "options": [
+                59195
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] SQL/CLI - A New Binding Style for SQL [COL] authors [VAL] Murali Venkatrao, Michael Pizzo [COL] venue [VAL] SIGMOD Record [COL] year [VAL] 1995\n \nCandidate records:\n[1]  [COL] title [VAL] SQL/CLI???a new binding style for SQL [COL] authors [VAL] M Venkatrao, M Pizzo [COL] venue [VAL] ACM SIGMOD Record, [COL] year [VAL] 1995.0\n\n"
+        },
+        {
+            "query_id": 2357,
+            "ground_truth": 3505,
+            "answer": 1,
+            "options": [
+                3505
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Indexing the Positions of Continuously Moving Objects [COL] authors [VAL] Mario A. Lopez, Simonas Saltenis, Christian S. Jensen, Scott T. Leutenegger [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2000\n \nCandidate records:\n[1]  [COL] title [VAL] Indexing the positions of continously moving objects [COL] authors [VAL] S Saltenis, CS Jensen, ST Leutenegger, MA Lopez [COL] venue [VAL] Proc. ACM SIGMOD Int. Conf. on Management of Data,\n\n"
+        },
+        {
+            "query_id": 2394,
+            "ground_truth": 22129,
+            "answer": 1,
+            "options": [
+                22129
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Database Systems Management and Oracle8 [COL] authors [VAL] C. Gregory Doherty [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1998\n \nCandidate records:\n[1]  [COL] title [VAL] Database Systems Management and Oracle8 [COL] authors [VAL] CG Doherty [COL] venue [VAL] SIGMOD Conference, [COL] year [VAL] 1998.0\n\n"
+        },
+        {
+            "query_id": 2396,
+            "ground_truth": 1253,
+            "answer": 1,
+            "options": [
+                1253
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Storing Semistructured Data with STORED [COL] authors [VAL] Alin Deutsch, Mary F. Fernandez, Dan Suciu [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1999\n \nCandidate records:\n[1]  [COL] title [VAL] andez, and D. Suciu. Storing semistructured data with STORED [COL] authors [VAL] A Deutsch, M Fern [COL] venue [VAL] &hellip;  of the ACM SIGMOD International Conference on Management of &hellip;,\n\n"
+        },
+        {
+            "query_id": 2410,
+            "ground_truth": 19564,
+            "answer": 1,
+            "options": [
+                19564
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Declarative Specification of Web Sites with Strudel [COL] authors [VAL] Alon Y. Levy, Dan Suciu, Daniela Florescu, Mary F. Fernandez [COL] venue [VAL] VLDB J. [COL] year [VAL] 2000\n \nCandidate records:\n[1]  [COL] title [VAL] Declarative specification of Web sites with Strudel [COL] authors [VAL] M Fern??ndez, D Florescu, A Levy, D Suciu [COL] venue [VAL] The VLDB Journal The International Journal on Very Large  &hellip;, [COL] year [VAL] 2000.0\n\n"
+        },
+        {
+            "query_id": 2411,
+            "ground_truth": 22847,
+            "answer": 1,
+            "options": [
+                22847
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Parallel Mining Algorithms for Generalized Association Rules with Classification Hierarchy [COL] authors [VAL] Masaru Kitsuregawa, Takahiko Shintani [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 1998\n \nCandidate records:\n[1]  [COL] title [VAL] Parallel mining algorithms for generalized association rules with classification [COL] authors [VAL] T Shintani, M Kitsuregawa [COL] venue [VAL] Proceedings of the 1998 ACM SIGMOD International Conference  &hellip;,\n\n"
+        },
+        {
+            "query_id": 2429,
+            "ground_truth": 59697,
+            "answer": 1,
+            "options": [
+                59697
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Integrating the UB-Tree into a Database System Kernel [COL] authors [VAL] Robert Fenk, Rudolf Bayer, Volker Markl, Martin Zirkel, Frank Ramsak, Klaus Elhardt [COL] venue [VAL] VLDB [COL] year [VAL] 2000\n \nCandidate records:\n[1]  [COL] title [VAL] Integrating the UB-Tree into a Database System Kernel [COL] authors [VAL] F Ramsak, V Markl, R Fenk, M Zirkel, K Elhardt, R [COL] venue [VAL] VLDB, [COL] year [VAL] 2000.0\n\n"
+        },
+        {
+            "query_id": 2465,
+            "ground_truth": 13065,
+            "answer": 1,
+            "options": [
+                13065
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] TIP: A Temporal Extension to Informix [COL] authors [VAL] Huacheng C. Ying, Jennifer Widom, Jun Yang [COL] venue [VAL] SIGMOD Conference [COL] year [VAL] 2000\n \nCandidate records:\n[1]  [COL] title [VAL] TIP: A Temporal Extension to Informix [COL] authors [VAL] J Yang, HC Ying, J Widom\n\n"
+        },
+        {
+            "query_id": 2469,
+            "ground_truth": 51720,
+            "answer": 1,
+            "options": [
+                51720
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Memory Requirements for Query Execution in Highly Constrained Devices [COL] authors [VAL] Luc Bouganim, Nicolas Anciaux, Philippe Pucheral [COL] venue [VAL] VLDB [COL] year [VAL] 2003\n \nCandidate records:\n[1]  [COL] title [VAL] Memory Requirements for Query Execution in Highly Constrained Devices [COL] authors [VAL] N Anciaux, L Bouganim, P Pucheral [COL] venue [VAL] PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON VERY LARGE  &hellip;, [COL] year [VAL] 2003.0\n\n"
+        },
+        {
+            "query_id": 2497,
+            "ground_truth": 12898,
+            "answer": 1,
+            "options": [
+                12898
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] A Foundation for Multi-dimensional Databases [COL] authors [VAL] Laks V. S. Lakshmanan, Marc Gyssens [COL] venue [VAL] VLDB [COL] year [VAL] 1997\n \nCandidate records:\n[1]  [COL] title [VAL] A fondationfor multidimensional databases [COL] authors [VAL] M Gyssens, L Lakshmanan [COL] venue [VAL] Proceedings of the 23rd VLDB\n\n"
+        },
+        {
+            "query_id": 2498,
+            "ground_truth": 16058,
+            "answer": 1,
+            "options": [
+                16058
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Research Issues in Databases for ARCS: Active Rapidly Changing Data Systems [COL] authors [VAL] Anindya Datta [COL] venue [VAL] SIGMOD Record [COL] year [VAL] 1994\n \nCandidate records:\n[1]  [COL] title [VAL] Research Issues in Databases for ARCS: Active Rapidly Changing Data Systems [COL] authors [VAL] A Datta [COL] venue [VAL] SIGMOD Record, [COL] year [VAL] 1994.0\n\n"
+        },
+        {
+            "query_id": 2504,
+            "ground_truth": 25698,
+            "answer": 1,
+            "options": [
+                25698
+            ],
+            "prompt": "Select a record from the following candidates that refers to the same real-world entity as the given record. Answer with the corresponding record number surrounded by \"[]\" or \"[0]\" if there is none. \n\nGiven entity record:  [COL] title [VAL] Solving Satisfiability and Implication Problems in Database Systems [COL] authors [VAL] Sha Guo, Mark Allen Weiss, Wei Sun [COL] venue [VAL] ACM Trans. Database Syst. [COL] year [VAL] 1996\n \nCandidate records:\n[1]  [COL] title [VAL] Solving satisfiability and implication problems in database systems [COL] authors [VAL] S Guo, W Sun, MA Weiss [COL] venue [VAL] ACM Transactions on Database Systems, [COL] year [VAL] 1996.0\n\n"
+        }
+    ]
+}

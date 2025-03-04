@@ -1,8 +1,5 @@
 import pandas as pd
-from eval_utils import calc_scores, calc_scores_2, find_true, transform_series, latex_style, transform_series_2
-
-#B2: How does Blocking Granularity affect the results?
-
+from eval_utils import calc_scores_2, find_true, latex_style, transform_series_2
 
 true = find_true('../../../log/responses/blocking/b2/sgtrt5/q2i/')
 
@@ -19,15 +16,6 @@ scores = calc_scores_2('../../../log/responses/blocking/b3/sgtrt5/q2i/SELECT/', 
 extras = {'Task Description': 'SELECT', 'Post-Blocking Refinement': 'Hybrid@4'}
 df += [transform_series_2(scores, extras=extras)]
 
-# df.loc['S-GTR-T5-1D'] = transform_series(scores, cols, measure='f1')
-# scores = calc_scores_2('../../../log/responses/blocking/b2/sgtrt5/intersection/', total_true=true)
-# df.loc['S-GTR-T5-Reciprocal'] = transform_series(scores, cols, measure='f1')
-# # scores = calc_scores_2('../../../log/responses/blocking/b2/sparkly/q2i/', total_true=true)
-# df.loc['Sparkly-1D'] = transform_series(scores, cols, measure='f1')
-# # scores = calc_scores_2('../../../log/responses/blocking/b3/sparkly/q2i/SELECT/', total_true=true)
-# df.loc['Sparkly-ComEM'] = transform_series(scores, cols, measure='f1')
-# scores = calc_scores_2('../../../log/responses/blocking/b3/sgtrt5/q2i/SELECT/', total_true=true)
-# df.loc['S-GTR-T5-ComEM'] = transform_series(scores, cols, measure='f1')
 
 df = pd.DataFrame(df)
 df = df.round(2)

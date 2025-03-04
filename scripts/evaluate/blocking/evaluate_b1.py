@@ -6,8 +6,6 @@ import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.lines import Line2D
 
-#B1: How sensitive are directional blocking variations with changing k?
-
 prop_cycle = plt.rcParams['axes.prop_cycle']
 colors2 = prop_cycle.by_key()['color']
 
@@ -23,6 +21,8 @@ def save_legend(methods, filename):
     fig = plt.figure()
     fig.add_subplot(111)
     
+    plt.rcParams.update({'font.size': 20, 'hatch.linewidth': 2})
+    
     leg = []
     for no, t in enumerate(methods):
         leg.append(Line2D([], [], color=colors2[no], fillstyle='none', 
@@ -34,7 +34,7 @@ def save_legend(methods, filename):
 
 def get_time(sampled_ids):
     stats = []
-    for method in ['sparkly', 'sgtrt5']:
+    for method in ['sgtrt5']:
         with open(f'../../../log/blocking/blocking_{method}.txt') as f:
             for idx, line in enumerate(f):
                 j = json.loads(line)
@@ -90,7 +90,7 @@ def fetch_k(results, k, M):
     return final
 
 
-d_dir = '../../../data/ccer/duplicated/original/'
+d_dir = '../../../data/ccer/cleaned/original/'
 
 # # Prepare subplots with 4 rows and 2 columns
 # fig, axes = plt.subplots(4, 2, figsize=(15, 20))
@@ -102,7 +102,7 @@ time_stats = get_time(sampled_ids)
 
 # Open and process the file
 stats = []
-for method in ['sparkly', 'sgtrt5']:
+for method in ['sgtrt5']:
     with open(f'../../../log/blocking/blocking_results_{method}.txt') as f:
         for idx, line in enumerate(f):
             j = json.loads(line)
@@ -146,7 +146,8 @@ for dataset in stats.Dataset.unique():
     stats2 = stats2.pivot(index='k', columns='Direction', values='F1')
     stats2 = stats2[['q2i', 'i2q', 'intersection']]
     fig, ax = plt.subplots(figsize=(4, 2))
-    plt.rcParams.update({'font.size': 15, 'font.weight': 'normal'})
+    # plt.rcParams.update({'font.size': 15, 'font.weight': 'normal'})
+    plt.rcParams.update({'font.size': 20, 'hatch.linewidth': 2})
     
     stats2.plot.line(ax=ax, legend=None)
     
@@ -161,6 +162,7 @@ for dataset in stats.Dataset.unique():
     plt.tight_layout()
     fig.savefig(f"../figures/blocking_{dataset}.pdf")
     plt.show()
+    
     
 save_legend(['Left-to-Right', 'Right-to-Left', 'Reciprocal'],
             "../figures/blocking_legend.pdf")    

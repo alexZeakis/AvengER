@@ -1,43 +1,23 @@
 # AvengER
 AvengER: Ensembling and Fine-Tuning LLMs for SELECT Prompts in Entity Resolution
 
+# Instructions
+
+## Environment
+To create environment, run:
 ```
 python3.10 -m venv AvengER_Env
 source AvengER_Env/bin/activate
 pip install -r requirements.txt
 ```
 
-# Instructions
-
 ## Datasets
-### Blocking
-To run S-GTR-T5:
-```
-./run_blocking.sh
-```
-
-### Sampling Datasets
-To sample the datasets and keep the results of S-GTR-T5:
-```
-python sample_datasets.py
-```
-
-To pick examples based on the unsampled entities of S-GTR-T5:
-```
-python example_datasets.py
-```
-
-To pick data for fine-tuning based on the unsampled entities of S-GTR-T5:
-```
-python unseen_datasets.py
-```
+Datasets can be found [here](data/ccer/cleaned/).
 
 ## Experiments
+- Datasets: [Blocking](scripts/blocking/sgtrt5/README.md) [Sampling](scripts/datasets/README.md)
+- Post-Blocking Strategies: [Experiments](scripts/prompts/blocking/README.md) [Evaluations](scripts/evaluate/blocking/README.md)
 
 
-### Main Results
-####TODO
 
-## Evaluations
-####TODO
 
