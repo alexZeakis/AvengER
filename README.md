@@ -22,6 +22,6 @@ Datasets can be found [here](data/ccer/cleaned/).
 - Fine-Tuning: [Experiments](scripts/prompts/fine_tuning/README.md) [Evaluations](scripts/evaluate/fine_tuning/README.md)
 
 ## Models
-You can find a fine-tuned version of Mistral [here](https://huggingface.co/alexZeakis/AvengER/).
+You can find the fine-tuned version of Mistral [here](https://huggingface.co/alexZeakis/AvengER-mistral-v0.3/) and the fine-tuned version of Llama [here](https://huggingface.co/alexZeakis/AvengER-llama-3.1/).
 
 
