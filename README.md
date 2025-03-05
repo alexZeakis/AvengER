@@ -21,6 +21,7 @@ Datasets can be found [here](data/ccer/cleaned/).
 - Voting: [Experiments](scripts/prompts/voting/README.md) [Evaluations](scripts/evaluate/voting/README.md)
 - Fine-Tuning: [Experiments](scripts/prompts/fine_tuning/README.md) [Evaluations](scripts/evaluate/fine_tuning/README.md)
 
-
+## Models
+You can find a fine-tuned version of Mistral [here](https://huggingface.co/alexZeakis/AvengER/).
 
 

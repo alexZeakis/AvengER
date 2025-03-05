@@ -8,10 +8,8 @@ directories=("D2" "D3" "D4" "D5" "D6" "D7" "D8" "D9")
 # List of seeds
 seeds=(1924 1913 1941 1830 1204 1453 1940 1974 1981 1994)
 
-#model="mistral-v0.3-instruct"
-model="llama3.1"
+model="mistral-v0.3-instruct"
 
-<<xom
 for dir in "${directories[@]}"; do
    # Loop over each seed and directory, and run the Python scripts
    for seed in "${seeds[@]}"; do
@@ -31,9 +29,7 @@ for dir in "${directories[@]}"; do
        --in_dir "../../../log/prompts/fine_tuning/f3/pretrained/$seed/" 
    done
 done
-xom
 
-<<xom 
 python create_dataset.py \
    --in_dir "../../../log/prompts/fine_tuning/data/train/" \
    --out_dir "../../../log/prompts/fine_tuning/f3/" \
@@ -45,7 +41,6 @@ python train_model.py \
    --log_dir "../../../log/fine_tuning/f3/" \
    --out_dir "../../../log/fine_tuning/f3/" \
    --model "$model"       
-xom
   
 for seed in "${seeds[@]}"; do
    python create_dataset.py \
